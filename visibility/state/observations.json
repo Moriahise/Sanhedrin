@@ -60,8 +60,8 @@
     }
   },
   "2026-W49": {
-    "daf_editions": 2341,
-    "daf_with_related_qa": 1905,
+    "daf_editions": 2460,
+    "daf_with_related_qa": 1986,
     "feed_entries": {
       "en": 6,
       "he": 6
@@ -79,7 +79,7 @@
         "he": true
       }
     },
-    "sitemap_urls": 1313,
+    "sitemap_urls": 1441,
     "voluntary_reports_week_to_date": {
       "repeat_session_reports": 0,
       "session_reports": 0
