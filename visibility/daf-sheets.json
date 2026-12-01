@@ -1641,6 +1641,31 @@
         }
       ]
     },
+    "cycle-14-arakhin-16": {
+      "en": {
+        "discuss": "Why might praising someone in public cause harm?",
+        "question": "For which sins do plagues come, what atones for evil speech, and how far must one go in rebuking another?",
+        "reading": "Ben Yehoyada hears Rabbi Elazar ben Azaryah’s question about who knows how to give rebuke as a demand on the speaker. A person addressing the community should ask, “How can we do this?” The word “we” makes the shortcoming a shared concern. He points to Reuven, who said “Let us not take his life,” including himself when he addressed his brothers even though he had no wish to kill Yosef. Such language gives listeners room to hear the rebuke without feeling that the speaker has set himself above them."
+      },
+      "he": {
+        "discuss": "מדוע שבח בפרהסיא עשוי לגרום נזק?",
+        "question": "על אילו חטאים באים נגעים, מה מכפר על לשון הרע, ועד היכן חייבים להוכיח?",
+        "reading": "בן יהוידע מפרש את תמיהתו של רבי אלעזר בן עזריה אם יש מי שיודע להוכיח כתביעה כלפי המוכיח עצמו. הפונה אל הציבור יאמר ״איך נעשה כך?״ ויכלול את עצמו בחיסרון שעליו הוא מדבר. כך נהג ראובן באמרו לאחיו ״לא נכנו נפש״. הוא כלל את עצמו עמהם אף שלא עלתה על דעתו להרוג את יוסף. בלשון כזו יכולים השומעים לקבל את התוכחה בלי להרגיש שהמוכיח מעמיד את עצמו מעליהם."
+      },
+      "revision": "79bb88a6d80f1559132531a432e83572d04a5e7f46e5947aebcefecfa2b7d400",
+      "sources": [
+        {
+          "en": "Arakhin 16a",
+          "he": "ערכין ט״ז א",
+          "url": "https://www.sefaria.org/Arakhin_16a"
+        },
+        {
+          "en": "Arakhin 16b",
+          "he": "ערכין ט״ז ב",
+          "url": "https://www.sefaria.org/Arakhin_16b"
+        }
+      ]
+    },
     "cycle-14-arakhin-2": {
       "en": {
         "discuss": "Why are a tumtum and androgynos excluded only from being valued?",
@@ -16556,6 +16581,581 @@
         }
       ]
     },
+    "cycle-15-makkot-10": {
+      "en": {
+        "discuss": "Why do the six cities receive even without knowledge?",
+        "question": "What must a city of refuge provide so that the exile can truly live there?",
+        "reading": "On the six cities that receive “whether knowingly or unknowingly” while the forty-two Levite cities receive only knowingly (10a), Ben Yehoyada draws a parallel to prayer. The three obligatory prayers, instituted by the Patriarchs and given their wording by the Men of the Great Assembly, gather holy sparks even when one prayed without intent, since they are said by the authority of those who set them; voluntary prayers gather only with intent. So the six cities answer to the fixed prayers, and the forty-two to the free ones, recalling also the forty-two-letter Name. On Rav Ḥisda, whom the Angel of Death could not take while he studied, he asks why the Gemara does not cite King David’s similar story. He answers that the later generation makes the point stronger: David’s merit and rank as a prophet might have protected him, but Rav Ḥisda shows that Torah itself protects. The cedar that broke hinted that he was a righteous one who “flourishes like a cedar in Lebanon,” and ארז equals 208, like the initials of Rav Ḥisda, ר״ח. On “if He guides sinners, how much more the righteous” (10b), he teaches that every sin harms a spark of one’s own soul without one’s knowing, like an unintentional killing, and the Torah matched to that flaw becomes the person’s city of refuge."
+      },
+      "he": {
+        "discuss": "מדוע שש הערים קולטות אף שלא לדעת?",
+        "question": "מה צריכה עיר מקלט לספק כדי שהגולה יוכל לחיות בה באמת?",
+        "reading": "על שש הערים הקולטות \"בין לדעת בין שלא לדעת\", ושאר ארבעים ושתים ערי הלויים שאינן קולטות אלא לדעת (י׳ א), מקביל הבן יהוידע לתפילה. שלש תפילות החובה, שתיקנו האבות ויסדו אנשי כנסת הגדולה את נוסחן, מבררות ניצוצי קדושה אף כשהתפלל בלא כוונה, שהרי הוא מתפלל על דעת מתקניהן; ותפילות הנדבה אינן מבררות אלא בכוונה. לכן שש הערים כנגד התפילות הקבועות, וארבעים ושתים כנגד תפילות הנדבה, ורומזות גם לשם מ״ב. על רב חסדא, שלא יכול לו מלאך המות בשעה שלמד, הוא שואל מדוע לא הביאה הגמרא את מעשה דוד המלך הדומה. ומשיב שהדור המאוחר מחזק את הראיה: את דוד יכלו להגן זכותו ומעלתו כנביא, אבל רב חסדא מראה שהתורה עצמה קולטת. הארז שנשבר רמז שהוא צדיק ש\"כארז בלבנון ישגה\", ו\"ארז\" עולה 208, כראשי התיבות רַב חִסְדָּא, ר״ח. על \"אם לחטאים מורה, קל וחומר לצדיקים\" (י׳ ב) הוא מלמד שכל עון פוגם ניצוץ מנשמת האדם בלא ידיעתו, כרוצח בשגגה, והתורה השייכת לאותו פגם נעשית לו עיר מקלט."
+      },
+      "revision": "b0e50e9028a288b5155a70c79789459c7e02c80d84c775e3e4f40c9a0087dd4d",
+      "sources": [
+        {
+          "en": "Makkot 10a",
+          "he": "מכות י׳ א",
+          "url": "https://www.sefaria.org/Makkot_10a"
+        },
+        {
+          "en": "Makkot 10b",
+          "he": "מכות י׳ ב",
+          "url": "https://www.sefaria.org/Makkot_10b"
+        }
+      ]
+    },
+    "cycle-15-makkot-11": {
+      "en": {
+        "discuss": "Why is the language of the cities of refuge called harsh?",
+        "question": "Why does the release of the exile depend on the death of the High Priest, and what does that say about a leader’s responsibility?",
+        "reading": "On the mothers of High Priests who provided food and clothing for the exiles (11a), Ben Yehoyada asks why not the High Priests themselves, or their wives. He answers that it would be a disgrace for all Israel if the High Priest, on whom atonement depends, had to appease a killer out of fear of his prayer; and what a wife gives comes from her husband’s purse, while a mother’s soft heart is understood. He also brings a view of Ashkenazi sages: if the High Priest himself provided, a schemer might confess to an accidental killing just to be supported, but no one will plan on a mother’s support, since she may die long before her son. On the second version, that the exiles pray that the High Priest not die, he asks what worth a killer’s prayer has, and answers that by praying for the priest’s life, though it lengthens their own exile, they give the defending angel a claim: if these men had no pity on themselves, surely HaShem will pardon the High Priest. On Elijah who did not speak with Rabbi Yehoshua ben Levi for three days, he notes that three days are seventy-two hours, the value of ḥesed, the kindness a prayer could have done, and that three days without words of Torah is the measure the Sages call a great lack."
+      },
+      "he": {
+        "discuss": "מדוע לשון ערי המקלט נקראת קשה?",
+        "question": "מדוע שחרור הגולה תלוי במות הכהן הגדול, ומה זה מלמד על אחריות המנהיג?",
+        "reading": "על אמותיהן של כהנים שהיו מספקות מחיה וכסות לגולים (י״א א) שואל הבן יהוידע מדוע לא הכהנים עצמם או נשותיהם. ומשיב שזילותא היא לכל ישראל שהכהן הגדול, שכל כפרתם תלויה בו, יחשוש לתפלת הרוצח ויצטרך לפייסו; ומה שאשתו נותנת מכיסו הוא, אבל אמו — לבה רך, והעולם מבין זאת. ומביא גם טעם רבני אשכנז: אילו הכהן הגדול עצמו מספק, יבוא ערמן ויודה שהרג בשגגה כדי להתפרנס, אבל על פרנסת האם לא יסמוך אדם, שמא תמות שנים רבות לפני בנה. על הלשון השנייה, שהגולים מתפללים שלא ימות, הוא שואל מה ערך לתפלת רוצח, ומשיב שבזה שמתפללים על חיי הכהן הגדול, אף שבכך מתארכת גלותם, נותנים פתחון פה למליץ יושר: אם אלה לא חסו על עצמם, קל וחומר שהקב״ה ימחול לכהן הגדול. על אליהו שלא דיבר עם רבי יהושע בן לוי שלשה ימים הוא מעיר ששלשה ימים הם שבעים ושתים שעות, כמנין \"חסד\", החסד שתפלה הייתה עושה, ושלשה ימים בלא דברי תורה הם השיעור שחז״ל קוראים לו חסרון גדול."
+      },
+      "revision": "6ebf2dc316a806e48080f47ec3a33393a5f0b61d31d545cef7b7d02155cd883d",
+      "sources": [
+        {
+          "en": "Makkot 11a",
+          "he": "מכות י״א א",
+          "url": "https://www.sefaria.org/Makkot_11a"
+        },
+        {
+          "en": "Makkot 11b",
+          "he": "מכות י״א ב",
+          "url": "https://www.sefaria.org/Makkot_11b"
+        }
+      ]
+    },
+    "cycle-15-makkot-12": {
+      "en": {
+        "discuss": "What were Joab’s errors at the altar?",
+        "question": "Where exactly does the protection of refuge begin and end, and who can still be harmed within its borders?",
+        "reading": "On Reish Lakish’s teaching that the angel of Rome will err and flee to Bozrah, thinking it shelters, when only Bezer receives (12a), Ben Yehoyada reads the letters. Bezer has three letters and Bozrah four. Had he fled to Bezer, though erring in other ways, the land might hesitate, since Bezer truly is a city of refuge; but Bozrah was never one, so the land cannot hold him. This is the hint of the verse “for three the earth trembles, and for four it cannot bear”: for the three-letter Bezer the land trembles, uncertain whether it must receive him; for the four-letter Bozrah it is clear that it “cannot bear him.” He continues the hint with “whatever goes on its belly and whatever goes on four”: the ancient serpent and the angel of Edom, whose way leads to the four-letter Bozrah, together with the forces of impurity, of which it is said “you shall not eat them,” meaning do not cling to them or draw on their counsel, for they are detestable and you are pure and holy."
+      },
+      "he": {
+        "discuss": "מה היו טעויותיו של יואב במזבח?",
+        "question": "היכן בדיוק מתחילה ונגמרת הגנת המקלט, ומי עדיין עלול להיפגע בתוך גבולותיו?",
+        "reading": "על דברי ריש לקיש ששרו של רומי עתיד לטעות ולגלות לבצרה, בחושבו שהיא קולטת, ואין קולטת אלא בצר (י״ב א), קורא הבן יהוידע באותיות. \"בצר\" בת שלש אותיות, ו\"בצרה\" בת ארבע. אילו גלה לבצר, אף שטעה בדברים אחרים, אפשר שתסתפק הארץ, שהרי בצר עיר מקלט היא באמת; אבל בצרה מעולם לא הייתה עיר מקלט, ולכן לא תוכל הארץ שאתו. וזה רמז הכתוב \"תחת שלוש רגזה ארץ ותחת ארבע לא תוכל שאת\": תחת בצר בת השלש רוגזת הארץ, שמא צריכה לקלוט אותו; תחת בצרה בת הארבע ברור לה ש\"לא תוכל שאתו\". והוא ממשיך את הרמז ב\"כל הולך על גחון וכל הולך על ארבע\": הנחש הקדמוני ושרו של אדום, שדרכו לבצרה בת הארבע, עם שאר כוחות הטומאה, שעליהם נאמר \"לא תאכלום\", כלומר לא תדבקו בהם ולא תהנו מעצתם, כי שקץ הם ואתם טהורים וקדושים."
+      },
+      "revision": "a9469634c4f752bd7b0df78b8d321e12bcc15e4ba6029cfd858ffcdab1c83d2a",
+      "sources": [
+        {
+          "en": "Makkot 12a",
+          "he": "מכות י״ב א",
+          "url": "https://www.sefaria.org/Makkot_12a"
+        },
+        {
+          "en": "Makkot 12b",
+          "he": "מכות י״ב ב",
+          "url": "https://www.sefaria.org/Makkot_12b"
+        }
+      ]
+    },
+    "cycle-15-makkot-13": {
+      "en": {
+        "discuss": "Why does Rava say “for you” means for all your needs?",
+        "question": "Why are those liable to karet flogged, while those liable to a court death are not?",
+        "reading": "Ben Yehoyada has no comment on Makkot 13. His nearest comments are on 12a and 22b. On 12a he reads the error of the angel of Edom, who flees to four-letter Bozrah instead of three-letter Bezer, as a sign that the forces of impurity have no place of refuge, and he concludes with “you shall not eat them”: do not cling to them. On 22b, at the heart of the laws of lashes that begin on this daf, he explains why the flogged one says “the blows I received in the house of my lovers”: the thirty-nine lashes are three times thirteen, the numerical value of ahava, love, to teach that the punishment must be received with love. Read together, the two comments frame the new chapter: the list of those flogged is not a list of outcasts, but of people whom the Torah corrects so that they need not be cut off."
+      },
+      "he": {
+        "discuss": "מדוע רבא אומר ש\"לכם\" פירושו לכל צורכיכם?",
+        "question": "מדוע חייבי כריתות לוקין, וחייבי מיתות בית דין אינם לוקין?",
+        "reading": "לבן יהוידע אין פירוש על מכות י״ג. פירושיו הקרובים הם על י״ב א ועל כ״ב ב. בי״ב א הוא קורא את טעות שרו של אדום, הגולה לבצרה בת הארבע במקום בצר בת השלש, כסימן שלכוחות הטומאה אין מקלט, וחותם ב\"לא תאכלום\": לא תדבקו בהם. בכ״ב ב, בלב דיני המלקות המתחילים בדף זה, הוא מסביר מדוע הלוקה אומר \"אשר הכיתי בית מאהבי\": שלשים ותשע המלקות הן שלש פעמים שלש עשרה, מנין \"אהבה\", ללמד שצריך לקבל את העונש באהבה. יחד שני הפירושים ממסגרים את הפרק החדש: רשימת הלוקין אינה רשימת מנודים, אלא של אנשים שהתורה מתקנת כדי שלא ייכרתו."
+      },
+      "revision": "9f19540fddbc258f8b3f1da42c14d4584129ac9c35869588faa598e5b4c5f9d3",
+      "sources": [
+        {
+          "en": "Makkot 13a",
+          "he": "מכות י״ג א",
+          "url": "https://www.sefaria.org/Makkot_13a"
+        },
+        {
+          "en": "Makkot 13b",
+          "he": "מכות י״ג ב",
+          "url": "https://www.sefaria.org/Makkot_13b"
+        }
+      ]
+    },
+    "cycle-15-makkot-14": {
+      "en": {
+        "discuss": "How does Ravina resolve Rabbi Akiva when the sinner has not repented?",
+        "question": "How do the precise words of the verses decide whether one act carries one penalty or several, and where its warning is written?",
+        "reading": "Ben Yehoyada has no comment on Makkot 14. His nearest comments are on 12a and 22b. On 12a he counts letters: three-letter Bezer and four-letter Bozrah show how a single letter decides whether a place shelters or not. On 22b he counts the lashes, thirty-nine as three times ahava, love, so that the punishment is received in love. Both comments count words and letters precisely, just as Makkot 14 weighs each word of the verses: whether “his sister” is superfluous, whether one karet covers two prohibitions, whether “she shall not touch” also means “she shall not eat.” The daf shows that, for the Sages, the exact wording of a verse decides how many prohibitions a single act contains, much as Ben Yehoyada finds meaning in a single added letter."
+      },
+      "he": {
+        "discuss": "כיצד מיישב רבינא את רבי עקיבא כשהחוטא לא עשה תשובה?",
+        "question": "כיצד לשון הפסוקים המדויקת מכריעה אם במעשה אחד עונש אחד או כמה, והיכן כתובה אזהרתו?",
+        "reading": "לבן יהוידע אין פירוש על מכות י״ד. פירושיו הקרובים הם על י״ב א ועל כ״ב ב. בי״ב א הוא סופר אותיות: בצר בת השלש ובצרה בת הארבע מראות כיצד אות אחת מכריעה אם מקום קולט או לא. בכ״ב ב הוא סופר את המלקות, שלשים ותשע כשלש פעמים \"אהבה\", כדי שיקבל את העונש באהבה. שני הפירושים מונים מילים ואותיות בדיוק, כשם שמכות י״ד שוקל כל מילה בפסוקים: אם \"אחותו\" מיותר, אם כרת אחד כולל שני לאוין, אם \"לא תגע\" פירושו גם \"לא תאכל\". הדף מראה שלחכמים לשון הפסוק המדויקת מכריעה כמה לאוין יש במעשה אחד, כשם שהבן יהוידע מוצא משמעות באות אחת שנוספה."
+      },
+      "revision": "f1c7341f059619a3fe40609c8727d7a6510c3c0cf7507aafa37cc01ee5b4104a",
+      "sources": [
+        {
+          "en": "Makkot 14a",
+          "he": "מכות י״ד א",
+          "url": "https://www.sefaria.org/Makkot_14a"
+        },
+        {
+          "en": "Makkot 14b",
+          "he": "מכות י״ד ב",
+          "url": "https://www.sefaria.org/Makkot_14b"
+        }
+      ]
+    },
+    "cycle-15-makkot-15": {
+      "en": {
+        "discuss": "Why did Rabbi Yoḥanan deny the ruling he had given?",
+        "question": "When does a positive mitzva spare a transgressor from lashes, and what makes a warning valid when the outcome is still uncertain?",
+        "reading": "Ben Yehoyada has no comment on Makkot 15. His nearest comments are on 12a and 22b. On 22b he explains that the thirty-nine lashes, three times ahava, love, are meant to be received with love, as a correction. Makkot 15 asks exactly when that correction is needed at all. Where the Torah gives a positive mitzva that can still repair the wrong, the transgressor is not flogged: the remedy lies in his own hands, and lashes would come only if he finally destroys the chance to repair. Read alongside Ben Yehoyada’s comment, the daf presents lashes as a last resort of correction, not as the Torah’s first answer. On 12a he contrasts Bezer, which truly shelters, with Bozrah, which only seems to; in the same spirit the daf separates a positive mitzva that truly repairs from one that merely stands nearby."
+      },
+      "he": {
+        "discuss": "מדוע הכחיש רבי יוחנן את הפסק שאמר?",
+        "question": "מתי מצוות עשה פוטרת את העובר ממלקות, ומה עושה התראה לתקפה כשהתוצאה עדיין בספק?",
+        "reading": "לבן יהוידע אין פירוש על מכות ט״ו. פירושיו הקרובים הם על י״ב א ועל כ״ב ב. בכ״ב ב הוא מסביר ששלשים ותשע המלקות, שלש פעמים \"אהבה\", נועדו להתקבל באהבה, כתיקון. מכות ט״ו שואל מתי התיקון הזה נחוץ בכלל. היכן שהתורה נתנה מצוות עשה שעדיין יכולה לתקן את העוול, אין העובר לוקה: התיקון בידו, ומלקות באות רק אם ביטל סופית את האפשרות לתקן. בקריאה לצד פירושו של הבן יהוידע, הדף מציג את המלקות כתיקון אחרון ולא כתשובתה הראשונה של התורה. בי״ב א הוא מבחין בין בצר הקולטת באמת לבין בצרה הנראית רק כקולטת; ובאותה רוח הדף מבחין בין עשה המתקן באמת לבין עשה העומד רק בסמוך."
+      },
+      "revision": "524fcf35f0e41f054c641b1a8577939316b50cbb71f31111109f2516915486d2",
+      "sources": [
+        {
+          "en": "Makkot 15a",
+          "he": "מכות ט״ו א",
+          "url": "https://www.sefaria.org/Makkot_15a"
+        },
+        {
+          "en": "Makkot 15b",
+          "he": "מכות ט״ו ב",
+          "url": "https://www.sefaria.org/Makkot_15b"
+        }
+      ]
+    },
+    "cycle-15-makkot-16": {
+      "en": {
+        "discuss": "How does Rabbi Yehuda’s ruling on the leftover offering support both Rabbi Yoḥanan and Reish Lakish?",
+        "question": "Which prohibitions does a positive mitzva repair, and how can one forbidden mouthful bring many sets of lashes?",
+        "reading": "Ben Yehoyada has no comment on Makkot 16. His nearest comments are on 12a and 22b. On 22b he notes that the flogged one calls the place of his lashes “the house of my lovers,” because the thirty-nine lashes, three times ahava, love, should be received with love. Makkot 16 adds that sometimes the Torah prefers the gentler path entirely: in sending away the mother bird and in the second case Rabbi Elazar discovered, the transgressor is not flogged as long as he can still repair, by sending the bird away or by taking back what he wrongly sent away. Read beside Ben Yehoyada, the daf shows that lashes come as loving correction only after the way of repair is closed. On 12a, with his letter count of Bezer and Bozrah, he shows how a small difference decides everything; so too here, a single extra creeping kind adds another set of lashes."
+      },
+      "he": {
+        "discuss": "כיצד שיטת רבי יהודה בנותר מסייעת גם לרבי יוחנן וגם לריש לקיש?",
+        "question": "אילו לאוין מתקנת מצוות עשה, וכיצד אכילה אסורה אחת מביאה כמה מלקיות?",
+        "reading": "לבן יהוידע אין פירוש על מכות ט״ז. פירושיו הקרובים הם על י״ב א ועל כ״ב ב. בכ״ב ב הוא מעיר שהלוקה קורא למקום מלקותו \"בית מאהבי\", משום ששלשים ותשע המלקות, שלש פעמים \"אהבה\", צריכות להתקבל באהבה. מכות ט״ז מוסיף שלפעמים התורה מעדיפה לגמרי את הדרך הרכה: בשילוח הקן ובמקרה השני שגילה רבי אלעזר, אין העובר לוקה כל עוד בידו לתקן, בשילוח האם או בהחזרת מה ששילח שלא כדין. בקריאה לצד הבן יהוידע, הדף מראה שמלקות באות כתיקון של אהבה רק לאחר שנסגרה דרך התיקון. בי״ב א, בספירת האותיות של בצר ובצרה, הוא מראה כיצד הבדל קטן מכריע הכל; וכך גם כאן, מין שרץ נוסף אחד מוסיף עוד מלקות."
+      },
+      "revision": "9767945f36605d5b5845da1d69003e48d9514ce0e0611ad90a279920ebeef6ed",
+      "sources": [
+        {
+          "en": "Makkot 16a",
+          "he": "מכות ט״ז א",
+          "url": "https://www.sefaria.org/Makkot_16a"
+        },
+        {
+          "en": "Makkot 16b",
+          "he": "מכות ט״ז ב",
+          "url": "https://www.sefaria.org/Makkot_16b"
+        }
+      ]
+    },
+    "cycle-15-makkot-17": {
+      "en": {
+        "discuss": "What did Rabbi Shimon ask about the ant?",
+        "question": "Why does Rabbi Shimon read each phrase of “you may not eat within your gates” as a new prohibition, and why does Rava praise him though his inferences fall?",
+        "reading": "Ben Yehoyada has no comment on Makkot 17. His nearest comments are on 12a and 22b. On 22b he discusses why “foolish are the other people who stand for a Torah scroll and do not stand for a great man,” explaining that those who honor a scholar only with respect, without rising, are the ones called foolish. Makkot 17 shows why a great man deserves that honor: Rava says of Rabbi Shimon that a mother should bear a son like him, though every one of his inferences can be refuted, because he reads each word of the verse as a new teaching. On 12a Ben Yehoyada reads a single letter in Bezer and Bozrah; Rabbi Shimon does the same with a single phrase in “within your gates.” Both teach that a careful reader finds law in what seems repeated."
+      },
+      "he": {
+        "discuss": "מה שאל רבי שמעון על הנמלה?",
+        "question": "מדוע רבי שמעון קורא כל חלק של \"לא תוכל לאכול בשעריך\" כאיסור חדש, ומדוע רבא משבחו אף שהקלים וחמורים שלו נופלים?",
+        "reading": "לבן יהוידע אין פירוש על מכות י״ז. פירושיו הקרובים הם על י״ב א ועל כ״ב ב. בכ״ב ב הוא דן ב\"כמה טפשאי שאר אינשי דקיימי מקמי ספר תורה ולא קיימי מקמי גברא רבה\", ומסביר שהטפשים הם אלה שעושים לתלמיד חכם רק הידור בלא קימה. מכות י״ז מראה מדוע גברא רבה ראוי לכבוד הזה: רבא אומר על רבי שמעון שמי שאמו מעוברת כמותו תלד, אף שכל קל וחומר שלו נפרך, משום שהוא קורא כל מילה בפסוק כלימוד חדש. בי״ב א הבן יהוידע קורא אות אחת בבצר ובצרה; ורבי שמעון עושה כן בחלק אחד של \"בשעריך\". שניהם מלמדים שהקורא המדויק מוצא הלכה במה שנראה כפול."
+      },
+      "revision": "bae7aa413924cff45884a7c2a835e192a28510edd3f59f6db24ef941f9d44d65",
+      "sources": [
+        {
+          "en": "Makkot 17a",
+          "he": "מכות י״ז א",
+          "url": "https://www.sefaria.org/Makkot_17a"
+        },
+        {
+          "en": "Makkot 17b",
+          "he": "מכות י״ז ב",
+          "url": "https://www.sefaria.org/Makkot_17b"
+        }
+      ]
+    },
+    "cycle-15-makkot-18": {
+      "en": {
+        "discuss": "How does the superfluous verse solve the problem of an a fortiori prohibition?",
+        "question": "Which acts are essential to the first fruits, and how far can a single act of eating multiply prohibitions?",
+        "reading": "Ben Yehoyada has no comment on Makkot 18. His nearest comments are on 12a and 22b. On 22b he gives a reason for the count of thirty-nine lashes, three times ahava, love, and he explains the plural “these blows” by the threefold division of the lashes, one third in front and two thirds behind. Makkot 18 also counts: how many separate prohibitions a single act of eating violates, and which steps of the first-fruit ceremony are essential. On 12a he contrasts Bezer and Bozrah by a single letter. In both comments, as in the daf, the exact count is not mere arithmetic but tells what each part means. The daf adds the first fruits, whose placing “before HaShem” and recitation are weighed to see which of them truly holds the offering back."
+      },
+      "he": {
+        "discuss": "כיצד הפסוק המיותר פותר את בעיית האזהרה מקל וחומר?",
+        "question": "אילו מעשים מעכבים בביכורים, ועד כמה אכילה אחת יכולה להרבות לאוין?",
+        "reading": "לבן יהוידע אין פירוש על מכות י״ח. פירושיו הקרובים הם על י״ב א ועל כ״ב ב. בכ״ב ב הוא נותן טעם למנין שלשים ותשע המלקות, שלש פעמים \"אהבה\", ומסביר את לשון הרבים \"המכות האלה\" בחלוקת המלקות לשלש, שליש מלפניו ושני שלישים מאחוריו. גם מכות י״ח מונה: כמה לאוין נפרדים יש באכילה אחת, ואילו שלבים בטקס הביכורים מעכבים. בי״ב א הוא מבחין בין בצר לבצרה באות אחת. בשני הפירושים, כמו בדף, המנין המדויק אינו חשבון בלבד אלא מלמד מה משמעות כל חלק. הדף מוסיף את הביכורים, שבהם נשקלות ההנחה \"לפני ה׳\" והקריאה, כדי לדעת איזו מהן מעכבת באמת."
+      },
+      "revision": "ad79933a10575876d1f6f938dfeaa115174ece24c69a011f0ddf3720e4e91774",
+      "sources": [
+        {
+          "en": "Makkot 18a",
+          "he": "מכות י״ח א",
+          "url": "https://www.sefaria.org/Makkot_18a"
+        },
+        {
+          "en": "Makkot 18b",
+          "he": "מכות י״ח ב",
+          "url": "https://www.sefaria.org/Makkot_18b"
+        }
+      ]
+    },
+    "cycle-15-makkot-19": {
+      "en": {
+        "discuss": "Why does Rabbi Yishmael link second tithe to the firstborn?",
+        "question": "From what moment do the walls of Jerusalem take hold of sacred food, and does their sanctity bind without the Temple?",
+        "reading": "Ben Yehoyada has no comment on Makkot 19. His nearest comments are on 12a and 22b. On 12a, through the angel of Edom who flees to Bozrah instead of Bezer, he teaches that a place protects only by the status it truly holds, not by resemblance. Makkot 19 asks the same of Jerusalem: from what moment do its walls take hold of second tithe, so that eating it outside brings lashes, and does the city’s sanctity still bind without the Temple. On 22b he reads the lashes, thirty-nine as three times ahava, love, as a correction to receive willingly. Read together, the daf and these comments teach that holiness is bound to real place and real moment, and that a person corrected for crossing its limit is meant to return to it in love."
+      },
+      "he": {
+        "discuss": "מדוע רבי ישמעאל קושר מעשר שני לבכור?",
+        "question": "מאיזה רגע קולטות חומות ירושלים את הקודש, והאם קדושתן מחייבת בלא מקדש?",
+        "reading": "לבן יהוידע אין פירוש על מכות י״ט. פירושיו הקרובים הם על י״ב א ועל כ״ב ב. בי״ב א, דרך שרו של אדום הגולה לבצרה במקום בצר, הוא מלמד שמקום קולט רק לפי מעמדו האמיתי ולא לפי דמיון. מכות י״ט שואל זאת על ירושלים: מאיזה רגע קולטות חומותיה את המעשר השני, כך שאכילתו בחוץ מביאה מלקות, והאם קדושת העיר עדיין מחייבת בלא מקדש. בכ״ב ב הוא קורא את המלקות, שלשים ותשע כשלש פעמים \"אהבה\", כתיקון שיש לקבלו ברצון. יחד, הדף והפירושים מלמדים שהקדושה קשורה במקום אמיתי ובשעה אמיתית, ושהאדם הנענש על שחצה את גבולה נועד לשוב אליה באהבה."
+      },
+      "revision": "853eda341bc95b08795b10244b88e7d27d55e0f314daf9c5cf720c9b66d50cbd",
+      "sources": [
+        {
+          "en": "Makkot 19a",
+          "he": "מכות י״ט א",
+          "url": "https://www.sefaria.org/Makkot_19a"
+        },
+        {
+          "en": "Makkot 19b",
+          "he": "מכות י״ט ב",
+          "url": "https://www.sefaria.org/Makkot_19b"
+        }
+      ]
+    },
+    "cycle-15-makkot-2": {
+      "en": {
+        "discuss": "Why does the mishna begin “how are witnesses made zomemim” with cases where the law does not apply?",
+        "question": "Why does the Torah’s “as he conspired” sometimes yield lashes instead of the very punishment intended?",
+        "reading": "Ben Yehoyada has no comment on daf 2; the first comment of the tractate comes on 3b, and it sets the tone for how these laws are to be studied. On Shmuel’s words to Rav Matna, “do not sit on your legs until you explain this teaching to me,” Ben Yehoyada sees more than impatience. Shmuel was hinting that this teaching was as precious to him as the Torah of the early generations, who studied the laws of the study hall standing, as the Mishna says that when Rabban Gamliel died the honor of Torah ceased, and Rabbi Ovadya explains that until then they learned standing. He adds that the Ḥida used to study standing on the night of Shavuot and the night of Hoshana Rabba. Read before the opening daf, the comment frames Makkot: its exact laws of testimony and punishment are not dry technicalities, but teachings to be received with the reverence of one who rises to hear them."
+      },
+      "he": {
+        "discuss": "מדוע פותחת המשנה \"כיצד העדים נעשין זוממין\" במקרים שבהם הדין אינו חל?",
+        "question": "מדוע \"כאשר זמם\" מוביל לפעמים למלקות במקום העונש שזממו עצמו?",
+        "reading": "לבן יהוידע אין פירוש על דף ב׳; פירושו הראשון במסכת בא בדף ג׳ ב, והוא קובע את הנימה שבה יש ללמוד דינים אלה. על דברי שמואל לרב מתנה \"לא תיתיב על אכרעך עד דמפרשת לי להא שמעתתא\" רואה הבן יהוידע יותר מקוצר רוח. שמואל רמז שהשמועה הזאת חביבה עליו כתורתם של הראשונים, שלמדו הלכות בבית המדרש מעומד, כמו ששנינו \"משמת רבן גמליאל בטל כבוד התורה\", ופירש רבינו עובדיה שעד אז למדו מעומד. ומוסיף שהחיד״א נהג ללמוד מעומד בליל שבועות ובליל הושענא רבה. כשקוראים את הפירוש הזה לפני הדף הפותח, הוא ממסגר את מסכת מכות: דיני העדות והעונש המדויקים שבה אינם פרטים יבשים, אלא תורה שיש לקבלה ביראת מי שעומד לשמוע."
+      },
+      "revision": "1ad061d671bd5a646781a85cd33b6b9bd765d5ae0db6db5b7135a7a455e6c893",
+      "sources": [
+        {
+          "en": "Makkot 2a",
+          "he": "מכות ב׳ א",
+          "url": "https://www.sefaria.org/Makkot_2a"
+        },
+        {
+          "en": "Makkot 2b",
+          "he": "מכות ב׳ ב",
+          "url": "https://www.sefaria.org/Makkot_2b"
+        }
+      ]
+    },
+    "cycle-15-makkot-20": {
+      "en": {
+        "discuss": "What does Rabba mean by a rabbinic wall?",
+        "question": "How does the Torah set the limits of mourning on the body, and how is each mark counted for its own lashes?",
+        "reading": "Ben Yehoyada has no comment on Makkot 20. His nearest comments are on 12a and 22b. On 22b he explains why the flogged one speaks of “these blows” in the plural: the lashes are given one third in front and two thirds behind, and the marks of both are seen, so others ask about them. The prohibitions on Makkot 20 also concern marks on the body, the bald spot, the corners of the head and beard, and the incision in mourning, which the Torah forbids to Israel, “for you are a holy people.” On 12a he contrasts the true refuge of Bezer with the false one of Bozrah. Read together, they suggest that the body of Israel is meant to carry the signs of holiness and of correction received in love, not the signs of despair over the dead."
+      },
+      "he": {
+        "discuss": "מה פירוש דברי רבה על מחיצה דרבנן?",
+        "question": "כיצד התורה קובעת את גבולות האבלות בגוף, וכיצד כל סימן נמנה למלקות בפני עצמו?",
+        "reading": "לבן יהוידע אין פירוש על מכות כ׳. פירושיו הקרובים הם על י״ב א ועל כ״ב ב. בכ״ב ב הוא מסביר מדוע הלוקה אומר \"המכות האלה\" בלשון רבים: המלקות ניתנות שליש מלפניו ושני שלישים מאחוריו, ורושם שניהם נראה, ולכן שואלים אותו עליהם. גם איסורי מכות כ׳ עוסקים בסימנים בגוף: הקרחה, פאת הראש והזקן, והשריטה על מת, שהתורה אסרה לישראל, \"כי עם קדוש אתה\". בי״ב א הוא מבחין בין המקלט האמיתי של בצר למדומה של בצרה. יחד הם מרמזים שגוף ישראל נועד לשאת סימני קדושה ותיקון שהתקבל באהבה, ולא סימני ייאוש על המת."
+      },
+      "revision": "92b83f08bd764ff185555f8679c30c99a4446e5f53de3bf3a9c1c431fce5b494",
+      "sources": [
+        {
+          "en": "Makkot 20a",
+          "he": "מכות כ׳ א",
+          "url": "https://www.sefaria.org/Makkot_20a"
+        },
+        {
+          "en": "Makkot 20b",
+          "he": "מכות כ׳ ב",
+          "url": "https://www.sefaria.org/Makkot_20b"
+        }
+      ]
+    },
+    "cycle-15-makkot-21": {
+      "en": {
+        "discuss": "Why does Rabbi Yosei treat incision and laceration as one?",
+        "question": "How can a single act bring many sets of lashes, and what makes each prohibition or warning count on its own?",
+        "reading": "Ben Yehoyada has no comment on Makkot 21. His nearest comments are on 12a and 22b. On 22b, the very next daf, he explains why the flogged one calls his lashes “the blows between your hands” and “the house of my lovers”: the lashes are counted to thirty-nine, three times ahava, love, and their marks in front and behind are seen. Makkot 21 counts how many such sets a single act can bring: each warning to the nazirite, each removal and wearing of the garment, and eight separate prohibitions in a single furrow. On 12a he shows how a single letter between Bezer and Bozrah changes everything. The daf works in the same way: each distinct prohibition, each fresh warning, is its own account, and the Torah’s love is shown precisely in that each is weighed separately."
+      },
+      "he": {
+        "discuss": "מדוע רבי יוסי רואה שריטה וגדידה כאחת?",
+        "question": "כיצד מעשה אחד יכול להביא מלקיות רבות, ומה עושה כל לאו או התראה לחשבון בפני עצמו?",
+        "reading": "לבן יהוידע אין פירוש על מכות כ״א. פירושיו הקרובים הם על י״ב א ועל כ״ב ב. בכ״ב ב, בדף הבא ממש, הוא מסביר מדוע הלוקה קורא למלקותיו \"המכות האלה בין ידיך\" ו\"בית מאהבי\": המלקות נמנות לשלשים ותשע, שלש פעמים \"אהבה\", ורושמן מלפניו ומאחוריו נראה. מכות כ״א מונה כמה מלקיות כאלה יכול להביא מעשה אחד: כל התראה לנזיר, כל פשיטה ולבישה של הבגד, ושמונה לאוין נפרדים בתלם אחד. בי״ב א הוא מראה כיצד אות אחת בין בצר לבצרה משנה הכל. הדף פועל באותה דרך: כל לאו נפרד, כל התראה חדשה, הוא חשבון בפני עצמו, ואהבת התורה ניכרת דווקא בכך שכל אחד נשקל לבדו."
+      },
+      "revision": "9f418dd6970d74458021b803d7599b810d1523e5f54e4378c037a3fc3a24aa85",
+      "sources": [
+        {
+          "en": "Makkot 21a",
+          "he": "מכות כ״א א",
+          "url": "https://www.sefaria.org/Makkot_21a"
+        },
+        {
+          "en": "Makkot 21b",
+          "he": "מכות כ״א ב",
+          "url": "https://www.sefaria.org/Makkot_21b"
+        }
+      ]
+    },
+    "cycle-15-makkot-22": {
+      "en": {
+        "discuss": "Why does Rava call people foolish for not rising before a great man?",
+        "question": "Why do the Sages give thirty-nine lashes and not forty, and how does the court weigh a person’s strength before punishing him?",
+        "reading": "On Rava’s words “how foolish are the rest of the people who stand before a Torah scroll and do not stand before a great man” (22b), Ben Yehoyada asks why they are called foolish rather than wicked, since rising before a scholar is a positive mitzva. He answers that Rava speaks of those who do show a scholar respect but do not rise. That is also why he says “the rest of the people”: scholars themselves may fulfill the duty with respect alone, as the Shulḥan Arukh rules, while others who give respect without rising are foolish. On Rabbi Yehuda’s source, “what are these blows between your hands? those with which I was struck in the house of my lovers,” he rejects the view that the plural refers to many floggings. Following the Rambam, the lashes are given one third in front and two thirds on the two shoulders; the front ones are “between his hands,” and the ones behind face them, so people see both and ask. For Rabbi Yehuda, the place of lashes is called “the house of my lovers” because the number of lashes is three times thirteen, the value of ahava, love, hinting that they must be received with love. For the Rabbis, who read the verse about schoolchildren, it recalls Rabbi Yoḥanan ben Nuri, whose complaints brought Rabbi Akiva many rebukes, and Akiva loved him all the more: “rebuke a wise man and he will love you.”"
+      },
+      "he": {
+        "discuss": "מדוע רבא קורא טפשים למי שאינו עומד מפני גברא רבה?",
+        "question": "מדוע חכמים מלקים שלשים ותשע ולא ארבעים, וכיצד בית הדין שוקל את כוחו של אדם לפני שמענישו?",
+        "reading": "על דברי רבא \"כמה טפשאי שאר אינשי דקיימי מקמי ספר תורה ולא קיימי מקמי גברא רבה\" (כ״ב ב) שואל הבן יהוידע מדוע נקראו טפשים ולא רשעים, הלא קימה מפני תלמיד חכם מצות עשה היא. ומשיב שרבא מדבר במי שעושה לתלמיד חכם הידור ואינו עושה קימה. ולכן אמר \"שאר אינשי\": תלמידי חכמים עצמם יוצאים בהידור בלבד, כפסק השולחן ערוך, ושאר אינשי שעושים הידור בלא קימה — טפשאי נינהו. על מקור רבי יהודה, \"מה המכות האלה בין ידיך? ואמר אשר הכיתי בית מאהבי\", הוא דוחה את הפירוש שלשון רבים היא על מלקיות רבות. לפי הרמב״ם המלקות ניתנות שליש מלפניו ושני שלישים על שתי כתפיו; אלה שמלפניו הן \"בין ידיו\", ואלה שמאחוריו כנגדן ממש, ורואים את שתיהן ושואלים. לרבי יהודה המקום נקרא \"בית מאהבי\", משום שמנין המלקות הוא שלש פעמים שלש עשרה, מנין \"אהבה\", לרמוז שצריך לקבלן מאהבה. ולרבנן, הדורשים את הפסוק בתינוקות של בית רבן, הוא מזכיר את רבי יוחנן בן נורי, שעל ידי קובלנותיו לקה עקיבא פעמים רבות, וכל שכן שהוסיף בו אהבה: \"הוכח לחכם ויאהבך\"."
+      },
+      "revision": "b674a5d386f5c55acc212926252d95519e8e303ed09197563d30c304fb16743d",
+      "sources": [
+        {
+          "en": "Makkot 22a",
+          "he": "מכות כ״ב א",
+          "url": "https://www.sefaria.org/Makkot_22a"
+        },
+        {
+          "en": "Makkot 22b",
+          "he": "מכות כ״ב ב",
+          "url": "https://www.sefaria.org/Makkot_22b"
+        }
+      ]
+    },
+    "cycle-15-makkot-23": {
+      "en": {
+        "discuss": "Why is the strap made of a calf rather than an ox?",
+        "question": "How do lashes restore the sinner as “your brother,” and how far does Heaven affirm what the earthly court does?",
+        "reading": "On the strap made of calf hide (23a), Ben Yehoyada asks why a calf and not an ox. He answers that by strict law one who transgresses the King’s decree deserves death, and lashes instead of death are a kindness of HaShem. To quiet the attribute of judgment, HaShem judges the sinner like a minor whose sin is unintentional, as in “for Israel is a youth and I love him”; so the strap is from a calf, a young ox, to tell the sinner: you are spared not by strict law but by kindness, judged as a child. He adds the explanation of his son Rabbi Yaakov: the lashes recall the sin of the calf, which gave the evil inclination its hold, and they are forty less one because the calf was made on the thirty-ninth day, when the people thought forty had passed. On “whoever slanders, accepts slander, or testifies falsely deserves to be thrown to the dogs,” he explains that the dog’s tongue heals, while these harmed with the tongue. On Rabbi Ḥananya ben Akashya (23b), that HaShem increased Torah and mitzvot to give Israel merit, he reads it as reward even for studying the Torah’s narratives, such as the book of Bereshit, which contains few commandments."
+      },
+      "he": {
+        "discuss": "מדוע הרצועה של עגל ולא של שור?",
+        "question": "כיצד המלקות מחזירות את החוטא להיות \"אחיך\", ועד כמה השמים מסכימים למעשי בית הדין של מטה?",
+        "reading": "על הרצועה של עור עגל (כ״ג א) שואל הבן יהוידע מדוע עגל ולא שור. ומשיב שמשורת הדין העובר על גזירת המלך חייב מיתה, ומלקות במקום מיתה הן חסד מאת ה׳. כדי לשכך את מדת הדין, הקב״ה דן את החוטא כקטן שחטא בשגגה, כמו \"כי נער ישראל ואהבהו\"; ולכן הרצועה של עגל, שור קטן, לומר לחוטא: לא על פי שורת הדין אתה ניצול, אלא בחסד, כנער. ומביא את דברי בנו רבי יעקב: המלקות מזכירות את חטא העגל, שגרם שישלוט היצר הרע, והן ארבעים חסר אחת משום שהעגל נעשה ביום השלשים ותשעה, כשחשבו שהגיע יום הארבעים. על \"כל המספר לשון הרע, והמקבל לשון הרע, והמעיד עדות שקר, ראוי להשליכו לכלבים\" הוא מסביר שלשון הכלב מרפאת, ואלה הזיקו בלשונם. על רבי חנניא בן עקשיא (כ״ג ב), שהקב״ה הרבה תורה ומצוות לזכות את ישראל, הוא קורא זאת כשכר גם על לימוד סיפורי התורה, כספר בראשית שאין בו מצוות רבות."
+      },
+      "revision": "4dcd3a37b795dd765289e3b53875c897cd7dd3004297c763208a335d847218e4",
+      "sources": [
+        {
+          "en": "Makkot 23a",
+          "he": "מכות כ״ג א",
+          "url": "https://www.sefaria.org/Makkot_23a"
+        },
+        {
+          "en": "Makkot 23b",
+          "he": "מכות כ״ג ב",
+          "url": "https://www.sefaria.org/Makkot_23b"
+        }
+      ]
+    },
+    "cycle-15-makkot-24": {
+      "en": {
+        "discuss": "Why do 365 prohibitions and 248 positive mitzvot match the year and the body?",
+        "question": "How did the prophets distill the 613 mitzvot into a few principles, and why could Rabbi Akiva laugh over the ruins of the Temple?",
+        "reading": "On “he who walks wholeheartedly: this is Abraham” (24a), Ben Yehoyada asks how eleven traits can suffice, when Abraham kept the whole Torah. He answers that “wholehearted” means walking in Abraham’s trait of kindness: one cannot fulfill every positive mitzva, but one who does kindness, with the sick, the captive and the poor, shares in all the mitzvot they then perform; so Abraham “kept the whole Torah” through the converts he brought near. Founding the mitzvot on eleven does not exempt from the rest; one who holds these eleven is assured the World to Come, and HaShem helps him complete the rest. On Habakkuk’s “the righteous shall live by his faith,” he notes that twice emuna equals tzaddik, for one is righteous only with doubled faith, inward and outward, in matters of the soul and of the body. On Rabbi Akiva’s laughter (24b), he explains why the prophecy is tied to Uriah, though the verse is Micah’s: idolatry and forbidden relations harm the sinners, but bloodshed defiles the land itself, “for blood pollutes the land,” and the measure of the First Temple was filled with the killing of the prophet Uriah. So Uriah’s prophecy of destruction is bound to the shedding of his own blood, and its fulfillment guarantees Zechariah’s prophecy of return."
+      },
+      "he": {
+        "discuss": "מדוע שס״ה לאוין ורמ״ח עשה מכוונים כנגד השנה והגוף?",
+        "question": "כיצד זיקקו הנביאים את תרי״ג המצוות לעקרונות מעטים, ומדוע יכול רבי עקיבא לצחוק על חורבות המקדש?",
+        "reading": "על \"הולך תמים — זה אברהם\" (כ״ד א) שואל הבן יהוידע כיצד די באחת עשרה מדות, והלא אברהם קיים את כל התורה כולה. ומשיב ש\"תמים\" פירושו ללכת במדת החסד של אברהם: אי אפשר לקיים כל מצוות עשה, אבל העושה גמילות חסדים, עם חולים, שבויים ועניים, יש לו חלק בכל המצוות שהם עושים; וכך אברהם \"קיים כל התורה כולה\" על ידי הגרים שקירב. \"העמידן על אחת עשרה\" אין פירושו שפטור מן השאר; מי שיש לו אחת עשרה אלו בטוח שהוא בן עולם הבא, והקב״ה יעזרהו להשלים את השאר. על \"וצדיק באמונתו יחיה\" של חבקוק הוא מעיר ששתי פעמים \"אמונה\" בגימטריא \"צדיק\", כי אין אדם נקרא צדיק עד שתהיה לו אמונה כפולה, מבית ומחוץ, בענייני הנפש ובענייני הגוף. על צחוקו של רבי עקיבא (כ״ד ב) הוא מסביר מדוע הנבואה נתלתה באוריה, אף שהפסוק של מיכה: עבודה זרה וגילוי עריות מזיקים לחוטאים, אבל שפיכות דמים מטמאה את גוף הארץ, \"כי הדם הוא יחניף את הארץ\", וסאת בית ראשון נתמלאה בהריגת הנביא אוריה. לכן נבואת החורבן של אוריה קשורה בשפיכת דמו שלו, וקיומה מבטיח את נבואת השיבה של זכריה."
+      },
+      "revision": "e564216a4ae36c7576bcec1a37e378441ea8b4dd5a4c156a3cc05cc669c7b5fa",
+      "sources": [
+        {
+          "en": "Makkot 24a",
+          "he": "מכות כ״ד א",
+          "url": "https://www.sefaria.org/Makkot_24a"
+        },
+        {
+          "en": "Makkot 24b",
+          "he": "מכות כ״ד ב",
+          "url": "https://www.sefaria.org/Makkot_24b"
+        }
+      ]
+    },
+    "cycle-15-makkot-3": {
+      "en": {
+        "discuss": "Why can the witnesses not be charged the full marriage contract?",
+        "question": "How does the court measure the harm a false testimony intended when the loss is uncertain or only a matter of time?",
+        "reading": "Ben Yehoyada’s single comment on this daf comes on 3b. When Shmuel told Rav Matna, “do not sit on your legs until you explain this teaching to me,” he was hinting that the teaching was as dear to him as the Torah of the early generations, who studied the laws of the study hall standing, as the Mishna says that when Rabban Gamliel died the honor of Torah ceased, which Rabbi Ovadya explains to mean that until then they learned standing. Ben Yehoyada adds that the Ḥida studied standing on the nights of Shavuot and Hoshana Rabba. The teaching in question is the rule that an unspecified loan may not be demanded within thirty days, derived from the extra words “the Sabbatical year.” In a daf of careful monetary calculation, Ben Yehoyada directs attention to the reverence behind the reckoning: even a rule about the timing of a loan was received as Torah to be heard standing."
+      },
+      "he": {
+        "discuss": "מדוע אין לחייב את העדים בכל הכתובה?",
+        "question": "כיצד מודד בית הדין את הנזק שהעדות השקרית זממה, כשההפסד אינו ודאי או שהוא רק עניין של זמן?",
+        "reading": "פירושו היחיד של הבן יהוידע על הדף בא בדף ג׳ ב. כשאמר שמואל לרב מתנה \"לא תיתיב על אכרעך עד דמפרשת לי להא שמעתתא\", רמז שהשמועה חביבה עליו כתורתם של הראשונים, שלמדו הלכות בבית המדרש מעומד, כמו ששנינו \"משמת רבן גמליאל בטל כבוד התורה\", ופירש רבינו עובדיה שעד אז למדו מעומד. ומוסיף הבן יהוידע שהחיד״א למד מעומד בלילות שבועות והושענא רבה. השמועה הנדונה היא הדין שהמלוה את חבירו סתם אינו רשאי לתבעו פחות משלשים יום, הנלמד מן התיבות היתרות \"שנת השמטה\". בדף של חשבון ממוני מדוקדק, מפנה הבן יהוידע את תשומת הלב ליראה שמאחורי החשבון: אפילו דין על זמן תביעת הלוואה התקבל כתורה שיש לשמעה בעמידה."
+      },
+      "revision": "ac6ff0e2294ec39d449ea3b3ee373689a7e7f2f49af574c9c194b4dc95c0a3ab",
+      "sources": [
+        {
+          "en": "Makkot 3a",
+          "he": "מכות ג׳ א",
+          "url": "https://www.sefaria.org/Makkot_3a"
+        },
+        {
+          "en": "Makkot 3b",
+          "he": "מכות ג׳ ב",
+          "url": "https://www.sefaria.org/Makkot_3b"
+        }
+      ]
+    },
+    "cycle-15-makkot-4": {
+      "en": {
+        "discuss": "Why does a kortov of wine save three log of water from invalidating a mikveh?",
+        "question": "Can one false testimony bring both lashes and payment, or two sets of lashes?",
+        "reading": "Ben Yehoyada has no comment on daf 4, and the nearest comments frame it from both sides. Before it, on 3b, he reads Shmuel’s “do not sit on your legs until you explain” as a sign that the teaching was as dear as the Torah of the early generations, studied standing. After it, on 5b, he comments on the teaching that if Scripture punishes one who joins transgressors like the transgressors themselves, how much more will it give “good reward” to one who joins those who do a mitzva. He notes the reading of Ein Ya’akov, “good reward,” meaning full and choice reward even for the one who only joins, and finds it hinted in “from your blows I will heal you”: from the measure of punishment one learns the greater measure of healing. Daf 4 stands between these two comments as a study of the measure of punishment itself: when a false witness may be punished twice, and when a single act may bring only one penalty. Read with the comment on 5b, the severity weighed here points to the greater generosity of reward."
+      },
+      "he": {
+        "discuss": "מדוע קורטוב יין מציל שלשה לוגין מלפסול את המקוה?",
+        "question": "האם עדות שקר אחת יכולה להביא גם מלקות וגם תשלום, או שתי מלקיות?",
+        "reading": "לבן יהוידע אין פירוש על דף ד׳, והפירושים הסמוכים ממסגרים אותו משני צדדיו. לפניו, בדף ג׳ ב, הוא קורא את \"לא תיתיב על אכרעך עד דמפרשת\" כסימן שהשמועה חביבה כתורת הראשונים, שנלמדה מעומד. אחריו, בדף ה׳ ב, הוא מפרש את הדרשה: אם ענש הכתוב לנטפל לעוברי עבירה כעוברי עבירה, על אחת כמה וכמה שישלם \"שכר טוב\" לנטפל לעושי מצוה כעושי מצוה. הוא מביא את גרסת עין יעקב, \"שכר טוב\" — שכר שלם ומשובח אפילו לנטפל בלבד — ומוצא זאת רמוז ב\"וממכותיך ארפאך\": ממידת העונש לומדים את מידת הרפואה הגדולה ממנה. דף ד׳ עומד בין שני הפירושים כעיון במידת העונש עצמה: מתי עד שקר נענש פעמיים, ומתי מעשה אחד מביא עונש אחד בלבד. כשקוראים אותו עם הפירוש בדף ה׳ ב, החומרה הנשקלת כאן מצביעה על מידת הטוב המרובה של השכר."
+      },
+      "revision": "f08dd3e4308ada59410be7ab64f5855b37079ca2c3ee23a839eb63c562b60858",
+      "sources": [
+        {
+          "en": "Makkot 4a",
+          "he": "מכות ד׳ א",
+          "url": "https://www.sefaria.org/Makkot_4a"
+        },
+        {
+          "en": "Makkot 4b",
+          "he": "מכות ד׳ ב",
+          "url": "https://www.sefaria.org/Makkot_4b"
+        }
+      ]
+    },
+    "cycle-15-makkot-5": {
+      "en": {
+        "discuss": "Why must the refutation target the witnesses rather than the event?",
+        "question": "What exactly must the refuting witnesses say, and how far does responsibility reach those who join a testimony?",
+        "reading": "On the closing teaching of the mishna (5b), “if Scripture punished one who joins transgressors like the transgressors, how much more will it pay good reward to one who joins those who do a mitzva like those who do it,” Ben Yehoyada follows the reading of Ein Ya’akov, “good reward”: though he only joined and did not do the mitzva fully, he receives a full and choice reward. He finds this hinted in “from your blows I will heal you”: from the measure of your punishment you will learn and understand your healing, that the one who joins receives full reward by the same a fortiori. So too “when Your judgments are in the land, the inhabitants of the world learn righteousness”: from the judgment that treats one who joins transgressors as a transgressor, people learn the measure of merit. The daf’s strict rules, that a third witness who joined two is punished with them, thus become in Ben Yehoyada’s reading a lesson in how generously HaShem rewards anyone who stands beside the doers of good."
+      },
+      "he": {
+        "discuss": "מדוע ההזמה צריכה לפגוע בעדים ולא במעשה?",
+        "question": "מה בדיוק צריכים המזימים לומר, ועד היכן מגיעה האחריות של מי שנטפל לעדות?",
+        "reading": "על הדרשה החותמת את המשנה (ה׳ ב), \"אם ענש הכתוב לנטפל לעוברי עבירה כעוברי עבירה, על אחת כמה וכמה שישלם שכר טוב לנטפל לעושי מצוה כעושי מצוה\", הולך הבן יהוידע אחר גרסת עין יעקב, \"שכר טוב\": אף שהוא רק נטפל ולא עשה את המצוה בשלמות, מקבל שכר שלם ומשובח. הוא מוצא זאת רמוז ב\"וממכותיך ארפאך\": מעונש מכותיך תלמדי ותביני את רפואתך, שהנטפל מקבל שכר שלם באותו קל וחומר. וכן \"כאשר משפטיך לארץ צדק למדו יושבי תבל\": מן המשפט שעשית לנטפל לעוברי עבירה כעובר עבירה, לומדים בני העולם את מידת הזכות. כך דיני הדף החמורים, שעד שלישי שנטפל לשנים נענש עמם, נעשים בקריאת הבן יהוידע ללימוד על הנדיבות שבה משלם ה׳ שכר לכל מי שעומד ליד עושי הטוב."
+      },
+      "revision": "a846ddb696d8272c6fc0cd9bc15c519f10c9b31d952fa8edafacbdba5f840f9c",
+      "sources": [
+        {
+          "en": "Makkot 5a",
+          "he": "מכות ה׳ א",
+          "url": "https://www.sefaria.org/Makkot_5a"
+        },
+        {
+          "en": "Makkot 5b",
+          "he": "מכות ה׳ ב",
+          "url": "https://www.sefaria.org/Makkot_5b"
+        }
+      ]
+    },
+    "cycle-15-makkot-6": {
+      "en": {
+        "discuss": "Why does a relative among many witnesses void the testimony only if they came to testify?",
+        "question": "When do many witnesses form a single testimony, so that one disqualified among them voids it?",
+        "reading": "Ben Yehoyada has no comment on daf 6, and the nearest comments surround it. Before it, on 5b, he reads “if Scripture punished one who joins transgressors, how much more will it pay good reward to one who joins doers of a mitzva” as full and choice reward for one who merely joins, hinted in “from your blows I will heal you.” After it, on 7a, he comments on “a Sanhedrin that executes once in seven years is called destructive”: they ought to have prayed that such a case never come before them. On the Sages who would never have executed, which Rabban Shimon ben Gamliel says would “multiply shedders of blood,” he explains why “shedders of blood” and not other sinners: questions such as whether the victim had a fatal defect would make every murder trial fail. Daf 6 lies between these two poles: how many witnesses form one testimony, and how strict a court must be before it can convict at all."
+      },
+      "he": {
+        "discuss": "מדוע קרוב בין עדים רבים מבטל את העדות רק אם באו להעיד?",
+        "question": "מתי עדים רבים הם עדות אחת, כך שפסול אחד ביניהם מבטל אותה?",
+        "reading": "לבן יהוידע אין פירוש על דף ו׳, והפירושים הסמוכים מקיפים אותו. לפניו, בדף ה׳ ב, הוא קורא את \"אם ענש הכתוב לנטפל לעוברי עבירה, על אחת כמה וכמה שישלם שכר טוב לנטפל לעושי מצוה\" כשכר שלם ומשובח למי שרק נטפל, רמוז ב\"וממכותיך ארפאך\". אחריו, בדף ז׳ א, הוא מפרש את \"סנהדרין ההורגת אחד בשבוע נקראת חובלנית\": היה להם להתפלל שלא יבוא לידם דבר כזה. ועל החכמים שלא היו הורגים לעולם, שרבן שמעון בן גמליאל אומר עליהם \"אף הם מרבים שופכי דמים\", הוא מסביר מדוע דווקא \"שופכי דמים\": שאלות כמו אם היה בנרצח סימן טריפה יכשילו כל דין רוצח. דף ו׳ עומד בין שני הקטבים: כמה עדים הם עדות אחת, ועד כמה צריך בית הדין להחמיר לפני שיוכל לחייב כלל."
+      },
+      "revision": "f494ccfcd6234b24ce4448f9f2e6eb5350902861ec5bec6a2604242cd197fea3",
+      "sources": [
+        {
+          "en": "Makkot 6a",
+          "he": "מכות ו׳ א",
+          "url": "https://www.sefaria.org/Makkot_6a"
+        },
+        {
+          "en": "Makkot 6b",
+          "he": "מכות ו׳ ב",
+          "url": "https://www.sefaria.org/Makkot_6b"
+        }
+      ]
+    },
+    "cycle-15-makkot-7": {
+      "en": {
+        "discuss": "Why does the merit of the Land reopen a case?",
+        "question": "How should a court balance mercy against justice in capital cases, and what counts as an accidental killing that leads to exile?",
+        "reading": "On “a Sanhedrin that executes once in seven years is called destructive” (7a), Ben Yehoyada explains that such a court should have prayed that no such case come before it, as the Gemara later teaches. On Rabban Shimon ben Gamliel’s objection to Rabbi Tarfon and Rabbi Akiva, “they too would multiply shedders of blood in Israel,” he asks why he names bloodshed and not other capital sins. He answers: their questions, “did you check whether the victim was a tereifa? perhaps the sword struck where there was already a perforation?,” teach the wicked that murder may not be clearly murder, so their inclination finds room to kill; other sins such as adultery are clearly sins, and even the wicked hesitate. So the Sanhedrin may not open its mouth in questioning so far that no murderer can ever be executed, for then they become “destructive” in the other direction. He finds this hinted in “do not murder,” vocalized with pataḥ in Yitro and kamatz in Va’etḥanan: sometimes opening the mouth violates “do not murder,” and sometimes closing it and not stating the law does. He cites the Vilna Gaon on “many are the slain she has felled”: a student fit to rule who does not, and one not fit who does."
+      },
+      "he": {
+        "discuss": "מדוע זכות ארץ ישראל סותרת את הדין?",
+        "question": "כיצד צריך בית הדין לאזן בין רחמים לדין בדיני נפשות, ומה נחשב הריגה בשגגה המחייבת גלות?",
+        "reading": "על \"סנהדרין ההורגת אחד בשבוע נקראת חובלנית\" (ז׳ א) מסביר הבן יהוידע שהיה להם להתפלל שלא יבוא לידם דבר כזה, כמו שנלמד בהמשך. ועל קושיית רבן שמעון בן גמליאל לרבי טרפון ורבי עקיבא, \"אף הן מרבין שופכי דמים בישראל\", הוא שואל מדוע נקט שפיכות דמים ולא עבירות מיתה אחרות. ומשיב: שאלותיהם, \"כלום בדקתם אם טריפה היה? שמא במקום סייף נקב היה?\", מלמדות את הרשעים שרציחה אינה בהכרח רציחה ודאית, ויצרם מוצא פתח לשפוך דם; ושאר עבירות כניאוף ברורות ביד העושה, ואף רשעים נרתעים. לכן אין הסנהדרין רשאית לפתוח פה בדרישה וחקירה עד שלא ייהרג רוצח לעולם, שאז ייקראו חובלים מן הצד השני. ומוצא זאת רמוז ב\"לא תרצח\", שביתרו נקוד בפתח ובואתחנן בקמץ: לפעמים הפותח פיו עובר על \"לא תרצח\", ולפעמים המקמץ פיו ואינו מגיד את ההלכה. ומביא בשם הגר״א על \"כי רבים חללים הפילה\": תלמיד שהגיע להוראה ואינו מורה, ושלא הגיע ומורה."
+      },
+      "revision": "010587985a5441d7290df1863cd70c96a24cf2f4025a372500e05e8b1afd2cbe",
+      "sources": [
+        {
+          "en": "Makkot 7a",
+          "he": "מכות ז׳ א",
+          "url": "https://www.sefaria.org/Makkot_7a"
+        },
+        {
+          "en": "Makkot 7b",
+          "he": "מכות ז׳ ב",
+          "url": "https://www.sefaria.org/Makkot_7b"
+        }
+      ]
+    },
+    "cycle-15-makkot-8": {
+      "en": {
+        "discuss": "How does Rav Pappa find a case of throwing into a public place that is neither negligent nor helpless?",
+        "question": "When is an accidental killer careless enough to be exiled, and why does a mitzva protect him?",
+        "reading": "Ben Yehoyada’s comment on this daf comes on 8a, on Rava’s answer about a father who strikes his son: “there, even though the son is learned, it is a mitzva, as it is written: discipline your son and he will give you rest, and he will give delight to your soul.” Ben Yehoyada asks how Rava knows the verse speaks of a learned son, perhaps it speaks of one who has not learned. He answers from the end of the verse: “he will give delight to your soul” seems superfluous, for delights are already included in “he will give you rest.” So the verse must speak of a son who has already learned and already gives his father the delights of Torah and mitzvot, as the Alshikh explains; even so the father is commanded to discipline him. Within a daf that exempts from exile those who killed while performing a mitzva, the comment underlines that a father’s discipline of a learned son is itself a mitzva and not an optional act."
+      },
+      "he": {
+        "discuss": "כיצד מוצא רב פפא מקרה של זריקה למקום ציבורי שאינו לא פושע ולא אנוס?",
+        "question": "מתי ההורג בשגגה רשלן די לגלות, ומדוע המצוה מגינה עליו?",
+        "reading": "פירושו של הבן יהוידע על הדף בא בדף ח׳ א, על תשובת רבא בעניין אב המכה את בנו: \"התם, אף על גב דגמיר, מצוה, דכתיב 'יסר בנך ויניחך ויתן מעדנים לנפשך'\". הבן יהוידע שואל מניין לרבא שהפסוק עוסק בבן שלמד, שמא בבן שלא למד. ומשיב מסוף הפסוק: \"ויתן מעדנים לנפשך\" נראה מיותר, שהרי מעדנים בכלל \"ויניחך\" הם. לכן הפסוק עוסק בבן שכבר למד, וכבר נותן לאביו מעדני תורה ומצוות, כדברי האלשיך; ואף על פי כן מצווה האב ליסרו. בתוך דף הפוטר מגלות את מי שהרג בשעת עשיית מצוה, הפירוש מדגיש שתוכחת האב לבן שלמד היא עצמה מצוה ולא מעשה של רשות."
+      },
+      "revision": "5639bfb9975200212f244e8b4987e5641b1992c72ce397a8aea3b11a5879e229",
+      "sources": [
+        {
+          "en": "Makkot 8a",
+          "he": "מכות ח׳ א",
+          "url": "https://www.sefaria.org/Makkot_8a"
+        },
+        {
+          "en": "Makkot 8b",
+          "he": "מכות ח׳ ב",
+          "url": "https://www.sefaria.org/Makkot_8b"
+        }
+      ]
+    },
+    "cycle-15-makkot-9": {
+      "en": {
+        "discuss": "Why is one who says it is permitted treated by Rava as close to intentional?",
+        "question": "Who is protected by the cities of refuge, and how did the Torah make the way to them safe and straight?",
+        "reading": "On the six cities of refuge “aligned like two rows in a vineyard” (9b), Ben Yehoyada explains why a vineyard: the cities were a divine gift given in supernal kindness to save the unintentional killer from death, and Israel is called a vineyard, “the vineyard of HaShem of hosts is the house of Israel.” They were tripled, “you shall divide your land into three,” like a vineyard in threes, because kindness is threefold, ḥesed equals three times twenty-four, and its vowel, segol, is three equidistant points, matching “you will be My segula.” On the question “three across the Jordan and three in the Land?”, he asks why the Gemara challenges the baraita and not the verse that states it. He answers that one could explain the verse by size, the Land’s cities being larger; but the baraita says they were aligned, implying they matched in measure, so the challenge falls on it. On Hebron in Judah opposite Bezer in Reuben’s territory, he finds the reason in the tradition that Judah caused Reuben to confess and be counted among the tribes."
+      },
+      "he": {
+        "discuss": "מדוע רבא מחשיב את האומר מותר כקרוב למזיד?",
+        "question": "מי מוגן בערי המקלט, וכיצד עשתה התורה את הדרך אליהן בטוחה וישרה?",
+        "reading": "על שש ערי המקלט \"ומכוונות היו כמין שתי שורות שבכרם\" (ט׳ ב) מסביר הבן יהוידע מדוע כרם: ערי המקלט הן מתת אלהים שניתנה בחסד עליון להציל את הרוצח בשגגה מן המוות, וישראל נקראים כרם, \"כי כרם ה׳ צבאות בית ישראל\". והן משולשות, \"ושלשת את גבול ארצך\", ככרם המשולש, משום שהחסד משולש: \"חסד\" עולה שלש פעמים עשרים וארבע, ונקודתו סגול, שלש נקודות שוות מרחק, כנגד \"והייתם לי סגלה\". על הקושיה \"בעבר הירדן תלת, בארץ ישראל תלת?\" הוא שואל מדוע מקשים על הברייתא ולא על הפסוק המפורש. ומשיב שאת הפסוק אפשר ליישב בגודל, שערי הארץ גדולות יותר; אבל הברייתא אומרת שהיו מכוונות, משמע שוות במידתן, ולכן עליה הקושיה. על חברון ביהודה כנגד בצר בחלק ראובן הוא מוצא טעם במאמר שיהודה גרם לראובן שיודה ויימנה עם השבטים."
+      },
+      "revision": "4a5a7c4556142bb09683045dd5e0d911467723dfda6079ca9cd2cb54a0dde4fc",
+      "sources": [
+        {
+          "en": "Makkot 9a",
+          "he": "מכות ט׳ א",
+          "url": "https://www.sefaria.org/Makkot_9a"
+        },
+        {
+          "en": "Makkot 9b",
+          "he": "מכות ט׳ ב",
+          "url": "https://www.sefaria.org/Makkot_9b"
+        }
+      ]
+    },
     "cycle-15-sanhedrin-10": {
       "en": {
         "discuss": "Why does Rava need separate cases for oneself, a wife and an ox to establish the principle of split testimony?",
@@ -16806,6 +17406,31 @@
         }
       ]
     },
+    "cycle-15-sanhedrin-109": {
+      "en": {
+        "discuss": "Why did Naḥum say “this too is for the good”?",
+        "question": "How can abundance and order become instruments of cruelty, and what was the sin behind the tower?",
+        "reading": "On Rabbi Yirmeya bar Elazar’s three factions at the tower (109a), Ben Yehoyada asks why the faction that wished to war against heaven built in the valley rather than on a mountain. He answers that the majority chose the valley to dwell, so the warriors built beside them, so the others could see and come help if they were losing; hence “the city and the tower” are two, the city of the two factions and the tower of the third. On “a third burned, a third swallowed, a third remained,” he offers readings: against the four elements of man, fire burned, wind and water swallowed, and earth remained as dust returns to dust; or against man’s three partners, father and mother perished and HaShem’s portion, the soul, endured to be repaired; or the tower generation were reincarnations of the flood generation, later of Sodom and then of Israel in Egypt, where they were repaired: burned as in Sodom, swallowed as in the flood, remaining as in Egypt. On “the air of the tower makes one forget,” the letters before “migdal” in the alphabet spell “nidma,” cut off, as forgetting cuts things from the heart. On Sodom’s “why do we need travelers,” he explains that cities import rice, sheep or vegetables, but Sodom had everything, so traders came only “to take our money.” On the beds that stretched or cut their guests (109b), he imagines beds of fixed length with gaps between boards, so a tall guest’s feet rested on the next sleeper and a short one’s dangled in the gap. On the girl smeared with honey for feeding the poor, measure for measure: she hid bread in a jug, so they smeared her; she sought to make charity a wall against death, so they set her on the wall. On “Korah, who made a bald spot [korḥa] in Israel,” he explains that Israel’s merit of the five books of the Torah exceeds a certain husk by five, and Korah, who denied Moses spoke from HaShem, removed that merit."
+      },
+      "he": {
+        "discuss": "מדוע אמר נחום \"גם זו לטובה\"?",
+        "question": "כיצד יכולים שפע וסדר להפוך לכלי אכזריות, ומה היה החטא שמאחורי המגדל?",
+        "reading": "על שלש הכיתות של רבי ירמיה בר אלעזר במגדל (קט.) הבן יהוידע שואל מדוע בנתה הכת שרצתה להילחם ברקיע בבקעה ולא בהר. ומשיב שהרוב בחרו בבקעה לשבת בה, ולכן בנו הלוחמים סמוך להם, כדי שיראו ויבואו לעזרתם אם ינוצחו; ולכן \"את העיר ואת המגדל\" שניים, העיר של שתי הכיתות והמגדל של השלישית. על \"שליש נשרף, שליש נבלע, שליש קיים\" הוא מציע פירושים: כנגד ארבעה יסודות האדם — האש נשרפה, רוח ומים נבלעו, והעפר נשאר כ\"אל עפר תשוב\"; או כנגד שלשה שותפים באדם — חלק אב ואם אבד, וחלק הקב״ה, הנפש, נשאר להיתקן; או שדור הפלגה היו גלגול דור המבול, ואחר כך סדום, ואחר כך ישראל במצרים ששם נתקנו: נשרף כסדום, נבלע כמבול, קיים כמצרים. על \"אויר מגדל משכח\" — האותיות שלפני \"מגדל\" הן \"נדמה\", לשון כריתה, כשם שהשכחה כורתת דברים מן הלב. על \"למה לנו עוברי דרכים\" של סדום הוא מסביר שעיר מייבאת אורז, צאן או ירקות, אך בסדום היה הכל, ולכן הסוחרים באו רק \"לחסרנו ממוננו\". על המיטות שמתחו או קיצצו את האורחים (קט:) הוא מצייר מיטות באורך קבוע עם רווח בין הלוחות, כך שרגלי הארוך מונחות על השוכב שתחתיו ורגלי הקצר תלויות ברווח. על הנערה שמשחוה בדבש על שהאכילה עניים — מידה כנגד מידה: היא החביאה פת בכד, לכן חפוה; היא ביקשה לעשות צדקה חומה מפני המוות, לכן העמידוה על החומה. על \"קרח שנעשה קרחה בישראל\" הוא מסביר שזכות חמשה חומשי תורה של ישראל עודפת בחמש על קליפה מסוימת, וקרח שכפר שמשה מדבר מפי ה׳ הסיר זכות זו."
+      },
+      "revision": "6dc18d29ba28d3eaeee53a364237def7e2dd5ceeb9c40776007a3747ead565ec",
+      "sources": [
+        {
+          "en": "Sanhedrin 109a",
+          "he": "סנהדרין ק״ט א",
+          "url": "https://www.sefaria.org/Sanhedrin_109a"
+        },
+        {
+          "en": "Sanhedrin 109b",
+          "he": "סנהדרין ק״ט ב",
+          "url": "https://www.sefaria.org/Sanhedrin_109b"
+        }
+      ]
+    },
     "cycle-15-sanhedrin-11": {
       "en": {
         "discuss": "Why does the Gemara trace the practice of taking another’s shame back to HaShem’s refusal to name Akhan?",
@@ -16828,6 +17453,106 @@
           "en": "Sanhedrin 11b",
           "he": "סנהדרין י״א ב",
           "url": "https://www.sefaria.org/Sanhedrin_11b"
+        }
+      ]
+    },
+    "cycle-15-sanhedrin-110": {
+      "en": {
+        "discuss": "How did On’s wife save him?",
+        "question": "What makes a dispute “for the sake of Heaven” become rebellion, and how wide is HaShem’s mercy to those judged?",
+        "reading": "On “what report did Moses hear?” (110a), Ben Yehoyada asks why the doubled phrase: if it meant the words written in the verse, everyone heard them, for Korah did not whisper; so Moses must have heard another report from others, of slander beyond what is written. On “whoever disputes the kingship of David’s house deserves to be bitten by a snake,” he offers reasons: David was “HaShem’s anointed,” and “naḥash,” snake, equals “mashiaḥ,” anointed; David as Adam’s reincarnation repaired the serpent’s damage; fire signifies kingship, as Ahithophel misread a fiery sign, and a snake’s venom burns like fire; Yishai is called “Naḥash” in Scripture for dying without sin, and one who challenges David’s line through Ruth also slurs Yishai; or the letters before “naḥash” are “zemer,” song, and David’s psalms subdue the snake. On “this is a man’s wealth that stands him on his feet,” he cites Rabbi Shimon bar Yoḥai that the anxious are exempt from prayer, but wealth broadens the heart, so the rich have no excuse; and the filled letters of “adam” spell “mitpallel,” one who prays, the “feet” of the word. On “in My anger I swore, and I retract” (110b), he explains that HaShem does not regret: the oath delivered them to the attribute of justice, and once they suffered, justice itself turned to mercy, so the oath stands as sworn; this is the reversal of the Name’s letters from a combination of judgment to one of mercy. On “Rabbi Akiva abandoned his piety,” he notes that Rabbi Akiva taught “before Whom are you purified? Your Father in Heaven,” the standing of sons, whose repentance is received in kindness; here he argued the other way."
+      },
+      "he": {
+        "discuss": "כיצד הצילה אשת און את בעלה?",
+        "question": "מה הופך מחלוקת למרד, וכמה רחבים רחמי ה׳ על הנידונים?",
+        "reading": "על \"מה שמועה שמע\" משה (קי.) הבן יהוידע שואל מדוע הלשון כפולה: אם הכוונה לדברים הכתובים, הרי כל העומדים שמעו, שקרח לא לחש; לכן מוכרח ששמע שמועה אחרת מאחרים, של גנות שאינה כתובה. על \"כל החולק על מלכות בית דוד ראוי להכישו נחש\" הוא מציע טעמים: דוד הוא \"משיח ה׳\", ו\"נחש\" כמניין \"משיח\"; דוד, כגלגול אדם הראשון, תיקן את פגם הנחש; האש סימן למלכות, כאחיתופל שטעה בסימן אש, וארס הנחש שורף כאש; ישי נקרא בכתוב \"נחש\" על שמת בלא חטא, והחולק על בית דוד מחמת רות פוגע גם בישי; או שהאותיות שלפני \"נחש\" הן \"זמר\", ומזמורי דוד מכניעים את הנחש. על \"זה ממונו של אדם שמעמידו על רגליו\" הוא מביא את רבי שמעון בר יוחאי שהטרודים פטורים מדין תפילה, אך הממון מרחיב את הלב, ולכן לבעל הממון אין פטור; ומילוי אותיות \"אדם\" עולה \"מתפלל\", ה\"רגליים\" של התיבה. על \"באפי נשבעתי וחוזרני בי\" (קי:) הוא מסביר שאין חרטה לפניו: השבועה מסרה אותם למידת הדין, ומשקיבלו יסורין נהפכה מידת הדין עצמה לרחמים, והשבועה קיימת כמות שהיא; וזהו היפוך אותיות השם מצירוף דין לצירוף רחמים. על \"שבקה רבי עקיבא לחסידותיה\" הוא מעיר שרבי עקיבא דרש \"לפני מי אתם מטהרין? אביכם שבשמים\" — דין בנים, שתשובתם מתקבלת בחסד; וכאן דרש להפך."
+      },
+      "revision": "19806c8245ec8b99eb1a9fc4861f39d307978da0aabbef765543f2a3bfb922c6",
+      "sources": [
+        {
+          "en": "Sanhedrin 110a",
+          "he": "סנהדרין ק״י א",
+          "url": "https://www.sefaria.org/Sanhedrin_110a"
+        },
+        {
+          "en": "Sanhedrin 110b",
+          "he": "סנהדרין ק״י ב",
+          "url": "https://www.sefaria.org/Sanhedrin_110b"
+        }
+      ]
+    },
+    "cycle-15-sanhedrin-111": {
+      "en": {
+        "discuss": "Why does Rabbi Yoḥanan say “it does not satisfy their Master”?",
+        "question": "How wide is HaShem’s patience, and how can a single righteous person protect many?",
+        "reading": "On “what is Amen? El Melekh ne’eman, HaShem faithful King” (111a), Ben Yehoyada explains why the asker needed to ask: he knew each letter of “amen” hides the Name’s value, the alef as two yuds and a vav, the mem as kaf-vav; but a final nun open below has only one yud. The answer “El Melekh Ne’eman” shows the nun stands for a closed nun, a vav with two yuds, completing the hint. On “one from a city brings merit to the whole city, and two from a family to the whole family,” he asks why a city of many needs one and a family of few needs two. He answers that one righteous man among many wicked is worth ten times more, while among few it is less remarkable; or the two protect the family even when scattered among several towns; or one protects the city’s land, plants and animals, which did not sin, while the people need two in every family. On Rav Kahana’s “are you cursing me?”, the double phrasing “milat lait” asks whether it is a curse outwardly and inwardly, or outwardly only and a blessing inside; Rav answered it was neither, but good counsel. On “only two of six hundred thousand,” he reads it of all who were born and died during the two hundred ten years in Egypt, not only those who died in the plague of darkness. On the old man of Alexandria’s “come, I will show you what my fathers did to yours: some drowned, some killed by sword, some crushed in building,” Ben Yehoyada reads his words as consolation: had they acted only from hatred they would have used one death for all; the different deaths, matching the four court executions, show that each was decreed from heaven to atone for earlier sins, so one should not resent the nations' acts as unsupervised."
+      },
+      "he": {
+        "discuss": "מדוע אומר רבי יוחנן \"לא ניחא למריהו\"?",
+        "question": "עד כמה רחבה ארך אפו של ה׳, וכיצד יכול צדיק אחד להגן על רבים?",
+        "reading": "על \"מאי אמן? אל מלך נאמן\" (קיא.) הבן יהוידע מסביר מדוע נצרך השואל לשאול: ידע שבכל אות של \"אמן\" רמוז מניין השם — הא׳ שני יודי״ן ווא״ו, המ׳ כ״ף וא״ו; אבל נו״ן פתוחה יש בה יו״ד אחד בלבד. התשובה \"אל מלך נאמן\" מראה שהנו״ן עומדת כנו״ן סתומה, וא״ו ושני יודי״ן, ומשלימה את הרמז. על \"אחד מעיר מזכה את כל העיר, ושנים ממשפחה מזכין את כל המשפחה\" הוא שואל מדוע עיר מרובה צריכה אחד ומשפחה מועטת צריכה שנים. ומשיב שצדיק אחד בין רשעים רבים ערכו גדל עשר ידות, ובין מועטים אין חידוש כל כך; או שהשנים מגינים על המשפחה אף כשהיא מפוזרת בכמה עיירות; או שאחד מגן על ארץ העיר, צומח וחי שלא חטאו, ובני האדם צריכים שנים בכל משפחה. על \"מילט קא לייטת לי\" של רב כהנא, הכפל שואל אם זו קללה מבחוץ ומבפנים, או מבחוץ בלבד ובלב ברכה; ורב השיב שאינה לא קללה ולא ברכה אלא עצה טובה. על \"שנים מששים ריבוא\" הוא מפרש על כל מי שנולדו ומתו ברד״ו שנים במצרים, ולא רק על המתים בימי החושך. על דברי הזקן באלכסנדריא \"בוא ואראך מה עשו אבותי לאבותיך: מהם טבעו בים, מהם הרגו בחרב, מהם מעכו בבנין\" — הבן יהוידע קורא בהם נחמה: אילו עשו מתוך שנאה בלבד, היו ממיתים את כולם במיתה אחת; המיתות השונות, כנגד ארבע מיתות בית דין, מראות שכל אחת נגזרה מן השמים לכפרת עוונות קודמים, ולכן אין להתרעם על מעשי האומות כאילו אינם בהשגחה."
+      },
+      "revision": "5e50fa68eddf57c8a57263df673ca730303df5fc6e28668c44a4bd84e885f1cb",
+      "sources": [
+        {
+          "en": "Sanhedrin 111a",
+          "he": "סנהדרין קי״א א",
+          "url": "https://www.sefaria.org/Sanhedrin_111a"
+        },
+        {
+          "en": "Sanhedrin 111b",
+          "he": "סנהדרין קי״א ב",
+          "url": "https://www.sefaria.org/Sanhedrin_111b"
+        }
+      ]
+    },
+    "cycle-15-sanhedrin-112": {
+      "en": {
+        "discuss": "Why might self-subversion differ from subversion by others?",
+        "question": "How far does a city’s collective sin reach its righteous residents and its holy things?",
+        "reading": "Ben Yehoyada has no comment on daf 112. The nearest comments frame its theme of shared responsibility. Before it, on 111a, he asks why “one from a city brings merit to the whole city” while a family needs two: a single righteous man among many wicked is worth ten times more, or one protects the city’s land and creatures, which did not sin, while every family of people needs its own two. After it, on 113a, he explains Elijah’s parable of a man who locked his courtyard and lost his key: the key fell inside the locked gate, so only one standing within could open it; so the key of rain was in Elijah’s hand, and the one who closed the heavens had to be the one to open them. Read between these two comments, daf 112 asks the reverse question: when a city as a whole turns to idolatry, how far does the sin reach those who live there, their goods and even their holy things, and where does the reach of the many stop before the righteous few?"
+      },
+      "he": {
+        "discuss": "מדוע עשויה הדחה מאליהן להיות שונה מהדחה על ידי אחרים?",
+        "question": "עד היכן מגיע חטאה הכולל של עיר אל צדיקיה ואל קדשיה?",
+        "reading": "לבן יהוידע אין פירוש על דף קי״ב. הפירושים הסמוכים ממסגרים את נושאו, האחריות המשותפת. לפניו, בדף קי״א., הוא שואל מדוע \"אחד מעיר מזכה את כל העיר\" ומשפחה צריכה שנים: צדיק אחד בין רשעים רבים ערכו גדל עשר ידות, או שאחד מגן על ארץ העיר וברואיה שלא חטאו, וכל משפחה של בני אדם צריכה שנים משלה. אחריו, בדף קי״ג., הוא מסביר את משל אליהו \"לגברא דטרקיה לגליה ואבדיה למפתחיה\": המפתח נפל פנימה מאחורי השער הנעול, ורק העומד בפנים יכול לפתוח; כך מפתח הגשמים היה בידי אליהו, ומי שסגר את השמים הוא שצריך לפתחם. בין שני פירושים אלה שואל דף קי״ב את השאלה ההפוכה: כשעיר שלמה פונה לעבודה זרה, עד היכן מגיע החטא אל יושביה, אל רכושם ואפילו אל קדשיהם, והיכן נעצרת השפעת הרבים בפני הצדיקים המעטים?"
+      },
+      "revision": "8383655426859eafa750338b4d8ed1b34aca9272c8452cdf4bda20a8c668f140",
+      "sources": [
+        {
+          "en": "Sanhedrin 112a",
+          "he": "סנהדרין קי״ב א",
+          "url": "https://www.sefaria.org/Sanhedrin_112a"
+        },
+        {
+          "en": "Sanhedrin 112b",
+          "he": "סנהדרין קי״ב ב",
+          "url": "https://www.sefaria.org/Sanhedrin_112b"
+        }
+      ]
+    },
+    "cycle-15-sanhedrin-113": {
+      "en": {
+        "discuss": "Why does a single mezuza save a city in Rabbi Eliezer’s view?",
+        "question": "What do Elijah’s keys teach about zeal and mercy, and how does the tractate close?",
+        "reading": "On the Galilean’s parable of Elijah, “a man who locked his gate and lost his key” (113a), Ben Yehoyada answers the Maharsha’s objection that the parable does not fit. “Lost” does not mean the key vanished, but that it fell from his hand to where he could not reach: he locked the courtyard from outside, the key slipped through a gap into the yard, and only someone inside could now open. So the key of rain is a spiritual power that opens the clouds; while Elijah stood outside, on earth, holding it, he could open; once he had to give it up to receive the key of resurrection for the widow’s son, it returned within, above the clouds, and only the light of the Shekhina inside could open the rain. On “Father Elijah was strict; he stayed away three days” (113b), he notes that three days hold seventy-two hours, the number of “ḥesed”: the drought he decreed on Ahab was kindness, to bring repentance, as Ahab put on sackcloth. On Elijah’s protest, “you called me strict,” he asks with the Torat Ḥayyim why Elijah objected if he truly was angry at Ahab. He answers that the body in which Elijah appears to the Sages is a new, refined one, not the body that was angry at Ahab; Rabbi Yosei said “Father Elijah,” meaning the one who teaches him now, and Elijah answered that this body had not been strict, to which Rabbi Yosei replied: your staying away proves it is. Or they spoke playfully: “the strict man does not teach,” so Elijah kept away; then why come today? On “who are the wicked? Thieves,” he explains: those who steal people’s minds, doing deeds of Zimri and seeking the reward of Pineḥas; since they seem righteous, no zealot rises against them, and the wrath they cause has no remedy."
+      },
+      "he": {
+        "discuss": "מדוע מזוזה אחת מצילה עיר לדעת רבי אליעזר?",
+        "question": "מה מלמדים מפתחות אליהו על קנאות ורחמים, וכיצד נחתמת המסכת?",
+        "reading": "על משל הגלילי לאליהו \"לגברא דטרקיה לגליה ואבדיה למפתחיה\" (קיג.) הבן יהוידע משיב על קושיית המהרש״א שאין המשל דומה לנמשל. \"אבדיה\" אין פירושו שהמפתח אבד מן העולם, אלא שיצא מידו למקום שאין ידו מגעת: סגר את שער החצר מבחוץ, והמפתח נפל דרך חור לתוך החצר, ועכשיו רק העומד בפנים יכול לפתוח. כך מפתח הגשמים הוא כוח רוחני הפותח את העבים; כל זמן שאליהו עמד בחוץ, על הארץ, והמפתח בידו, יכול היה לפתוח; משהוכרח לעזבו כדי לקבל מפתח של תחיית המתים לבן האשה, חזר המפתח פנימה, אל מעבר לעבים, ורק אור השכינה שבפנים יכול לפתוח את הגשם. על \"אבא אליהו קפדן הוה... איכסי מיניה תלתא יומי\" (קיג:) הוא מעיר ששלשה ימים הם ע״ב שעות, כמניין \"חסד\": הבצורת שגזר על אחאב הייתה חסד, כדי שיחזרו בתשובה, כפי שלבש אחאב שק. על טענת אליהו \"קפדנא קרית לי\" הוא שואל עם התורת חיים מדוע הקפיד, והרי באמת כעס על אחאב. ומשיב שהגוף שבו מתראה אליהו לחכמים הוא גוף חדש ומזוכך, לא הגוף שכעס על אחאב; רבי יוסי אמר \"אבא אליהו\", כלומר המלמדו עכשיו, ואליהו השיב שגוף זה לא הקפיד, ורבי יוסי השיב: הא דקמן דקפיד מר. או שדיברו בבדיחותא: \"לא הקפדן מלמד\", ולכן לא בא; אם כן מדוע בא היום? על \"מאן רשעים? גנבי\" הוא מסביר: אלו הגונבים דעת הבריות, עושים מעשה זמרי ומבקשים שכר כפנחס; מאחר שנראים צדיקים, אין קנאי קם נגדם, והחרון שהם גורמים אין לו תקנה."
+      },
+      "revision": "733e6c87b19b271b30c5a45c8727d17b96b2508604df14acb07a42f9fa215bd4",
+      "sources": [
+        {
+          "en": "Sanhedrin 113a",
+          "he": "סנהדרין קי״ג א",
+          "url": "https://www.sefaria.org/Sanhedrin_113a"
+        },
+        {
+          "en": "Sanhedrin 113b",
+          "he": "סנהדרין קי״ג ב",
+          "url": "https://www.sefaria.org/Sanhedrin_113b"
         }
       ]
     },
@@ -19228,6 +19953,881 @@
           "en": "Sanhedrin 99b",
           "he": "סנהדרין צ״ט ב",
           "url": "https://www.sefaria.org/Sanhedrin_99b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-10": {
+      "en": {
+        "discuss": "Why can the Festival goats' case be found by elimination once all other cases are assigned?",
+        "question": "How does each Tanna decide which goat may cover another goat's case, and what limits the reach of each atonement?",
+        "reading": "On the Gemara's statement that \"the New Moon is also called a festival,\" Ben Yehoyada gives two reasons. In the future, after the repair of the sin of the golden calf is complete, every New Moon will become a full festival, as is known. But even now there is a reason to call it a festival, because the fixing of all the festivals depends on it: the dates of the holy days are set by the New Moon."
+      },
+      "he": {
+        "discuss": "מדוע אפשר למצוא את מקרה שעירי הרגלים בדרך שלילה משהוקצו כל שאר המקרים?",
+        "question": "כיצד כל תנא מכריע איזה שעיר רשאי לכסות את מקרהו של שעיר אחר, ומה מגביל את היקפה של כל כפרה?",
+        "reading": "על דברי הגמרא ש\"ראש חודש נמי איקרי מועד\", בן יהוידע נותן שני טעמים. לעתיד לבוא, אחרי גמר תיקון עון העגל, יהיה כל ראש חודש מועד גמור, כנודע. אבל גם לעת עתה יש טעם לקרוא לו מועד, משום שקביעות המועדים תלויה בו: מועדי הקודש נקבעים על פי ראש החודש."
+      },
+      "revision": "19ec9e97524f86749904d2af4ae475d7c4d8fc59647e3641dfc85092b1a21b77",
+      "sources": [
+        {
+          "en": "Shevuot 10a",
+          "he": "שבועות י׳ א",
+          "url": "https://www.sefaria.org/Shevuot_10a"
+        },
+        {
+          "en": "Shevuot 10b",
+          "he": "שבועות י׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_10b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-11": {
+      "en": {
+        "discuss": "Why does the fact that incense does not spoil explain why it is not disqualified overnight?",
+        "question": "Can the intention of the court at the moment of consecration decide in advance what kind of sanctity a public offering receives?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 11. His nearest comments in this tractate are on Daf 10 and Daf 13; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע העובדה שהקטורת אינה מתקלקלת מסבירה מדוע אינה נפסלת בלינה?",
+        "question": "האם כוונת בית הדין ברגע ההקדש יכולה לקבוע מראש איזה סוג קדושה יחול על קרבן ציבור?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף י״א. דבריו הסמוכים במסכת הם בדף י׳ ובדף י״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "46302fcf788f1c721dc3763cc8a5abd1804f14b4c7c9a6c67e1497db78d5ed2b",
+      "sources": [
+        {
+          "en": "Shevuot 11a",
+          "he": "שבועות י״א א",
+          "url": "https://www.sefaria.org/Shevuot_11a"
+        },
+        {
+          "en": "Shevuot 11b",
+          "he": "שבועות י״א ב",
+          "url": "https://www.sefaria.org/Shevuot_11b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-12": {
+      "en": {
+        "discuss": "What does it mean that Rabbi Yoḥanan knew a Tannaitic dispute only \"by tradition,\" and why does the Gemara accept this?",
+        "question": "What happens to public offerings that were consecrated for a purpose they can no longer serve, and how far does the atonement of Yom Kippur reach?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 12. His nearest comments in this tractate are on Daf 10 and Daf 13; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מה פירוש שרבי יוחנן הכיר מחלוקת תנאים רק \"מגמרא\", ומדוע הגמרא מקבלת זאת?",
+        "question": "מה נעשה בקרבנות ציבור שהוקדשו לתכלית שאינם יכולים עוד למלא, ועד היכן מגיעה כפרת יום הכיפורים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף י״ב. דבריו הסמוכים במסכת הם בדף י׳ ובדף י״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "160c84916566d4b71c48d367aacd19af7bad25099013ba9cdac4f537ee29c9db",
+      "sources": [
+        {
+          "en": "Shevuot 12a",
+          "he": "שבועות י״ב א",
+          "url": "https://www.sefaria.org/Shevuot_12a"
+        },
+        {
+          "en": "Shevuot 12b",
+          "he": "שבועות י״ב ב",
+          "url": "https://www.sefaria.org/Shevuot_12b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-13": {
+      "en": {
+        "discuss": "What is at stake in Rebbi's view that the day of Yom Kippur atones even without repentance?",
+        "question": "Does the day of Yom Kippur itself atone even for someone who does not repent, and where are the limits of that power?",
+        "reading": "Ben Yehoyada comments on the derivation that \"and he nullified His commandment\" refers to one who nullifies the covenant of circumcision. He explains how the verse points there: the Sages read \"mitzvato,\" His commandment, as the commandment of the letter vav, which hints at the covenant; and they also read the word \"ve'et\" as referring to the covenant, because \"et\" carries the sense of \"ot,\" a sign, and circumcision is the sign of the covenant in the flesh."
+      },
+      "he": {
+        "discuss": "מה מונח על הכף בשיטת רבי שעיצומו של יום מכפר אף בלא תשובה?",
+        "question": "האם עיצומו של יום הכיפורים מכפר גם על מי שאינו עושה תשובה, והיכן גבולות הכוח הזה?",
+        "reading": "בן יהוידע מפרש את הדרשה ש\"ואת מצותו הפר\" זה המפר ברית בבשר. הוא מסביר כיצד הפסוק מצביע על כך: חז״ל דרשו \"מצותו\" כמצוות הוי״ו, הרומזת לברית; וגם דרשו את התיבה \"ואת\" על הברית, משום ש\"את\" הוא לשון \"אות\", והמילה היא אות הברית בבשר."
+      },
+      "revision": "7a2d3e85cec41a48bb0fe69895bdda0821ff7ac053785b2b2921d683635a8625",
+      "sources": [
+        {
+          "en": "Shevuot 13a",
+          "he": "שבועות י״ג א",
+          "url": "https://www.sefaria.org/Shevuot_13a"
+        },
+        {
+          "en": "Shevuot 13b",
+          "he": "שבועות י״ג ב",
+          "url": "https://www.sefaria.org/Shevuot_13b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-14": {
+      "en": {
+        "discuss": "Why is it better that \"the innocent atone for the guilty,\" and how does this shape the order of the High Priest's confessions?",
+        "question": "What exactly must a person have known and then forgotten to be liable for entering the Temple or eating sacred food while impure?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 14. His nearest comments in this tractate are on Daf 13 and Daf 15; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע מוטב ש\"יבוא זכאי ויכפר על החייב\", וכיצד זה מעצב את סדר הווידויים של הכהן הגדול?",
+        "question": "מה בדיוק צריך אדם לדעת ולשכוח כדי להתחייב על ביאת מקדש או אכילת קודש בטומאה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף י״ד. דבריו הסמוכים במסכת הם בדף י״ג ובדף ט״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "42b981575ffd34e10846555289248384506c4bca2a6105ac877c5be2c50afeda",
+      "sources": [
+        {
+          "en": "Shevuot 14a",
+          "he": "שבועות י״ד א",
+          "url": "https://www.sefaria.org/Shevuot_14a"
+        },
+        {
+          "en": "Shevuot 14b",
+          "he": "שבועות י״ד ב",
+          "url": "https://www.sefaria.org/Shevuot_14b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-15": {
+      "en": {
+        "discuss": "Why can \"so shall you do\" govern the expansion of the city but not the anointing of later vessels?",
+        "question": "What does it take to give new ground the full sanctity of Jerusalem or the Temple courtyard, and why must each element of the ceremony be exactly right?",
+        "reading": "Ben Yehoyada comments on both amudim. On \"the one who gives much and the one who gives little\" he asks why the Mishnah says \"one and one\" rather than simply \"the little is like the much,\" and answers with the teaching that a person should see the world as half meritorious and half guilty: one mitzvah tips the scale to merit, and one act of repentance removes enough guilt. On \"provided he directs his heart to Heaven\" he notes that \"lev same'aḥ,\" a joyful heart, equals shamayim (390): prayer and study rise when done in joy; alternatively, the letters of \"lev\" joined to \"shmi,\" the root of shamayim, form \"shvilim,\" channels through which intention draws blessing. On 15b he explains that the Temple is not built at night because night hints at exile, warning not to force the redemption, or because night is the time when the opposing forces rule, as charity is not given at night. The three instruments, kinorot, nevalim, tziltzelim, have the initials kaf, nun, tzadi, letters of the five gevurot that are sweetened by song made with the hands. And Psalm 30 is said from \"I will exalt You\" because, following Sefer Ḥasidim and Rabbi Yaakov Koppel's siddur, those verses are the song of the sparks rising daily, with ninety-two words and ten divine names; when land is added to the city, its sparks rise and sing the same song."
+      },
+      "he": {
+        "discuss": "מדוע \"וכן תעשו\" חל על ההוספה על העיר ולא על משיחת הכלים לדורות?",
+        "question": "מה נדרש כדי לתת למקום חדש את קדושתה המלאה של ירושלים או של העזרה, ומדוע כל רכיב בטקס צריך להיות מדויק?",
+        "reading": "בן יהוידע מעיר על שני העמודים. על \"אחד המרבה ואחד הממעיט\" הוא שואל מדוע נאמר \"אחד ואחד\" ולא פשוט \"הממעיט כמרבה\", ומשיב בדברי חז״ל שלעולם יראה אדם את העולם חציו זכאי וחציו חייב: מצווה אחת מכריעה לכף זכות, ותשובה אחת ממעיטה את כף החובה. על \"ובלבד שיכוון לבו לשמים\" הוא מציין ש\"לב שמיח\" עולה כמניין \"שמים\" (390): תורה ותפילה עולות כשהן בשמחה; או שאותיות \"לב\" עם \"שמי\", שורש שמים, מצטרפות ל\"שבלים\", צינורות שבהם הכוונה מושכת שפע. בעמוד ב׳ הוא מסביר שאין בונים את המקדש בלילה משום שהלילה רומז לגלות, ללמד שלא לדחוק את הקץ, או משום שבלילה שולטים החיצונים, כשם שאין נותנים צדקה בלילה. שלושת הכלים, כינורות, נבלים, צלצלים, ראשי תיבותיהם כנ״ץ, מאותיות מנצפ״ך של חמש הגבורות הממתקות בשיר שבמעשה. ומזמור ל׳ נאמר מ\"ארוממך\" משום שלפי ספר חסידים וסידור מהר״י קאפיל אלה דברי הניצוצות העולים בכל יום, בצ״ב תיבות ועשרה שמות; וכשמוסיפים על העיר, הניצוצות שבקרקע עולים ואומרים אותה שירה."
+      },
+      "revision": "c5e15ef6af68aeedc1eec57a244a309a789595e63e09a86415ba00f9e1f2ea8d",
+      "sources": [
+        {
+          "en": "Shevuot 15a",
+          "he": "שבועות ט״ו א",
+          "url": "https://www.sefaria.org/Shevuot_15a"
+        },
+        {
+          "en": "Shevuot 15b",
+          "he": "שבועות ט״ו ב",
+          "url": "https://www.sefaria.org/Shevuot_15b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-16": {
+      "en": {
+        "discuss": "How does each Amora's reading of \"all these\" depend on his view of what happened to the first sanctity?",
+        "question": "Did the original consecration of Jerusalem and the Temple outlast the destruction, and what follows from the answer for later consecrations?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 16. His nearest comments in this tractate are on Daf 15 and Daf 18; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "כיצד קריאתו של כל אמורא ב\"כל אלו\" תלויה בהשקפתו על מה שקרה לקדושה הראשונה?",
+        "question": "האם הקידוש הראשון של ירושלים והמקדש החזיק מעמד גם אחרי החורבן, ומה נובע מן התשובה לקידושים מאוחרים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ט״ז. דבריו הסמוכים במסכת הם בדף ט״ו ובדף י״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "4d2ff53ed53d58c0748698c99cbdc94aa3bffe2f4b4d8c2c79f846c0fdab82c8",
+      "sources": [
+        {
+          "en": "Shevuot 16a",
+          "he": "שבועות ט״ז א",
+          "url": "https://www.sefaria.org/Shevuot_16a"
+        },
+        {
+          "en": "Shevuot 16b",
+          "he": "שבועות ט״ז ב",
+          "url": "https://www.sefaria.org/Shevuot_16b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-17": {
+      "en": {
+        "discuss": "Why does Rabba make the longer route itself the transgression, regardless of time?",
+        "question": "Does liability for an impure person in the Temple depend on time spent, on the route taken, or on the manner of entering, and why do these measures diverge?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 17. His nearest comments in this tractate are on Daf 15 and Daf 18; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע רבה הופך את הדרך הארוכה עצמה לעבירה, בלי קשר לזמן?",
+        "question": "האם חיובו של טמא במקדש תלוי בזמן שעשה, בדרך שבה הלך או באופן הכניסה, ומדוע מידות אלה נבדלות זו מזו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף י״ז. דבריו הסמוכים במסכת הם בדף ט״ו ובדף י״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "1d077fbe33fa04414074316a93804382a2c37d5393dae460166277158d9bf3b4",
+      "sources": [
+        {
+          "en": "Shevuot 17a",
+          "he": "שבועות י״ז א",
+          "url": "https://www.sefaria.org/Shevuot_17a"
+        },
+        {
+          "en": "Shevuot 17b",
+          "he": "שבועות י״ז ב",
+          "url": "https://www.sefaria.org/Shevuot_17b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-18": {
+      "en": {
+        "discuss": "Why does Rava need a person who is learned in one law and ignorant of the other to produce two sin-offerings?",
+        "question": "How can one act of intercourse produce two separate sin-offerings, and what must a person have known for each to count as unwitting?",
+        "reading": "Ben Yehoyada explains the rewards listed on 18b. Following the Ḥida, the serpent's defilement settled more heavily in the woman, in the blood of menstruation, while in the male it is slight and is removed with the foreskin on the eighth day; so one who separates from his wife near her period, fleeing that defilement, is rewarded measure for measure with a male child, a purer vessel. One who makes havdala over wine is rewarded with sons because the spelled-out letters of \"yayin\" equal its plain letters, its inside like its outside; because Shabbat, which gives, is \"male\" in relation to the weekdays that receive; because zakhar (227) exceeds nekeva (157) by seventy, the value of yayin; and because wine is given to men. Rabbi Yehoshua ben Levi's \"sons fit to teach\" means sons who aim at the truth, for yayin equals sod (70): \"when wine enters, the secret comes out,\" and the secret of the Lord is with those who fear Him. And one who sanctifies himself in intimacy lessens his desire, so his wife conceives first, and \"a woman who conceives first bears a male.\""
+      },
+      "he": {
+        "discuss": "מדוע רבא צריך אדם שהוא תלמיד חכם בדין אחד ועם הארץ בדין אחר כדי ליצור שתי חטאות?",
+        "question": "כיצד מעשה ביאה אחד יכול להוליד שתי חטאות נפרדות, ומה צריך אדם לדעת כדי שכל אחת תיחשב שגגה?",
+        "reading": "בן יהוידע מסביר את השכר המנוי בי״ח ב. לפי החיד״א, זוהמת הנחש נקבעה יותר באישה, בדם הנידה, ואילו בזכר היא מועטת ונעקרת עם הערלה ביום השמיני; ולכן הפורש מאשתו סמוך לווסתה, הבורח מזוהמה זו, זוכה מידה כנגד מידה לבן זכר, כלי טהור יותר. המבדיל על היין זוכה לבנים משום שמילוי אותיות \"יין\" שווה לפשוטן, תוכו כברו; משום שהשבת, המשפיעה, היא בבחינת זכר כלפי ימי החול המקבלים; משום ש\"זכר\" (227) עולה על \"נקבה\" (157) בשבעים, כמניין \"יין\"; ומשום שהיין ניתן לזכרים. \"בנים ראויים להוראה\" של רבי יהושע בן לוי פירושו בנים המכוונים לאמת, שהרי \"יין\" עולה \"סוד\" (70): נכנס יין יצא סוד, וסוד ה׳ ליראיו. והמקדש עצמו בשעת תשמיש ממעט את תאוותו, ולכן אשתו מזרעת תחילה, ו\"אשה מזרעת תחילה יולדת זכר\"."
+      },
+      "revision": "7aaeafc84be5917737d77b8c4eafdccfaf7f0193b9cd95a15bc6fa44fa61194d",
+      "sources": [
+        {
+          "en": "Shevuot 18a",
+          "he": "שבועות י״ח א",
+          "url": "https://www.sefaria.org/Shevuot_18a"
+        },
+        {
+          "en": "Shevuot 18b",
+          "he": "שבועות י״ח ב",
+          "url": "https://www.sefaria.org/Shevuot_18b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-19": {
+      "en": {
+        "discuss": "Why does Rav Sheshet feel free to switch the names of Rabbi Eliezer and Rabbi Akiva?",
+        "question": "Can awareness of an uncertain impurity count as awareness for liability, and does it separate one transgression from the next?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 19. His nearest comments in this tractate are on Daf 18 and Daf 20; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע רב ששת מרשה לעצמו להחליף את שמות רבי אליעזר ורבי עקיבא?",
+        "question": "האם ידיעה של טומאת ספק נחשבת ידיעה לעניין חיוב, והאם היא מפרידה בין עבירה לעבירה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף י״ט. דבריו הסמוכים במסכת הם בדף י״ח ובדף כ׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "3b8c24bbe87c1a03a8786589d8566b2e8c5fb42f98a388ffbc9c0cf0d3c91ad0",
+      "sources": [
+        {
+          "en": "Shevuot 19a",
+          "he": "שבועות י״ט א",
+          "url": "https://www.sefaria.org/Shevuot_19a"
+        },
+        {
+          "en": "Shevuot 19b",
+          "he": "שבועות י״ט ב",
+          "url": "https://www.sefaria.org/Shevuot_19b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-2": {
+      "en": {
+        "discuss": "Why might the Mishnah open the tractate with a list of four different areas that all share the formula \"two that are four\"?",
+        "question": "How does the Mishnah match each degree of awareness of a sin to a different instrument of atonement?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 2. His nearest comments in this tractate are on Daf 6; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע המשנה עשויה לפתוח את המסכת ברשימה של ארבעה תחומים שונים שכולם שותפים לנוסחה \"שתיים שהן ארבע\"?",
+        "question": "כיצד המשנה מתאימה לכל דרגה של ידיעת החטא אמצעי כפרה אחר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ב׳. דבריו הסמוכים במסכת הם בדף ו׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "9323b7a3930c4f2b786ac83a14f525f6875ed0446150e498abf5fffe112cdaf7",
+      "sources": [
+        {
+          "en": "Shevuot 2a",
+          "he": "שבועות ב׳ א",
+          "url": "https://www.sefaria.org/Shevuot_2a"
+        },
+        {
+          "en": "Shevuot 2b",
+          "he": "שבועות ב׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_2b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-20": {
+      "en": {
+        "discuss": "How does the context of being pressed to eat change the meaning of \"I will eat of yours\"?",
+        "question": "When does a form of words create an oath, and how are false oaths about the future and vain oaths about the past related?",
+        "reading": "On the teaching that \"remember\" and \"observe\" were said in one utterance, \"which the mouth cannot say and the ear cannot hear,\" Ben Yehoyada asks: if the ear could not hear it, what was the point of saying both together? He answers that the ear cannot hear such speech naturally, but God performed a miracle so that Israel heard it. This was done in honor of Shabbat, so that its command reached them above nature, showing its exalted rank as a taste of the World to Come, which is itself above nature."
+      },
+      "he": {
+        "discuss": "כיצד ההקשר של סירוב לאכול משנה את משמעות \"שאוכל לך\"?",
+        "question": "מתי צורת מילים יוצרת שבועה, ומה היחס בין שבועת שקר על העתיד לשבועת שוא על העבר?",
+        "reading": "על המאמר ש\"זכור\" ו\"שמור\" בדיבור אחד נאמרו, \"מה שאין הפה יכול לדבר ואין האוזן יכולה לשמוע\", בן יהוידע שואל: אם האוזן לא יכלה לשמוע, מה הטעם לאמרם יחד? הוא משיב שהאוזן אינה יכולה לשמוע דיבור כזה בדרך הטבע, אבל הקב״ה עשה נס ושמעו אותו. כל זה נעשה לכבוד השבת, שציוויה יגיע אליהם למעלה מן הטבע, ללמד על מעלתה הנשגבה, שהיא מעין עולם הבא, שהוא עצמו למעלה מן הטבע."
+      },
+      "revision": "a77c5d76a377d87eb583aec865f818ffcc194f578334332e8411ecd18b33d476",
+      "sources": [
+        {
+          "en": "Shevuot 20a",
+          "he": "שבועות כ׳ א",
+          "url": "https://www.sefaria.org/Shevuot_20a"
+        },
+        {
+          "en": "Shevuot 20b",
+          "he": "שבועות כ׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_20b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-21": {
+      "en": {
+        "discuss": "What is the difference between a statement made explicitly by a Sage and one inferred from his words, and why does the Gemara record it?",
+        "question": "Why does a broken oath about the past incur lashes when a broken oath about the future may not, and what measure of eating does an oath forbid?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 21. His nearest comments in this tractate are on Daf 20 and Daf 30; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מה ההבדל בין אמירה מפורשת של חכם לבין דבר שנלמד מכללא מדבריו, ומדוע הגמרא מתעדת זאת?",
+        "question": "מדוע שבועת שקר על העבר מחייבת מלקות כאשר שבועה על העתיד שהופרה אולי אינה מחייבת, ואיזה שיעור אכילה אוסרת שבועה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף כ״א. דבריו הסמוכים במסכת הם בדף כ׳ ובדף ל׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "e48c82035bfbe6fe6877fe830f7ef243a1e8f0d493b789381874d34bcb372479",
+      "sources": [
+        {
+          "en": "Shevuot 21a",
+          "he": "שבועות כ״א א",
+          "url": "https://www.sefaria.org/Shevuot_21a"
+        },
+        {
+          "en": "Shevuot 21b",
+          "he": "שבועות כ״א ב",
+          "url": "https://www.sefaria.org/Shevuot_21b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-22": {
+      "en": {
+        "discuss": "Why do the blasphemer, the nazirite, and consecration not refute Rabbi Akiva's claim about offerings for speech?",
+        "question": "When a person forbids something to himself by speech, what exactly has he forbidden, and how does his wording define the measure and number of violations?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 22. His nearest comments in this tractate are on Daf 20 and Daf 30; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע המגדף, הנזיר וההקדש אינם מפריכים את טענת רבי עקיבא על קרבן על דיבור?",
+        "question": "כאשר אדם אוסר על עצמו דבר בדיבור, מה בדיוק אסר, וכיצד לשונו קובעת את השיעור ואת מספר העבירות?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף כ״ב. דבריו הסמוכים במסכת הם בדף כ׳ ובדף ל׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "ab580af50b92ee9610edaeccdb3daf36a9b5d5e6f92f62058de441d74d0efe8e",
+      "sources": [
+        {
+          "en": "Shevuot 22a",
+          "he": "שבועות כ״ב א",
+          "url": "https://www.sefaria.org/Shevuot_22a"
+        },
+        {
+          "en": "Shevuot 22b",
+          "he": "שבועות כ״ב ב",
+          "url": "https://www.sefaria.org/Shevuot_22b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-23": {
+      "en": {
+        "discuss": "What three conditions must the wine in the verse meet before it proves that drinking is eating?",
+        "question": "How does the Gemara decide from a person's wording whether he took one oath or several, and how can an oath add to a prohibition from Sinai?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 23. His nearest comments in this tractate are on Daf 20 and Daf 30; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "אילו שלושה תנאים צריך היין בפסוק לקיים לפני שהוא מוכיח ששתייה בכלל אכילה?",
+        "question": "כיצד הגמרא מכריעה מלשון האדם אם נשבע שבועה אחת או רבות, וכיצד שבועה יכולה להוסיף על איסור שמסיני?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף כ״ג. דבריו הסמוכים במסכת הם בדף כ׳ ובדף ל׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "b58b42033343ce40337b0f174cd9db26cdb6fadc9cba6c3782f9a3aa97d9b3a9",
+      "sources": [
+        {
+          "en": "Shevuot 23a",
+          "he": "שבועות כ״ג א",
+          "url": "https://www.sefaria.org/Shevuot_23a"
+        },
+        {
+          "en": "Shevuot 23b",
+          "he": "שבועות כ״ג ב",
+          "url": "https://www.sefaria.org/Shevuot_23b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-24": {
+      "en": {
+        "discuss": "Why does Reish Lakish distinguish between prohibitions that come on their own and those created by a person's oath?",
+        "question": "Can a prohibition a person imposes on himself by oath add itself to a prohibition that already exists by Torah law?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 24. His nearest comments in this tractate are on Daf 20 and Daf 30; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע ריש לקיש מבחין בין איסורים הבאים מאליהם לבין איסורים שנוצרו בשבועת אדם?",
+        "question": "האם איסור שאדם מטיל על עצמו בשבועה יכול להתווסף על איסור שכבר קיים מן התורה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף כ״ד. דבריו הסמוכים במסכת הם בדף כ׳ ובדף ל׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "5a8f2b469aa5b048db7669e28027cbbe1a045850f3f368078d38ffa36dcfc8c7",
+      "sources": [
+        {
+          "en": "Shevuot 24a",
+          "he": "שבועות כ״ד א",
+          "url": "https://www.sefaria.org/Shevuot_24a"
+        },
+        {
+          "en": "Shevuot 24b",
+          "he": "שבועות כ״ד ב",
+          "url": "https://www.sefaria.org/Shevuot_24b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-25": {
+      "en": {
+        "discuss": "Why does the oath of utterance apply to intangible matters while vows do not?",
+        "question": "Must an oath be capable of being reversed, positive to negative and past to future, in order to bring an offering?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 25. His nearest comments in this tractate are on Daf 20 and Daf 30; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע שבועת ביטוי חלה על דבר שאין בו ממש ואילו נדרים אינם חלים?",
+        "question": "האם שבועה חייבת להיות ניתנת להיפוך, מחיוב לשלילה ומעבר לעתיד, כדי שיביאו עליה קרבן?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף כ״ה. דבריו הסמוכים במסכת הם בדף כ׳ ובדף ל׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "26d37ffe0a10bfa81aa3e4252812f7639b1301a714e8724046dfe6916a28c4d4",
+      "sources": [
+        {
+          "en": "Shevuot 25a",
+          "he": "שבועות כ״ה א",
+          "url": "https://www.sefaria.org/Shevuot_25a"
+        },
+        {
+          "en": "Shevuot 25b",
+          "he": "שבועות כ״ה ב",
+          "url": "https://www.sefaria.org/Shevuot_25b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-26": {
+      "en": {
+        "discuss": "How does Rabbi Yoḥanan explain a halakhic dispute by reference to the students' teachers?",
+        "question": "What does it mean to swear \"unwittingly,\" and can an oath exist without being spoken aloud?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 26. His nearest comments in this tractate are on Daf 20 and Daf 30; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "כיצד רבי יוחנן מסביר מחלוקת הלכתית על פי רבותיהם של התלמידים?",
+        "question": "מה פירוש להישבע \"בשגגה\", והאם שבועה יכולה להתקיים בלי שתיאמר בשפתיים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף כ״ו. דבריו הסמוכים במסכת הם בדף כ׳ ובדף ל׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "22334d2a7d7dd4262ce531fb249e3fa1949d5cc5623756f645742d941ac29578",
+      "sources": [
+        {
+          "en": "Shevuot 26a",
+          "he": "שבועות כ״ו א",
+          "url": "https://www.sefaria.org/Shevuot_26a"
+        },
+        {
+          "en": "Shevuot 26b",
+          "he": "שבועות כ״ו ב",
+          "url": "https://www.sefaria.org/Shevuot_26b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-27": {
+      "en": {
+        "discuss": "Why do the Rabbis reject Rabbi Yehuda ben Beteira's kal va-ḥomer despite its moral force?",
+        "question": "Can an oath bind a person to do or not do what the Torah already commands, and what remains of a second oath on the same thing?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 27. His nearest comments in this tractate are on Daf 20 and Daf 30; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע חכמים דוחים את הקל וחומר של רבי יהודה בן בתירא למרות כוחו המוסרי?",
+        "question": "האם שבועה יכולה לחייב אדם לעשות או לא לעשות מה שהתורה כבר מצווה, ומה נשאר משבועה שנייה על אותו דבר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף כ״ז. דבריו הסמוכים במסכת הם בדף כ׳ ובדף ל׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "47a4704981fcae8f93220a124cb62f791ae89be1b5baced05e709a569599b2ee",
+      "sources": [
+        {
+          "en": "Shevuot 27a",
+          "he": "שבועות כ״ז א",
+          "url": "https://www.sefaria.org/Shevuot_27a"
+        },
+        {
+          "en": "Shevuot 27b",
+          "he": "שבועות כ״ז ב",
+          "url": "https://www.sefaria.org/Shevuot_27b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-28": {
+      "en": {
+        "discuss": "Why can a completed naziriteship be dissolved while an oath on an eaten loaf cannot, according to Rava?",
+        "question": "Until what point can an oath still be dissolved, and when does an oath that depends on a condition take effect?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 28. His nearest comments in this tractate are on Daf 20 and Daf 30; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע לפי רבא אפשר להתיר נזירות שהושלמה ואילו שבועה על ככר שנאכלה אי אפשר?",
+        "question": "עד איזו נקודה עדיין אפשר להתיר שבועה, ומתי שבועה התלויה בתנאי חלה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף כ״ח. דבריו הסמוכים במסכת הם בדף כ׳ ובדף ל׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "3dceccdb3c58c019adba480c8daaae05e9379f1b6d4489c56eb40f037132876e",
+      "sources": [
+        {
+          "en": "Shevuot 28a",
+          "he": "שבועות כ״ח א",
+          "url": "https://www.sefaria.org/Shevuot_28a"
+        },
+        {
+          "en": "Shevuot 28b",
+          "he": "שבועות כ״ח ב",
+          "url": "https://www.sefaria.org/Shevuot_28b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-29": {
+      "en": {
+        "discuss": "How does setting aside an offering in the middle change the counting of Eifa's case?",
+        "question": "Is an oath judged by the words as everyone understands them or by what the speaker had in mind, and how does a person become bound by an oath someone else pronounced?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 29. His nearest comments in this tractate are on Daf 20 and Daf 30; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "כיצד הפרשת קרבן באמצע משנה את המניין במקרה של איפה?",
+        "question": "האם שבועה נשפטת לפי המילים כפי שכולם מבינים אותן או לפי מה שהיה בלב הנשבע, וכיצד אדם נעשה מחויב בשבועה שאחר אמר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף כ״ט. דבריו הסמוכים במסכת הם בדף כ׳ ובדף ל׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "0f0eee67740280eae450e9cf63f10fbd4a50bea52f298c8a773502754d3d554d",
+      "sources": [
+        {
+          "en": "Shevuot 29a",
+          "he": "שבועות כ״ט א",
+          "url": "https://www.sefaria.org/Shevuot_29a"
+        },
+        {
+          "en": "Shevuot 29b",
+          "he": "שבועות כ״ט ב",
+          "url": "https://www.sefaria.org/Shevuot_29b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-3": {
+      "en": {
+        "discuss": "Why does the Gemara treat the order of tractates and chapters as something that needs an explanation?",
+        "question": "How can an anonymous Mishnah be matched to a known Tanna when it seems to fit neither Rabbi Yishmael nor Rabbi Akiva?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 3. His nearest comments in this tractate are on Daf 6; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע הגמרא מתייחסת לסדר המסכתות והפרקים כדבר הצריך הסבר?",
+        "question": "כיצד אפשר להעמיד משנה סתמית כתנא ידוע כאשר היא נראית שאינה מתאימה לא לרבי ישמעאל ולא לרבי עקיבא?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ג׳. דבריו הסמוכים במסכת הם בדף ו׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "924fbd0efa969f90dc20084337e45072cf3a8f9ec757336cafc75491d651c7ae",
+      "sources": [
+        {
+          "en": "Shevuot 3a",
+          "he": "שבועות ג׳ א",
+          "url": "https://www.sefaria.org/Shevuot_3a"
+        },
+        {
+          "en": "Shevuot 3b",
+          "he": "שבועות ג׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_3b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-30": {
+      "en": {
+        "discuss": "Why is the oath of testimony restricted to those fit to testify while the oath of utterance applies to everyone?",
+        "question": "How does the court protect each litigant's ability to make his case, and how is that balanced against the honor due to scholars?",
+        "reading": "Ben Yehoyada comments at length on both amudim. On \"one should not sit and one stand... one speak at length and one be told to be brief,\" he explains the second clause as the reason for the first: as Moses learned difficult matters sitting because the mind is clearer then, a litigant forced to stand cannot order his claims, so making him stand is like telling him to cut his words short. \"In righteousness (be-tzedek) judge your fellow\" is read as \"be-tzad kuf\": the letters beside kuf are tzadi and resh, \"tzar,\" narrow, so one must judge favorably even when the favorable explanation is narrow and strained; and the filling letters of tzedek spell \"dal yafot,\" go toward the favorable considerations. Rav Naḥman's aloud question \"did he send this to flatter him?\" was said for the opposing litigant's sake, after the episode of Rav Anan, so he would see that scholars receive honor, not favor. On 30b, Rav Naḥman had the duck released so that his attendant would learn not to show public honor that could silence the other side. Honor of the Torah outweighs the witness's standing because honoring scholars is derived from \"et Hashem,\" the word that makes every \"et\" in the Torah meaningful. \"Saneigoron\" is read as \"sansan\" and \"garon\": a judge must not prop up the first words that left his throat out of shame. And a witness may not join one he knows to be a robber, because in a deed \"we the witnesses\" vouches for the other, and because two witnesses together deprive the defendant of a migo he would otherwise have."
+      },
+      "he": {
+        "discuss": "מדוע שבועת העדות מוגבלת לכשרים להעיד ואילו שבועת ביטוי חלה על כל אדם?",
+        "question": "כיצד בית הדין מגן על יכולתו של כל בעל דין לטעון את טענותיו, וכיצד זה מאוזן מול הכבוד הראוי לתלמידי חכמים?",
+        "reading": "בן יהוידע מעיר בהרחבה על שני העמודים. על \"שלא יהא אחד יושב ואחד עומד... אחד מדבר כל צרכו ואחד אומר לו קצר דבריך\" הוא מסביר את הסעיף השני כטעם לראשון: כשם שמשה למד את הקשות מיושב משום שהדעת צלולה יותר, בעל דין שעומד אינו יכול לסדר טענותיו, ולכן העמדתו כאילו אומרים לו קצר דבריך. \"בצדק תשפוט עמיתך\" נקרא \"בצד ק׳\": האותיות שליד הקו״ף הן צד״י ורי״ש, \"צר\", ולכן יש לדון לכף זכות אף כשהזכות צרה ודחוקה; ומילוי אותיות צדק יוצר \"דל יפות\", לך אצל הסברות היפות לזכותו. שאלתו של רב נחמן בקול \"לחנופי ליה?\" נאמרה בשביל בעל הדין שכנגד, אחרי מעשה רב ענן, כדי שידע שתלמידי חכמים מקבלים כבוד ולא חנופה. בעמוד ב׳, רב נחמן הפריח בר אווזא כדי שגם שמשו ילמד שלא לעשות כבוד בפרהסיא שיסתום טענות בעל הדין. כבוד התורה עדיף על עמידת העד משום שכבוד תלמידי חכמים נלמד מ\"את ה׳ אלקיך תירא\", המילה שבזכותה נדרשים כל האתין שבתורה. \"סניגרון\" נקרא \"סנסן\" ו\"גרון\": לא יעמיד הדיין בסנסנים את הדיבור הראשון שיצא מגרונו מפני הבושה. ועד אינו מצטרף למי שהוא יודע שהוא גזלן, משום שבשטר \"אנחנו עדים\" מעיד כל אחד על כשרות חברו, ומשום ששני עדים יחד שוללים מן הנתבע מיגו שהיה לו אחרת."
+      },
+      "revision": "c26d296f42ec3005c00e8fd3213b7dbf2e12ef0e7d8443b1967ca820593d64e4",
+      "sources": [
+        {
+          "en": "Shevuot 30a",
+          "he": "שבועות ל׳ א",
+          "url": "https://www.sefaria.org/Shevuot_30a"
+        },
+        {
+          "en": "Shevuot 30b",
+          "he": "שבועות ל׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_30b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-31": {
+      "en": {
+        "discuss": "Why is standing silently beside a single witness forbidden even though no false word is spoken?",
+        "question": "How does the Torah's demand to stay far from falsehood shape the conduct of students, creditors, and judges, and what makes a witness liable for denying testimony?",
+        "reading": "Ben Yehoyada explains several phrases of the baraita on 31a. A deceitful case leaves a \"kolar,\" a chain, around the witnesses' necks: two witnesses and the litigant who hired them each share in the others' sin, so each carries three links. \"Tirḥak,\" keep far, has the letters of \"taḥkor,\" investigate: a judge must first examine whether the case is truly deceitful before withdrawing, or he may harm an honest litigant. The teacher's \"a hundred maneh\" equals ten thousand, a \"revava,\" hinting at the great righteous of whom it says \"ten thousand at your right,\" so he would surely not lie. The baraita mentions the man in rags first because the plaintiff comes first, and says \"dress like him\" first because a rich man in rags is truly equalized, while a poor man in fine clothes is still known to be poor. And Ezekiel says \"did what is not good,\" not \"did evil,\" about one who comes with power of attorney, because there are cases, like two men of the same name or a mixed-up firstborn, where such authorization is the only remedy."
+      },
+      "he": {
+        "discuss": "מדוע אסור לעמוד בשתיקה ליד עד יחיד אף שלא נאמרה מילת שקר?",
+        "question": "כיצד דרישת התורה להתרחק מדבר שקר מעצבת את התנהגותם של תלמידים, נושים ודיינים, ומה מחייב עד שכפר בעדות?",
+        "reading": "בן יהוידע מבאר כמה ביטויים בברייתא שבל״א א. דין מרומה משאיר \"קולר\", שלשלת, על צוואר העדים: שני העדים ובעל הדין ששכרם כל אחד שותף בעוונות חבריו, ולכן כל אחד נושא שלוש חוליות. \"תרחק\" באותיות \"תחקור\": הדיין צריך לחקור תחילה אם הדין באמת מרומה לפני שיסתלק, שאם לא כן יזיק לבעל דין ישר. \"מאה מנה\" של הרב עולה עשרת אלפים, \"רבבה\", רמז לצדיקים הגדולים שנאמר בהם \"ורבבה מימינך\", ובוודאי אינו מבדה. הברייתא מקדימה את לבוש הסמרטוטין משום שהתובע בא ראשון, ומקדימה \"לבש כמותו\" משום שעשיר בסמרטוטים משתווה באמת, ואילו עני בבגדים יקרים עדיין ידוע כעני. ויחזקאל אומר \"לא טוב עשה\" ולא \"רע עשה\" על הבא בהרשאה, משום שיש מקרים, כמו שני אנשים בשם אחד או בכור שנתערב, שבהם הרשאה היא התקנה היחידה."
+      },
+      "revision": "633021ee3dd9cb41e67e7d7ebbe9956fece260b0d0db18eea349d7c964c084fa",
+      "sources": [
+        {
+          "en": "Shevuot 31a",
+          "he": "שבועות ל״א א",
+          "url": "https://www.sefaria.org/Shevuot_31a"
+        },
+        {
+          "en": "Shevuot 31b",
+          "he": "שבועות ל״א ב",
+          "url": "https://www.sefaria.org/Shevuot_31b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-32": {
+      "en": {
+        "discuss": "Why does the oath of testimony require a spoken demand while the deposit oath does not?",
+        "question": "When does a witness's denial make him liable, and how direct must the financial loss caused by his silence be?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 32. His nearest comments in this tractate are on Daf 31 and Daf 35; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע שבועת העדות דורשת תביעה בפה ואילו שבועת הפיקדון אינה דורשת?",
+        "question": "מתי כפירת עד מחייבת אותו, ועד כמה ישיר צריך להיות ההפסד הכספי שנגרם משתיקתו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ל״ב. דבריו הסמוכים במסכת הם בדף ל״א ובדף ל״ה; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "54cb2ce5b73fccb39c5b3145d83a13b6a52dbaafa59afe1f12a31e42e7e5c245",
+      "sources": [
+        {
+          "en": "Shevuot 32a",
+          "he": "שבועות ל״ב א",
+          "url": "https://www.sefaria.org/Shevuot_32a"
+        },
+        {
+          "en": "Shevuot 32b",
+          "he": "שבועות ל״ב ב",
+          "url": "https://www.sefaria.org/Shevuot_32b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-33": {
+      "en": {
+        "discuss": "Why does the witnesses' wording, not the plaintiff's, determine the number of oaths?",
+        "question": "Why does the oath of testimony apply only where testimony would produce a payment of money, and how are fines and lineage treated?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 33. His nearest comments in this tractate are on Daf 31 and Daf 35; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע לשון העדים, ולא לשון התובע, קובעת את מספר השבועות?",
+        "question": "מדוע שבועת העדות חלה רק במקום שבו העדות הייתה מביאה לתשלום ממון, וכיצד נידונים קנסות ויוחסין?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ל״ג. דבריו הסמוכים במסכת הם בדף ל״א ובדף ל״ה; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "52121941280e5c1e7dc09233a51a231f5963ab5f09f2c1516f24c66bb6efa617",
+      "sources": [
+        {
+          "en": "Shevuot 33a",
+          "he": "שבועות ל״ג א",
+          "url": "https://www.sefaria.org/Shevuot_33a"
+        },
+        {
+          "en": "Shevuot 33b",
+          "he": "שבועות ל״ג ב",
+          "url": "https://www.sefaria.org/Shevuot_33b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-34": {
+      "en": {
+        "discuss": "Why does the Gemara count shared features to decide between two analogies?",
+        "question": "When may testimony rest on seeing without knowing or knowing without seeing, and how does the Gemara decide which oath another should be compared to?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 34. His nearest comments in this tractate are on Daf 31 and Daf 35; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע הגמרא מונה תכונות משותפות כדי להכריע בין שני היקשים?",
+        "question": "מתי יכולה עדות להישען על ראייה בלא ידיעה או ידיעה בלא ראייה, וכיצד הגמרא מכריעה לאיזו שבועה יש להשוות שבועה אחרת?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ל״ד. דבריו הסמוכים במסכת הם בדף ל״א ובדף ל״ה; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "5e8bbb93e82ec1064df05660474d9f067fccfb80e9d17704edb83a859adc0fb6",
+      "sources": [
+        {
+          "en": "Shevuot 34a",
+          "he": "שבועות ל״ד א",
+          "url": "https://www.sefaria.org/Shevuot_34a"
+        },
+        {
+          "en": "Shevuot 34b",
+          "he": "שבועות ל״ד ב",
+          "url": "https://www.sefaria.org/Shevuot_34b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-35": {
+      "en": {
+        "discuss": "How does the placement of the oath of testimony between passages with \"it was hidden\" teach that intentional oaths are liable?",
+        "question": "What makes a word a name of God, and how does the Gemara decide whether a divine-sounding word in Scripture refers to God or to someone else?",
+        "reading": "Ben Yehoyada comments on three passages on 35b. Abraham's \"my lord\" is addressed, per Rashi, to Michael alone, though he wanted all three guests; Michael is the angel of loving-kindness, Abraham's own attribute, so Abraham appealed to him as \"master in my attribute,\" and Michael would bring the other two. \"Two hundred for the keepers of its fruit,\" which Rashi explains as the king exempting one in six to study Torah, follows the law of overcharge: a sixth returned keeps a sale valid. Since a king acquires all his people for service, as when officials transfer the whole nation to a new king, the scholars are included, but by returning one sixth he keeps the \"sale\" intact while freeing them. And the first Tanna's question, \"does he have Jewish enemies and not gentile ones?\", supports the Magen Avraham that when Jews pray for a king that \"his enemies fall,\" they mean only enemies within his realm, not other kingdoms where Jews also live."
+      },
+      "he": {
+        "discuss": "כיצד מיקומה של שבועת העדות בין פרשות שבהן כתוב \"ונעלם\" מלמד שזדון מחייב?",
+        "question": "מה הופך מילה לשם של האל, וכיצד הגמרא מכריעה אם מילה הנשמעת אלוהית במקרא מתייחסת לה׳ או למישהו אחר?",
+        "reading": "בן יהוידע מעיר על שלושה קטעים בל״ה ב. \"אדני\" של אברהם מכוון, לפי רש״י, למיכאל לבדו, אף שרצה בשלושת האורחים; מיכאל הוא שר החסד, מידתו של אברהם, ולכן פנה אליו כ\"אדון במידה שלי\", ומיכאל יביא את השניים האחרים. \"ומאתיים לנוטרים את פריו\", שרש״י מפרש שהמלך פוטר אחד מששה לעסוק בתורה, הולך לפי דין אונאה: שתות שהוחזר מקיים את המקח. מאחר שמלך קונה את כל עמו לאנגריא, כמו שהשרים מקנים את כל העם למלך חדש, החכמים נכללים, אבל בהחזרת שתות הוא משאיר את ה\"מקח\" קיים ופוטר אותם. ושאלת התנא קמא, \"שונאי ישראל איכא, שונאי עובדי כוכבים ליכא?\", מסייעת למגן אברהם שכאשר ישראל מתפללים על המלך \"ויפיל שונאיו\", כוונתם רק לשונאים שבמלכותו ולא למלכויות אחרות שגם בהן יושבים יהודים."
+      },
+      "revision": "928fa577e176e6a1b7eec92884c71f0e0c6e5713fb4ce58ad205e2f84cad5031",
+      "sources": [
+        {
+          "en": "Shevuot 35a",
+          "he": "שבועות ל״ה א",
+          "url": "https://www.sefaria.org/Shevuot_35a"
+        },
+        {
+          "en": "Shevuot 35b",
+          "he": "שבועות ל״ה ב",
+          "url": "https://www.sefaria.org/Shevuot_35b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-36": {
+      "en": {
+        "discuss": "How does a single \"and\" decide whether arur is part of an oath or a separate curse?",
+        "question": "Which words create an oath or a curse, and when does a person become liable for what his words only imply?",
+        "reading": "Ben Yehoyada takes up the Gemara's question why two incidents of euphemism are needed. He rejects the Ritva's comparison to Bava Batra, since there both stories concern one ruling of Rav Ḥama, while here the second story shows that Rav Kahana, too, held his teacher's view. He then answers Rabbi Baruch Engel's question why the second story alone would not suffice: had only the second been told, one might think the student was not merely reciting the verse but expounding it, repeating \"He will break you\" many times, and Rav Kahana objected only to the exposition. By telling both stories, the Gemara shows that the student recited the verse alone, so a euphemism is required even when reading Scripture."
+      },
+      "he": {
+        "discuss": "כיצד וי״ו אחת מכריעה אם ארור הוא חלק משבועה או קללה נפרדת?",
+        "question": "אילו מילים יוצרות שבועה או קללה, ומתי אדם מתחייב על מה שדבריו רק משתמעים?",
+        "reading": "בן יהוידע עוסק בשאלת הגמרא מדוע צריך שני מעשים בכינוי. הוא דוחה את השוואת הריטב״א לבבא בתרא, שהרי שם שני המעשים עוסקים בהוראה אחת של רב חמא, ואילו כאן המעשה השני מראה שגם רב כהנא סבר כרבו. אחר כך הוא משיב על שאלת רבי ברוך אנגיל מדוע לא די במעשה השני לבדו: אילו סופר רק השני, היה אפשר לחשוב שהתלמיד לא רק קרא את הפסוק אלא דרש אותו, וחזר על \"יתצך\" פעמים רבות, ורב כהנא הקפיד רק על הדרשה. בהבאת שני המעשים הגמרא מראה שהתלמיד קרא את הפסוק בלבד, ולכן צריך לכנות גם בקריאת המקרא."
+      },
+      "revision": "267cce3ac031391073d888a5a4ea54e3645a809ff60136bae424b3f91ae6efbd",
+      "sources": [
+        {
+          "en": "Shevuot 36a",
+          "he": "שבועות ל״ו א",
+          "url": "https://www.sefaria.org/Shevuot_36a"
+        },
+        {
+          "en": "Shevuot 36b",
+          "he": "שבועות ל״ו ב",
+          "url": "https://www.sefaria.org/Shevuot_36b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-4": {
+      "en": {
+        "discuss": "What does the principle \"a Mishnah does not move from its place\" reveal about how the Mishnah was edited and taught?",
+        "question": "How can one editor of the Mishnah follow Rabbi Yishmael in one law and Rabbi Akiva in another, and what holds his positions together?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 4. His nearest comments in this tractate are on Daf 6; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מה מגלה הכלל \"משנה לא זזה ממקומה\" על האופן שבו נערכה המשנה ונלמדה?",
+        "question": "כיצד עורך אחד של המשנה יכול ללכת אחר רבי ישמעאל בדין אחד ואחר רבי עקיבא בדין אחר, ומה מחבר את שיטותיו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ד׳. דבריו הסמוכים במסכת הם בדף ו׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "c11be8f71f26a4633e614887f1f95f11f7ecddb94382e723a0dd6f2ceb72f653",
+      "sources": [
+        {
+          "en": "Shevuot 4a",
+          "he": "שבועות ד׳ א",
+          "url": "https://www.sefaria.org/Shevuot_4a"
+        },
+        {
+          "en": "Shevuot 4b",
+          "he": "שבועות ד׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_4b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-5": {
+      "en": {
+        "discuss": "Why does the order of general terms and details in a verse decide which exegetical method applies?",
+        "question": "What does \"awareness\" mean in the Torah's phrase \"and it was concealed from him,\" and how much knowledge is enough to make a person liable?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 5. His nearest comments in this tractate are on Daf 6; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע סדר הכללות והפרטים בפסוק קובע איזו דרך דרשה חלה?",
+        "question": "מה פירוש \"ידיעה\" בלשון התורה \"ונעלם ממנו\", וכמה ידיעה מספיקה כדי לחייב אדם?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ה׳. דבריו הסמוכים במסכת הם בדף ו׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "2e373a3da8ecce487b9e51f78eeb33989153fc7a9ee8fc0028cddde65ca38ec7",
+      "sources": [
+        {
+          "en": "Shevuot 5a",
+          "he": "שבועות ה׳ א",
+          "url": "https://www.sefaria.org/Shevuot_5a"
+        },
+        {
+          "en": "Shevuot 5b",
+          "he": "שבועות ה׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_5b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-6": {
+      "en": {
+        "discuss": "Why can a single word like \"sappaḥat\" save Rabbi Akiva from one objection but not from another?",
+        "question": "How do the Sages use images of rank and hierarchy to clarify which leprous shades belong together and which may combine?",
+        "reading": "Ben Yehoyada comments on Rabbi Yoḥanan's reading of Daniel's \"it shall devour the whole earth\" as Rome, \"whose coin circulates through the whole world.\" He explains the mechanism: Rome buys goods, both clothing and food, from other kingdoms and pays for them in silver and gold, so its coinage spreads into many lands. \"It shall devour the whole earth\" therefore means that Rome eats from what grows in all other countries, and the spread of its coin is the visible sign of that consumption."
+      },
+      "he": {
+        "discuss": "מדוע מילה אחת כמו \"ספחת\" מצילה את רבי עקיבא מקושיה אחת אך לא מאחרת?",
+        "question": "כיצד חכמים משתמשים בדימויים של דרגה והיררכיה כדי לברר אילו מראות נגעים שייכים זה לזה ואילו מצטרפים?",
+        "reading": "בן יהוידע מפרש את דברי רבי יוחנן על \"ותאכל כל ארעא\" בדניאל, שזו רומי \"שטבעה יצא בכל העולם כולו\". הוא מסביר את המנגנון: רומי לוקחת סחורות, הן של מלבוש הן של מזון, ממלכויות אחרות ומשלמת עליהן במטבעות כסף וזהב, ולכן מטבעה יוצא בכמה מלכויות. \"ותאכל כל ארעא\" פירושו שרומי אוכלת מן הגדל בכל הארצות האחרות, והתפשטות מטבעה היא הסימן הגלוי לכך."
+      },
+      "revision": "e74744290aca2157314c5d08fe4856b3dddbbf1dbde00d5b372d931f216fa73f",
+      "sources": [
+        {
+          "en": "Shevuot 6a",
+          "he": "שבועות ו׳ א",
+          "url": "https://www.sefaria.org/Shevuot_6a"
+        },
+        {
+          "en": "Shevuot 6b",
+          "he": "שבועות ו׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_6b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-7": {
+      "en": {
+        "discuss": "Why does the Gemara reject so many derivations before reaching Rava's \"his impurity\"?",
+        "question": "Why is it so hard to prove from the Torah that the sliding-scale offering covers both sacred food and entering the Temple, and which proof finally holds?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 7. His nearest comments in this tractate are on Daf 6 and Daf 9; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע הגמרא דוחה כל כך הרבה לימודים לפני שהיא מגיעה ל\"טומאתו\" של רבא?",
+        "question": "מדוע כל כך קשה להוכיח מן התורה שקרבן עולה ויורד חל גם על אכילת קודש וגם על ביאת מקדש, ואיזו ראיה עומדת לבסוף?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ז׳. דבריו הסמוכים במסכת הם בדף ו׳ ובדף ט׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "2b4245c179825a02f93f86e5a2cf09513cdb30447ea978a885ccf43e229c0c0d",
+      "sources": [
+        {
+          "en": "Shevuot 7a",
+          "he": "שבועות ז׳ א",
+          "url": "https://www.sefaria.org/Shevuot_7a"
+        },
+        {
+          "en": "Shevuot 7b",
+          "he": "שבועות ז׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_7b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-8": {
+      "en": {
+        "discuss": "Why does Rav Kahana distinguish between what the Torah singles out for leniency and what it singles out for stringency?",
+        "question": "Why does the inner goat of Yom Kippur only suspend punishment in some cases, and what protection does that suspension give?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 8. His nearest comments in this tractate are on Daf 6 and Daf 9; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע רב כהנא מבחין בין מה שהתורה ייחדה לקולא לבין מה שייחדה לחומרא?",
+        "question": "מדוע השעיר הפנימי של יום הכיפורים רק תולה במקרים מסוימים, ואיזו הגנה נותנת התלייה הזאת?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ח׳. דבריו הסמוכים במסכת הם בדף ו׳ ובדף ט׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "52f02edca1e4ce980918842e3b1ead9c045fabaa46ba848f0aba12f21436d9b7",
+      "sources": [
+        {
+          "en": "Shevuot 8a",
+          "he": "שבועות ח׳ א",
+          "url": "https://www.sefaria.org/Shevuot_8a"
+        },
+        {
+          "en": "Shevuot 8b",
+          "he": "שבועות ח׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_8b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-9": {
+      "en": {
+        "discuss": "How can one phrase, \"to the Lord,\" carry both Rabbi Yehuda's halakha and Reish Lakish's teaching about the moon?",
+        "question": "How does the Gemara find in the Torah's wording that the New Moon and Festival goats atone for sins that no human being knows about?",
+        "reading": "On Reish Lakish's teaching that the New Moon goat is \"an atonement for Me (alai), for I diminished the moon,\" Ben Yehoyada first brings the reading of the commentator he cites as the Rif: alai stands for elai, \"to Me,\" as the school of Rabbi Eliezer read ayin as alef, so Israel brings atonement to God on the New Moon because the moon's diminution strengthened the other side and led people to sin. He then explains why the Torah's word is spelled with ayin: the diminished moon allowed the serpent to entice Ḥava, who corresponds to the moon, and after the sin Adam's \"garments of light\" (or, with alef) became \"garments of skin\" (or, with ayin). The ayin in alai hints that this atonement repairs the damage of the serpent. Finally he reads alai as \"upon Me,\" the divine portion within the soul, which is damaged by sin and is strengthened anew each New Moon."
+      },
+      "he": {
+        "discuss": "כיצד ביטוי אחד, \"לה׳\", יכול לשאת גם את הלכת רבי יהודה וגם את דברי ריש לקיש על הירח?",
+        "question": "כיצד הגמרא מוצאת בלשון התורה ששעירי ראשי חודשים ורגלים מכפרים על חטאים שאין אדם יודע בהם?",
+        "reading": "על דברי ריש לקיש ששעיר ראש חודש הוא \"כפרה עלי שמיעטתי את הירח\", בן יהוידע מביא תחילה את פירוש מי שהוא מכנה הרי\"ף: \"עלי\" במקום \"אלי\", כשם שדבי רבי אליעזר קורין לעיינין אלפין, וישראל מביאים כפרה אל ה׳ בראש חודש מפני שמיעוט הירח הגביר את הסטרא אחרא והחטיא את בני האדם. אחר כך הוא מסביר מדוע כתוב בעי״ן: מיעוט הירח אפשר לנחש לפתות את חוה, שהיא בחינת הירח, ואחרי החטא נהפכו \"כתנות אור\" באל״ף ל\"כתנות עור\" בעי״ן. העי״ן שב\"עלי\" רומזת שהכפרה הזאת מתקנת את פגם הנחש. לבסוף הוא קורא \"עלי\" כ\"על חלקי\", הנפש שהיא חלק אלוה ממעל, שנפגמה בחטא וצריכה כפרה לחזקה בכל ראש חודש."
+      },
+      "revision": "5935a3931a95b1fadef53b76b935d8f385ced8f3f911d81e41644412b0cda31b",
+      "sources": [
+        {
+          "en": "Shevuot 9a",
+          "he": "שבועות ט׳ א",
+          "url": "https://www.sefaria.org/Shevuot_9a"
+        },
+        {
+          "en": "Shevuot 9b",
+          "he": "שבועות ט׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_9b"
         }
       ]
     }
