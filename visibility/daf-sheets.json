@@ -1490,6 +1490,25 @@
     "cycle-15-yoma-88",
     "cycle-15-yoma-9"
   ],
+  "retried": {
+    "cycle-14-arakhin-10": "2026-12-03",
+    "cycle-14-arakhin-11": "2026-12-03",
+    "cycle-14-arakhin-12": "2026-12-03",
+    "cycle-14-arakhin-13": "2026-12-03",
+    "cycle-14-arakhin-14": "2026-12-03",
+    "cycle-14-arakhin-15": "2026-12-03",
+    "cycle-14-arakhin-16": "2026-12-03",
+    "cycle-14-arakhin-17": "2026-12-03",
+    "cycle-14-arakhin-18": "2026-12-03",
+    "cycle-14-arakhin-2": "2026-12-03",
+    "cycle-14-arakhin-3": "2026-12-03",
+    "cycle-14-arakhin-4": "2026-12-03",
+    "cycle-14-arakhin-5": "2026-12-03",
+    "cycle-14-arakhin-6": "2026-12-03",
+    "cycle-14-arakhin-7": "2026-12-03",
+    "cycle-14-arakhin-8": "2026-12-03",
+    "cycle-14-arakhin-9": "2026-12-03"
+  },
   "sheets": {
     "cycle-14-arakhin-10": {
       "en": {
@@ -1883,6 +1902,856 @@
           "en": "Bekhorot 61a",
           "he": "בכורות ס״א א",
           "url": "https://www.sefaria.org/Bekhorot_61a"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-10": {
+      "en": {
+        "discuss": "How does Ravina prove from the mishnayot of Rosh HaShana that documents in the diaspora are dated by the Greek kings?",
+        "question": "Can a gentile ruler who honors Torah and its sages have a share in the World to Come, and what earns it?",
+        "reading": "On the Roman rule that “a king son of a king is not appointed,” Ben Yehoyada cites the Ari: earthly kingship is rooted in the letter mem, and the spelled-out mem, מ״ם, contains another mem, so a king’s son naturally inherits. Israel has this double mem, as “you shall surely set a king over you from among your brothers,” מקרב read as קרב מ״ם; the nations have only the simple mem, and so “I have made you small among the nations,” בגוים read as בגוי מ״ם, without the inner mem. On “you are greatly despised, having neither script nor language,” he follows Rashi that they borrowed both, comparing America, which took its language from Britain."
+      },
+      "he": {
+        "discuss": "כיצד מוכיח רבינא ממשניות ראש השנה שבגולה מתארכים שטרות למלכי יונים?",
+        "question": "האם שליט נכרי המכבד את התורה ואת חכמיה יכול לזכות לעולם הבא, ובמה הוא זוכה?",
+        "reading": "על חוק רומי ״שאין מעמידין מלך בן מלך״ מביא בן יהוידע את דברי האר״י: מלכותא דארעא שורשה באות מ׳, ומילוי מ״ם הוא גם מ״ם, ולכן בן המלך יורש. לישראל יש מ׳ כפולה, ״שום תשים עליך מלך מקרב אחיך״, ״מקרב״ נקרא ״קרב מ״ם״; לאומות אין אלא מ׳ פשוטה, ולכן ״קטן נתתיך בגוים״, ״בגוי מ״ם״, בלא חלק באות המילוי. על ״בזוי אתה מאד שאין להן לא כתב ולא לשון״ הוא הולך כרש״י שלקחו את שניהם מאומה אחרת, ומשווה למלכות אמריקה שלקחה את לשונה מבריטניה."
+      },
+      "revision": "ff47df13c252fa967b01cb7bd06b90dbd60e30a5d9538cd8b1b7af4ddceb0d0b",
+      "sources": [
+        {
+          "en": "Avodah Zarah 10a",
+          "he": "עבודה זרה י׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_10a"
+        },
+        {
+          "en": "Avodah Zarah 10b",
+          "he": "עבודה זרה י׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_10b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-11": {
+      "en": {
+        "discuss": "How do Onkelos’s comparisons of royal etiquette turn imperial hierarchy into an argument for Torah?",
+        "question": "When is a gentile custom an idolatrous rite, and when is it merely an expression of honor that Jews may share?",
+        "reading": "Ben Yehoyada sees in the four officials Onkelos names — the papiphyora, the duke, the hegemon, and the koma — the four kingdoms that subjugated Israel: Babylon, Media, Greece, and Edom. He asks how the soldiers could speak to Onkelos against the emperor’s order, and explains that Onkelos laughed as if they had already disobeyed, and they, sure of their obedience, could not restrain themselves from asking why. The radish, lettuce, and cucumber on the tables of Rabbi and Antoninus hint at three kinds of people: lettuce, whose edible part is visible, the Torah scholar whose learning must be public; radish, hidden in the ground, the doer of good whose deeds are concealed; cucumber, better when small, the schoolchildren whose breath is free of sin."
+      },
+      "he": {
+        "discuss": "כיצד הופכות השוואות אונקלוס בנימוסי המלכות את ההיררכיה האימפריאלית לטיעון בעד התורה?",
+        "question": "מתי מנהג של גויים הוא פולחן עבודה זרה, ומתי הוא רק ביטוי של כבוד שגם ישראל רשאים לנהוג בו?",
+        "reading": "בן יהוידע רואה בארבעת בעלי השררה שאונקלוס מזכיר — אפיפיורא, דוכסא, הגמונא וקומא — את ארבע המלכויות ששעבדו את ישראל: בבל, מדי, יון ואדום. הוא שואל כיצד דיברו החיילים עם אונקלוס נגד גזרת הקיסר, ומסביר שאונקלוס צחק כאילו כבר עברו על המצוה, והם, בטוחים בציותם, לא יכלו להתאפק ושאלו מדוע. הצנון, החזרת והקישות על שולחן רבי ואנטונינוס רומזים לשלושה סוגי אנשים: חזרת, שחלקה הנאכל גלוי, היא תלמיד החכם שתורתו צריכה להיות מפורסמת; צנון, הטמון באדמה, הוא בעל המעשים שמעשיו הטובים מכוסים; קישות, שהקטנות משובחות, הם תינוקות של בית רבן שהבל פיהם אין בו חטא."
+      },
+      "revision": "d7a17b45ba32c3c2aad32d6d7efc09d1b7507f6b0633f8d2a48a9be2fd09894b",
+      "sources": [
+        {
+          "en": "Avodah Zarah 11a",
+          "he": "עבודה זרה י״א א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_11a"
+        },
+        {
+          "en": "Avodah Zarah 11b",
+          "he": "עבודה זרה י״א ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_11b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-12": {
+      "en": {
+        "discuss": "How do the three explanations of “two pots on one stove” translate into three different concerns about the market?",
+        "question": "When does an innocent act look like worship, and how far must a person go to avoid that appearance?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 12a or 12b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 11b and the next one is on Avodah Zarah 16b. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "כיצד שלושת ההסברים ל״שתי קדירות על כירה אחת״ מיתרגמים לשלושה חששות שונים בשוק?",
+        "question": "מתי מעשה תמים נראה כעבודה, ועד היכן אדם חייב להרחיק כדי להימנע ממראית העין?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה י״ב ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה י״א ע״ב, והבאה היא על עבודה זרה ט״ז ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "e17feee7a25732b93639cd0cb321184de7104bcb391d9e8550f1f3e940efbc23",
+      "sources": [
+        {
+          "en": "Avodah Zarah 12a",
+          "he": "עבודה זרה י״ב א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_12a"
+        },
+        {
+          "en": "Avodah Zarah 12b",
+          "he": "עבודה זרה י״ב ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_12b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-13": {
+      "en": {
+        "discuss": "Why does Rabbi Yoḥanan argue that giving benefit to an idol is worse than receiving benefit?",
+        "question": "Is the danger of a pagan market that a Jew benefits from idolatry, or that he helps it profit, and how does the answer shape what may be bought there?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 13a or 13b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 11b and the next one is on Avodah Zarah 16b. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע רבי יוחנן טוען שהמהנה עבודה זרה חמור מן הנהנה?",
+        "question": "האם הסכנה בשוק של עבודה זרה היא שהיהודי נהנה ממנה, או שהוא מהנה אותה, וכיצד התשובה קובעת מה מותר לקנות שם?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה י״ג ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה י״א ע״ב, והבאה היא על עבודה זרה ט״ז ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "ee0c257d802fcde42d3cddb773aca995300465651dc02b95badb7687068325a8",
+      "sources": [
+        {
+          "en": "Avodah Zarah 13a",
+          "he": "עבודה זרה י״ג א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_13a"
+        },
+        {
+          "en": "Avodah Zarah 13b",
+          "he": "עבודה זרה י״ג ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_13b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-14": {
+      "en": {
+        "discuss": "Why does Abaye limit “a stumbling block” to the direct facilitator, and what would happen without that limit?",
+        "question": "How much weight do a buyer’s words carry when deciding whether a sale serves idolatry, and what can a seller assume about a buyer who may be scheming?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 14a or 14b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 11b and the next one is on Avodah Zarah 16b. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע אביי מגביל את ״לפני עור״ למכשיל הישיר, ומה היה קורה בלי הגבלה זו?",
+        "question": "כמה משקל יש לדברי הקונה בהכרעה אם מכירה משרתת עבודה זרה, ומה רשאי המוכר להניח על קונה שאולי מערים?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה י״ד ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה י״א ע״ב, והבאה היא על עבודה זרה ט״ז ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "7cda8e85de9498b390d741547b6b2cd54eef26386f8844c515384d82f770ec5d",
+      "sources": [
+        {
+          "en": "Avodah Zarah 14a",
+          "he": "עבודה זרה י״ד א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_14a"
+        },
+        {
+          "en": "Avodah Zarah 14b",
+          "he": "עבודה זרה י״ד ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_14b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-15": {
+      "en": {
+        "discuss": "Why does Rabbi Elazar permit selling even where leaving the animal alone is forbidden?",
+        "question": "Why do the Sages build several overlapping decrees to forbid selling large livestock, and what does the same logic say about selling weapons?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 15a or 15b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 11b and the next one is on Avodah Zarah 16b. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע רבי אלעזר מתיר למכור אפילו במקום שאסרו לייחד?",
+        "question": "מדוע חכמים בונים כמה גזירות חופפות כדי לאסור מכירת בהמה גסה, ומה אומר אותו היגיון על מכירת כלי זיין?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ט״ו ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה י״א ע״ב, והבאה היא על עבודה זרה ט״ז ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "b3087ce2829c46ab1afe6c3aac6eebf837000ff799dbf014f159f1962c877eb1",
+      "sources": [
+        {
+          "en": "Avodah Zarah 15a",
+          "he": "עבודה זרה ט״ו א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_15a"
+        },
+        {
+          "en": "Avodah Zarah 15b",
+          "he": "עבודה זרה ט״ו ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_15b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-16": {
+      "en": {
+        "discuss": "Why are shields permitted according to the halakha, and why may weapons be sold to the Persians?",
+        "question": "How does the Gemara weigh harm to the public against commercial ties, and what happens when a great sage himself is drawn into the world of the minim?",
+        "reading": "On Rabbi Eliezer’s arrest for minut, Ben Yehoyada follows Rashi that they brought him to the platform to force him into idolatry, meaning to deny the Torah of Moshe. When the governor called the Torah “idle matters,” Rabbi Eliezer answered “the Judge is trustworthy to me,” meaning God; the foolish governor thought Rabbi Eliezer had agreed with him and released him."
+      },
+      "he": {
+        "discuss": "מדוע תריסין מותרים להלכה, ומדוע מותר למכור כלי זיין לפרסאים?",
+        "question": "כיצד הגמרא שוקלת נזק לרבים מול קשרי מסחר, ומה קורה כשחכם גדול נמשך בעצמו אל עולם המינים?",
+        "reading": "על מעצרו של רבי אליעזר למינות הולך בן יהוידע אחר רש״י, שהעלוהו לגרדום כדי לכופו לעבודה זרה, כלומר שיכפור בתורת משה. כשקרא ההגמון לתורה ״דברים בטלים״, השיב רבי אליעזר ״נאמן עלי הדיין״, כנגד אביו שבשמים; וההגמון השוטה חשב שהודה לו ופטרו."
+      },
+      "revision": "62147d658b917591eae4f92aec51491dd33371a0e3422467352aa378e8cffba4",
+      "sources": [
+        {
+          "en": "Avodah Zarah 16a",
+          "he": "עבודה זרה ט״ז א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_16a"
+        },
+        {
+          "en": "Avodah Zarah 16b",
+          "he": "עבודה זרה ט״ז ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_16b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-17": {
+      "en": {
+        "discuss": "Why did Rabbi Eliezer see his arrest as a consequence of enjoying a teaching of the minim?",
+        "question": "Why does the Gemara treat a moment of pleasure in a heretical teaching so seriously, and what protects a person from the pull of heresy?",
+        "reading": "Ben Yehoyada asks why the interpretation pleased Rabbi Eliezer at all, since a privy is not in the plain meaning of “from a harlot’s hire they were gathered.” He answers from the kabbalistic tradition that the feminine force of impurity, called “harlot,” is nourished by filth, and the idolatry of Peor was worshipped through filth; so “to the place of filth they return” fit the verse’s inner meaning, and that is why he enjoyed it."
+      },
+      "he": {
+        "discuss": "מדוע ראה רבי אליעזר את מעצרו כתוצאה מהנאתו מדבר של המינים?",
+        "question": "מדוע הגמרא מתייחסת ברצינות כה רבה לרגע של הנאה מדבר מינות, ומה מגן על אדם מפני משיכת המינות?",
+        "reading": "בן יהוידע שואל מדוע ערב הפירוש לרבי אליעזר כלל, שהרי בית הכסא אינו בפשט ״כי מאתנן זונה קבצה״. הוא משיב על פי דברי המקובלים שהנוקבא דקליפה נקראת ״זונה״ ומזונה טינוף, ופעור נעבד על ידי טינוף; לכן ״ממקום הטנופת באו ולמקום הטנופת ילכו״ התאים לפנימיות הפסוק, ולכן ערב לו."
+      },
+      "revision": "30c5a48c5bcad3f4b0cbe863e8233b1a60940ae7f9ff19ebd5eff2b07b844a9c",
+      "sources": [
+        {
+          "en": "Avodah Zarah 17a",
+          "he": "עבודה זרה י״ז א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_17a"
+        },
+        {
+          "en": "Avodah Zarah 17b",
+          "he": "עבודה זרה י״ז ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_17b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-18": {
+      "en": {
+        "discuss": "How does each family member’s punishment relate to a specific failing, and what does that teach about accountability?",
+        "question": "How does a person accept a harsh decree as just, and why does the Gemara place the stadium and the theater beside the story of martyrdom?",
+        "reading": "Ben Yehoyada explains why Rabbi Ḥanina’s punishment was specifically burning: the Name must be uttered within its “palace,” the name אדני, whose numerical value equals היכל. Spelled out in full, היכל equals two hundred, the letter ר; placed inside שפה, lip, it forms שרפה, burning, for he pronounced the Name with his lips outside its palace. He also notes that the initials of the three verses spoken by Rabbi Ḥanina, his wife, and his daughter, read upward, spell גאה, as in “I will sing to the Lord, for He is exalted.”"
+      },
+      "he": {
+        "discuss": "כיצד עונשו של כל אחד מבני המשפחה קשור לכישלון מסוים, ומה זה מלמד על אחריות?",
+        "question": "כיצד אדם מצדיק עליו את הדין בגזירה קשה, ומדוע הגמרא מעמידה את האיצטדיון והתיאטרון לצד סיפור מסירות הנפש?",
+        "reading": "בן יהוידע מסביר מדוע עונשו של רבי חנינא היה דווקא שריפה: את השם יש להוציא בהיכלו, שם אדנ״י שמניינו כמניין ״היכל״. ״היכל״ במילואו עולה ר׳, וכשמניחים ר׳ בתוך ״שפה״ נעשה ״שריפה״, כי הגה את השם בשפתיו ולא בהיכלו. עוד הוא מעיר שראשי התיבות של שלושת הפסוקים שאמרו רבי חנינא, אשתו ובתו, מלמטה למעלה, הם ״גאה״, כעין ״אשירה לה׳ כי גאה גאה״."
+      },
+      "revision": "fd31af4fee5a44933b0a5d413c2e05e84c4fc6350d8311a4042536fade557385",
+      "sources": [
+        {
+          "en": "Avodah Zarah 18a",
+          "he": "עבודה זרה י״ח א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_18a"
+        },
+        {
+          "en": "Avodah Zarah 18b",
+          "he": "עבודה זרה י״ח ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_18b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-19": {
+      "en": {
+        "discuss": "Why does the Gemara read the first psalm as describing Abraham, and how does that connect to the theme of the tractate?",
+        "question": "What kind of Torah study protects a person from the “seat of scoffers,” and how does the Gemara then judge the wages of one who built for an idol?",
+        "reading": "Ben Yehoyada notes the definite article in “happy is the man,” האיש, and says it fits Abraham, to whose name a ה was added. Abraham did not walk in the counsel of the generation of the dispersion, whose unity served evil, but held to unity in love; he did not stand with Sodom, which shut its doors to guests, but pursued hospitality. On “happy is one who repents while he is a man,” he suggests Rav speaks of repentance in youth, when one conquers strong desire, while Rabbi Yehoshua ben Levi includes one who repents in old age yet serves God with a young man’s vigor."
+      },
+      "he": {
+        "discuss": "מדוע הגמרא קוראת את המזמור הראשון כמתאר את אברהם, וכיצד זה מתקשר לנושא המסכת?",
+        "question": "איזה לימוד תורה מגן על אדם מפני ״מושב לצים״, וכיצד הגמרא דנה אחר כך בשכרו של מי שבנה לעבודה זרה?",
+        "reading": "בן יהוידע מעיר על ה״א הידיעה ב״אשרי האיש״, ואומר שהיא מתאימה לאברהם, שנוסף לו ה״א בשמו. אברהם לא הלך בעצת דור הפלגה, שאחדותם הייתה לרעה, אלא אחז באחדות של אהבה; ולא עמד במעמד סדום שנעלו דלת בפני אורחים, אלא רדף אחר הכנסת אורחים. על ״אשרי מי שעושה תשובה כשהוא איש״ הוא מציע שרב מדבר בתשובה בבחרות, כשאדם כופה חומרו הקשה, ורבי יהושע בן לוי כולל גם מי ששב בזקנותו ומתנהג בעבודת בוראו בזריזות של בחור."
+      },
+      "revision": "3d981ec3c273e372c1d80e4efacdd8fb3eaf7c1b6a7b4e9ce57fb0d5195e8239",
+      "sources": [
+        {
+          "en": "Avodah Zarah 19a",
+          "he": "עבודה זרה י״ט א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_19a"
+        },
+        {
+          "en": "Avodah Zarah 19b",
+          "he": "עבודה זרה י״ט ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_19b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-2": {
+      "en": {
+        "discuss": "Why does Rabbi Yehuda permit collecting a debt before their festival, and how do the Sages answer him?",
+        "question": "What does the opening of the tractate teach about the line between ordinary dealings with idolaters and complicity in their worship?",
+        "reading": "Ben Yehoyada reads “all the mitzvot that Israel performs” as including rabbinic commands and even the beautification of a mitzvah: each creates an angel according to its rank, and these come and testify. He hears in “they come” that, unlike a human court where a litigant summons his witnesses, these witnesses arrive of themselves, as in “your righteousness shall go before you.” The word “their witnesses” also suggests adornment, since the holy forces born of mitzvot are a person’s ornaments."
+      },
+      "he": {
+        "discuss": "מדוע רבי יהודה מתיר להיפרע מהן לפני אידיהן, ומה משיבים לו חכמים?",
+        "question": "מה מלמדת פתיחת המסכת על הגבול בין קשר רגיל עם עובדי עבודה זרה לבין שותפות בעבודתם?",
+        "reading": "בן יהוידע מפרש ״כל מצות שישראל עושין״ ככוללות מצוות דרבנן ואף הידור מצוה: מכל אחת נברא מלאך כפי מדרגתה, והם באים ומעידים. בלשון ״באות ומעידות״ הוא שומע שאין זה כבית דין של מטה שבעל הדין מביא את עדיו, אלא העדים באים מאליהם, כעין ״והלך לפניך צדקך״. גם ״עדיהם״ רומז ללשון עדי וקשוט, שהכוחות הקדושים הנבראים מן המצוות הם תכשיטי בעליהם."
+      },
+      "revision": "a60bd6b5512fb928a591abc3bf56ae19d25ba72531464c3ff01e835fabb031a6",
+      "sources": [
+        {
+          "en": "Avodah Zarah 2a",
+          "he": "עבודה זרה ב׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_2a"
+        },
+        {
+          "en": "Avodah Zarah 2b",
+          "he": "עבודה זרה ב׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_2b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-20": {
+      "en": {
+        "discuss": "What are the three meanings of “lo teḥanem,” and what boundary does each set?",
+        "question": "How does a single verse, “lo teḥanem,” define three boundaries in relations with idolaters, and how does it lead into a ladder of holiness?",
+        "reading": "On “do not give them grace,” Ben Yehoyada notes that Israel bears two titles: “you are called adam,” and “one nation in the land,” אחד. אדם and אחד together equal fifty-eight, the value of חן. “Do not give them ḥen” hints that these titles belong to Israel. He reads “one man among a thousand I found” in the same light: Israel earned the titles adam and eḥad through the Torah, hinted in aleph, from the root of learning."
+      },
+      "he": {
+        "discuss": "מהן שלוש המשמעויות של ״לא תחנם״, ואיזה גבול קובעת כל אחת?",
+        "question": "כיצד פסוק אחד, ״לא תחנם״, מגדיר שלושה גבולות ביחסים עם עובדי עבודה זרה, וכיצד הוא מוביל לסולם של קדושה?",
+        "reading": "על ״לא תתן להם חן״ מעיר בן יהוידע שלישראל שני תוארים: ״אדם אתם״, ו״גוי אחד בארץ״. ״אדם״ ו״אחד״ עולים יחד חמישים ושמונה, כמניין ״חן״; ״לא תתן להם חן״ רומז שהתוארים האלה שייכים לישראל. כך הוא מפרש ״אדם אחד מאלף מצאתי״: ישראל זכו לתוארים אדם ואחד בזכות התורה הרמוזה באל״ף, לשון לימוד."
+      },
+      "revision": "728e542fe477dc39c06612bd982ab4cec294fa4257a5d727c703cb830d675e93",
+      "sources": [
+        {
+          "en": "Avodah Zarah 20a",
+          "he": "עבודה זרה כ׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_20a"
+        },
+        {
+          "en": "Avodah Zarah 20b",
+          "he": "עבודה זרה כ׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_20b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-21": {
+      "en": {
+        "discuss": "Why does Rav Mesharsheya say renting a house does not cause the loss of a mezuzah?",
+        "question": "How does the law balance the biblical concern of giving idolaters a foothold in the Land with practical life in Syria and the diaspora?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 21a or 21b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 20b and the next one is on Avodah Zarah 24b. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע אומר רב משרשיא שהשכרת בית אינה גורמת לאובדן מצות מזוזה?",
+        "question": "כיצד ההלכה מאזנת בין החשש המקראי ממתן חנייה בארץ לעובדי עבודה זרה לבין החיים המעשיים בסוריא ובחוץ לארץ?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה כ״א ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ׳ ע״ב, והבאה היא על עבודה זרה כ״ד ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "f55b20210dda62ec83bab0d29af19a6601bafbe0ff37e5bfd4f91776cce4eff9",
+      "sources": [
+        {
+          "en": "Avodah Zarah 21a",
+          "he": "עבודה זרה כ״א א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_21a"
+        },
+        {
+          "en": "Avodah Zarah 21b",
+          "he": "עבודה זרה כ״א ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_21b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-22": {
+      "en": {
+        "discuss": "Why may a field be rented to a gentile but not to a Cuthean according to Rabbi Shimon ben Elazar?",
+        "question": "When may a Jew let a gentile partner work on Shabbat, and how does the second chapter turn suspicion of gentile conduct into rules of precaution?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 22a or 22b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 20b and the next one is on Avodah Zarah 24b. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע לפי רבי שמעון בן אלעזר מותר להשכיר שדה לגוי ולא לכותי?",
+        "question": "מתי רשאי יהודי להניח לשותפו הגוי לעבוד בשבת, וכיצד הפרק השני הופך חשד בהתנהגות הגויים לכללי זהירות?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה כ״ב ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ׳ ע״ב, והבאה היא על עבודה זרה כ״ד ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "63f50b691066c46006f225ee488bf5df6d37516e939cf21595a0d5d75d375d1c",
+      "sources": [
+        {
+          "en": "Avodah Zarah 22a",
+          "he": "עבודה זרה כ״ב א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_22a"
+        },
+        {
+          "en": "Avodah Zarah 22b",
+          "he": "עבודה זרה כ״ב ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_22b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-23": {
+      "en": {
+        "discuss": "Why does the Gemara reject Ravina’s proof from the law of a captive woman?",
+        "question": "Is the concern of the mishnah a real presumption about gentile conduct, or a precaution that applies only before the fact, and how does the red heifer test it?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 23a or 23b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 20b and the next one is on Avodah Zarah 24b. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע דוחה הגמרא את ראיית רבינא מדין אשה שנחבשה?",
+        "question": "האם החשש שבמשנה הוא חזקה ממשית על התנהגות הגויים, או אמצעי זהירות החל רק לכתחילה, וכיצד הפרה האדומה בוחנת זאת?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה כ״ג ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ׳ ע״ב, והבאה היא על עבודה זרה כ״ד ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "d8686c5da3efa9d14798de829db9b813cba475da86791159632ec33c58cb5896",
+      "sources": [
+        {
+          "en": "Avodah Zarah 23a",
+          "he": "עבודה זרה כ״ג א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_23a"
+        },
+        {
+          "en": "Avodah Zarah 23b",
+          "he": "עבודה זרה כ״ג ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_23b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-24": {
+      "en": {
+        "discuss": "What does Dama ben Netina’s refusal to wake his father teach about the commandment of honoring parents?",
+        "question": "Can offerings come from the nations, and what do Dama ben Netina and the singing cows teach about honor that comes from unexpected places?",
+        "reading": "Ben Yehoyada cites the Ritva’s question: why is the cows’ song not counted among the ten things created at twilight on the eve of the first Shabbat? The Ritva answers that “the mouth of the donkey,” which is counted, includes it. Ben Yehoyada suggests instead that a separate power was created for the cows, but it was not counted because harm came from it: the cows honored the Ark in song while Israel had ignored it for seven months in Philistia and then looked into it, and the contrast aroused an accusation that led to the plague at Beit Shemesh."
+      },
+      "he": {
+        "discuss": "מה מלמד סירובו של דמא בן נתינה להעיר את אביו על מצות כיבוד אב?",
+        "question": "האם קרבנות יכולים לבוא מן האומות, ומה מלמדים דמא בן נתינה והפרות השרות על כבוד הבא ממקומות בלתי צפויים?",
+        "reading": "בן יהוידע מביא את קושיית הריטב״א: מדוע לא נמנתה שירת הפרות בין עשרה דברים שנבראו בין השמשות? הריטב״א משיב שכבר מנה ״פי האתון״, והוא אב לכולן. בן יהוידע מציע שלפרות נברא כוח בפני עצמו, אך לא נמנה משום שיצאה ממנו רעה: הפרות כבדו את הארון בשירה, ואילו ישראל לא השגיחו בו שבעה חדשים בשדה פלשתים ואף הציצו בו, והניגוד עורר קטרוג שהביא למגפה בבית שמש."
+      },
+      "revision": "3d9a8308f3800379e5f4c864dd7684e5fce78ea15f9d924a60ed494db5c4e1f3",
+      "sources": [
+        {
+          "en": "Avodah Zarah 24a",
+          "he": "עבודה זרה כ״ד א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_24a"
+        },
+        {
+          "en": "Avodah Zarah 24b",
+          "he": "עבודה זרה כ״ד ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_24b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-25": {
+      "en": {
+        "discuss": "How do the three Amoraim derive different durations for the sun’s standing still?",
+        "question": "What protects a person who travels or lives among potential enemies: the merit of the forefathers, careful conduct, or both?",
+        "reading": "Ben Yehoyada asks why the verse says “the Book of the Upright,” הישר, in the singular, if it refers to the three forefathers. He answers that it points especially to Abraham, to whose name a ה was added: ה ישר, the five kindnesses, since “every straight line is kindness and every circle is judgment.”"
+      },
+      "he": {
+        "discuss": "כיצד גוזרים שלושת האמוראים משכים שונים לעמידת השמש?",
+        "question": "מה מגן על אדם הנוסע או חי בין אויבים אפשריים: זכות האבות, התנהגות זהירה, או שתיהן?",
+        "reading": "בן יהוידע שואל מדוע הכתוב אומר ״ספר הישר״ ביחיד, אם הכוונה לשלושת האבות. הוא משיב שהרמז הוא בעיקר לאברהם, שלקח אות ה׳ בשמו: ה׳ ישר, חמשה חסדים, כי ״כל יושר חסד וכל עגול גבורה״."
+      },
+      "revision": "d31b13c8332f7d4e9ee17f8300dcd0f37e9a7c8a84b9c7d6a9094a6be505af60",
+      "sources": [
+        {
+          "en": "Avodah Zarah 25a",
+          "he": "עבודה זרה כ״ה א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_25a"
+        },
+        {
+          "en": "Avodah Zarah 25b",
+          "he": "עבודה זרה כ״ה ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_25b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-26": {
+      "en": {
+        "discuss": "Why does the mishnah forbid a Jewish woman to deliver a gentile’s child, and how does “because of enmity” modify this?",
+        "question": "How do concern for life, avoidance of enmity, and the reluctance to raise children for idolatry shape the rules of midwifery, nursing, and circumcision?",
+        "reading": "Ben Yehoyada asks why the thieves called Rav Menashe “a student of Yehuda the deceiver,” as if it were well known. He explains from tractate Shabbat that Rav Yehuda was prone to bulmus, a fainting hunger requiring sweet food even on Shabbat; the foolish thieves thought it a ruse to obtain fine food, and so called him deceiver."
+      },
+      "he": {
+        "discuss": "מדוע אוסרת המשנה על יהודייה ליילד גויה, וכיצד ״משום איבה״ משנה זאת?",
+        "question": "כיצד הדאגה לחיים, מניעת איבה והרתיעה מגידול ילד לעבודה זרה מעצבים את דיני הלידה, ההנקה והמילה?",
+        "reading": "בן יהוידע שואל מדוע קראו הגנבים לרב מנשה ״תלמידא דיהודה רמאה״ כאילו הדבר ידוע. הוא מסביר על פי מסכת שבת שרב יהודה היה רגיל לאחזו בולמוס, והיה צריך מאכל מתוק אפילו בשבת; הטיפשים חשבו שזו רמאות כדי לקבל מאכלים טובים, ולכן קראו לו רמאה."
+      },
+      "revision": "591ba3ded8b55a25d2d240fef50b0a07b16b48be6451f0b01efdeefa4d06a163",
+      "sources": [
+        {
+          "en": "Avodah Zarah 26a",
+          "he": "עבודה זרה כ״ו א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_26a"
+        },
+        {
+          "en": "Avodah Zarah 26b",
+          "he": "עבודה זרה כ״ו ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_26b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-27": {
+      "en": {
+        "discuss": "Why does Rabbi Yosei reject the claim that circumcision must be done for its own sake?",
+        "question": "When does the value of life permit accepting healing from an idolater, and why does heresy draw a sharper line than idolatry?",
+        "reading": "Ben Yehoyada asks why a woman is regarded “as one who is circumcised,” given the verse “he shall surely be circumcised.” Following the Ari, he explains that women are exempt from time-bound commandments because their husbands’ performance counts for them as if they had done it; likewise with circumcision, a woman shares in the mitzvah through her circumcised husband."
+      },
+      "he": {
+        "discuss": "מדוע דוחה רבי יוסי את הטענה שמילה צריכה להיעשות לשמה?",
+        "question": "מתי ערך החיים מתיר לקבל רפואה מעובד עבודה זרה, ומדוע המינות מותחת קו חד יותר מעבודה זרה?",
+        "reading": "בן יהוידע שואל מדוע אשה ״כמאן דמהילא דמיא״, הרי כתוב ״המול ימול״. על פי האר״י הוא מסביר שנשים פטורות ממצוות עשה שהזמן גרמא משום שעל ידי בעליהן נחשבות כאילו קיימו אותן; כך גם במילה, יש לאשה שייכות במצוה מכוח בעלה הנימול."
+      },
+      "revision": "bb95ceda58daead86cc8da0306cf8817b08caac3fabdb8bf607292af8ce5f8b0",
+      "sources": [
+        {
+          "en": "Avodah Zarah 27a",
+          "he": "עבודה זרה כ״ז א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_27a"
+        },
+        {
+          "en": "Avodah Zarah 27b",
+          "he": "עבודה זרה כ״ז ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_27b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-28": {
+      "en": {
+        "discuss": "Why does Rav define a wound needing medical assessment as overriding Shabbat?",
+        "question": "What makes an illness dangerous enough to override Shabbat, and how does that standard decide whether one may seek healing from an idolater?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 28a or 28b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 27a and the next one is on Avodah Zarah 29b. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע מגדיר רב מכה שצריכה אומד כדוחה שבת?",
+        "question": "מה הופך מחלה למסוכנת דיה כדי לדחות את השבת, וכיצד אמת מידה זו מכריעה אם מותר לבקש רפואה מעובד עבודה זרה?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה כ״ח ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ז ע״א, והבאה היא על עבודה זרה כ״ט ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "dbb19fb85738d97512b1530b7c22a7c9090f1f1eecc0f001a01975975e4c2926",
+      "sources": [
+        {
+          "en": "Avodah Zarah 28a",
+          "he": "עבודה זרה כ״ח א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_28a"
+        },
+        {
+          "en": "Avodah Zarah 28b",
+          "he": "עבודה זרה כ״ח ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_28b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-29": {
+      "en": {
+        "discuss": "Why does a mirror protect a Jew who has his hair cut by a gentile in a private domain?",
+        "question": "Why does the mishnah forbid benefit from certain gentile foods, and why did Rabbi Yehoshua refuse to tell Rabbi Yishmael the reason for the ban on their cheese?",
+        "reading": "Ben Yehoyada asks why Rabbi Yehoshua diverted Rabbi Yishmael specifically to the verse “for your love is better than wine.” He explains from the Sages’ reading: the words of the beloved, the rabbinic enactments, are dearer than the wine of Torah, and transgressing them is punished more severely, so that people should not dismiss them as “a person like me decreed this.” Rabbi Yehoshua concealed the reason for the cheese decree to strengthen it, and the verse itself hinted at why."
+      },
+      "he": {
+        "discuss": "מדוע מראה מגינה על יהודי המסתפר אצל גוי ברשות היחיד?",
+        "question": "מדוע אוסרת המשנה הנאה ממאכלי גויים מסוימים, ומדוע סירב רבי יהושע לגלות לרבי ישמעאל את טעם איסור גבינתם?",
+        "reading": "בן יהוידע שואל מדוע הסיח רבי יהושע את רבי ישמעאל דווקא לפסוק ״כי טובים דודיך מיין״. הוא מסביר על פי דרשת חז״ל: ערבים עלי דברי דודים, דברי סופרים, יותר מיינה של תורה, והעובר עליהם חמור יותר, כדי שלא יקלו בהם באמרם ״אדם כמוני גזר״. רבי יהושע הסתיר את טעם גזרת הגבינה כדי לחזקה, והפסוק עצמו רמז לטעם ההסתרה."
+      },
+      "revision": "0a7f9f42dc682b05c0bf49fcef2c205d818a7fa5f0ba76c0c65485bbf0f6ee90",
+      "sources": [
+        {
+          "en": "Avodah Zarah 29a",
+          "he": "עבודה זרה כ״ט א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_29a"
+        },
+        {
+          "en": "Avodah Zarah 29b",
+          "he": "עבודה זרה כ״ט ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_29b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-3": {
+      "en": {
+        "discuss": "What is the difference between reward for one who is commanded and one who is not, and how does it answer “a sinner profits”?",
+        "question": "Why does the final judgment of the nations turn on testimony and on one “easy” mitzvah, and what does that reveal about reward for commanded deeds?",
+        "reading": "Ben Yehoyada asks how the nations can lack reward if God withholds no creature’s due. He explains that a mitzvah done physically acts on the spiritual worlds through the bond God created when He commanded it. When the sons of Noah failed to keep their seven commandments, God “released them”: He untied that bond. Their good deeds are now rewarded in this world only, without the eternal spiritual reward, and Rabbi Meir’s “a gentile who studies Torah is like a High Priest” refers to this-worldly reward."
+      },
+      "he": {
+        "discuss": "מה ההבדל בין שכר המצווה ועושה לשכר שאינו מצווה ועושה, וכיצד זה מיישב את ״מצינו חוטא נשכר״?",
+        "question": "מדוע הדין האחרון של האומות נסוב על עדות ועל מצוה ״קלה״ אחת, ומה זה מגלה על שכר המצווה ועושה?",
+        "reading": "בן יהוידע שואל כיצד אין לאומות שכר, והרי אין הקב״ה מקפח שכר כל בריה. הוא מסביר שמצוה הנעשית בגשמיות פועלת בעולמות הרוחניים בזכות הקשר שעשה הקב״ה בדבורו כשציווה עליה. כשבני נח לא קיימו את שבע מצוותיהם, ״עמד והתירן להן״: התיר את הקשר. מעשיהם הטובים מקבלים עתה שכר בעולם הזה בלבד, בלא השכר הרוחני הנצחי, ודברי רבי מאיר ״גוי ועוסק בתורה ככהן גדול״ אמורים לעניין שכר בעולם הזה."
+      },
+      "revision": "e2bc73dda07cec92c4ce5ddc1f46c2af4c11a2cec327657994ddbcdabe7f27f1",
+      "sources": [
+        {
+          "en": "Avodah Zarah 3a",
+          "he": "עבודה זרה ג׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_3a"
+        },
+        {
+          "en": "Avodah Zarah 3b",
+          "he": "עבודה זרה ג׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_3b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-30": {
+      "en": {
+        "discuss": "Why does the Gemara treat libation and exposure as separate concerns, and how do they apply to diluted and cooked wine?",
+        "question": "Why does the Gemara separate the religious concern of libation from the safety concern of uncovered liquids, and how does changing the wine change each?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 30a or 30b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 29b and the next one is on Avodah Zarah 35a. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע הגמרא מתייחסת לניסוך ולגילוי כחששות נפרדים, וכיצד הם חלים על יין מזוג ומבושל?",
+        "question": "מדוע הגמרא מפרידה בין החשש הדתי של ניסוך לבין חשש הבטיחות של גילוי, וכיצד שינוי היין משנה כל אחד מהם?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ל׳ ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ט ע״ב, והבאה היא על עבודה זרה ל״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "5a3c51c8368c687bf9a7f157e4442f3febe2bc0acb9ca2c6c5afe4b72c9068c1",
+      "sources": [
+        {
+          "en": "Avodah Zarah 30a",
+          "he": "עבודה זרה ל׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_30a"
+        },
+        {
+          "en": "Avodah Zarah 30b",
+          "he": "עבודה זרה ל׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_30b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-31": {
+      "en": {
+        "discuss": "Why is wine deposited with a gentile forbidden to drink but permitted for benefit, and how does Bar Kappara’s teaching differ?",
+        "question": "How much protection does a seal give wine left in gentile hands, and is the ban on gentile beer about social distance or about safety?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 31a or 31b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 29b and the next one is on Avodah Zarah 35a. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע יין המופקד אצל גוי אסור בשתייה ומותר בהנאה, ובמה שונה משנת בר קפרא?",
+        "question": "כמה הגנה נותן חותם ליין שנשאר בידי גויים, והאם איסור שכר הגויים נוגע להרחקה חברתית או לבטיחות?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ל״א ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ט ע״ב, והבאה היא על עבודה זרה ל״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "853743cdb136ff31bf2635babb7268faf646f5a72fdefc6069a53f17b2cdddf9",
+      "sources": [
+        {
+          "en": "Avodah Zarah 31a",
+          "he": "עבודה זרה ל״א א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_31a"
+        },
+        {
+          "en": "Avodah Zarah 31b",
+          "he": "עבודה זרה ל״א ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_31b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-32": {
+      "en": {
+        "discuss": "Why does Rav Ashi permit vinegar of Aramean beer from the storehouse?",
+        "question": "How does the Gemara decide whether an object linked to idolatry remains forbidden when used indirectly, and how does the direction of a journey change what is permitted?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 32a or 32b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 29b and the next one is on Avodah Zarah 35a. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע מתיר רב אשי חומץ של שכר ארמאי מן האוצר?",
+        "question": "כיצד מכריעה הגמרא אם חפץ הקשור לעבודה זרה נשאר אסור כשמשתמשים בו בעקיפין, וכיצד כיוון ההליכה משנה את המותר?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ל״ב ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ט ע״ב, והבאה היא על עבודה זרה ל״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "58bc7eb59a6267ee8b2edb7380f94528759a95232558278f292d54fb8220a372",
+      "sources": [
+        {
+          "en": "Avodah Zarah 32a",
+          "he": "עבודה זרה ל״ב א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_32a"
+        },
+        {
+          "en": "Avodah Zarah 32b",
+          "he": "עבודה זרה ל״ב ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_32b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-33": {
+      "en": {
+        "discuss": "Why is a Jew returning from a fair forbidden but a gentile permitted?",
+        "question": "How does the Gemara measure what a vessel has absorbed, and what process is enough to purge it of forbidden wine?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 33a or 33b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 29b and the next one is on Avodah Zarah 35a. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע ישראל החוזר מן היריד אסור, ואילו גוי מותר?",
+        "question": "כיצד מודדת הגמרא מה כלי בלע, ואיזה תהליך מספיק כדי לטהרו מיין אסור?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ל״ג ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ט ע״ב, והבאה היא על עבודה זרה ל״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "189c1518eb8b80c45116493a765bc97e6e4783bab4408cd1b4ffd97e5725fbd2",
+      "sources": [
+        {
+          "en": "Avodah Zarah 33a",
+          "he": "עבודה זרה ל״ג א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_33a"
+        },
+        {
+          "en": "Avodah Zarah 33b",
+          "he": "עבודה זרה ל״ג ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_33b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-34": {
+      "en": {
+        "discuss": "Why did Mareimar forbid glazed vessels for Pesaḥ but permit them for libation wine?",
+        "question": "Why can the passage of time or the manner of use permit a vessel or product that was once forbidden, and how does Rabbi Akiva’s humility in Ginzak model this kind of inquiry?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 34a or 34b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 29b and the next one is on Avodah Zarah 35a. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע אסר מרימר כלים מצופים לפסח והתירם ליין נסך?",
+        "question": "מדוע חלוף הזמן או אופן השימוש יכולים להתיר כלי או מוצר שהיה אסור, וכיצד ענוותנותו של רבי עקיבא בגינזק מדגימה בירור מסוג זה?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ל״ד ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ט ע״ב, והבאה היא על עבודה זרה ל״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "0874574dd40448fb97f196e5beb866add2de528d9e40248ac64ead8e3aed6b65",
+      "sources": [
+        {
+          "en": "Avodah Zarah 34a",
+          "he": "עבודה זרה ל״ד א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_34a"
+        },
+        {
+          "en": "Avodah Zarah 34b",
+          "he": "עבודה זרה ל״ד ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_34b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-35": {
+      "en": {
+        "discuss": "Why does the curdling agent count as present in the cheese even though it is a small amount?",
+        "question": "Why are the words of the Sages called dearer than the wine of Torah, and what does the history of the bans on cheese, bread, and oil show about rabbinic decrees?",
+        "reading": "Ben Yehoyada explains why Torah is called wine: like wine, the older it is, the better. The words of the Sages are called “love,” דודים, like breasts that nurse and sustain the child. Though Torah is like aged wine and the Sages’ words are new by comparison, Israel says the Sages’ words are sweeter to it than the wine of Torah."
+      },
+      "he": {
+        "discuss": "מדוע המעמיד נחשב קיים בגבינה אף שכמותו מועטת?",
+        "question": "מדוע דברי סופרים נקראים ערבים יותר מיינה של תורה, ומה מראה תולדות האיסורים על גבינה, פת ושמן על גזרות חכמים?",
+        "reading": "בן יהוידע מסביר מדוע התורה נקראת יין: כמו יין, כל מה שמתיישן משתבח. דברי סופרים נקראים ״דודים״, כמו דדים המניקים את הולד וזנים אותו. אף שהתורה כיין ישן ודברי סופרים חדשים לעומתה, אומרת כנסת ישראל שדברי סופרים ערבים עליה יותר מיינה של תורה."
+      },
+      "revision": "751f48bab4db40a70c34a339719f64a63b666dd3ac7d97682558e69005ade5bd",
+      "sources": [
+        {
+          "en": "Avodah Zarah 35a",
+          "he": "עבודה זרה ל״ה א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_35a"
+        },
+        {
+          "en": "Avodah Zarah 35b",
+          "he": "עבודה זרה ל״ה ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_35b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-4": {
+      "en": {
+        "discuss": "Why does the Mishna instruct praying for the welfare of the government, even in a tractate about separating from idolaters?",
+        "question": "Why is God’s judgment of Israel described as gradual and limited, and what does the “moment of anger” teach about prayer and mercy?",
+        "reading": "On “a sun of righteousness with healing in its wings,” Ben Yehoyada notes that the outer letters, the “wings,” of שמש are ש and ש, the two shins of the head-tefillin, of which it is said “all the peoples of the earth shall see that God’s name is called upon you.” He also explains why Israel is judged “like a hen’s pecking”: the kabbalists say אף, anger, became אלף once a ל was set inside it, and Torah study, hinted in ל, neutralizes anger for Israel; for the nations, who did not accept Torah, anger remains, and עוה עוה עוה has the numerical value of אף."
+      },
+      "he": {
+        "discuss": "מדוע מורה המשנה להתפלל בשלומה של מלכות, אפילו במסכת העוסקת בהיבדלות מעובדי עבודה זרה?",
+        "question": "מדוע דינו של הקב״ה עם ישראל מתואר כהדרגתי ומוגבל, ומה מלמד ״רגע הזעם״ על תפילה ועל רחמים?",
+        "reading": "על ״שמש צדקה ומרפא בכנפיה״ מעיר בן יהוידע שה״כנפיים״ של ״שמש״ הן ש׳ ו־ש׳, שני השינין של תפילין של ראש, שעליהן נאמר ״וראו כל עמי הארץ כי שם ה׳ נקרא עליך״. עוד הוא מסביר מדוע ישראל נידונים ״כפיד של תרנגולת״: לפי המקובלים ״אף״ נעשה ״אלף״ כשהוטלה בו ל׳ באמצע, ולימוד התורה, הרמוז בל׳, מבטל את האף אצל ישראל; אצל האומות, שלא קיבלו את התורה, נשארו אותיות ״אף״, ו״עוה עוה עוה״ עולה כמניין ״אף״."
+      },
+      "revision": "c3ba6fc540983938b4f75dff4a2bac378c7e7f8da1f40335424a868cb56ff040",
+      "sources": [
+        {
+          "en": "Avodah Zarah 4a",
+          "he": "עבודה זרה ד׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_4a"
+        },
+        {
+          "en": "Avodah Zarah 4b",
+          "he": "עבודה זרה ד׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_4b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-5": {
+      "en": {
+        "discuss": "Why are both David and the generation of the calf needed as precedents for repentance?",
+        "question": "How do the sins of David and of the calf become models for repentance, and how does the Gemara justify a three-day window before pagan festivals?",
+        "reading": "Ben Yehoyada asks where repentance is hinted in “the man raised on high,” הקם על. He answers that repentance reaches “up to,” עד, the Throne, as in “return up to the Lord your God,” and עד plus the Name equals one hundred, the value of על. Its letters are also the initials of עין and לב, the eye and heart that lead to sin and must be repaired; and הוקם rearranged is מקוה, since God purifies Israel like a mikveh, and the Ten Days of Repentance are two hundred forty hours, matching the mikveh’s two hundred forty kav."
+      },
+      "he": {
+        "discuss": "מדוע נדרשים גם דוד וגם דור העגל כתקדימים לתשובה?",
+        "question": "כיצד חטאי דוד והעגל נעשים דגם לתשובה, וכיצד הגמרא מצדיקה חלון של שלושה ימים לפני אידיהן?",
+        "reading": "בן יהוידע שואל היכן רמוזה תשובה ב״הוקם על״. הוא משיב שהתשובה מגעת ״עד״ כסא הכבוד, ״ושבת עד ה׳ אלקיך״, ו״עד״ עם השם עולה מאה כמניין ״על״. אותיות ״על״ הן גם ראשי תיבות ״עין לב״, תרי סרסורי דעבירה שבהם עיקר תיקון התשובה; ו״הוקם״ בהיפוך אותיות הוא ״מקוה״, שהקב״ה מטהר את ישראל כמקוה, ועשרת ימי תשובה הם ר״מ שעות כשיעור מקוה ר״מ קבין."
+      },
+      "revision": "b5ca90abfd18c134b94d407d67687bcadfb3b906f62d90b18e56fdd7fd9a769e",
+      "sources": [
+        {
+          "en": "Avodah Zarah 5a",
+          "he": "עבודה זרה ה׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_5a"
+        },
+        {
+          "en": "Avodah Zarah 5b",
+          "he": "עבודה זרה ה׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_5b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-6": {
+      "en": {
+        "discuss": "Why does the answer about one “standing across the river” define the scope of “do not place a stumbling block”?",
+        "question": "Is the ban before pagan festivals meant to deny the idolater profit, or to keep a Jew from enabling idolatry, and what follows from each reason?",
+        "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 6a or 6b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 5b and the next one is on Avodah Zarah 7b. The essence of this daf therefore rests on the Gemara itself."
+      },
+      "he": {
+        "discuss": "מדוע התשובה על העומד ״בתרי עברי נהרא״ מגדירה את היקף ״לפני עור לא תתן מכשול״?",
+        "question": "האם האיסור לפני אידיהן נועד למנוע מן הגוי ריווח, או למנוע מיהודי להכשיל בעבודה זרה, ומה נובע מכל טעם?",
+        "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ו׳ ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה ה׳ ע״ב, והבאה היא על עבודה זרה ז׳ ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
+      },
+      "revision": "7c2542b7a1e3a479646630fe9df305494d2cdd84a82d83e116cee78435f7320b",
+      "sources": [
+        {
+          "en": "Avodah Zarah 6a",
+          "he": "עבודה זרה ו׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_6a"
+        },
+        {
+          "en": "Avodah Zarah 6b",
+          "he": "עבודה זרה ו׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_6b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-7": {
+      "en": {
+        "discuss": "Why does Rav Yosef object to Rav Huna’s ruling, and how does the debate about “no order in the Mishna” answer him?",
+        "question": "How does the Gemara decide between conflicting authorities, and what happens to a view that the Sages declare “buried and not said”?",
+        "reading": "Ben Yehoyada asks why Rabbi Eliezer, who says one should ask for one’s needs before praying, does not learn from Moshe, who first praised God. He explains that praise offered first resembles bringing a gift, and accusers then inspect the gift for stray thoughts; Moshe’s merit was so great that no flaw could be found in his gift, but an ordinary person does better to ask first."
+      },
+      "he": {
+        "discuss": "מדוע רב יוסף מקשה על פסק רב הונא, וכיצד הדיון ב״אין סדר למשנה״ משיב לו?",
+        "question": "כיצד הגמרא מכריעה בין שיטות חלוקות, ומה קורה לדעה שחכמים אומרים עליה ״נשתקע הדבר ולא נאמר״?",
+        "reading": "בן יהוידע שואל מדוע רבי אליעזר, האומר ששואל אדם צרכיו ואחר כך מתפלל, אינו לומד ממשה רבינו שסידר שבחו של מקום תחילה. הוא מסביר שהשבח הקודם נראה כמביא דורון, ואז מתעוררים מקטרגים ובודקים את הדורון אם מלא מחשבות זרות; זכותו של משה הייתה גדולה כל כך שלא היה אפשר למצוא חסרון בדורונו, אבל אדם רגיל מוטב שישאל תחילה."
+      },
+      "revision": "c137c919053e960524e136217234783a625d7c6229a9356dac35aa49b4c6dda1",
+      "sources": [
+        {
+          "en": "Avodah Zarah 7a",
+          "he": "עבודה זרה ז׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_7a"
+        },
+        {
+          "en": "Avodah Zarah 7b",
+          "he": "עבודה זרה ז׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_7b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-8": {
+      "en": {
+        "discuss": "How does the story of Adam’s fear of darkness explain why the pagan festivals of the solstice are forbidden?",
+        "question": "What turns a calendar day or a private celebration into a pagan festival, and how far does the prohibition extend?",
+        "reading": "Ben Yehoyada suggests that Adam’s eight days of fasting correspond to four physical and four spiritual elements, or repair the two dalets of שדי and אדני damaged by the sin, or arouse the merit of the Oral Torah with its eight categories: fit and unfit, impure and pure, forbidden and permitted, liable and exempt. On the ox whose horns preceded its hooves, he reads horns as wisdom, the light of the head, and hooves as wealth that stands a person on his feet; Adam’s offering taught that wisdom must come before wealth."
+      },
+      "he": {
+        "discuss": "כיצד מסביר סיפור פחדו של אדם הראשון מן החושך מדוע חגי התקופה של עובדי עבודה זרה אסורים?",
+        "question": "מה הופך יום בלוח השנה או שמחה פרטית לאיד של עבודה זרה, ועד היכן מגיע האיסור?",
+        "reading": "בן יהוידע מציע ששמונת ימי התענית של אדם הראשון הם כנגד ארבעה יסודות גופניים וארבעה נפשיים, או לתקן שני הדלתי״ן של שד־י ואדנ־י שנפגמו בחטאו, או לעורר זכות תורה שבעל פה שיש בה שמונה דרגין: כשר ופסול, טמא וטהור, אסור ומותר, חייב וזכאי. על השור שקרניו קודמות לפרסותיו הוא דורש: הקרניים הן החכמה, אור הראש, והפרסות הן הממון המעמיד אדם על רגליו; קרבן אדם לימד שהחכמה קודמת לממון."
+      },
+      "revision": "3224ccf411a87130d7adc2367894413f1bc637aa97a7e4525cfa71408d6a1b9c",
+      "sources": [
+        {
+          "en": "Avodah Zarah 8a",
+          "he": "עבודה זרה ח׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_8a"
+        },
+        {
+          "en": "Avodah Zarah 8b",
+          "he": "עבודה זרה ח׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_8b"
+        }
+      ]
+    },
+    "cycle-15-avodah-zarah-9": {
+      "en": {
+        "discuss": "How do the twenty-six years of Rome’s loyalty resolve the discrepancy between one hundred eighty and two hundred six?",
+        "question": "Why does a tractate on idolatry pause to calculate the years of empires and eras, and what is at stake in counting time correctly?",
+        "reading": "Ben Yehoyada asks why Rabbi Ḥanina counts four hundred years from the Destruction while the baraita counts four thousand two hundred thirty-one from creation, if the difference is only three years. He answers that Rabbi Ḥanina wished to mention four hundred, hinting that redemption depends on subduing the four hundred forces of Edom, as in “Esau comes, and four hundred men with him.” The baraita counts from creation so that the number two hundred thirty-one appears, which he links to גאוה, pride, written out in full: redemption comes when pride disappears, as “You save a humble people and lower haughty eyes.”"
+      },
+      "he": {
+        "discuss": "כיצד עשרים ושש שנות נאמנותה של רומי מיישבות את הפער בין מאה ושמונים למאתיים ושש?",
+        "question": "מדוע מסכת על עבודה זרה עוצרת כדי לחשב את שנות המלכויות והתקופות, ומה תלוי בספירת הזמן הנכונה?",
+        "reading": "בן יהוידע שואל מדוע רבי חנינא מונה ארבע מאות שנה לחורבן, ואילו הברייתא מונה ארבעת אלפים ומאתים ושלושים ואחת לבריאה, אם ההפרש אינו אלא שלוש שנים. הוא משיב שרבי חנינא רצה להזכיר ״ארבע מאות״, לרמוז שהגאולה תלויה בהכנעת ארבע מאות כוחות קליפת אדום, בסוד ״והנה עשו בא וארבע מאות איש עמו״. הברייתא מונה מן הבריאה כדי שיופיע המספר רל״א, שהוא לדבריו מניין ״גאוה״ במילואה: הגאולה תבוא בהעדר הגאוה, ״כי אתה עם עני תושיע ועינים רמות תשפיל״."
+      },
+      "revision": "9206eec602496f1d3346a99e6a550c4dd6ab8be07fbd8681b616cfd058a632ad",
+      "sources": [
+        {
+          "en": "Avodah Zarah 9a",
+          "he": "עבודה זרה ט׳ א",
+          "url": "https://www.sefaria.org/Avodah_Zarah_9a"
+        },
+        {
+          "en": "Avodah Zarah 9b",
+          "he": "עבודה זרה ט׳ ב",
+          "url": "https://www.sefaria.org/Avodah_Zarah_9b"
         }
       ]
     },
@@ -20681,6 +21550,81 @@
         }
       ]
     },
+    "cycle-15-shevuot-37": {
+      "en": {
+        "discuss": "Why might a warned intentional false oath about a deposit bring lashes, an offering, or both?",
+        "question": "Does a false oath about a deposit require an offering when the denial could not really change the outcome, because of warning, witnesses, or a document?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 37. His nearest comments in this tractate are on Daf 36 and Daf 38; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע ייתכן ששבועת פיקדון במזיד שהותרה עליה תביא מלקות, קרבן או שניהם?",
+        "question": "האם שבועת שקר על פיקדון מחייבת קרבן כאשר הכפירה לא יכלה באמת לשנות את התוצאה, בגלל התראה, עדים או שטר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף ל״ז. דבריו הסמוכים במסכת הם בדף ל״ו ובדף ל״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "f3b6eb9faf6a2ddd367f69c423536b1a00c168991b0966893dbd46d797dd24f2",
+      "sources": [
+        {
+          "en": "Shevuot 37a",
+          "he": "שבועות ל״ז א",
+          "url": "https://www.sefaria.org/Shevuot_37a"
+        },
+        {
+          "en": "Shevuot 37b",
+          "he": "שבועות ל״ז ב",
+          "url": "https://www.sefaria.org/Shevuot_37b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-38": {
+      "en": {
+        "discuss": "Why do Shmuel and Rabbi Yoḥanan read Rabbi Meir differently, and what source does each rely on?",
+        "question": "How does the wording of a denial determine the number of oaths, and when must a defendant who admits part of a claim swear on the rest?",
+        "reading": "Ben Yehoyada questions Rav's citation of \"I will make you swear by the Lord, the God of heaven\" as the source for the court's oath. If Rav's real point, as Rav Ashi explains, is that the oath-taker must hold a sacred object, as Eliezer held Abraham's circumcision, he should have cited \"place your hand under my thigh,\" since the clause he chose might mislead people into requiring the explicit Name, as Rabbi Ḥanina bar Idi holds. Avoiding the circumcision image is no answer, since women also take oaths. Ben Yehoyada suggests, with reservations, that Rav was explaining \"the oath of the Lord\" in Exodus as the oath already stated in Genesis, and that Rav Yehuda shortened his words. He adds that Rava's sharp phrase, that a judge who swears \"by the Lord God of heaven\" errs in a matter of Mishnah, was aimed at judges of his own time who had misread Rav in exactly this way."
+      },
+      "he": {
+        "discuss": "מדוע שמואל ורבי יוחנן קוראים את רבי מאיר באופן שונה, ועל איזה מקור כל אחד נשען?",
+        "question": "כיצד לשון הכפירה קובעת את מספר השבועות, ומתי נתבע המודה במקצת התביעה חייב להישבע על השאר?",
+        "reading": "בן יהוידע מקשה על ציטוט רב \"ואשביעך בה׳ אלהי השמים\" כמקור לשבועת בית הדין. אם עיקר דברי רב, כפי שמסביר רב אשי, הוא שהנשבע צריך לאחוז חפץ קדוש, כמו שאליעזר אחז בברית המילה של אברהם, היה לו להביא \"שים נא ידך תחת ירכי\", שהרי הלשון שבחר עלולה להטעות ולדרוש את השם המיוחד, כשיטת רבי חנינא בר אידי. אין לתרץ שנמנע מדימוי המילה, שהרי גם נשים נשבעות. בן יהוידע מציע, בהסתייגות, שרב פירש את \"שבועת ה׳\" שבשמות כשבועה שכבר אמורה בבראשית, ושרב יהודה קיצר בלשונו. הוא מוסיף שדבריו החריפים של רבא, שדיין המשביע \"בה׳ אלהי השמים\" כטועה בדבר משנה, כוונו לדיינים בזמנו שטעו בדברי רב בדיוק כך."
+      },
+      "revision": "eebc207eba38dd1ece90bf2b3c069deab0af787b26d04ac1469ba21f08a2b936",
+      "sources": [
+        {
+          "en": "Shevuot 38a",
+          "he": "שבועות ל״ח א",
+          "url": "https://www.sefaria.org/Shevuot_38a"
+        },
+        {
+          "en": "Shevuot 38b",
+          "he": "שבועות ל״ח ב",
+          "url": "https://www.sefaria.org/Shevuot_38b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-39": {
+      "en": {
+        "discuss": "Why does the court describe the consequences of a false oath in such strong terms before administering it?",
+        "question": "Why does the Torah treat a false oath as graver in its consequences than other sins, and what minimum claim justifies imposing an oath at all?",
+        "reading": "Ben Yehoyada reads the court's warning phrase by phrase. \"Hevei yode'a,\" be aware, alludes to the Arizal's teaching that a false oath damages the final heh of the divine Name, leaving only \"hoy,\" woe. The world trembled at \"you shall not take in vain\" because \"la-shav\" has the initials of \"lo sheker ve-lo emet,\" not false and not true: even a true oath is to be avoided, and that is hard to guard; and shevu'a (383) equals yig'ash, the trembling. Other sins say \"ve-nakeh\" but here \"lo yenakeh,\" because, as in the Yerushalmi's story of a governor who pardoned a thief who bore his name, those called by God's name are saved, but one who abuses the Name loses that defense. \"I cause it to go forth, says the Lord of hosts\" teaches immediacy, as God's word \"runs swiftly.\" The thief and the false swearer correspond, following the Shelah, to the two longest fingers, so their punishment is longest. The land \"mourns\" rather than \"perishes\" because false oaths bring drought, and rain is the land's husband. And the court's \"not according to your mind,\" known since Moses, did not stop the man with the cane because he did not know the custom and was ashamed to withdraw once he stood to swear."
+      },
+      "he": {
+        "discuss": "מדוע בית הדין מתאר את תוצאות שבועת השקר במילים חריפות כל כך לפני שהוא משביע?",
+        "question": "מדוע התורה רואה בשבועת שקר עבירה חמורה בתוצאותיה משאר עבירות, ואיזה שיעור תביעה מצדיק בכלל להטיל שבועה?",
+        "reading": "בן יהוידע קורא את אזהרת בית הדין ביטוי אחר ביטוי. \"הוי יודע\" רומז לדברי האר״י שהנשבע לשקר פוגם בה״א האחרונה של השם, ונשארות רק אותיות \"הוי\". העולם נזדעזע ב\"לא תשא לשוא\" משום ש\"לשוא\" ראשי תיבות \"לא שקר ולא אמת\": אף שבועת אמת יש להימנע ממנה, וקשה להיזהר בכך; ו\"שבועה\" (383) עולה \"יגעש\". בשאר עבירות נאמר \"ונקה\" וכאן \"לא ינקה\", משום שכמו בסיפור הירושלמי על מושל שפטר ליסטים ששמו כשמו, הנקראים בשם ה׳ נמלטים, אבל המבזה את השם מאבד את הסנגוריה הזאת. \"הוצאתיה נאום ה׳ צבאות\" מלמד על לאלתר, כמו שדבר ה׳ \"עד מהרה ירוץ\". הגנב והנשבע לשקר מקבילים, לפי השל״ה, לשתי האצבעות הארוכות, ולכן עונשם ארוך מכולם. הארץ \"אבלה\" ולא \"אבדה\" משום ששבועות שקר מביאות רעב, והמטר הוא בעלה של הארץ. ו\"לא על דעתך\" של בית הדין, הנהוג מימי משה, לא מנע את בעל הקנה משום שלא ידע את המנהג והתבייש לחזור בו כשכבר עמד להישבע."
+      },
+      "revision": "1f42cc57cc84a4835ffa3b93cf415e62c75e75c36d171ed2b529be2f34e493be",
+      "sources": [
+        {
+          "en": "Shevuot 39a",
+          "he": "שבועות ל״ט א",
+          "url": "https://www.sefaria.org/Shevuot_39a"
+        },
+        {
+          "en": "Shevuot 39b",
+          "he": "שבועות ל״ט ב",
+          "url": "https://www.sefaria.org/Shevuot_39b"
+        }
+      ]
+    },
     "cycle-15-shevuot-4": {
       "en": {
         "discuss": "What does the principle \"a Mishnah does not move from its place\" reveal about how the Mishnah was edited and taught?",
@@ -20703,6 +21647,256 @@
           "en": "Shevuot 4b",
           "he": "שבועות ד׳ ב",
           "url": "https://www.sefaria.org/Shevuot_4b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-40": {
+      "en": {
+        "discuss": "How do Rav and Shmuel each explain \"they are all one kind of coin\"?",
+        "question": "When does a claim of two kinds or a claim backed by a single witness obligate an oath, and why do the Sages impose an oath even on one who denies the entire claim?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 40. His nearest comments in this tractate are on Daf 39 and Daf 47; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "כיצד מסבירים רב ושמואל כל אחד את \"שהכל מין מטבע אחד\"?",
+        "question": "מתי תביעה של שני מינים או תביעה שעד אחד מסייע לה מחייבת שבועה, ומדוע חכמים מטילים שבועה אף על הכופר בכל התביעה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף מ׳. דבריו הסמוכים במסכת הם בדף ל״ט ובדף מ״ז; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "d181d0df83d24e5be9b79f5e738e9c99c96a7640059dc7488c6a319a112eb8ec",
+      "sources": [
+        {
+          "en": "Shevuot 40a",
+          "he": "שבועות מ׳ א",
+          "url": "https://www.sefaria.org/Shevuot_40a"
+        },
+        {
+          "en": "Shevuot 40b",
+          "he": "שבועות מ׳ ב",
+          "url": "https://www.sefaria.org/Shevuot_40b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-41": {
+      "en": {
+        "discuss": "Why can a rabbinic oath be reversed onto the claimant while a Torah oath cannot?",
+        "question": "How does the law distinguish a Torah oath from a rabbinic oath, and when may a debtor be believed that he repaid a loan without witnesses?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 41. His nearest comments in this tractate are on Daf 39 and Daf 47; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע שבועה דרבנן נהפכת על התובע ושבועה דאורייתא אינה נהפכת?",
+        "question": "כיצד ההלכה מבחינה בין שבועה דאורייתא לשבועה דרבנן, ומתי נאמן לווה לומר שפרע בלא עדים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף מ״א. דבריו הסמוכים במסכת הם בדף ל״ט ובדף מ״ז; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "5719b64f0395418234e9fde892a2e6c57e3890690c94e3bcc965242461cd493c",
+      "sources": [
+        {
+          "en": "Shevuot 41a",
+          "he": "שבועות מ״א א",
+          "url": "https://www.sefaria.org/Shevuot_41a"
+        },
+        {
+          "en": "Shevuot 41b",
+          "he": "שבועות מ״א ב",
+          "url": "https://www.sefaria.org/Shevuot_41b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-42": {
+      "en": {
+        "discuss": "Why does Rava accept forgetting in one case and reject it with the gallnuts?",
+        "question": "Why does the Torah demand an oath from one who admits part of a claim, and which kinds of property fall outside the laws of oaths and double payment?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 42. His nearest comments in this tractate are on Daf 39 and Daf 47; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע רבא מקבל שכחה במקרה אחד ודוחה אותה בעפצים?",
+        "question": "מדוע התורה מחייבת שבועה את המודה במקצת, ואילו סוגי נכסים יוצאים מדיני שבועה וכפל?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף מ״ב. דבריו הסמוכים במסכת הם בדף ל״ט ובדף מ״ז; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "c609e5b20ecb1b27c8fa2a3502f1973ff7ee7e1c0ba76c7e46f9b469650476e6",
+      "sources": [
+        {
+          "en": "Shevuot 42a",
+          "he": "שבועות מ״ב א",
+          "url": "https://www.sefaria.org/Shevuot_42a"
+        },
+        {
+          "en": "Shevuot 42b",
+          "he": "שבועות מ״ב ב",
+          "url": "https://www.sefaria.org/Shevuot_42b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-43": {
+      "en": {
+        "discuss": "Why does Rava hold that even \"this house\" is not a defined claim?",
+        "question": "What makes a claim precise enough to require an oath, and what does a creditor lose when the collateral he holds is lost?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 43. His nearest comments in this tractate are on Daf 39 and Daf 47; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע רבא סובר שאף \"בית זה\" אינו תביעה מוגדרת?",
+        "question": "מה הופך תביעה למדויקת דיה כדי לחייב שבועה, ומה מפסיד מלווה כשהמשכון שבידו אבד?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף מ״ג. דבריו הסמוכים במסכת הם בדף ל״ט ובדף מ״ז; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "2851eb4228cf318d37a6a68226e0756cfa6c88260755dc89188b649f2313c8c1",
+      "sources": [
+        {
+          "en": "Shevuot 43a",
+          "he": "שבועות מ״ג א",
+          "url": "https://www.sefaria.org/Shevuot_43a"
+        },
+        {
+          "en": "Shevuot 43b",
+          "he": "שבועות מ״ג ב",
+          "url": "https://www.sefaria.org/Shevuot_43b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-44": {
+      "en": {
+        "discuss": "How does Rabbi Yitzḥak's verse show that a creditor acquires collateral?",
+        "question": "Does a creditor who holds collateral become its owner or its guardian, and why did the Sages let certain claimants swear in order to collect?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 44. His nearest comments in this tractate are on Daf 39 and Daf 47; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "כיצד הפסוק של רבי יצחק מראה שבעל חוב קונה משכון?",
+        "question": "האם מלווה המחזיק משכון נעשה בעליו או שומרו, ומדוע התירו חכמים לתובעים מסוימים להישבע כדי ליטול?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף מ״ד. דבריו הסמוכים במסכת הם בדף ל״ט ובדף מ״ז; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "cdc2f2723afc2a1d27d0de6c706b2e94457952b42524a66e94929e6795a6bf68",
+      "sources": [
+        {
+          "en": "Shevuot 44a",
+          "he": "שבועות מ״ד א",
+          "url": "https://www.sefaria.org/Shevuot_44a"
+        },
+        {
+          "en": "Shevuot 44b",
+          "he": "שבועות מ״ד ב",
+          "url": "https://www.sefaria.org/Shevuot_44b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-45": {
+      "en": {
+        "discuss": "Why does Ben Nannas object to both the storekeeper and the workers swearing?",
+        "question": "Why did the Sages move the oath from the employer to the hired worker, and what limits keep this enactment fair to both sides?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 45. His nearest comments in this tractate are on Daf 39 and Daf 47; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע בן ננס מתנגד לכך שגם החנווני וגם הפועלים ישבעו?",
+        "question": "מדוע העבירו חכמים את השבועה מבעל הבית לשכיר, ואילו גבולות שומרים על התקנה הוגנת לשני הצדדים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף מ״ה. דבריו הסמוכים במסכת הם בדף ל״ט ובדף מ״ז; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "7ea0affbd40a81037d6fc4ef738754bb66ea6b67a9a5f4fca69d06e29af87b16",
+      "sources": [
+        {
+          "en": "Shevuot 45a",
+          "he": "שבועות מ״ה א",
+          "url": "https://www.sefaria.org/Shevuot_45a"
+        },
+        {
+          "en": "Shevuot 45b",
+          "he": "שבועות מ״ה ב",
+          "url": "https://www.sefaria.org/Shevuot_45b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-46": {
+      "en": {
+        "discuss": "How does Rava's explanation turn an apparent inconsistency into a principled dispute?",
+        "question": "How does the law distinguish between threats, appearances, and real evidence when deciding whether a claimant may swear and collect?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 46. His nearest comments in this tractate are on Daf 39 and Daf 47; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "כיצד הסבר רבא הופך סתירה לכאורה למחלוקת עקרונית?",
+        "question": "כיצד ההלכה מבחינה בין איומים, מראית עין וראיה ממשית כשהיא מכריעה אם תובע רשאי להישבע וליטול?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף מ״ו. דבריו הסמוכים במסכת הם בדף ל״ט ובדף מ״ז; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "e171753abb832f53212308fa56747b6a9131f50ac268cd3ed20b390788d69995",
+      "sources": [
+        {
+          "en": "Shevuot 46a",
+          "he": "שבועות מ״ו א",
+          "url": "https://www.sefaria.org/Shevuot_46a"
+        },
+        {
+          "en": "Shevuot 46b",
+          "he": "שבועות מ״ו ב",
+          "url": "https://www.sefaria.org/Shevuot_46b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-47": {
+      "en": {
+        "discuss": "How do the two views of \"the oath returns to its place\" reflect different ideas about the court's role?",
+        "question": "When a litigant must swear but cannot, does the case return to Heaven or does he pay, and how does the court handle mutually contradictory evidence?",
+        "reading": "Ben Yehoyada asks what practical difference lies between Shimon ben Tarfon's reason for calling the Euphrates \"great,\" \"draw near to the anointed and be anointed,\" and the school of Rabbi Yishmael's \"the servant of a king is like a king.\" He answers from the sanctity of the land: the first sanctification held only for its time, and even the second, in Ezra's days, did not sanctify all places; those at the edge of the border near the Euphrates remained unsanctified. By Shimon ben Tarfon's reason, the Euphrates earned the title \"great\" only while the land was built and its soil sanctified; in the land's destruction there is no \"anointed one,\" so the river is not \"anointed\" with the title. By the school of Rabbi Yishmael, the river keeps the title even in destruction, because even then it serves the Land of Israel as a royal servant, marking its border."
+      },
+      "he": {
+        "discuss": "כיצד שתי השיטות ב\"חזרה שבועה למקומה\" משקפות תפיסות שונות של תפקיד בית הדין?",
+        "question": "כשבעל דין חייב להישבע ואינו יכול, האם הדין חוזר לשמים או שהוא משלם, וכיצד בית הדין נוהג בראיות הסותרות זו את זו?",
+        "reading": "בן יהוידע שואל מה הנפקא מינה בין טעמו של שמעון בן טרפון לכינוי הפרת \"גדול\", \"קרב לגבי דהינא ואידהן\", לבין תנא דבי רבי ישמעאל \"עבד מלך כמלך\". הוא משיב מקדושת הארץ: קדושה ראשונה קידשה לשעתה בלבד, ואף השנייה, בימי עזרא, לא קידשה את כל המקומות; אלה שבסוף הגבול הסמוכים לפרת נשארו בלא קדושה. לפי טעמו של שמעון בן טרפון, זכה הפרת בתואר \"גדול\" רק בזמן שהארץ בנויה וקרקעותיה מקודשות; בחורבנה אין \"דהינא\", ולכן הנהר אינו \"נמשח\" בתואר. לפי תנא דבי רבי ישמעאל, הנהר שומר על התואר גם בחורבן, משום שגם אז הוא משמש את ארץ ישראל כעבד המלך, שבו מסויים גבולה."
+      },
+      "revision": "0d8f2fc8c257e26c69483c00be23b0ffd18f38c2aa663b95e9eb0c0e1067f575",
+      "sources": [
+        {
+          "en": "Shevuot 47a",
+          "he": "שבועות מ״ז א",
+          "url": "https://www.sefaria.org/Shevuot_47a"
+        },
+        {
+          "en": "Shevuot 47b",
+          "he": "שבועות מ״ז ב",
+          "url": "https://www.sefaria.org/Shevuot_47b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-48": {
+      "en": {
+        "discuss": "Why can a lender not bequeath an oath, according to Rav and Shmuel?",
+        "question": "Can heirs collect a debt that their father could have collected only with an oath, and how should a court act when the halakha remains undecided?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Shevuot 48. His nearest comments in this tractate are on Daf 47 and Daf 49; this daf is therefore studied here from the Gemara itself, without his commentary."
+      },
+      "he": {
+        "discuss": "מדוע מלווה אינו יכול להוריש שבועה לפי רב ושמואל?",
+        "question": "האם יורשים יכולים לגבות חוב שאביהם יכול היה לגבות רק בשבועה, וכיצד ינהג בית הדין כשההלכה נשארת בלא הכרעה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על שבועות דף מ״ח. דבריו הסמוכים במסכת הם בדף מ״ז ובדף מ״ט; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
+      },
+      "revision": "b5b9a7e503c5b06aeaa18bea499bc08022ad342abd239405edcc808466cf7a3d",
+      "sources": [
+        {
+          "en": "Shevuot 48a",
+          "he": "שבועות מ״ח א",
+          "url": "https://www.sefaria.org/Shevuot_48a"
+        },
+        {
+          "en": "Shevuot 48b",
+          "he": "שבועות מ״ח ב",
+          "url": "https://www.sefaria.org/Shevuot_48b"
+        }
+      ]
+    },
+    "cycle-15-shevuot-49": {
+      "en": {
+        "discuss": "Why is the worker's oath not rolled onto other claims?",
+        "question": "How does the Mishnah of the four bailees determine when a false oath brings a guilt-offering, and why does the tractate close with the principle \"one who swears to be lenient with himself is liable\"?",
+        "reading": "At the close of the tractate Ben Yehoyada reads its first and last words as a frame. The Gemara opens with \"mi-kedi,\" whose letters are \"kad yam\": the Oral Torah is the rectification of Malkhut, called \"sea,\" which holds the twenty-four permutations of the Name Adnut, the \"twenty-four ornaments.\" It ends with \"mamon,\" money, the initials of \"the two mazalot, notzer and ve-nakeh\" among the thirteen attributes of mercy, so that through studying this Oral Torah that light flows down to Malkhut. Further, the Gemara begins with mem and ends with nun, spelling M\"N, the \"feminine waters\" that rise through Torah study, as his father wrote that \"afikoman\" is \"afiku M\"N,\" bring up the feminine waters; and in response the \"masculine waters,\" M\"D, flow down, of which it is said \"whoever finds them finds life.\""
+      },
+      "he": {
+        "discuss": "מדוע אין מגלגלים על שבועת השכיר?",
+        "question": "כיצד משנת ארבעה שומרים קובעת מתי שבועת שקר מחייבת קרבן אשם, ומדוע המסכת נחתמת בכלל \"כל הנשבע להקל על עצמו חייב\"?",
+        "reading": "בסיום המסכת קורא בן יהוידע את מילותיה הראשונות והאחרונות כמסגרת. הגמרא נפתחת ב\"מכדי\", שאותיותיו \"כד ים\": התורה שבעל פה היא תיקון המלכות הנקראת \"ים\", ובה כ״ד צירופי שם אדנות, \"כ״ד קישוטין\". היא מסתיימת ב\"ממון\", ראשי תיבות \"מתרין מזלין נוצר ונקה\" מי״ג מידות הרחמים, כך שעל ידי לימוד התורה שבעל פה הזאת נמשכת הארה זו למלכות. עוד, ראש הגמרא מ״ם וסופה נו״ן, הרי מ״ן, \"מיין נוקבין\" העולים על ידי לימוד התורה, כמו שכתב אביו ש\"אפיקומן\" הוא \"אפיקו מ״ן\"; וכנגדם נמשכים \"מיין דוכרין\", מ״ד, שעליהם נאמר \"מוצאי מצא חיים\"."
+      },
+      "revision": "936bfb7a1d7daf2dbdb01131b50c70ce0c29ce7f6c51fd216a73cdd662ddb45f",
+      "sources": [
+        {
+          "en": "Shevuot 49a",
+          "he": "שבועות מ״ט א",
+          "url": "https://www.sefaria.org/Shevuot_49a"
+        },
+        {
+          "en": "Shevuot 49b",
+          "he": "שבועות מ״ט ב",
+          "url": "https://www.sefaria.org/Shevuot_49b"
         }
       ]
     },
