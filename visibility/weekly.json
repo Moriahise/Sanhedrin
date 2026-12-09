@@ -134,6 +134,51 @@
       }
     ]
   },
+  "5787-2026-12-12": {
+    "date": "2026-12-12",
+    "en": {
+      "body": "Yosef’s first move is not yet policy but reading. He tells Pharaoh that the dream is one, even though it came in two images: cows and ears of grain. The repeated claim, “what God is doing He has told Pharaoh,” frames the message as disclosure of an approaching process, not merely a puzzle to decode. Foresight begins here as disciplined attention to a pattern that joins separate signs into one urgent meaning.",
+      "question": "How can foresight serve a community?",
+      "questions": [
+        "What changes when Yosef presents Pharaoh’s two dreams as “one” message rather than as separate signs?",
+        "Which details in Yosef’s plan show administration, and which show concern that “the land not be cut off by famine”?",
+        "How does the narrative of collection and distribution test whether Yosef’s interpretation was more than persuasive speech?"
+      ],
+      "title": "Yosef’s reading of crisis and the work of preserving a land"
+    },
+    "he": {
+      "body": "המהלך הראשון של יוסף עדיין איננו מדיניות אלא קריאה. הוא אומר לפרעה שהחלום אחד הוא, אף שהופיע בשתי תמונות: פרות ושיבולים. החזרה על הטענה ש\"אשר האלוהים עושה הגיד לפרעה\" מציבה את המסר כגילוי של תהליך מתקרב, ולא רק כחידה שיש לפענח. מבט קדימה מתחיל כאן כהקשבה ממושמעת לדפוס המאחד סימנים נפרדים למשמעות דחופה אחת.",
+      "question": "כיצד מבט קדימה יכול לשרת ציבור?",
+      "questions": [
+        "מה משתנה כאשר יוסף מציג את שני חלומות פרעה כ\"חלום אחד\" ולא כשני סימנים נפרדים?",
+        "אילו פרטים בתכנית יוסף מבליטים ניהול וסדר, ואילו פרטים מבליטים דאגה לכך ש\"לא תיכרת הארץ ברעב\"?",
+        "כיצד סיפור האגירה והחלוקה בוחן אם פירושו של יוסף היה יותר מדיבור משכנע?"
+      ],
+      "title": "קריאת המשבר של יוסף ומלאכת שמירת הארץ"
+    },
+    "sources": [
+      {
+        "en": "Genesis 41:25-36",
+        "he": "בראשית מ״א:כ״ה-ל״ו",
+        "url": "https://www.sefaria.org/Genesis_41:25-36"
+      },
+      {
+        "en": "Genesis 41:46-57",
+        "he": "בראשית מ״א:מ״ו-נ״ז",
+        "url": "https://www.sefaria.org/Genesis_41:46-57"
+      },
+      {
+        "en": "Genesis 42:6-17",
+        "he": "בראשית מ״ב:ו׳-י״ז",
+        "url": "https://www.sefaria.org/Genesis_42:6-17"
+      },
+      {
+        "en": "Full weekly study at Shiurim",
+        "he": "השיעור המלא באתר שיעורים",
+        "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-12-12/"
+      }
+    ]
+  },
   "zohar-5787-2026-11-21": {
     "date": "2026-11-21",
     "en": {
@@ -236,6 +281,41 @@
         "en": "Full Zohar shiur",
         "he": "שיעור הזוהר המלא",
         "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-05/"
+      }
+    ]
+  },
+  "zohar-5787-2026-12-12": {
+    "date": "2026-12-12",
+    "en": {
+      "body": "The opening reads the word ketz, end, through Job’s language of an end set to darkness. It develops an account of accusation, destruction and the contrast between the land of life and a land of darkness. Follow the symbolic use of end before treating it as a chronological calculation. The passage’s language gives a setting for Joseph’s emergence from confinement, but the selected paragraphs do not provide a date for another deliverance. They place danger and the limit set to it within a larger order.",
+      "question": "How does reflection change the way a person meets fear and another human being?",
+      "questions": [
+        "How does reflection change the way a person meets fear and another human being?",
+        "Compare Judgment is described as a burden with The final dialogue corrects a possible suspicion. Which exact source words support the connection?",
+        "After reading all intervening chapters, what complication or alternative reading should be added to these four studies?"
+      ],
+      "title": "Zohar · From the edge of darkness to a clearer encounter"
+    },
+    "he": {
+      "body": "הפתיחה קוראת את קץ באמצעות לשון איוב על קץ המושם לחושך. היא מפתחת תיאור של קטרוג, השחתה והניגוד בין ארץ החיים לארץ חושך. עקבו אחר השימוש הסמלי בקץ לפני שרואים בו חישוב כרונולוגי. לשון הקטע מעניקה מסגרת ליציאת יוסף מן המאסר, אך הפסקאות שנבחרו אינן נותנות תאריך להצלה אחרת. הן מציבות את הסכנה ואת הגבול הניתן לה בתוך סדר רחב יותר.",
+      "question": "כיצד ההתבוננות משנה את המפגש עם פחד ועם אדם אחר?",
+      "questions": [
+        "כיצד ההתבוננות משנה את המפגש עם פחד ועם אדם אחר?",
+        "השוו בין הדין מתואר כמשא לבין הדו־שיח האחרון מתקן חשד אפשרי. אילו מילים מדויקות במקור תומכות בקישור?",
+        "אחרי קריאת כל הפרקים שבין התחנות, איזו מורכבות או קריאה חלופית יש להוסיף לארבעת העיונים?"
+      ],
+      "title": "זוהר · מקצה החושך אל מפגש מתבהר"
+    },
+    "sources": [
+      {
+        "en": "Zohar · original text",
+        "he": "זוהר · נוסח המקור",
+        "url": "https://www.sefaria.org/Zohar,_Miketz"
+      },
+      {
+        "en": "Full Zohar shiur",
+        "he": "שיעור הזוהר המלא",
+        "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-12/"
       }
     ]
   }
