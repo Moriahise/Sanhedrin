@@ -93,10 +93,10 @@
     "daf_editions": 2710,
     "daf_with_related_qa": 2168,
     "feed_entries": {
-      "en": 8,
-      "he": 8
+      "en": 10,
+      "he": 10
     },
-    "learning_pages": 20,
+    "learning_pages": 24,
     "observed_date_has_daf": true,
     "observed_on": "2026-12-09",
     "public_links": {
@@ -109,7 +109,7 @@
         "he": true
       }
     },
-    "sitemap_urls": 1667,
+    "sitemap_urls": 1671,
     "voluntary_reports_week_to_date": {
       "repeat_session_reports": 0,
       "session_reports": 0
