@@ -24,6 +24,16 @@ class DafCollectionTests(unittest.TestCase):
         self.assertEqual([v[1] for v in result["en"]],["topic"])
         self.assertEqual(result["he"][0][:4],(22,"folio","Bekhorot 61",0))
 
+    def test_yerushalmi_folio_does_not_match_bavli(self):
+        matcher = DafMatches({"day": ["cycle-15-berakhot-6", "Berakhot 6", "ברכות דף 6", "", ""]})
+        card = {"kind": "qa", "has_evidence": True, "answers": 1, "id": "sample",
+                "title": "Source comparison", "language": "en", "provider": "miyodeya"}
+        for reference in ("Yerushalmi Berachot 6b", "בירושלמי מסכת ברכות ו"):
+            matcher.consider(card, "", ["The answer explicitly refers to " + reference])
+        self.assertNotIn("berakhot-6", matcher.top)
+        matcher.consider(card, "", ["Compare Yerushalmi Berachot 6b with Bavli Berakhot 6a."])
+        self.assertEqual(matcher.top["berakhot-6"]["en"][0][-1], "berakhot 6a")
+
     def test_collections_reachable_in_both_languages(self):
         public = run.render(run.CONFIG)
         for lang in run.LANGS:
