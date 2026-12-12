@@ -90,43 +90,10 @@
     }
   },
   "2026-W50": {
-    "daf_archive_missing": 1889,
+    "daf_archive_missing": 1841,
     "daf_editions": 2710,
-    "daf_permanent_editions": 821,
-    "daf_recent_archive_gaps": [
-      {
-        "date": "2026-12-05",
-        "slug": "cycle-14-arakhin-18"
-      },
-      {
-        "date": "2026-12-06",
-        "slug": "cycle-14-arakhin-19"
-      },
-      {
-        "date": "2026-12-07",
-        "slug": "cycle-14-arakhin-20"
-      },
-      {
-        "date": "2026-12-08",
-        "slug": "cycle-14-arakhin-21"
-      },
-      {
-        "date": "2026-12-09",
-        "slug": "cycle-14-arakhin-22"
-      },
-      {
-        "date": "2026-12-10",
-        "slug": "cycle-14-arakhin-23"
-      },
-      {
-        "date": "2026-12-11",
-        "slug": "cycle-14-arakhin-24"
-      },
-      {
-        "date": "2026-12-12",
-        "slug": "cycle-14-arakhin-25"
-      }
-    ],
+    "daf_permanent_editions": 869,
+    "daf_recent_archive_gaps": [],
     "daf_with_related_qa": 2168,
     "feed_entries": {
       "en": 10,
@@ -145,7 +112,7 @@
         "he": true
       }
     },
-    "sitemap_urls": 1671,
+    "sitemap_urls": 1767,
     "voluntary_reports_week_to_date": {
       "repeat_session_reports": 0,
       "session_reports": 0
