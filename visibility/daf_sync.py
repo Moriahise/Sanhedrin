@@ -9,12 +9,12 @@ from zoneinfo import ZoneInfo
 from lxml import etree, html
 
 DAF = "https://moriahise.github.io/Daf-Yomi/"
-LOOKAHEAD = 2
+LOOKAHEAD = 14
 RECENT_DAYS = 30
 BATCH_SIZE = 64
 EXTRACT_VERSION = 2
 ESSENCE = 'contains(concat(" ",normalize-space(@class)," "), " ben-yehoyada ")'
-WORKSHEET_LINKS = re.compile(rb'<p class="chavruta-links">[^<]*(?:<a [^>]*>[^<]*){2}</p>(?=</main>)')
+WORKSHEET_LINKS = re.compile(rb'<p class="chavruta-links">[^<]*(?:<a [^>]*>[^<]*</a>[^<]*){2}</p>(?=</main>)')
 
 
 def sefaria_url(href):

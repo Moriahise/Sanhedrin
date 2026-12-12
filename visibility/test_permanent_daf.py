@@ -21,11 +21,12 @@ class PermanentSheets(unittest.TestCase):
 <section class="discussion"><li><i lang="en">D</i><i lang="he">E</i></li></section></main>'''
         source = b'<a href="https://www.sefaria.org/Berakhot_2a">2a</a>'
         rev = hashlib.sha256(markup+b"\0"+source).hexdigest()
+        published = markup.replace(b"</main>", b'''<p class="chavruta-links"><a href="https://shekhina.org/learn/en/daf-yomi/">EN</a> / <a href="https://shekhina.org/learn/he/daf-yomi/">HE</a></p></main>''')
         entries = {"2030-01-01":[slug]}
         old = {"baseline":[], "sheets":{}}
         def get(url):
             self.assertTrue(urlsplit(url).query.startswith("chavruta="))
-            return source if urlsplit(url).path.endswith("sources/") else markup
+            return source if urlsplit(url).path.endswith("sources/") else published
         state, errors = refresh(entries,old,{slug:rev},get,dt.date(2026,11,18))
         self.assertFalse(errors)
         self.assertEqual(state["sheets"][slug]["en"]["question"],"Q")
