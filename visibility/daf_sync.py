@@ -12,7 +12,7 @@ DAF = "https://moriahise.github.io/Daf-Yomi/"
 LOOKAHEAD = 14
 RECENT_DAYS = 30
 BATCH_SIZE = 64
-EXTRACT_VERSION = 2
+EXTRACT_VERSION = 3
 ESSENCE = 'contains(concat(" ",normalize-space(@class)," "), " ben-yehoyada ")'
 WORKSHEET_LINKS = re.compile(rb'<p class="chavruta-links">[^<]*(?:<a [^>]*>[^<]*</a>[^<]*){2}</p>(?=</main>)')
 
@@ -20,6 +20,12 @@ WORKSHEET_LINKS = re.compile(rb'<p class="chavruta-links">[^<]*(?:<a [^>]*>[^<]*
 def sefaria_url(href):
     url = urlsplit(href)
     return url.scheme == "https" and url.netloc in {"www.sefaria.org", "www.sefaria.org.il"} and url.path.strip("/")
+
+
+def ben_yehoyada_url(href):
+    url = urlsplit(href)
+    return sefaria_url(href) or (url.scheme == "https" and url.netloc == "github.com"
+                                and url.path.lower().startswith("/moriahise/ben-jehojada/blob/"))
 
 
 def extract(markup, sources_markup):
@@ -50,10 +56,14 @@ def extract(markup, sources_markup):
             lang: lines(essence[0], f'.//div[@class="paragraph-pair"]/p[@lang="{lang}"]')[0]
             for lang in ("en", "he")
         }
-        row["ben_yehoyada"]["sources"] = [
-            {"url": a.get("href"), **{lang: lines(a, f'.//*[@lang="{lang}"]')[0] for lang in ("en", "he")}}
-            for a in essence[0].xpath('./p[@class="provenance"]/a[@href]') if sefaria_url(a.get("href"))
-        ]
+        citations = []
+        for paragraph in essence[0].xpath('./p[@class="provenance"]'):
+            for citation in paragraph.xpath('./a[@href]') or [paragraph]:
+                href = citation.get("href", "")
+                labels = {lang: " ".join(lines(citation, f'.//*[@lang="{lang}"]')) for lang in ("en", "he")}
+                if all(labels.values()):
+                    citations.append({**labels, "url": href if ben_yehoyada_url(href) else ""})
+        row["ben_yehoyada"]["sources"] = citations
     return row
 
 

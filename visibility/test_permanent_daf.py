@@ -16,7 +16,7 @@ class PermanentSheets(unittest.TestCase):
     def test_release_retry_and_source_change(self):
         slug = "cycle-15-berakhot-2"
         markup = b'''<main><div class="source-heading"><h3><i lang="en">2a</i><i lang="he">2a</i></h3><a href="https://www.sefaria.org/Berakhot_2a"></a></div>
-<section class="lesson-section ben-yehoyada"><div class="paragraph-pair"><p lang="en">Essence</p><p lang="he">Essence HE</p></div><p class="provenance"><a href="https://www.sefaria.org/Ben_Yehoyada_on_Berakhot.2a.1"><span lang="en">Edition</span><span lang="he">Edition HE</span></a></p></section>
+<section class="lesson-section ben-yehoyada"><div class="paragraph-pair"><p lang="en">Essence</p><p lang="he">Essence HE</p></div><p class="provenance"><a href="https://github.com/Moriahise/Ben-Jehojada/blob/725300acffb0f17c0eaae9633565964fba2c9c64/Berakhot.txt#L8"><span lang="en">Edition</span><span lang="he">Edition HE</span></a></p></section>
 <div class="guiding-question"><p lang="en">Q</p><p lang="he">H</p></div><div class="paragraph-pair"><p lang="en">A</p><p lang="he">B</p></div>
 <section class="discussion"><li><i lang="en">D</i><i lang="he">E</i></li></section></main>'''
         source = b'<a href="https://www.sefaria.org/Berakhot_2a">2a</a>'
@@ -33,6 +33,7 @@ class PermanentSheets(unittest.TestCase):
         self.assertEqual(state["sheets"][slug]["en"]["reading"], "A")
         self.assertEqual(state["sheets"][slug]["ben_yehoyada"]["he"], "Essence HE")
         self.assertEqual(state["sheets"][slug]["ben_yehoyada"]["sources"][0]["en"], "Edition")
+        self.assertIn("/Moriahise/Ben-Jehojada/blob/", state["sheets"][slug]["ben_yehoyada"]["sources"][0]["url"])
         again, errors = refresh(entries,state,{slug:rev},lambda _: self.fail("refetched unchanged source"))
         self.assertEqual(again,state)
         retained, errors = refresh(entries,state,{slug:"1"*64},get)

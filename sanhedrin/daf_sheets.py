@@ -65,7 +65,7 @@ def ben_yehoyada_section(item, lang):
     if not item:
         return ""
     title = "The essence of Ben Yehoyada" if lang == "en" else "תמצית בן יהוידע"
-    sources = " · ".join(link(s["url"], s[lang]) for s in item["sources"])
+    sources = " · ".join(link(s["url"], s[lang]) if s["url"] else escape(s[lang]) for s in item["sources"])
     provenance = "<p><small>"+sources+"</small></p>" if sources else ""
     return "<section><h2>"+title+"</h2><p>"+escape(item[lang])+"</p>"+provenance+"</section>"
 
