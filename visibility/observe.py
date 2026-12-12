@@ -15,6 +15,36 @@ CHANNELS = {"moriah": "https://moriahise.github.io/Moriah/", "shiurim": run.SHIU
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
 
+def audit_daf_archive(fetch, editions, sitemap, observed_on):
+    slugs = {row[0] for row in editions.values()}
+    manifest = json.loads(fetch(run.BASE + "/learn/daf-sheets.json"))
+    if not isinstance(manifest, list) or not all(isinstance(slug, str) for slug in manifest):
+        raise ValueError("Invalid permanent Daf Yomi manifest")
+    published = set(manifest)
+    if len(published) != len(manifest) or not published <= slugs:
+        raise ValueError("Permanent Daf Yomi manifest and catalogue disagree")
+
+    today = observed_on.isoformat()
+    since = (observed_on - dt.timedelta(days=7)).isoformat()
+    recent = [(date, row[0]) for date, row in sorted(editions.items()) if since <= date <= today]
+    sample = next((slug for _, slug in reversed(recent) if slug in published), None)
+    for lang in run.LANGS:
+        prefix = f"/learn/{lang}/daf-yomi/"
+        archive = html.fromstring(fetch(run.BASE + prefix + "archive/"))
+        paths = {prefix + slug + "/" for slug in published}
+        if (set(archive.xpath("//main/ul/li/a/@href")) != paths
+                or not {run.BASE + path for path in paths} <= sitemap):
+            raise ValueError(f"Daf Yomi archive, manifest and sitemap disagree for {lang}")
+        if sample:
+            url = run.BASE + prefix + sample + "/"
+            worksheet = html.fromstring(fetch(url))
+            if (worksheet.get("lang") != lang or worksheet.xpath('//link[@rel="canonical"]/@href') != [url]
+                    or not worksheet.xpath('//main//a[starts-with(@href,"https://www.sefaria.org")]')):
+                raise ValueError(f"Invalid deployed Daf Yomi worksheet: {url}")
+    return {"daf_permanent_editions": len(published), "daf_archive_missing": len(slugs - published),
+            "daf_recent_archive_gaps": [{"date": date, "slug": slug} for date, slug in recent if slug not in published]}
+
+
 def audit(fetch, observed_on):
     base = run.BASE
     revision = json.loads(fetch(base + "/learn/revision.json"))
@@ -73,7 +103,7 @@ def audit(fetch, observed_on):
             raise ValueError("Published daily chavruta data missing")
         row = editions.get(observed_on.isoformat())
         daf = {"daf_editions":len(editions), "daf_with_related_qa":len(matches),
-               "observed_date_has_daf":bool(row)}
+               "observed_date_has_daf":bool(row), **audit_daf_archive(fetch, editions, sitemap, observed_on)}
     return {**daf, "observed_on": observed_on.isoformat(), "learning_pages": len(revision),
             "sitemap_urls": len(sitemap), "feed_entries": counts, "public_links": channels}
 
@@ -131,6 +161,13 @@ def main():
     print(json.dumps(result, ensure_ascii=False, indent=2))
     if not all(ok for channel in result["public_links"].values() for ok in channel.values()):
         raise SystemExit("An inbound link is missing from a published study channel.")
+    if gaps := result.get("daf_recent_archive_gaps"):
+        message = "Permanent Daf Yomi worksheets missing from the deployed site: " + ", ".join(
+            gap["date"] + " " + gap["slug"] for gap in gaps)
+        if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+            with open(summary, "a", encoding="utf-8") as report:
+                print(message, file=report)
+        raise SystemExit(message)
 
 
 if __name__ == "__main__":

@@ -61,6 +61,15 @@ def library_section(hits, dataout, lang, plain):
     return "<section><h2>"+title+"</h2>"+"".join(sections)+"</section>"
 
 
+def ben_yehoyada_section(item, lang):
+    if not item:
+        return ""
+    title = "The essence of Ben Yehoyada" if lang == "en" else "תמצית בן יהוידע"
+    sources = " · ".join(link(s["url"], s[lang]) for s in item["sources"])
+    provenance = "<p><small>"+sources+"</small></p>" if sources else ""
+    return "<section><h2>"+title+"</h2><p>"+escape(item[lang])+"</p>"+provenance+"</section>"
+
+
 def write_sheets(root, out, dataout, entries, matches, plain):
     source = root/"visibility/daf-sheets.json"
     if not source.is_file():
@@ -91,7 +100,8 @@ def write_sheets(root, out, dataout, entries, matches, plain):
             sources = "".join("<li>"+link(s["url"],s[lang])+"</li>" for s in row["sources"])
             related = library_section(matches.get(slug.split("-",2)[2], []), dataout, lang, plain)
             body = ("<p>"+escape(daf_en if en else daf_he)+' · <time>'+escape(date)+'</time></p><h2>'+
-                    escape(item["question"])+'</h2><p>'+escape(item["reading"])+'</p><h2>'+
+                    escape(item["question"])+'</h2><p>'+escape(item["reading"])+'</p>'+
+                    ben_yehoyada_section(row.get("ben_yehoyada"), lang)+'<h2>'+
                     ("Discuss together" if en else "שאלה לחברותא")+'</h2><p>'+escape(item["discuss"])+'</p><h2>'+
                     ("Read the sources" if en else "עיון במקורות")+'</h2><ul>'+sources+'</ul><p>'+
                     link(DAF+slug+"/","Full shiur" if en else "השיעור המלא")+" · "+

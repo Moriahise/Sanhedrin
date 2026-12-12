@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from urllib.parse import urlsplit
 
 from lxml import html
 from daf_sync import extract, refresh
@@ -15,6 +16,7 @@ class PermanentSheets(unittest.TestCase):
     def test_release_retry_and_source_change(self):
         slug = "cycle-15-berakhot-2"
         markup = b'''<main><div class="source-heading"><h3><i lang="en">2a</i><i lang="he">2a</i></h3><a href="https://www.sefaria.org/Berakhot_2a"></a></div>
+<section class="lesson-section ben-yehoyada"><div class="paragraph-pair"><p lang="en">Essence</p><p lang="he">Essence HE</p></div><p class="provenance"><a href="https://www.sefaria.org/Ben_Yehoyada_on_Berakhot.2a.1"><span lang="en">Edition</span><span lang="he">Edition HE</span></a></p></section>
 <div class="guiding-question"><p lang="en">Q</p><p lang="he">H</p></div><div class="paragraph-pair"><p lang="en">A</p><p lang="he">B</p></div>
 <section class="discussion"><li><i lang="en">D</i><i lang="he">E</i></li></section></main>'''
         source = b'<a href="https://www.sefaria.org/Berakhot_2a">2a</a>'
@@ -22,10 +24,14 @@ class PermanentSheets(unittest.TestCase):
         entries = {"2030-01-01":[slug]}
         old = {"baseline":[], "sheets":{}}
         def get(url):
-            return source if url.endswith("sources/") else markup
+            self.assertTrue(urlsplit(url).query.startswith("chavruta="))
+            return source if urlsplit(url).path.endswith("sources/") else markup
         state, errors = refresh(entries,old,{slug:rev},get,dt.date(2026,11,18))
         self.assertFalse(errors)
         self.assertEqual(state["sheets"][slug]["en"]["question"],"Q")
+        self.assertEqual(state["sheets"][slug]["en"]["reading"], "A")
+        self.assertEqual(state["sheets"][slug]["ben_yehoyada"]["he"], "Essence HE")
+        self.assertEqual(state["sheets"][slug]["ben_yehoyada"]["sources"][0]["en"], "Edition")
         again, errors = refresh(entries,state,{slug:rev},lambda _: self.fail("refetched unchanged source"))
         self.assertEqual(again,state)
         retained, errors = refresh(entries,state,{slug:"1"*64},get)
@@ -66,3 +72,19 @@ class PermanentSheets(unittest.TestCase):
                     self.assertTrue(doc.xpath('//main//blockquote/text()'))
                     self.assertTrue(doc.xpath('//a[starts-with(@href,"https://www.sefaria.org")]'))
                     self.assertTrue(doc.xpath('//a[starts-with(@href,"/qa.html?id=")]'))
+
+    def test_calendar_gaps_take_priority_over_backlog_and_are_retried(self):
+        today = dt.date(2026, 12, 12)
+        daily = "cycle-14-arakhin-25"
+        historical = {str(today - dt.timedelta(days=45 + i)): [f"cycle-15-berakhot-{i + 2}"]
+                      for i in range(80)}
+        entries = {**historical, str(today): [daily]}
+        revisions = {slug: "a" * 64 for slug, in entries.values()}
+        previous = {"baseline": [daily], "sheets": {}, "retried": {daily: str(today - dt.timedelta(days=1))}}
+        state, failures = refresh(entries, previous, revisions, lambda url: b"", today)
+        attempted = {slug for slug, _ in failures}
+        self.assertIn(daily, attempted)
+        self.assertEqual(len(failures), 64)
+        _, later = refresh(entries, state, revisions, lambda url: b"", today + dt.timedelta(days=1))
+        self.assertIn(daily, {slug for slug, _ in later})
+        self.assertEqual(attempted | {slug for slug, _ in later}, set(revisions))

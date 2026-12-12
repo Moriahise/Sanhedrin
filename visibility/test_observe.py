@@ -26,6 +26,9 @@ class ObservationTests(unittest.TestCase):
     def test_audit_checks_both_languages_and_detects_broken_canonical(self):
         files = run.render(run.CONFIG)
         files["learn/daf-related.json"] = b'{"bekhorot-61":[["example","Bekhorot 61","en",true]]}'
+        files["learn/daf-sheets.json"] = b'[]'
+        for lang in run.LANGS:
+            files[f"learn/{lang}/daf-yomi/archive/index.html"] = b'<main><ul></ul></main>'
         channel = b'<a href="https://shekhina.org/learn/en/">EN</a><a href="https://shekhina.org/learn/he/">HE</a>'
         def read(url):
             if url in observe.CHANNELS.values():
@@ -35,6 +38,7 @@ class ObservationTests(unittest.TestCase):
         day = dt.date(2026, 11, 18)
         current = observe.audit(read, day)
         self.assertTrue(all(current["public_links"]["moriah"].values()))
+        self.assertIn({"date": "2026-11-18", "slug": "cycle-14-bekhorot-61"}, current["daf_recent_archive_gaps"])
         path = "learn/he/index.html"
         files[path] = files[path].replace(b'rel="canonical"', b'rel="broken"')
         with self.assertRaisesRegex(ValueError, "/learn/he/"):

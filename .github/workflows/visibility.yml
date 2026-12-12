@@ -10,6 +10,7 @@ on:
       - '.github/workflows/visibility.yml'
   schedule:
     - cron: '37 1 * * *'
+    - cron: '37 9,17 * * *'
   workflow_dispatch:
   workflow_run:
     workflows: ["Publish durable library"]
@@ -25,6 +26,8 @@ jobs:
     if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    outputs:
+      daf_changed: ${{ steps.save.outputs.daf_changed }}
     permissions:
       contents: write
       issues: read
@@ -41,11 +44,12 @@ jobs:
           python visibility/run.py check
           python -m unittest discover -s visibility -p 'test_*.py'
       - name: Record changes already visible to readers
+        if: github.event.schedule != '37 9,17 * * *'
         id: notify
         continue-on-error: true
         run: python visibility/run.py notify
       - name: Update Google measurements when connected
-        if: github.event_name != 'workflow_run'
+        if: github.event_name != 'workflow_run' && github.event.schedule != '37 9,17 * * *'
         id: google
         continue-on-error: true
         env:
@@ -55,12 +59,12 @@ jobs:
           GSC_PROPERTY: ${{ vars.GSC_PROPERTY }}
         run: python visibility/run.py google
       - name: Read the published weekly lesson
-        if: github.event_name != 'workflow_run'
+        if: github.event_name != 'workflow_run' && github.event.schedule != '37 9,17 * * *'
         id: refresh
         continue-on-error: true
         run: python visibility/run.py refresh
       - name: Read the published weekly Zohar
-        if: github.event_name != 'workflow_run'
+        if: github.event_name != 'workflow_run' && github.event.schedule != '37 9,17 * * *'
         id: zohar
         continue-on-error: true
         run: python visibility/run.py zohar
@@ -75,12 +79,16 @@ jobs:
           python visibility/run.py check
           python -m unittest discover -s visibility -p 'test_*.py'
       - name: Check the public reading paths and distribution
+        if: github.event.schedule != '37 9,17 * * *'
         id: observe
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: python visibility/observe.py
       - name: Save only the supplement
+        id: save
+        env:
+          DAF_CHANGED: ${{ steps.daf.outputs.verified_change }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -91,9 +99,21 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh verified Shekhina discovery data'
             git push origin HEAD:main
+            if test "$DAF_CHANGED" = true; then printf 'daf_changed=true\n' >> "$GITHUB_OUTPUT"; fi
           fi
       - name: Report recoverable upstream failures
         if: steps.notify.outcome == 'failure' || steps.refresh.outcome == 'failure' || steps.google.outcome == 'failure' || steps.observe.outcome == 'failure' || steps.daf.outcome == 'failure' || steps.zohar.outcome == 'failure'
         run: |
           echo 'An upstream operation needs retry. The verified selection remains available.' >> "$GITHUB_STEP_SUMMARY"
           exit 1
+  publish-daf:
+    needs: maintain
+    if: ${{ always() && !cancelled() && needs.maintain.outputs.daf_changed == 'true' }}
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: write
+    steps:
+      - name: Publish newly verified bilingual Daf sheets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run library-pipeline.yml --repo "$GITHUB_REPOSITORY" --ref main

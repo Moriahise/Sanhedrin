@@ -120,7 +120,11 @@ def refresh(base=SHIURIM):
 
 
 def refresh_daf():
-    data = json.loads(request("https://moriahise.github.io/Daf-Yomi/data/catalogue.json"))
+    from daf_sync import DAF, EXTRACT_VERSION, refresh as refresh_sheets
+
+    # Use the same cache key for the two indexes and validate their edition IDs together.
+    index = f"?chavruta={int(time.time()) // 300}"
+    data = json.loads(request(DAF + "data/catalogue.json" + index))
     entries = {}
     for item in data["editions"]:
         day = dt.date.fromisoformat(item["target_shabbat"]).isoformat()
@@ -131,13 +135,26 @@ def refresh_daf():
         entries[day] = [slug, item["parashah"]["en"], item["parashah"]["he"], item["title"]["en"], item["title"]["he"]]
     if not entries:
         raise ValueError("Empty Daf Yomi collection")
-    from daf_sync import DAF, refresh as refresh_sheets
     path = CONFIG / "daf-sheets.json"
-    state, failures = refresh_sheets(entries, json.loads(path.read_text()),
-        json.loads(request(DAF + "data/chavruta-revisions.json")), request)
+    revisions = json.loads(request(DAF + "data/chavruta-revisions.json" + index))
+    previous = json.loads(path.read_text())
+    state, failures = refresh_sheets(entries, previous, revisions, request)
     save(path, state)
     save(CONFIG / "daf-catalogue.json", entries)
-    print("Verified bilingual Daf Yomi catalogue:", len(entries), "permanent editions:", len(state["sheets"]))
+    verified = len(state["sheets"])
+    current = sum(row["revision"] == revisions[slug] and row.get("extract_version") == EXTRACT_VERSION
+                  for slug, row in state["sheets"].items())
+    result = (f"Daf Yomi archive: {verified}/{len(entries)} permanent bilingual editions, "
+              f"{verified - len(previous['sheets']):+d} since the last run, "
+              f"{len(entries) - verified} missing, {verified - current} updates pending, "
+              f"{len(failures)} attempts to retry.")
+    print(result)
+    if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(summary, "a", encoding="utf-8") as report:
+            print(result, file=report)
+    if output := os.environ.get("GITHUB_OUTPUT"):
+        with open(output, "a", encoding="utf-8") as report:
+            print(f"verified_change={str(previous['sheets'] != state['sheets']).lower()}", file=report)
     if failures:
         raise ValueError(f"Will retry incomplete editions: {failures}")
 
