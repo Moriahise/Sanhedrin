@@ -1,38 +1,5 @@
 {
   "retried": {
-    "cycle-14-arakhin-10": "2026-12-12",
-    "cycle-14-arakhin-11": "2026-12-12",
-    "cycle-14-arakhin-12": "2026-12-12",
-    "cycle-14-arakhin-13": "2026-12-12",
-    "cycle-14-arakhin-14": "2026-12-12",
-    "cycle-14-arakhin-15": "2026-12-12",
-    "cycle-14-arakhin-16": "2026-12-12",
-    "cycle-14-arakhin-17": "2026-12-12",
-    "cycle-14-arakhin-18": "2026-12-12",
-    "cycle-14-arakhin-19": "2026-12-12",
-    "cycle-14-arakhin-2": "2026-12-12",
-    "cycle-14-arakhin-20": "2026-12-12",
-    "cycle-14-arakhin-21": "2026-12-12",
-    "cycle-14-arakhin-22": "2026-12-12",
-    "cycle-14-arakhin-23": "2026-12-12",
-    "cycle-14-arakhin-24": "2026-12-12",
-    "cycle-14-arakhin-25": "2026-12-12",
-    "cycle-14-arakhin-26": "2026-12-12",
-    "cycle-14-arakhin-27": "2026-12-12",
-    "cycle-14-arakhin-28": "2026-12-12",
-    "cycle-14-arakhin-29": "2026-12-12",
-    "cycle-14-arakhin-3": "2026-12-12",
-    "cycle-14-arakhin-30": "2026-12-12",
-    "cycle-14-arakhin-31": "2026-12-12",
-    "cycle-14-arakhin-32": "2026-12-12",
-    "cycle-14-arakhin-33": "2026-12-12",
-    "cycle-14-arakhin-34": "2026-12-12",
-    "cycle-14-arakhin-4": "2026-12-12",
-    "cycle-14-arakhin-5": "2026-12-12",
-    "cycle-14-arakhin-6": "2026-12-12",
-    "cycle-14-arakhin-7": "2026-12-12",
-    "cycle-14-arakhin-8": "2026-12-12",
-    "cycle-14-arakhin-9": "2026-12-12",
     "cycle-14-bekhorot-38": "2026-12-12",
     "cycle-14-bekhorot-39": "2026-12-12",
     "cycle-14-bekhorot-40": "2026-12-12",
@@ -50,13 +17,6 @@
     "cycle-14-bekhorot-52": "2026-12-12",
     "cycle-14-bekhorot-53": "2026-12-12",
     "cycle-14-bekhorot-54": "2026-12-12",
-    "cycle-14-bekhorot-55": "2026-12-12",
-    "cycle-14-bekhorot-56": "2026-12-12",
-    "cycle-14-bekhorot-57": "2026-12-12",
-    "cycle-14-bekhorot-58": "2026-12-12",
-    "cycle-14-bekhorot-59": "2026-12-12",
-    "cycle-14-bekhorot-60": "2026-12-12",
-    "cycle-14-bekhorot-61": "2026-12-12",
     "cycle-14-keritot-2": "2026-12-12",
     "cycle-14-keritot-3": "2026-12-12",
     "cycle-14-keritot-4": "2026-12-12",
@@ -72,7 +32,6 @@
     "cycle-14-temurah-17": "2026-12-12",
     "cycle-14-temurah-18": "2026-12-12",
     "cycle-14-temurah-19": "2026-12-12",
-    "cycle-14-temurah-2": "2026-12-12",
     "cycle-14-temurah-20": "2026-12-12",
     "cycle-14-temurah-21": "2026-12-12",
     "cycle-14-temurah-22": "2026-12-12",
@@ -83,15 +42,11 @@
     "cycle-14-temurah-27": "2026-12-12",
     "cycle-14-temurah-28": "2026-12-12",
     "cycle-14-temurah-29": "2026-12-12",
-    "cycle-14-temurah-3": "2026-12-12",
     "cycle-14-temurah-30": "2026-12-12",
     "cycle-14-temurah-31": "2026-12-12",
     "cycle-14-temurah-32": "2026-12-12",
     "cycle-14-temurah-33": "2026-12-12",
     "cycle-14-temurah-34": "2026-12-12",
-    "cycle-14-temurah-4": "2026-12-12",
-    "cycle-14-temurah-5": "2026-12-12",
-    "cycle-14-temurah-6": "2026-12-12",
     "cycle-14-temurah-7": "2026-12-12",
     "cycle-14-temurah-8": "2026-12-12",
     "cycle-14-temurah-9": "2026-12-12",
@@ -543,17 +498,23 @@
   },
   "sheets": {
     "cycle-14-arakhin-10": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada reads the question about Hallel on Chanukah as a question about honoring Rosh Hashanah and Yom Kippur. Reciting Hallel on a rabbinic festival could make it appear to outrank those Torah festivals, on which Hallel is omitted. He compares this concern to the Levush’s explanation that full Hallel on the intermediate days of Pesach would make them appear greater than the seventh day of Pesach. Chanukah has its own reason for Hallel, the miracle it commemorates, so the comparison of rank falls away.",
+        "he": "בן יהוידע מפרש את הקושיה על אמירת הלל בחנוכה כקושיה מצד כבודם של ראש השנה ויום הכיפורים. אמירת הלל בחג מדרבנן עלולה להיראות כאילו מעלתו גדולה ממעלת מועדי התורה הללו, שאין אומרים בהם הלל. הוא מדמה זאת לטעם הלבוש, שאילו גמרו את ההלל בחול המועד פסח היה נראה שימי חול המועד עדיפים על יום טוב השביעי של פסח. בחנוכה אומרים הלל משום הנס, וטעם זה מסלק את החשש לזלזול במועדים.",
+        "sources": []
+      },
       "en": {
         "discuss": "Why might the Torah want the simple reed rather than the gold-plated pipe?",
         "question": "How many blasts and instruments were in the Temple, on which days was the flute played, and why is Hallel said on some days and not others?",
-        "reading": "Ben Yehoyada reads the question about Hallel on Chanukah as a question about honoring Rosh Hashanah and Yom Kippur. Reciting Hallel on a rabbinic festival could make it appear to outrank those Torah festivals, on which Hallel is omitted. He compares this concern to the Levush’s explanation that full Hallel on the intermediate days of Pesach would make them appear greater than the seventh day of Pesach. Chanukah has its own reason for Hallel, the miracle it commemorates, so the comparison of rank falls away."
+        "reading": "Rebbi’s calculation is completed: if the added month is thirty days and last year both were full, the difference is made up. Rabbi Shimon son of Rebbi was called “the lamp of Israel” for this."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע התורה עשויה להעדיף את הקנה הפשוט על פני האבוב המצופה זהב?",
         "question": "כמה תקיעות וכלים היו במקדש, באילו ימים הכה החליל, ומדוע אומרים הלל בימים מסוימים ולא באחרים?",
-        "reading": "בן יהוידע מפרש את הקושיה על אמירת הלל בחנוכה כקושיה מצד כבודם של ראש השנה ויום הכיפורים. אמירת הלל בחג מדרבנן עלולה להיראות כאילו מעלתו גדולה ממעלת מועדי התורה הללו, שאין אומרים בהם הלל. הוא מדמה זאת לטעם הלבוש, שאילו גמרו את ההלל בחול המועד פסח היה נראה שימי חול המועד עדיפים על יום טוב השביעי של פסח. בחנוכה אומרים הלל משום הנס, וטעם זה מסלק את החשש לזלזול במועדים."
+        "reading": "חשבון רבי מושלם: עיבור שנה שלושים, ואשתקד עשינו שניהם מלאים, דל תלתא לבהדי תלתא וקם ליה בדוכתיה. רבי אמר לו: נר ישראל, כן הוה."
       },
-      "revision": "4db0cd6b4c8b2e26d956acbc944ae9fd4d00730053e4a1de19729f344b67c447",
+      "revision": "191e876807f7b0bb101005f72a83bb4098b13fe79be948d99299e4ddf8019258",
       "sources": [
         {
           "en": "Arakhin 10a",
@@ -568,17 +529,23 @@
       ]
     },
     "cycle-14-arakhin-11": {
+      "ben_yehoyada": {
+        "en": "When the Gemara calls the Levites’ song service in the Name, Ben Yehoyada hears the Name within the word shirah itself. Its letters can be read as shir Y–H, sing Y–H. Likewise, the letters of avodah can be read as avod V–H, serve V–H. Song and the Temple service bring the two halves together. The Gemara singles out song as service in the Name because Y–H may itself stand as a Divine Name.",
+        "he": "כשהגמרא מכנה את שירת הלויים שירות בשם, בן יהוידע מוצא את השם בתיבת ״שירה״ עצמה, הנקראת ״שר י־ה״. גם תיבת ״עבודה״ נדרשת ״עבד ו־ה״. השירה ועבודת המקדש מצטרפות אפוא להשלמת שם הוי״ה. הגמרא מייחדת את הכינוי ״שירות שבשם״ לשירה, מפני שי־ה שבאותיותיה הוא שם קדוש בפני עצמו.",
+        "sources": []
+      },
       "en": {
         "discuss": "Why is song considered “service with joy”?",
         "question": "Is the song in the Temple a Torah obligation, is it essential to the offering, and who may sing?",
-        "reading": "When the Gemara calls the Levites’ song service in the Name, Ben Yehoyada hears the Name within the word shirah itself. Its letters can be read as shir Y–H, sing Y–H. Likewise, the letters of avodah can be read as avod V–H, serve V–H. Song and the Temple service bring the two halves together. The Gemara singles out song as service in the Name because Y–H may itself stand as a Divine Name."
+        "reading": "Rava bar Sheila in the name of Rav Mattana in Shmuel’s name: the magrefa in the Temple had ten holes, each producing ten kinds of music, a hundred in all; a baraita says a thousand. Rav Naḥman bar Yitzḥak says the baraita exaggerates."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע השירה נחשבת \"עבודה בשמחה\"?",
         "question": "האם השירה במקדש מן התורה, האם היא מעכבת את הקרבן, ומי רשאי לשיר?",
-        "reading": "כשהגמרא מכנה את שירת הלויים שירות בשם, בן יהוידע מוצא את השם בתיבת ״שירה״ עצמה, הנקראת ״שר י־ה״. גם תיבת ״עבודה״ נדרשת ״עבד ו־ה״. השירה ועבודת המקדש מצטרפות אפוא להשלמת שם הוי״ה. הגמרא מייחדת את הכינוי ״שירות שבשם״ לשירה, מפני שי־ה שבאותיותיה הוא שם קדוש בפני עצמו."
+        "reading": "רבא בר שילא אמר רב מתנה אמר שמואל: מגרפה היתה במקדש, ועשרה נקבים היו בה, כל אחד מוציא עשרה מיני זמר, ונמצאת כולה מוציאה מאה; במתניתא תנא אלף. רב נחמן בר יצחק אומר: מתניתא גוזמא."
       },
-      "revision": "c39a5d024eb3929ac67880f83b999364907fd77c7ed1fe217b87496eae9b8ba2",
+      "revision": "9354d6526792e6fb049d0137e78540f429720a6a728b1d504a623e66f0edda34",
       "sources": [
         {
           "en": "Arakhin 11a",
@@ -598,12 +565,13 @@
         "question": "Do libations brought alone require song, and how does the Gemara calculate that both Temples fell in the year after a Sabbatical year?",
         "reading": "They asked whether libations brought alone require song: since song is said only over wine, perhaps yes, or perhaps only over eating and drinking together. The proof from the song as the Temple fell is deflected again: it was a lament, or song not over an offering, following Reish Lakish."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מה מלמד \"מגלגלין זכות ליום זכאי\" על ההיסטוריה?",
         "question": "האם נסכים הבאים בפני עצמם טעונים שירה, וכיצד הגמרא מחשבת ששני הבתים חרבו במוצאי שביעית?",
         "reading": "איבעיא להו: נסכים הבאים בפני עצמם טעונים שירה? הואיל ואין אומרים שירה אלא על היין, אפשר שכן, או שמא רק על אכילה ושתייה יחד. הראיה מן השירה בשעת החורבן נדחית שוב: אילייא היתה, או שירה שלא על הקרבן, כריש לקיש."
       },
-      "revision": "6e5b01aa69609df4a59921abdd39aa00ff82ba7059b5074e9d5438beb13e5993",
+      "revision": "7dbc5497b0022e3a9e42d352b21ce2a3961c1735a64574c689c5da50ed5bc151",
       "sources": [
         {
           "en": "Arakhin 12a",
@@ -618,17 +586,23 @@
       ]
     },
     "cycle-14-arakhin-13": {
+      "ben_yehoyada": {
+        "en": "Why does the kinnor of the messianic era have eight strings? Ben Yehoyada takes the eighth string as an allusion to Binah, the eighth sefirah. Its fifty gates will shine in that era, bringing the fullness of freedom from the Angel of Death and from subjugation to foreign kingdoms. He finds a second allusion in the letters of kinnor. Rearranged as ner kaf-vav, they suggest a lamp of twenty-six, the numerical value of the Divine Name that will shine in its fullness.",
+        "he": "מדוע יהיו בכינור של ימות המשיח שמונה נימין? בן יהוידע רואה בנימה השמינית רמז לבינה, הספירה השמינית. חמישים שעריה יאירו באותה שעה ויביאו שלמות של חירות ממלאך המוות ומשעבוד מלכויות. הוא מוצא רמז נוסף באותיות ״כנור״, המצטרפות ל״נר כ״ו״, כלומר אורו של שם הוי״ה העולה כ״ו בגימטרייה ויאיר בשלמותו.",
+        "sources": []
+      },
       "en": {
         "discuss": "What does Kalev’s age teach about the conquest?",
         "question": "How many lambs, instruments and levites were required in the Temple, and how are valuations both lenient and stringent?",
-        "reading": "Why does the kinnor of the messianic era have eight strings? Ben Yehoyada takes the eighth string as an allusion to Binah, the eighth sefirah. Its fifty gates will shine in that era, bringing the fullness of freedom from the Angel of Death and from subjugation to foreign kingdoms. He finds a second allusion in the letters of kinnor. Rearranged as ner kaf-vav, they suggest a lamp of twenty-six, the numerical value of the Divine Name that will shine in its fullness."
+        "reading": "The watches are resolved: “and so the second” refers to the other details. Rav Ashi says the six years until Ezra came up and sanctified the Land are not counted, since the work on the House ceased and it was completed in the sixth year of Daryavesh, and Ezra came the next year."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מה מלמד גילו של כלב על הכיבוש?",
         "question": "כמה טלאים, כלי שיר ולוים נדרשו במקדש, וכיצד יש בערכין להקל ולהחמיר?",
-        "reading": "מדוע יהיו בכינור של ימות המשיח שמונה נימין? בן יהוידע רואה בנימה השמינית רמז לבינה, הספירה השמינית. חמישים שעריה יאירו באותה שעה ויביאו שלמות של חירות ממלאך המוות ומשעבוד מלכויות. הוא מוצא רמז נוסף באותיות ״כנור״, המצטרפות ל״נר כ״ו״, כלומר אורו של שם הוי״ה העולה כ״ו בגימטרייה ויאיר בשלמותו."
+        "reading": "המשמרות מתיישבות: \"וכן בשנייה\" נאמר על שאר הפרטים. רב אשי אומר שאותן שש שנים עד דסליק עזרא ומקדיש לא קא חשיב להו, שהרי בטלה עבידת בית אלהא, והבית הושלם בשנת שש לדריוש, ועזרא עלה בשנה שלאחריה."
       },
-      "revision": "f3ebb36b6fe031035db668dc196ffe9a1bc49d61f3a48b459f011d7f25aa4df4",
+      "revision": "4b47133c1c3f547c7d8fe0c6fe5b4696dbcd996aacf07b092a9c0b3c0b95f88a",
       "sources": [
         {
           "en": "Arakhin 13a",
@@ -648,12 +622,13 @@
         "question": "Why does the Torah fix certain payments regardless of value, and what is included beyond the fixed sum?",
         "reading": "The Mishna mentions only Israel to teach incidentally, as Rav Yehuda in Rav’s name says, that one may not say “how handsome is this gentile.” Alternatively, the Mishna speaks of one nation, or anticipates the ancestral field, which a gentile does not have. Later authorities discuss praising and blessing idolaters."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע התורה עשויה לאסור לשבח את יופיו של גוי?",
         "question": "מדוע התורה קובעת תשלומים מסוימים בלי קשר לשווי, ומה נכלל מעבר לסכום הקצוב?",
         "reading": "המשנה מזכירה רק ישראל כדי ללמד אגב אורחא, כדברי רב יהודה אמר רב, שאסור לאדם לומר \"כמה נאה גוי זה\". ואיבעית אימא המשנה עוסקת באומה אחת, או מקדימה את שדה אחוזה, שאין לגוי. פוסקים מאוחרים דנים בשבח ובברכת עובדי עבודה זרה."
       },
-      "revision": "25506ea9047b1ef6de3ea96408fd1a073a271f92709c37e4af002f8b3f74ed34",
+      "revision": "57b8417a4ea2219eac5200b3cd4405a0bfee43090517b0d566cdbc007cad0993",
       "sources": [
         {
           "en": "Arakhin 14a",
@@ -668,17 +643,23 @@
       ]
     },
     "cycle-14-arakhin-15": {
+      "ben_yehoyada": {
+        "en": "Why does the Gemara compare lashon hara specifically to an arrow? Ben Yehoyada points to the quietness of the arrow. A gun can also strike at a distance, yet its flash and report draw attention to the shot. An arrow can reach its target without such signs. So too a speaker can do harm from afar while the hearers detect no malice in the words. The concealed tongue, he adds, gives this kind of speech its name, lashon hara.",
+        "he": "מדוע מדמה הגמרא לשון הרע דווקא לחץ? בן יהוידע עומד על שקט פעולתו של החץ. אף קנה רובה פוגע למרחוק, אלא שהאש והקול מגלים את הירייה. החץ יכול להגיע למטרתו בלא סימנים אלה. כך עלול המדבר להזיק מרחוק בעוד השומעים אינם חשים שום רעה בדבריו. משום כך, הוא מוסיף, נקרא דיבור זה ״לשון הרע״ על שם הלשון הנסתרת.",
+        "sources": []
+      },
       "en": {
         "discuss": "Why is speech judged more severely than action?",
         "question": "Why is one who speaks harm judged more severely than one who acts, and what is the remedy for evil speech?",
-        "reading": "Why does the Gemara compare lashon hara specifically to an arrow? Ben Yehoyada points to the quietness of the arrow. A gun can also strike at a distance, yet its flash and report draw attention to the shot. An arrow can reach its target without such signs. So too a speaker can do harm from afar while the hearers detect no malice in the words. The concealed tongue, he adds, gives this kind of speech its name, lashon hara."
+        "reading": "Rav Zeira’s further suggestion is rejected by Abaye, who learns from “because he afflicted her” that there is shame and depreciation; Rava learns it from “the man shall give fifty,” which covers only the act itself."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע הדיבור נידון בחומרה רבה יותר מן המעשה?",
         "question": "מדוע האומר בפיו חמור מן העושה מעשה, ומה תקנתו של המספר לשון הרע?",
-        "reading": "מדוע מדמה הגמרא לשון הרע דווקא לחץ? בן יהוידע עומד על שקט פעולתו של החץ. אף קנה רובה פוגע למרחוק, אלא שהאש והקול מגלים את הירייה. החץ יכול להגיע למטרתו בלא סימנים אלה. כך עלול המדבר להזיק מרחוק בעוד השומעים אינם חשים שום רעה בדבריו. משום כך, הוא מוסיף, נקרא דיבור זה ״לשון הרע״ על שם הלשון הנסתרת."
+        "reading": "הצעתו הנוספת של רב זעירא נדחית על ידי אביי, הלומד מ\"תחת אשר ענה\" שיש בושת ופגם; רבא לומד זאת מ\"ונתן האיש השוכב עמה חמשים\", שהם הנאת שכיבה בלבד."
       },
-      "revision": "974000bd432774aa390af8e3d7b992bf60b8de14c69fec5e1b7077b8fe8d6abb",
+      "revision": "fdd84e66fbc257de36db37e0db045effcb3fd78cccdacbe7e56b12daad740d62",
       "sources": [
         {
           "en": "Arakhin 15a",
@@ -693,17 +674,23 @@
       ]
     },
     "cycle-14-arakhin-16": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada hears Rabbi Elazar ben Azaryah’s question about who knows how to give rebuke as a demand on the speaker. A person addressing the community should ask, “How can we do this?” The word “we” makes the shortcoming a shared concern. He points to Reuven, who said “Let us not take his life,” including himself when he addressed his brothers even though he had no wish to kill Yosef. Such language gives listeners room to hear the rebuke without feeling that the speaker has set himself above them.",
+        "he": "בן יהוידע מפרש את תמיהתו של רבי אלעזר בן עזריה אם יש מי שיודע להוכיח כתביעה כלפי המוכיח עצמו. הפונה אל הציבור יאמר ״איך נעשה כך?״ ויכלול את עצמו בחיסרון שעליו הוא מדבר. כך נהג ראובן באמרו לאחיו ״לא נכנו נפש״. הוא כלל את עצמו עמהם אף שלא עלתה על דעתו להרוג את יוסף. בלשון כזו יכולים השומעים לקבל את התוכחה בלי להרגיש שהמוכיח מעמיד את עצמו מעליהם.",
+        "sources": []
+      },
       "en": {
         "discuss": "Why might praising someone in public cause harm?",
         "question": "For which sins do plagues come, what atones for evil speech, and how far must one go in rebuking another?",
-        "reading": "Ben Yehoyada hears Rabbi Elazar ben Azaryah’s question about who knows how to give rebuke as a demand on the speaker. A person addressing the community should ask, “How can we do this?” The word “we” makes the shortcoming a shared concern. He points to Reuven, who said “Let us not take his life,” including himself when he addressed his brothers even though he had no wish to kill Yosef. Such language gives listeners room to hear the rebuke without feeling that the speaker has set himself above them."
+        "reading": "Rabba bar Rav Huna says what is said before three is not evil speech, since your friend has a friend. Rav Dimi explains “one who blesses his friend loudly” as a guest who praises his host in the market, so that people come and impose on him; one should not speak of another’s good, for it leads to harm. Later authorities discuss subtle forms of evil speech."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע שבח בפרהסיא עשוי לגרום נזק?",
         "question": "על אילו חטאים באים נגעים, מה מכפר על לשון הרע, ועד היכן חייבים להוכיח?",
-        "reading": "בן יהוידע מפרש את תמיהתו של רבי אלעזר בן עזריה אם יש מי שיודע להוכיח כתביעה כלפי המוכיח עצמו. הפונה אל הציבור יאמר ״איך נעשה כך?״ ויכלול את עצמו בחיסרון שעליו הוא מדבר. כך נהג ראובן באמרו לאחיו ״לא נכנו נפש״. הוא כלל את עצמו עמהם אף שלא עלתה על דעתו להרוג את יוסף. בלשון כזו יכולים השומעים לקבל את התוכחה בלי להרגיש שהמוכיח מעמיד את עצמו מעליהם."
+        "reading": "רבה בר רב הונא אומר שכל מילתא דמיתאמרא באפי תלתא לית בה משום לישנא בישא, שחברך חברא אית ליה. רב דימי מפרש \"מברך רעהו בקול גדול\" באורח המשבח את מארחו בשוק, ובאים אנשים ומטריחים אותו; לעולם אל יספר אדם בטובתו של חבירו, שמתוכה בא לידי רעתו. פוסקים מאוחרים דנים בצורות דקות של לשון הרע."
       },
-      "revision": "79bb88a6d80f1559132531a432e83572d04a5e7f46e5947aebcefecfa2b7d400",
+      "revision": "80790cbea09a69e2999067e354087a7d30f657046ce012ac6d1bff991387763b",
       "sources": [
         {
           "en": "Arakhin 16a",
@@ -717,18 +704,97 @@
         }
       ]
     },
+    "cycle-14-arakhin-17": {
+      "en": {
+        "discuss": "Why might even the patriarchs be unable to stand in judgment?",
+        "question": "Whose means determine the payment of a valuation or an offering, and what happens when a person’s wealth changes?",
+        "reading": "In the West they say one who passes forty days without suffering, punishment awaits him. Rabbi Eliezer the Great says if God came in judgment with Avraham, Yitzḥak and Yaakov, they could not stand before His rebuke."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע אפילו האבות לא היו יכולים לעמוד בדין?",
+        "question": "לפי השגת ידו של מי נקבע תשלום הערך או הקרבן, ומה קורה כשמצבו של אדם משתנה?",
+        "reading": "במערבא אמרי שכל שעברו עליו ארבעים יום בלא יסורין, פורענות מזדמנת לו. רבי אליעזר הגדול אומר: אלמלא בא הקדוש ברוך הוא עם אברהם, יצחק ויעקב בדין, אין יכולין לעמוד מפני תוכחה."
+      },
+      "revision": "24eb10cb206e57727191427ffe77d6738db92cf89b450cce2f8a36792833753b",
+      "sources": [
+        {
+          "en": "Arakhin 17a",
+          "he": "ערכין י״ז א",
+          "url": "https://www.sefaria.org/Arakhin_17a"
+        },
+        {
+          "en": "Arakhin 17b",
+          "he": "ערכין י״ז ב",
+          "url": "https://www.sefaria.org/Arakhin_17b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-18": {
+      "en": {
+        "discuss": "Why must a witness be fit at both start and end?",
+        "question": "Whose age and sex determine a valuation, at what moment is it fixed, and how are the Torah’s years counted?",
+        "reading": "A witness who knew testimony, became a son-in-law and his wife died, or became deaf, blind or insane and recovered, is fit, as long as he was fit at start and end. There the verse ties it to seeing and telling; “and he is a witness” teaches that one who adjures a group without singling out his witnesses does not obligate them."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע עד צריך להיות כשר בתחילתו ובסופו?",
+        "question": "גילו ומינו של מי קובעים את הערך, באיזה רגע הוא נקבע, וכיצד נמנות השנים בתורה?",
+        "reading": "עד שהיה יודע לו עדות ונעשה חתנו ואחר כך מתה בתו, או פקח ונתחרש, פתוח ונסתמא, שפוי ונשתטה וחזר, כשר, ובלבד שתחילתו וסופו בכשרות. התם הכתוב תלה בראייה ובהגדה; \"והוא עד\" מלמד שהמשביע סיאה של בני אדם ולא ייחד עידיו, אינם חייבים."
+      },
+      "revision": "75be7882673f224f96516dc76d8f473156d831a73d248d9b0dae0fbaa9954e76",
+      "sources": [
+        {
+          "en": "Arakhin 18a",
+          "he": "ערכין י״ח א",
+          "url": "https://www.sefaria.org/Arakhin_18a"
+        },
+        {
+          "en": "Arakhin 18b",
+          "he": "ערכין י״ח ב",
+          "url": "https://www.sefaria.org/Arakhin_18b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-19": {
+      "en": {
+        "discuss": "Why might an old woman be considered a treasure in the house?",
+        "question": "What must one give for pledging one’s weight, height or limb, and how is a hand’s value assessed?",
+        "reading": "A woman in old age keeps a third of her value, while a man does not; Ḥizkiya cites the saying: an old man in the house is a burden, an old woman in the house is a treasure. Thus ends the chapter on means."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע זקנה עשויה להיחשב סימא בביתא?",
+        "question": "מה נותן מי שאמר \"משקלי\", \"קומתי\" או \"ידי עלי\", וכיצד שמים את דמי היד?",
+        "reading": "אשה כשמזקינה קיימת אתילתא, ואיש אינו קיים; חזקיה מביא את האמרה: סבא בביתא פאחא בביתא, סבתא בביתא סימא בביתא. בכך מסתיים פרק השג יד."
+      },
+      "revision": "77965e611d0e844a66576c8ec1c3161feb0bcccae0e30309b972bed1dbc3faf0",
+      "sources": [
+        {
+          "en": "Arakhin 19a",
+          "he": "ערכין י״ט א",
+          "url": "https://www.sefaria.org/Arakhin_19a"
+        },
+        {
+          "en": "Arakhin 19b",
+          "he": "ערכין י״ט ב",
+          "url": "https://www.sefaria.org/Arakhin_19b"
+        }
+      ]
+    },
     "cycle-14-arakhin-2": {
       "en": {
         "discuss": "Why are a tumtum and androgynos excluded only from being valued?",
         "question": "Who can pledge a valuation, who can be valued, and what does the word “all” come to include?",
         "reading": "All may pledge a valuation and be valued, vow and be vowed: kohanim, levites and Israelites, women and slaves. A tumtum and an androgynos may vow, be vowed and pledge, but are not valued, for only a definite male or female is valued. A deaf-mute, an insane person and a minor may be vowed and valued, but may not vow or pledge, for they lack understanding. Later authorities discuss when a woman or a slave actually pays."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע טומטום ואנדרוגינוס ממועטים רק מן הנערכין?",
         "question": "מי יכול להעריך, מי יכול להיערך, ומה באה המילה \"הכל\" לרבות?",
         "reading": "הכל מעריכין ונערכין, נודרין ונידרין: כהנים, לוים וישראלים, נשים ועבדים. טומטום ואנדרוגינוס נודרין ונידרין ומעריכין, אבל לא נערכין, שאינו נערך אלא זכר ודאי ונקבה ודאית. חרש, שוטה וקטן נידרין ונערכין, אבל לא נודרין ולא מעריכין, מפני שאין בהם דעת. פוסקים מאוחרים דנים מתי אשה ועבד משלמים בפועל."
       },
-      "revision": "6b103eaf41cc81d42dade2091b7a622b13e579ed18099c4969d3a8e86b18b667",
+      "revision": "604bac95a4c88a645979baa7e2c5dddb91b4a07a4263525c95d478bcd96f5d72",
       "sources": [
         {
           "en": "Arakhin 2a",
@@ -742,18 +808,284 @@
         }
       ]
     },
+    "cycle-14-arakhin-20": {
+      "en": {
+        "discuss": "Why does the death of the one valued cancel a pledge of worth but not a valuation?",
+        "question": "Why must heirs pay a valuation but not a pledge of worth, what of half-valuations and limbs, and when is one responsible for a pledged animal?",
+        "reading": "Rava asks whether one who pledged his worth twice is assessed once or twice; if he said “twice my worth” at once; and whether an assessment made incidentally counts. The last is resolved from the Mishna that heirs do not pay a pledge of worth, though no one is worth less than four zuz: an incidental assessment counts, but “my worth” alone does not."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע מיתת הנערך מבטלת \"דמי עלי\" ולא \"ערכי עלי\"?",
+        "question": "מדוע היורשים משלמים ערך ולא דמים, מה דינם של חצי ערך ושל אברים, ומתי חייבים באחריות בהמה שנדרה?",
+        "reading": "רבא שואל אם מי שאמר \"דמי עלי\" פעמיים אומדים אותו פעם אחת או פעמיים; אם אמר \"שני דמי עלי\" בבת אחת; ואם אמדוהו מאליו מהו. האחרונה נפשטת מן המשנה שאין היורשים נותנים דמים, אף שאין אדם שאינו שווה ארבעה זוזי: אמדוהו מאליו נחית לאומדנא, ו\"דמי עלי\" לבד לא נחית."
+      },
+      "revision": "a75a20521de8bb6629df39cb5d40f81a6419b5493c5fa0e1337ccce1afe4d15a",
+      "sources": [
+        {
+          "en": "Arakhin 20a",
+          "he": "ערכין כ׳ א",
+          "url": "https://www.sefaria.org/Arakhin_20a"
+        },
+        {
+          "en": "Arakhin 20b",
+          "he": "ערכין כ׳ ב",
+          "url": "https://www.sefaria.org/Arakhin_20b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-21": {
+      "en": {
+        "discuss": "How can compelled consent be genuine?",
+        "question": "When may the Temple take collateral for obligations, how can consent be compelled, and how is property publicly appraised?",
+        "reading": "One who rented a house to another and consecrated it: the tenant pays rent to the Temple. Since one may consecrate only what is in his domain, it refers to the owner; and since the tenant would commit misuse, it means “when the rent comes, let it be holy,” following Rabbi Meir that one may consecrate what is not yet in existence."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "כיצד רצון שנכפה יכול להיות אמיתי?",
+        "question": "מתי ממשכנים חייבי קרבנות, כיצד אפשר לכוף רצון, וכיצד שמים נכסים בפומבי?",
+        "reading": "המשכיר בית לחבירו והקדישו, הדר בו מעלה שכר להקדש. הואיל ואין אדם מקדיש אלא מה שברשותו, מדובר במשכיר; והואיל והדר היה מועל, הכוונה \"לכשיבוא שכרו יקדש\", כרבי מאיר האומר אדם מקדיש דבר שלא בא לעולם."
+      },
+      "revision": "b5247507173acf79eea5986bb083d1d1fcc235c17b9751ad1fb7bdedfdb91cdf",
+      "sources": [
+        {
+          "en": "Arakhin 21a",
+          "he": "ערכין כ״א א",
+          "url": "https://www.sefaria.org/Arakhin_21a"
+        },
+        {
+          "en": "Arakhin 21b",
+          "he": "ערכין כ״א ב",
+          "url": "https://www.sefaria.org/Arakhin_21b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-22": {
+      "en": {
+        "discuss": "Why is a court hesitant to sell orphans’ property?",
+        "question": "When does a court sell orphans’ property to pay their father’s debts, and why is it hesitant to do so?",
+        "reading": "Rabbi Meir says orphans’ property thirty days and consecrated property sixty; Rabbi Yehuda says sixty and ninety; the Sages say sixty for both. Rav Ḥisda in the name of Avimi rules sixty for orphans, and explains that Rabbi Meir and the Sages agree: thirty consecutive days, or sixty on Mondays and Thursdays, since the matter is prolonged and people hear."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע בית דין נמנע מלמכור נכסי יתומים?",
+        "question": "מתי בית דין נזקק לנכסי יתומים כדי לפרוע את חובות אביהם, ומדוע הוא נמנע מכך?",
+        "reading": "רבי מאיר אומר שום היתומים שלושים יום ושום ההקדש שישים; רבי יהודה אומר שישים ותשעים; וחכמים אומרים שישים לשניהם. רב חסדא אמר אבימי פוסק שום היתומים שישים יום, ומסביר שרבי מאיר וחכמים מסכימים: רצופים שלושים, או בשני ובחמישי שישים, שכיון דמשכא מילתא שמעי אינשי."
+      },
+      "revision": "f6d736d4d1fad705c90a96bac55b46103d6d3f71b3f2d48357397bfcb763f469",
+      "sources": [
+        {
+          "en": "Arakhin 22a",
+          "he": "ערכין כ״ב א",
+          "url": "https://www.sefaria.org/Arakhin_22a"
+        },
+        {
+          "en": "Arakhin 22b",
+          "he": "ערכין כ״ב ב",
+          "url": "https://www.sefaria.org/Arakhin_22b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-23": {
+      "en": {
+        "discuss": "Why might someone collude against the Temple?",
+        "question": "What happens when one consecrates property burdened by a ketuba or a debt, and what must be left to a debtor of the Temple?",
+        "reading": "The Mishna: one who consecrated his property while owing a ketuba: Rabbi Eliezer says when he divorces her, she vows not to benefit from him; Rabbi Yehoshua says this is unnecessary. Rabban Shimon ben Gamliel says a guarantor for a ketuba likewise requires such a vow, lest they collude to take his property and remarry. Later authorities discuss Rabbi Eliezer’s ruling."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע אדם עשוי לעשות קנוניא על ההקדש?",
+        "question": "מה דינו של מי שהקדיש נכסים שיש עליהם כתובה או חוב, ומה משאירים לחייב להקדש?",
+        "reading": "המשנה: המקדיש נכסיו והיתה עליו כתובת אשה, רבי אליעזר אומר כשיגרשנה ידור הנאה; רבי יהושע אומר אינו צריך. רבן שמעון בן גמליאל אומר שאף הערב לאשה בכתובתה, כשבעלה מגרשה ידירנה הנאה, שמא יעשה קנוניא על נכסיו של זה ויחזיר את אשתו. פוסקים מאוחרים דנים בפסק כרבי אליעזר."
+      },
+      "revision": "ea1355608f67bfae11288e809b9e3b55cf10c5a9a1e6fbf8c2ff36424bd4795a",
+      "sources": [
+        {
+          "en": "Arakhin 23a",
+          "he": "ערכין כ״ג א",
+          "url": "https://www.sefaria.org/Arakhin_23a"
+        },
+        {
+          "en": "Arakhin 23b",
+          "he": "ערכין כ״ג ב",
+          "url": "https://www.sefaria.org/Arakhin_23b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-24": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada notices that the Gemara says the seller came to Rav Yeimar in the singular. He reads the visit as one man telling the Rav what he had done, with no two parties appearing before a judge. Rav Yeimar used the occasion to teach that an unrestricted sale of one’s possessions includes even the seller’s tefillin. The Mishnah’s case of consecrating possessions might have been treated separately, because a person may give up those belongings willingly for the mitzvah of consecration.",
+        "he": "בן יהוידע מדייק שהגמרא אומרת שהמוכר בא לפני רב יימר בלשון יחיד. הוא מפרש שהאיש בא לספר לרב מה עשה, בלא שבאו תובע ונתבע לדין. רב יימר ניצל את המעמד ללמד שמכירת כל הנכסים בסתם כוללת אפילו את התפילין של המוכר. היה מקום לחלק בין מכירה לבין הקדשת נכסים שבמשנה, שכן אדם עשוי לוותר על נכסיו מרצונו לשם מצוות ההקדש.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "Why may one not sell the mitzva of his body?",
+        "question": "What belongs to the Temple when one consecrates his property, and can a field be consecrated in or near the Jubilee year?",
+        "reading": "“If he is too poor for your valuation” means keep him alive from your valuation, but not his wife and children. Rabbi Eliezer’s yoke and donkey are, for the Rabbis, property and not tools. One with one kind of tool keeps it, lest one think he could borrow before but not now."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע אדם אינו מוכר מצוה דגופיה?",
+        "question": "מה שייך להקדש כשאדם מקדיש נכסיו, והאם אפשר להקדיש שדה בשנת היובל או סמוך לה?",
+        "reading": "\"ואם מך הוא מערכך\" מלמד החייהו מערכך, הוא ולא אשתו ובניו. הצמד והחמור של רבי אליעזר הם לרבנן נכסים ולא כלי אומנות. מי שיש לו מין אחד שומר אותו, שלא תאמר עד האידנא הוה מושלי ליה והשתא לא."
+      },
+      "revision": "36c04da40b3bddfaa0a9cc2e834d09288a3008347db9337671319514d2b2dead",
+      "sources": [
+        {
+          "en": "Arakhin 24a",
+          "he": "ערכין כ״ד א",
+          "url": "https://www.sefaria.org/Arakhin_24a"
+        },
+        {
+          "en": "Arakhin 24b",
+          "he": "ערכין כ״ד ב",
+          "url": "https://www.sefaria.org/Arakhin_24b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-25": {
+      "en": {
+        "discuss": "Why may the Temple count months while the redeemer may not?",
+        "question": "How is a consecrated ancestral field measured and redeemed, and who receives it at the Jubilee?",
+        "reading": "“After the Jubilee” means in the middle of a cycle: until a full year passes, there is no reduction, since months are not calculated for the Temple. “The priest shall reckon the money according to the years that remain” teaches years and not months; yet if the Temple wishes to count months as a year, it may."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע ההקדש מחשב חודשים והגואל אינו מחשב?",
+        "question": "כיצד נמדדת ונגאלת שדה אחוזה שהוקדשה, ומי מקבל אותה ביובל?",
+        "reading": "\"אחר יובל\" היינו באמצע יובל: כל כמה דלא מליא ליה שנה לא מגרע ליה, שאין מחשבין חודשים עם ההקדש. \"וחשב לו הכהן את הכסף על פי השנים הנותרות\" מלמד שנים ולא חודשים; אבל אם ההקדש רוצה לעשות חודשים לשנה, עושה."
+      },
+      "revision": "c08d433411a0881ba275b421469707e1ee0dd5f08af92668feb09aa70a37f53c",
+      "sources": [
+        {
+          "en": "Arakhin 25a",
+          "he": "ערכין כ״ה א",
+          "url": "https://www.sefaria.org/Arakhin_25a"
+        },
+        {
+          "en": "Arakhin 25b",
+          "he": "ערכין כ״ה ב",
+          "url": "https://www.sefaria.org/Arakhin_25b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-26": {
+      "en": {
+        "discuss": "Why does each tanna insist on a similar category for his analogy?",
+        "question": "What is the source for Rabbi Eliezer’s view on an unredeemed field, and when is a field bought from one’s father treated as ancestral?",
+        "reading": "Rabbi Yehuda learns Temple-maintenance property from Temple-maintenance property, not from altar offerings; Rabbi Shimon learns a gift to the kohanim from a gift to the kohanim, not from what is not a gift."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע כל תנא מקפיד על קטגוריה דומה לגזירה השוה שלו?",
+        "question": "מהו המקור לשיטת רבי אליעזר בשדה שלא נגאלה, ומתי שדה שנלקחה מן האב נחשבת שדה אחוזה?",
+        "reading": "רבי יהודה דן קדשי בדק הבית מקדשי בדק הבית, ואין דנין קדשי בדק הבית מקדשי מזבח; רבי שמעון דן דבר שמתנה לכהנים מדבר שמתנה לכהנים, ואין דנין מדבר שאינו מתנה לכהנים."
+      },
+      "revision": "39255861d0f89f2be5e53a5e80e77b68f56a1f46224b21eca1980d6e59a7ed5b",
+      "sources": [
+        {
+          "en": "Arakhin 26a",
+          "he": "ערכין כ״ו א",
+          "url": "https://www.sefaria.org/Arakhin_26a"
+        },
+        {
+          "en": "Arakhin 26b",
+          "he": "ערכין כ״ו ב",
+          "url": "https://www.sefaria.org/Arakhin_26b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-27": {
+      "en": {
+        "discuss": "Why is the mitzva of redemption the owner’s?",
+        "question": "Why are the owners given priority in redeeming their field, and what happens when bidders retract?",
+        "reading": "Redeeming always teaches that unlike Israelites, who redeem only until the Jubilee, kohanim and levites redeem forever; consecrating always is mentioned only because of the parallel style, or for the Jubilee year itself according to Shmuel."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע מצות הגאולה היא של האדון?",
+        "question": "מדוע הבעלים קודמים בפדיון שדם, ומה קורה כשמציעים חוזרים בהם?",
+        "reading": "גואלין לעולם מלמד שלא כישראל, שגואלים רק עד היובל, כהנים ולוים גואלים לעולם; מקדישין לעולם נשנה רק איידי דתנא רישא, או בשנת היובל עצמה לשיטת שמואל."
+      },
+      "revision": "e14e587300fa3764334e98aa99dfd70959456942e6fdd3aa2c6cbebca2e10ea9",
+      "sources": [
+        {
+          "en": "Arakhin 27a",
+          "he": "ערכין כ״ז א",
+          "url": "https://www.sefaria.org/Arakhin_27a"
+        },
+        {
+          "en": "Arakhin 27b",
+          "he": "ערכין כ״ז ב",
+          "url": "https://www.sefaria.org/Arakhin_27b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-28": {
+      "en": {
+        "discuss": "Why should a person spare his property even for holy purposes?",
+        "question": "What may a person proscribe, who receives proscribed property, and why should one not give away everything?",
+        "reading": "The Mishna: one may proscribe part of his flock, cattle, Canaanite slaves and ancestral field, but if he proscribed all, Rabbi Eliezer says they are not proscribed. Rabbi Elazar ben Azarya says: if even for the Most High one may not proscribe all his property, how much more should a person spare his property. Each expression, “from all that he has,” “of man,” “of beast” and “of his ancestral field,” is needed."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע יהא אדם חס על נכסיו אף לדבר קדוש?",
+        "question": "מה אדם רשאי להחרים, מי מקבל את החרמים, ומדוע אל יבזבז אדם את כל נכסיו?",
+        "reading": "המשנה: מחרים אדם מצאנו ומבקרו, מעבדיו ושפחותיו הכנענים ומשדה אחוזתו, ואם החרים את כולם, רבי אליעזר אומר אינם מוחרמים. רבי אלעזר בן עזריה אומר: מה אם לגבוה אין אדם רשאי להחרים כל נכסיו, על אחת כמה וכמה שיהא אדם חס על נכסיו. כל לשון, \"מכל אשר לו\", \"מאדם\", \"מבהמה\" ו\"משדה אחוזתו\", צריכה."
+      },
+      "revision": "cfa3359273bd20c9c5f024f0518ce5f768eec4c12359017ce8f12d0143222751",
+      "sources": [
+        {
+          "en": "Arakhin 28a",
+          "he": "ערכין כ״ח א",
+          "url": "https://www.sefaria.org/Arakhin_28a"
+        },
+        {
+          "en": "Arakhin 28b",
+          "he": "ערכין כ״ח ב",
+          "url": "https://www.sefaria.org/Arakhin_28b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-29": {
+      "en": {
+        "discuss": "Why does proscribed property become ordinary once it reaches the kohen?",
+        "question": "How are proscribed property and consecrations handled nowadays, and when may a sold ancestral field be redeemed?",
+        "reading": "A baraita: while proscribed property is in the owner’s house, it is like consecrated property in every respect; once given to the kohen, it is like ordinary property. Rabbi Yehuda ben Beteira uses “as a proscribed field” for a kohen who consecrated his proscribed field, which leaves his hand and is divided among his brothers."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע חרמים נעשים חולין כשהגיעו לכהן?",
+        "question": "כיצד נוהגים בחרמים ובהקדשות בזמן הזה, ומתי מותר לגאול שדה אחוזה שנמכרה?",
+        "reading": "ברייתא: חרמים כל זמן שהם בבית בעלים הרי הם כהקדש לכל דבריהם; נתנם לכהן, הרי הם כחולין לכל דבריהם. רבי יהודה בן בתירא דורש \"כשדה החרם\" לכהן שהקדיש שדה חרמו, שיוצאת מתחת ידו ומתחלקת לאחיו הכהנים."
+      },
+      "revision": "450bd2867dc3876b427ce5281aca8a1c86c467983f0324ad8325e2b9580cea26",
+      "sources": [
+        {
+          "en": "Arakhin 29a",
+          "he": "ערכין כ״ט א",
+          "url": "https://www.sefaria.org/Arakhin_29a"
+        },
+        {
+          "en": "Arakhin 29b",
+          "he": "ערכין כ״ט ב",
+          "url": "https://www.sefaria.org/Arakhin_29b"
+        }
+      ]
+    },
     "cycle-14-arakhin-3": {
       "en": {
         "discuss": "What does “they too were part of the miracle” add to women’s obligation?",
         "question": "What does “all” include in the many areas of halakha, and why must the Mishna mention kohanim?",
         "reading": "“All are fit to read the Megilla” includes women, following Rabbi Yehoshua ben Levi: women are obligated, for they too were part of that miracle. “All are obligated in zimmun” includes women and slaves, who form their own groups; “all join” includes a child who knows to Whom one blesses. Later authorities discuss whether women may read for men."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מה מוסיף \"שאף הן היו באותו הנס\" לחיוב הנשים?",
         "question": "מה מרבה \"הכל\" בתחומי הלכה רבים, ומדוע המשנה צריכה להזכיר כהנים?",
         "reading": "\"הכל כשרין לקרות את המגילה\" מרבה נשים, כרבי יהושע בן לוי: נשים חייבות במקרא מגילה, שאף הן היו באותו הנס. \"הכל חייבין בזימון\" מרבה נשים ועבדים, המזמנים לעצמם; \"הכל מצטרפין\" מרבה קטן היודע למי מברכין. פוסקים מאוחרים דנים אם נשים מוציאות אנשים."
       },
-      "revision": "e3d6f21cee4fc60ac2b703b8d2d80550a23dc688dea34e616192262e81785cdd",
+      "revision": "78df3c2f7e70006e313774c261c141a388c038e994aed8488cf210a65987c28c",
       "sources": [
         {
           "en": "Arakhin 3a",
@@ -767,18 +1099,159 @@
         }
       ]
     },
+    "cycle-14-arakhin-30": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada takes Rabbi Yosei bar Rabbi Chanina’s invitation to “come and see” the severity of trading in Shemittah produce as an invitation to the beis midrash. There the learner can follow how the juxtaposed passages in Vayikra yield the successive losses the Gemara describes. He also hears an allusion in the expression avak shel shevi’it, the dust of the seventh year. The capital and profit of the trade themselves become like dust, with no lasting substance.",
+        "he": "בן יהוידע מפרש את דברי רבי יוסי ברבי חנינא ״בא וראה״ על חומרת הסחורה בפירות שביעית כהזמנה לבוא לבית המדרש. שם יראה הלומד כיצד לומדים מסמיכות הפרשיות בויקרא את ההפסדים הבאים בזה אחר זה, כפי שתיארה הגמרא. גם בלשון ״אבקה של שביעית״ הוא מוצא רמז: הקרן והרווח של הסחורה עצמם נעשים כאבק שאין בו ממש.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "What does “not the mouse steals but the hole” teach?",
+        "question": "How is the redemption price of a sold ancestral field reckoned, and what restrictions does the Torah place on redeeming it?",
+        "reading": "Rav Anan had not heard the baraita, and perhaps the money is a gift, as with one who betroths his sister. Abaye asks why the buyer is penalized and not the seller; Rav Yosef answers: not the mouse steals, but the hole; where the prohibited item is, we penalize."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מה מלמד \"לאו עכברא גנב אלא חורא גנב\"?",
+        "question": "כיצד מחשבים את מחיר הגאולה של שדה אחוזה שנמכרה, ואילו הגבלות שמה התורה על גאולתה?",
+        "reading": "רב ענן לא שמע את הברייתא, ושמא המעות מתנה, כמו במקדש אחותו. אביי שואל מדוע קונסים את הלוקח ולא את המוכר; רב יוסף משיב: לאו עכברא גנב אלא חורא גנב; היכא דאיתיה לאיסורא קנסינן."
+      },
+      "revision": "7212f2b43dcbba68b2fc45bdffea702e0f0f5416d78e4f5979868bd308a461cb",
+      "sources": [
+        {
+          "en": "Arakhin 30a",
+          "he": "ערכין ל׳ א",
+          "url": "https://www.sefaria.org/Arakhin_30a"
+        },
+        {
+          "en": "Arakhin 30b",
+          "he": "ערכין ל׳ ב",
+          "url": "https://www.sefaria.org/Arakhin_30b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-31": {
+      "ben_yehoyada": {
+        "en": "Under Hillel’s enactment, the seller of a house in a walled city could redeem it by depositing the money in a chamber when the buyer hid. Ben Yehoyada asks why the Mishnah uses the unusual verb cholesh for the deposit. Its letters can be rearranged to spell lochesh, “whispers.” The act speaks in the absent buyer’s ear, as it were, offering him the redemption money even though the seller has no one in front of him to receive it.",
+        "he": "בתקנת הלל, מוכר בית בעיר חומה יכול לפדותו בהפקדת המעות בלשכה כשנחבא הלוקח. בן יהוידע שואל מדוע נקטה המשנה להפקדה זו את הלשון ״חולש״. אותיות ״חולש״ מתהפכות ל״לוחש״. נתינת המעות בלשכה נחשבת כאילו המוכר לוחש באוזנו של הלוקח שייטול את מעות הפדיון, אף שאין הלוקח עומד לפניו לקבלן.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "Why is redemption within a year “like interest”?",
+        "question": "How long may a seller redeem a house in a walled city, how is the year counted, and what did Hillel enact to protect the seller?",
+        "reading": "Redemption of the field is in halves in one baraita but not another: one follows the Rabbis, the other Rabbi Shimon. The Mishna: one who sells a house in a walled city may redeem immediately and throughout twelve months, which is like interest but is not interest. If the seller died, his son redeems; if the buyer died, it is redeemed from his son. Later authorities discuss the year of redemption."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע הגאולה תוך שנה \"כמין רבית\"?",
+        "question": "כמה זמן יכול המוכר לגאול בית בעיר חומה, כיצד נמנית השנה, ומה התקין הלל כדי להגן על המוכר?",
+        "reading": "גאולה לחצאין שנויה בברייתא אחת ולא בשנייה: זו כרבנן וזו כרבי שמעון. המשנה: המוכר בית בבתי ערי חומה גואל מיד וגואל כל שנים עשר חודש, הרי זו כמין רבית ואינה רבית. מת המוכר יגאל בנו; מת הלוקח יגאל מיד בנו. פוסקים מאוחרים דנים בשנת הגאולה."
+      },
+      "revision": "0fabf6d82fe3c5cbdf84c6843aae8bfba78f67874c06d59fc320dc4ad224fe75",
+      "sources": [
+        {
+          "en": "Arakhin 31a",
+          "he": "ערכין ל״א א",
+          "url": "https://www.sefaria.org/Arakhin_31a"
+        },
+        {
+          "en": "Arakhin 31b",
+          "he": "ערכין ל״א ב",
+          "url": "https://www.sefaria.org/Arakhin_31b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-32": {
+      "ben_yehoyada": {
+        "en": "Why does the verse in Nechemiah call Yehoshua “Yeshua”? Ben Yehoyada resolves an apparent difficulty in the Maharsha’s comment about the diminished yod that Moshe added to Yehoshua’s name. The yod remains in the spelling. Losing the heh deprives it of its standing as part of the Divine Name Y–H, the very Name Moshe invoked in praying that Yehoshua be saved from the counsel of the spies. The spelling marks a loss of honor to the yod itself.",
+        "he": "מדוע קורא הכתוב בנחמיה ליהושע ״ישוע״? בן יהוידע מיישב קושי בדברי המהרש״א על פחיתת היו״ד שהוסיף משה לשמו של יהושע. היו״ד נשארת בכתיב, אבל בחסרון הה״א נפחת כבודה מפני שהיא שוב אינה חלק משם י־ה. בשם זה התפלל משה שיינצל יהושע מעצת המרגלים. השינוי בכתיב רומז אפוא לפחיתת כבודה של היו״ד עצמה.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "Why might forced giving be invalid?",
+        "question": "What counts as a walled city, and did the sanctity of Yehoshua’s time remain after the exile?",
+        "reading": "Rava infers that elsewhere giving against one’s will is not giving; Rav Pappa or Rav Ashi suggests Hillel’s enactment was needed only for giving in his absence. In another version, Rava says in his presence giving against his will counts; Rav Pappa says perhaps in any case only willing giving counts. Later authorities discuss when forced acceptance is valid."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע נתינה בכפייה עשויה להיות פסולה?",
+        "question": "מה נחשב עיר מוקפת חומה, והאם הקדושה מימות יהושע נשארה לאחר הגלות?",
+        "reading": "רבא מסיק שבעלמא נתינה בעל כורחו לאו נתינה היא; רב פפא, ואיתימא רב אשי, מציע שהלל הוצרך לתקן רק שלא בפניו. ואיכא דאמרי שרבא אומר בפניו, בין מדעתו בין בעל כורחו, הויא נתינה; ורב פפא אומר שמא בכל מקרה רק מדעתו. פוסקים מאוחרים דנים מתי נתינה בכפייה תקפה."
+      },
+      "revision": "9377413ad7525a5ae8edf161ab4745b4554c3d423a5163ee0944d4dc30f286bc",
+      "sources": [
+        {
+          "en": "Arakhin 32a",
+          "he": "ערכין ל״ב א",
+          "url": "https://www.sefaria.org/Arakhin_32a"
+        },
+        {
+          "en": "Arakhin 32b",
+          "he": "ערכין ל״ב ב",
+          "url": "https://www.sefaria.org/Arakhin_32b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-33": {
+      "en": {
+        "discuss": "Why does the Jubilee require all the tribes to be in the Land?",
+        "question": "Did the Jubilee continue after the exile, how are houses in unwalled villages redeemed, and what is special about levite cities?",
+        "reading": "Counting Jubilees to sanctify Sabbaticals fits the Rabbis, for whom the fiftieth year is separate, not Rabbi Yehuda. Yirmiya’s rebuke on freeing slaves shows they counted; Rabbi Yoḥanan says Yirmiya returned the exiled tribes and Yoshiyahu ruled over them, as seen at Beit El; Rav Naḥman bar Yitzḥak learns it from “also Yehuda, a harvest is set for you.”"
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע היובל דורש שכל השבטים יהיו בארץ?",
+        "question": "האם היובל נמשך לאחר הגלות, כיצד נגאלים בתי החצרים, ומה מיוחד בערי הלוים?",
+        "reading": "מניין יובלות לקדש שמיטין מתיישב עם רבנן, ששנת חמשים אינה מן המניין, ולא עם רבי יהודה. תוכחת ירמיה על שילוח עבדים מראה שמנו; רבי יוחנן אומר ירמיה החזירן ויאשיהו בן אמון מלך עליהן, כפי שנראה בבית אל; רב נחמן בר יצחק לומד מ\"גם יהודה שת קציר לך\"."
+      },
+      "revision": "2ab105124bc9b4922cb148050e0eded8f7c34f1086b538f92ab790f20b44a163",
+      "sources": [
+        {
+          "en": "Arakhin 33a",
+          "he": "ערכין ל״ג א",
+          "url": "https://www.sefaria.org/Arakhin_33a"
+        },
+        {
+          "en": "Arakhin 33b",
+          "he": "ערכין ל״ג ב",
+          "url": "https://www.sefaria.org/Arakhin_33b"
+        }
+      ]
+    },
+    "cycle-14-arakhin-34": {
+      "en": {
+        "discuss": "Why should levite cities be middle-sized towns?",
+        "question": "How can levites have walled cities, and what happens when a kohen consecrates the proscribed field he received?",
+        "reading": "Rav Yosef son of Rav Sala Ḥasida explained before Rav Pappa that walled cities fell to the levites with their open land, though they stand to be torn down to become middle-sized towns. Rav Ashi says the novelty is that until they are torn down, if sold they become permanent; the verse teaches they do not."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע ערי הלוים צריכות להיות עיירות בינוניות?",
+        "question": "כיצד יש ללוים ערי חומה, ומה דינו של כהן שהקדיש את שדה החרם שקיבל?",
+        "reading": "רב יוסף בריה דרב סלא חסידא תירגם לפני רב פפא שערי חומה נפלו ללוים הן ומגרשיהן, אף שעומדים להיסתר כדי להיעשות עיירות בינוניות. רב אשי אומר שהחידוש הוא שאדמסתתרי, אם נמכרו, היו נחלטים; והפסוק מלמד שאינם."
+      },
+      "revision": "976809c6b642c7cadc6fb26b92d4b97add46ff2cc0b85559fa5ce41f0a4a5b8d",
+      "sources": [
+        {
+          "en": "Arakhin 34a",
+          "he": "ערכין ל״ד א",
+          "url": "https://www.sefaria.org/Arakhin_34a"
+        }
+      ]
+    },
     "cycle-14-arakhin-4": {
       "en": {
         "discuss": "Why should kohanim interrupt their service for the Megilla?",
         "question": "Why must the Mishna state that kohanim pledge valuations, and what do the verses on valuation include and exclude?",
         "reading": "Kohanim are not in the release of land in the Jubilee, but they are in the release of debts and of slaves, so they are obligated on Rosh Hashana. In Megilla the novelty is that kohanim at their service, levites on their platform and Israelites at their station interrupt to hear it. In zimmun, eating sacred food is atonement, yet “you shall eat and be satisfied” applies; a kohen may join a non-kohen who eats ordinary food."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע כהנים מבטלים עבודתם למקרא מגילה?",
         "question": "מדוע המשנה צריכה לומר שכהנים מעריכין, ומה מרבים וממעטים פסוקי הערכין?",
         "reading": "כהנים אינם בהשמטת קרקע, אבל ישנם בהשמטת כספים ובשילוח עבדים, ולכן חייבים בראש השנה. במגילה החידוש הוא שכהנים בעבודתם, לוים בדוכנם וישראל במעמדם מבטלין עבודתם ובאין לשמוע מקרא מגילה. בזימון, אכילת קדשים כפרה היא, ובכל זאת \"ואכלת ושבעת\" חל; וכהן מצטרף עם זר האוכל חולין."
       },
-      "revision": "faa4feed77d31eb22d38237cbe10436ccd878d92a233ebdc659c8213bec7e0e3",
+      "revision": "29236cbd909662fa2fcb5d8aa07d78edef1bdfffbe2386c6b4c600ff2b9c2da9",
       "sources": [
         {
           "en": "Arakhin 4a",
@@ -798,12 +1271,13 @@
         "question": "How far does consecration of a part extend, why do words have meaning, and can a gentile pledge or be valued?",
         "reading": "Rabbi Meir says only the limb is holy: the animal is sold for burnt offerings and its price is ordinary, except for the limb; Rabbi Yehuda, Rabbi Yose and Rabbi Shimon say the whole becomes a burnt offering. Even for the first, if the limb is vital the whole is holy. The Gemara resolves that the head of a cow refers to monetary sanctity, not intrinsic sanctity, or to a blemished animal."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מה ההבדל בין קדושת הגוף לקדושת דמים?",
         "question": "עד היכן מתפשטת הקדשת חלק, מדוע דברים אינם יוצאים לבטלה, והאם נכרי מעריך או נערך?",
         "reading": "רבי מאיר אומר שרק האבר קדוש: תימכר לצורכי עולות ודמיה חולין, חוץ מדמי אותו אבר; רבי יהודה, רבי יוסי ורבי שמעון אומרים שכולה עולה. אף לראשון, אם הקדיש דבר שהנשמה תלויה בו, קדשה כולה. הגמרא מיישבת שראש פרה עוסק בקדושת דמים ולא בקדושת הגוף, או בבעל מום."
       },
-      "revision": "448f8bf62a241ad19a547ec88d2e3a2e10e6a539faf1f7f0eb1e0b9575f957e7",
+      "revision": "d0948b8509e1bae1e2a22a83d8aff9bff6cc2fe6b4452e9751665e74e610fb26",
       "sources": [
         {
           "en": "Arakhin 5a",
@@ -818,17 +1292,23 @@
       ]
     },
     "cycle-14-arakhin-6": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada explains why a coin pledged for tzedakah may be borrowed and replaced before it reaches the gabbai. In the Arizal’s reading, the coin corresponds to the yod of the Divine Name, and the giver’s five fingers correspond to the first heh. The gabbai’s arm and five fingers represent the vav and final heh. Before the handoff, only Y–H is represented, the half-Name that may be used on its own. Receiving the coin completes the Name. Ben Yehoyada reads the change in the coin’s status as a consequence of that completion.",
+        "he": "בן יהוידע מבאר מדוע אפשר ללוות מטבע שיועד לצדקה ולפרוע אחר תחתיו כל עוד לא הגיע ליד הגבאי. לפי האר״י, המטבע כנגד היו״ד שבשם הוי״ה, וחמש אצבעות הנותן כנגד הה״א הראשונה. זרוע הגבאי וחמש אצבעותיו הן כנגד הווי״ו והה״א האחרונה. לפני המסירה יש כאן רק שם י־ה, שהוא חצי השם ומותר להשתמש בו בפני עצמו. קבלת המטבע בידי הגבאי משלימה את השם, ובכך תולה בן יהוידע את השינוי בדין המטבע.",
+        "sources": []
+      },
       "en": {
         "discuss": "Why are gentile gifts treated differently at the start and end of the building?",
         "question": "When are donations from gentiles accepted, may a charity coin be exchanged, and can one who is condemned or dying be vowed or valued?",
-        "reading": "Ben Yehoyada explains why a coin pledged for tzedakah may be borrowed and replaced before it reaches the gabbai. In the Arizal’s reading, the coin corresponds to the yod of the Divine Name, and the giver’s five fingers correspond to the first heh. The gabbai’s arm and five fingers represent the vav and final heh. Before the handoff, only Y–H is represented, the half-Name that may be used on its own. Receiving the coin completes the Name. Ben Yehoyada reads the change in the coin’s status as a consequence of that completion."
+        "reading": "Rabbi Ila in Rabbi Yoḥanan’s name reconciles two baraitot: at the beginning of the building nothing is accepted, not even water and salt; at the end, a distinctive item is not accepted but an indistinct one is. Rav Yosef cites the letter to Asaf; Abaye answers that a kingdom does not retract, and Shmuel says if the kingdom says it will uproot mountains, it does. Later authorities discuss donations from gentiles to a synagogue."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע נדבות נכרים נבדלות בתחילת הבניין ובסופו?",
         "question": "מתי מקבלים נדבה מנכרי, האם מותר לשנות סלע של צדקה, והאם גוסס או יוצא ליהרג נידר ונערך?",
-        "reading": "בן יהוידע מבאר מדוע אפשר ללוות מטבע שיועד לצדקה ולפרוע אחר תחתיו כל עוד לא הגיע ליד הגבאי. לפי האר״י, המטבע כנגד היו״ד שבשם הוי״ה, וחמש אצבעות הנותן כנגד הה״א הראשונה. זרוע הגבאי וחמש אצבעותיו הן כנגד הווי״ו והה״א האחרונה. לפני המסירה יש כאן רק שם י־ה, שהוא חצי השם ומותר להשתמש בו בפני עצמו. קבלת המטבע בידי הגבאי משלימה את השם, ובכך תולה בן יהוידע את השינוי בדין המטבע."
+        "reading": "רבי אילא אמר רבי יוחנן מיישב שתי ברייתות: בתחילה אפילו מים ומלח אין מקבלין, בסוף דבר המסויים אין מקבלין ודבר שאינו מסויים מקבלין. רב יוסף מקשה מ\"ואגרת אל אסף\"; אביי משיב שמלכותא לא הדרא בה, ושמואל אומר אי אמר מלכותא עקרנא טורי, עקר טורי ולא הדר ביה. פוסקים מאוחרים דנים בנדבות נכרים לבית הכנסת."
       },
-      "revision": "01d72831bb214100e4cfd66be75c7ff1fdc44b220d686a34ce74296f990a57eb",
+      "revision": "ec2f0b39c8847f36e4eec96ce10ca95089ed9b3abb3ac38a5ece296df8ca37a1",
       "sources": [
         {
           "en": "Arakhin 6a",
@@ -848,12 +1328,13 @@
         "question": "How does the law treat one about to be executed, and what are the lowest and highest sums of a valuation?",
         "reading": "Rav Yosef and Rabba explain the dispute of the first tanna and Rabbi Shimon ben Elazar either as whether an oral loan is collected from heirs, or as whether a debt written in the Torah is like a written document. A baraita on a pit whose owner’s heirs must pay is explained as a case where he already stood trial, or where the ox became a tereifa."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע אין מענין את דינו של היוצא ליהרג לשם קרבן?",
         "question": "כיצד ההלכה נוהגת ביוצא ליהרג, ומהם הסכום הנמוך והגבוה שבערכין?",
         "reading": "רב יוסף ורבה מסבירים את מחלוקת תנא קמא ורבי שמעון בן אלעזר, או במלוה על פה אם גובה מן היורשין, או במלוה הכתובה בתורה אם היא ככתובה בשטר. ברייתא על בור שיורשי בעליו חייבים לשלם מתבארת כשעמד בדין, או כשעשאו טריפה."
       },
-      "revision": "07c39122d6a29bb507f75f21394336b74257babe59031202f87a3b81fd27f0b5",
+      "revision": "41d0fe96d504af02f899daa3892a0cb55eb6235a777905beec090881b490b105",
       "sources": [
         {
           "en": "Arakhin 7a",
@@ -868,17 +1349,23 @@
       ]
     },
     "cycle-14-arakhin-8": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada reads the dispute over how divine mercy weighs sin through two sources of the yetzer hara. One is inherited from Adam’s sin, and the other is an evil angel from the kelipah. Rabbi Elazar’s image of casting sins into the depths refers, on this reading, to faults arising from the inherited inclination. Rabbi Yosei bar Rabbi Chanina gives the opposite account. The sins lightened are those prompted by the other force, since the inclination inherited from Adam came into the world through human wrongdoing.",
+        "he": "בן יהוידע מבאר את המחלוקת כיצד מידת הרחמים מטה את כף הדין על פי שני מקורותיו של היצר הרע. האחד בא בתולדה מחטא אדם הראשון, והאחר בא מצד הקליפה ונקרא מלאך רע. לפי רבי אלעזר, העוונות המושלכים למצולות הם אלה שבאו מצד היצר שבתולדה. רבי יוסי ברבי חנינא סובר להפך, שמקילים מן העוונות שבאו מצד הכוח האחר, שהרי היצר שבתולדה בא לעולם מחמת חטאם של בני אדם.",
+        "sources": []
+      },
       "en": {
         "discuss": "Why are all five sela’im bound to the first valuation?",
         "question": "What do the Mishna’s lists of “no less and no more” teach in valuations, purity, plagues and the calendar?",
-        "reading": "Ben Yehoyada reads the dispute over how divine mercy weighs sin through two sources of the yetzer hara. One is inherited from Adam’s sin, and the other is an evil angel from the kelipah. Rabbi Elazar’s image of casting sins into the depths refers, on this reading, to faults arising from the inherited inclination. Rabbi Yosei bar Rabbi Chanina gives the opposite account. The sins lightened are those prompted by the other force, since the inclination inherited from Adam came into the world through human wrongdoing."
+        "reading": "If he gave four to the first and one to the second, he fulfilled the second but not the first, since all were bound to the first. Rav Adda bar Ahava asks: with five sela’im, if he pledged two valuations at once, does he give two and a half to each, or is all fit for each? It remains unresolved. The repetition of the limits teaches that more than a sela and less than fifty are possible, following the Sages."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע כל חמש הסלעים משועבדות לערך הראשון?",
         "question": "מה מלמדות רשימות \"אין פחות ולא יתר\" במשנה בערכין, בטהרה, בנגעים ובלוח?",
-        "reading": "בן יהוידע מבאר את המחלוקת כיצד מידת הרחמים מטה את כף הדין על פי שני מקורותיו של היצר הרע. האחד בא בתולדה מחטא אדם הראשון, והאחר בא מצד הקליפה ונקרא מלאך רע. לפי רבי אלעזר, העוונות המושלכים למצולות הם אלה שבאו מצד היצר שבתולדה. רבי יוסי ברבי חנינא סובר להפך, שמקילים מן העוונות שבאו מצד הכוח האחר, שהרי היצר שבתולדה בא לעולם מחמת חטאם של בני אדם."
+        "reading": "נתן ארבע לראשונה ואחת לשנייה, ידי שנייה יצא וידי ראשונה לא יצא, שכולהו משעבדן לראשונה. רב אדא בר אהבה שואל: היו בידו חמש סלעים ואמר \"שני ערכי עלי\" בבת אחת, האם נותן שתיים ומחצה לכל אחד, או שכולן ראויות לזה ולזה? תיקו. שניית הגבולות מלמדת שיש יתר על סלע ופחות מחמשים, וסתמא כרבנן."
       },
-      "revision": "10bff0840b6bb87b24a4ab333a3f33019b4b4ed0eb030f2d78b42be842fcf400",
+      "revision": "ebde650a346c234295e38c3e658c1cace86b603573d2936a7ea87fd5680a5779",
       "sources": [
         {
           "en": "Arakhin 8a",
@@ -898,12 +1385,13 @@
         "question": "Why may the year not have more than eight full or eight deficient months, and how does this relate to the moon’s appearance?",
         "reading": "Rav Huna says the Sages did not see fit to make more than eight full months, for with nine the moon would appear three days early; though with eight it appears two days early, Rav Mesharshiya explains a case where the previous year was a leap year, and the one day remaining is not noticed. Ulla says they did not see fit to make more than eight deficient months, for the moon would lag; the one day left is thought to have been missed."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "מדוע הפרש של יום אחד אינו מורגש ושל שניים כן?",
         "question": "מדוע אין בשנה יותר משמונה חודשים מלאים או חסרים, וכיצד הדבר קשור לראיית הלבנה?",
         "reading": "רב הונא אומר שלא נראה לחכמים לעבר יתר על שמונה, שבתשעה קדים אתי סיהרא תלתא יומי; ואף שבשמונה קדים תרי יומי, רב משרשיא מסביר כגון שהיתה שנה שלפניה מעוברת, והיום האחד לא אדעתייהו דאינשי. עולא אומר שלא נראה לחכמים לחסר יתר על שמונה, שמייתרא סיהרא; והיום האחד, סברי איתחזויי איתחזי ואנן לאו אדעתין."
       },
-      "revision": "13c65cd6774185ee71d30984a75d46b87cf9a964421b9f2c7f0cb33f5014669d",
+      "revision": "becf947eb2ec5f03bc5f01ece147dbd76a1f177d7d8f6ccdd5576a864744b53e",
       "sources": [
         {
           "en": "Arakhin 9a",
@@ -917,23 +1405,849 @@
         }
       ]
     },
+    "cycle-14-bekhorot-28": {
+      "en": {
+        "discuss": "Why were thirty days allowed after the year?",
+        "question": "How long may a blemished firstborn be kept, who may declare its blemish, and who pays when a judge errs?",
+        "reading": "Each side explains how it uses the verses: from the peace offering one might have learned the thanksgiving offering’s breast and thigh, so “it shall be yours” adds another category for the firstborn. The other uses “it shall be yours” to teach that a blemished firstborn is given to the kohen, and “their meat” to include unblemished and blemished alike."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע הותרו שלושים יום לאחר השנה?",
+        "question": "כמה זמן מותר לקיים בכור בעל מום, מי מוסמך לקבוע את מומו, ומי משלם כשדיין טועה?",
+        "reading": "כל צד מסביר כיצד הוא משתמש בפסוקים: מן השלמים אפשר היה ללמוד חזה ושוק של תודה, ולכן \"לך יהיה\" מוסיף הוויה אחרת בבכור. האחר משתמש ב\"לך יהיה\" ללמד על בכור בעל מום שנותנו לכהן, וב\"ובשרם\" לכלול תם ובעל מום כאחד."
+      },
+      "revision": "1da471d9b7b9e9d5cafff79b6921d1e921795c93d2714e4e60d12ec7c671de67",
+      "sources": [
+        {
+          "en": "Bekhorot 28a",
+          "he": "בכורות כ״ח א",
+          "url": "https://www.sefaria.org/Bekhorot_28a"
+        },
+        {
+          "en": "Bekhorot 28b",
+          "he": "בכורות כ״ח ב",
+          "url": "https://www.sefaria.org/Bekhorot_28b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-29": {
+      "en": {
+        "discuss": "Why does the Gemara test both a fee for permission and the possibility of a second fee for withholding it?",
+        "question": "How can a community pay for necessary work without making the decision itself a commodity?",
+        "reading": "The daf opens in the middle of the discussion of Ila of Yavneh, whose authorized fee for inspecting a firstborn animal differed between a small animal and a large one. The Gemara explains the difference through the work involved. Yet the same fee applies whether the animal is found unblemished or blemished. Keep these two comparisons separate: different effort explains different payment; a different verdict does not. The payment structure is therefore part of the discussion, rather than a detail outside it."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע בוחנת הגמרא גם שכר התלוי בהיתר וגם אפשרות לקבל שכר נוסף עקב עיכוב ההיתר?",
+        "question": "כיצד יכול ציבור לשלם על עבודה נחוצה בלי להפוך את ההכרעה עצמה לסחורה?",
+        "reading": "הדף נפתח בתוך הדיון באילא שביבנה, שחכמים התירו לו לקבל שכר שונה על בדיקת בכור מבהמה דקה ועל בדיקת בכור מבהמה גסה. הגמרא מסבירה את ההבדל בטרחה הכרוכה בבדיקה. לעומת זאת, אותו שכר ניתן בין שהבהמה נמצאה תמימה ובין שנמצאה בעלת מום. יש להפריד בין שתי ההשוואות: טרחה שונה מסבירה שכר שונה; הכרעה שונה אינה משנה את השכר. מבנה התשלום עצמו הוא אפוא חלק מן הדיון ולא פרט חיצוני לו."
+      },
+      "revision": "491f1ad690715f0836d45d1646e2a0ab62658e14480199d0804daaf1703b84b4",
+      "sources": [
+        {
+          "en": "Bekhorot 29a",
+          "he": "בכורות כ״ט א",
+          "url": "https://www.sefaria.org/Bekhorot_29a?vhe=Wikisource_Talmud_Bavli"
+        },
+        {
+          "en": "Bekhorot 29b",
+          "he": "בכורות כ״ט ב",
+          "url": "https://www.sefaria.org/Bekhorot_29b?vhe=Wikisource_Talmud_Bavli"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-30": {
+      "en": {
+        "discuss": "Why do the walnuts belong within Rabbi Shimon’s narrower approach, according to the Gemara’s explanation?",
+        "question": "When a trust has been breached, how do we decide what the breach actually tells us?",
+        "reading": "The case begun at the end of the previous daf now develops into a challenge about the reach of a penalty. Rava restricts a butcher suspected of selling forbidden fat under another description, even with respect to selling walnuts. Rav Pappa asks whether this follows Rabbi Yehuda’s broadly restrictive position. If it does, he presses, why stop with walnuts rather than include water and salt? As a reading question, this tests whether the penalty follows the broad rule suggested by the apparent comparison, or whether another justification is needed."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע נכללים האגוזים בגישתו המצמצמת של רבי שמעון, לפי הסבר הגמרא?",
+        "question": "כאשר נפגע האמון, כיצד קובעים מה אפשר ללמוד מן הפגיעה?",
+        "reading": "המקרה שנפתח בסוף הדף הקודם מתפתח כעת לבירור היקפו של קנס. רבא מגביל טבח החשוד למכור חלב אסור בתיאור אחר, ואף מגביל את מכירת האגוזים שלו. רב פפא שואל אם הדבר תואם את עמדתו המרחיבה של רבי יהודה. אם כך, הוא מקשה, מדוע לעצור באגוזים ולא לכלול גם מים ומלח? כשאלת קריאה, הדבר בוחן אם הקנס נובע מן הכלל הרחב שההשוואה לכאורה מציעה, או שמא נדרשת לו הצדקה אחרת."
+      },
+      "revision": "f18f82e1c76690e2d60a19050e5723b874d3ee97a4732109dc7fc085a33abf05",
+      "sources": [
+        {
+          "en": "Bekhorot 29b",
+          "he": "בכורות כ״ט ב",
+          "url": "https://www.sefaria.org/Bekhorot_29b?vhe=Wikisource_Talmud_Bavli"
+        },
+        {
+          "en": "Bekhorot 30a",
+          "he": "בכורות ל׳ א",
+          "url": "https://www.sefaria.org/Bekhorot_30a?vhe=Wikisource_Talmud_Bavli"
+        },
+        {
+          "en": "Bekhorot 30b",
+          "he": "בכורות ל׳ ב",
+          "url": "https://www.sefaria.org/Bekhorot_30b?vhe=Wikisource_Talmud_Bavli"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-31": {
+      "ben_yehoyada": {
+        "en": "What makes a departed talmid chacham’s lips move when his teaching is repeated in his name? Ben Yehoyada explains that the breath with which the teaching is spoken in the beis midrash becomes a breath of life for the sage, briefly giving life to his lips, the outermost parts of the mouth. The equal numerical values of safah, “lip,” and Shekhinah provide a second remez. The lips receive this life because the Torah was studied lishmah, which he reads here as for the sake of the Shekhinah.",
+        "he": "כיצד שפתותיו של תלמיד חכם דובבות בקבר כשאומרים שמועה מפיו? בן יהוידע מבאר שהבל דברי התורה הנאמרים בשמו בבית המדרש נעשה רוח חיים לחכם ומחיה לפי שעה את שפתיו, שהן החלק החיצון של הפה. עוד הוא רומז ש״שפה״ ו״שכינה״ שוות בגימטרייה. השפתיים זוכות לחיות זו מכוח תורה שנלמדה לשמה, שאותה הוא מפרש כאן כלימוד לשם השכינה.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "What does Rabbi Yohanan’s reported ruling settle in the opening sugya, and what question does it not yet address?",
+        "question": "How does the daf distinguish restoring a person’s standing from protecting a decision against personal interest?",
+        "reading": "The daf opens with a baraita about people who returned after abandoning the standards discussed earlier. Rabbi Meir says they are never accepted again. Rabbi Yehuda is reported in two versions: one distinguishes between return in private and return in public, and the other reverses which case is accepted. Rabbi Shimon and Rabbi Yehoshua ben Korha say that in either case they are accepted, citing the verse, “Return, wayward children.” Rabbi Yitzhak of Kefar Akko then reports in Rabbi Yohanan’s name that the halakhah follows that pair."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מה מכריעה מסירתו של רבי יוחנן בסוגיה הפותחת, ואיזו שאלה היא עדיין איננה פותרת?",
+        "question": "כיצד מבחין הדף בין השבת מעמדו של אדם לבין שמירת ההכרעה מפני נגיעה אישית?",
+        "reading": "הדף נפתח בברייתא על אנשים שחזרו בהם לאחר שנטשו את המסגרות שנידונו קודם. רבי מאיר אומר שאין מקבלין אותם עוד לעולם. רבי יהודה נמסר בשני נוסחים: נוסח אחד מבחין בין חזרה בצנעה לחזרה בפרהסיה, והנוסח האחר הופך את סדר הקבלה. רבי שמעון ורבי יהושע בן קרחה אומרים שבין כך ובין כך מקבלין אותם, ומביאים את הפסוק \"שובו בנים שובבים\". לאחר מכן מוסר רבי יצחק איש כפר עכו בשם רבי יוחנן שהלכה כאותו הזוג."
+      },
+      "revision": "aa21bccf55c3226899644d613c15df08805c4f3694f3aeea1cc7cdf672bb562f",
+      "sources": [
+        {
+          "en": "Bekhorot 31a",
+          "he": "בכורות ל״א א",
+          "url": "https://www.sefaria.org/Bekhorot_31a?vhe=Wikisource_Talmud_Bavli"
+        },
+        {
+          "en": "Bekhorot 31b",
+          "he": "בכורות ל״א ב",
+          "url": "https://www.sefaria.org/Bekhorot_31b?vhe=Wikisource_Talmud_Bavli"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-32": {
+      "en": {
+        "discuss": "Why does the Gemara begin with special leniency for orphans before turning to the rule that animal tithe is not sold?",
+        "question": "The Torah forbids redeeming both a firstborn animal and an animal tithe. Why does the Gemara read the prohibition on the tithe as barring its sale as well?",
+        "reading": "The daf opens by narrowing an earlier restriction. The Gemara states that for “a matter that is not assessed while alive,” the Rabbis did not decree their added prohibition, and in the case of orphans they left the matter standing on Torah law. The key move is methodological: the sugya does not erase the general concern, but marks a limited zone where the rabbinic safeguard was not extended."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע הגמרא פותחת בקולא מיוחדת ליתומים לפני שהיא עוברת לכלל שמעשר בהמה אינו נמכר?",
+        "question": "התורה אוסרת לפדות הן בכור הן מעשר בהמה. מדוע הגמרא לומדת שבמעשר בהמה נאסרה גם המכירה?",
+        "reading": "הדף נפתח בצמצום של הגבלה קודמת. הגמרא אומרת שב\"דבר שאינו נישום מחיים\" לא גזרו חכמים את גזירתם, ובמקרה של יתומים העמידו חכמים את הדין על תורה. המהלך המרכזי כאן הוא מתודי: הסוגיה אינה מבטלת את החשש הכללי, אלא מסמנת תחום מוגבל שבו הסייג החכמי לא הורחב."
+      },
+      "revision": "3a885b790708aef174adde97bd2c1e3bc83cd4405f2bfb45557f76302c7c3dec",
+      "sources": [
+        {
+          "en": "Bekhorot 32a",
+          "he": "בכורות ל״ב א",
+          "url": "https://www.sefaria.org/Bekhorot_32a"
+        },
+        {
+          "en": "Bekhorot 32b",
+          "he": "בכורות ל״ב ב",
+          "url": "https://www.sefaria.org/Bekhorot_32b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-33": {
+      "en": {
+        "discuss": "Why does the daf begin by broadening who may eat a blemished firstborn, yet soon turn to restrictions on how such animals are handled?",
+        "question": "When a firstborn animal is in danger, why do the sages distinguish between letting blood to save it and relying on the resulting blemish to permit slaughter?",
+        "reading": "The daf opens in the middle of a dispute, with Beit Hillel distinguishing between an unblemished firstborn and a blemished one. For a blemished firstborn, they cite the verse \"the impure and the pure together shall eat it\" and build an argument from comparison: if a tamei person, who may not eat lesser קדשים, may eat a firstborn, then a zar, a non-priest who does eat lesser קדשים, should certainly eat firstborn. The movement here is from textual opening to logical expansion."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע הדף פותח בהרחבת מעגל האוכלים בבכור בעל מום, אך מיד עובר להגבלות על אופן הטיפול בו?",
+        "question": "כשבכור נתון בסכנה, מדוע החכמים מבחינים בין הקזת דם להצלתו לבין היתר לשוחטו על סמך המום שנגרם בהקזה?",
+        "reading": "הדף נפתח בלב מחלוקת, כאשר בית הלל מבחינים בין בכור תם לבין בכור בעל מום. בבכור בעל מום הם מביאים את הפסוק \"הטמא והטהור יחדיו יאכלנו\" ובונים טענה של קל וחומר: אם טמא, שאינו אוכל בקדשים קלים, אוכל בבכור — זר, שאוכל קדשים קלים, אינו דין שיאכל בבכור. התנועה כאן היא מפתיחה בפסוק אל הרחבה לוגית."
+      },
+      "revision": "a8c1af8232d8bb49d3e6b5011ad448f125a81d4c0bf9b9bd98186e86d1f75608",
+      "sources": [
+        {
+          "en": "Bekhorot 33a",
+          "he": "בכורות ל״ג א",
+          "url": "https://www.sefaria.org/Bekhorot_33a"
+        },
+        {
+          "en": "Bekhorot 33b",
+          "he": "בכורות ל״ג ב",
+          "url": "https://www.sefaria.org/Bekhorot_33b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-34": {
+      "en": {
+        "discuss": "What is added when the source extends the prohibition from making a blemish directly to arranging circumstances that will produce one?",
+        "question": "If someone deliberately blemishes a firstborn and then dies, does the penalty pass to his son, or was it imposed only on the person who caused the blemish?",
+        "reading": "The opening source widens the prohibition around a firstborn animal. It does not speak only about placing a blemish on the animal directly. It also asks how we know that one may not bring pressed figs or dough and put them on the ear so that a dog will come and eat it. The derivation from the verse’s inclusive wording teaches that the sugya counts an intentionally arranged path to a blemish within the prohibition as well."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מה מתווסף כאשר המקור מרחיב את האיסור מהטלת מום ישירה אל יצירת נסיבות שיביאו למום?",
+        "question": "מי שהטיל מום בבכור במכוון ומת, האם הקנס חל גם על בנו, או שחכמים קנסו רק את מי שהטיל את המום?",
+        "reading": "המקור הפותח מרחיב את תחום האיסור סביב בכור. הוא אינו מדבר רק על הטלת מום ישירה בבהמה. הוא שואל גם מנין שאסור להביא דבילה או בצק ולהניח על האוזן כדי שיבוא כלב ויאכלנה. הדרשה מן הלשון הכוללת שבפסוק מלמדת שהסוגיה מונה גם מסלול מתוכנן במכוון אל המום בתוך האיסור."
+      },
+      "revision": "75c83c92dd034abdf409dc00a43df8796100d093401b8dda7c4e1f19809d7164",
+      "sources": [
+        {
+          "en": "Bekhorot 34a",
+          "he": "בכורות ל״ד א",
+          "url": "https://www.sefaria.org/Bekhorot_34a"
+        },
+        {
+          "en": "Bekhorot 34b",
+          "he": "בכורות ל״ד ב",
+          "url": "https://www.sefaria.org/Bekhorot_34b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-35": {
+      "en": {
+        "discuss": "Why does the gemara need both the case of the gentile and the case of the children?",
+        "question": "Why did the sages permit slaughter after children at play accidentally injured a firstborn lamb, yet forbid it when others copied what the children had done?",
+        "reading": "The daf opens with a brief rule about a different topic: if someone rendered pure foods impure and then died, the Sages did not impose the penalty on his son after him. The gemara explains why. Damage that is not outwardly visible is not treated here as standard damage, so the payment is framed as a rabbinic penalty. That penalty was imposed on the person who acted, but not extended to his heir."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע הגמרא צריכה גם את מקרה הגוי וגם את מקרה הילדים?",
+        "question": "מדוע התירו חכמים לשחוט בכור שזנבו נתלש בשוגג בשעת משחקם של ילדים, ואסרו זאת כשאחרים חזרו במכוון על אותו מעשה?",
+        "reading": "הדף נפתח בכלל קצר בנושא אחר: מי שטימא טהרות ומת — חכמים לא קנסו את בנו אחריו. הגמרא מסבירה מדוע. נזק שאינו נראה כלפי חוץ אינו נידון כאן כנזק רגיל, ולכן החיוב מוגדר כקנס דרבנן. קנס זה הוטל על מי שעשה את המעשה, ולא הורחב ליורש שלו."
+      },
+      "revision": "4075a5b4fc89dfd4c3d32bd1b3ee143bba49ee50a7d59e4fa41d86b614f5cce2",
+      "sources": [
+        {
+          "en": "Bekhorot 35a",
+          "he": "בכורות ל״ה א",
+          "url": "https://www.sefaria.org/Bekhorot_35a"
+        },
+        {
+          "en": "Bekhorot 35b",
+          "he": "בכורות ל״ה ב",
+          "url": "https://www.sefaria.org/Bekhorot_35b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-36": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada resolves the apparent contradiction in Rabbi Yehoshua’s answers by distinguishing two questions. His earlier ruling concerned Rabbi Tzadok, whose exceptional piety made him a special case. In the beis midrash, a designated questioner presented the case of an ordinary chaver without naming Rabbi Tzadok, so Rabbi Yehoshua answered differently. Once Rabban Gamliel publicly made him stand, Rabbi Yehoshua let the apparent contradiction remain. Explaining the distinction then would have exposed Rabban Gamliel’s mistake and embarrassed him.",
+        "he": "בן יהוידע מיישב את הסתירה לכאורה בתשובות רבי יהושע על ידי הבחנה בין שתי שאלות. תחילה הורה לרבי צדוק, שהיה מקרה מיוחד מחמת חסידותו המפורסמת. בבית המדרש הציג השואל הממונה שאלה על חבר סתם בלא להזכיר את רבי צדוק, ולכן השיב רבי יהושע אחרת. לאחר שהעמידו רבן גמליאל ברבים, הניח רבי יהושע לסתירה להיראות בעינה. אילו ביאר אז את ההבחנה, הייתה מתגלית טעותו של רבן גמליאל והוא היה מתבייש.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "Why does the daf distinguish between a mere suspicion and an established fact when evaluating credibility?",
+        "question": "When a kohen says that a firstborn already had a blemish when he received it, what makes his account credible, and who may authorize slaughter?",
+        "reading": "The daf opens by limiting an earlier appeal to Rabbi Meir. The Gemara asks: even if Rabbi Meir speaks of chashasha, suspicion, did he really say we establish a fixed presumption on that basis? The move is methodological. A concern can justify caution, but the Gemara resists turning a worry into a settled status without clearer proof."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע הדף מבחין בין חשד בלבד לבין עובדה מבוררת בבחינת נאמנות?",
+        "question": "כשכהן אומר שכבר היה מום בבכור בשעה שקיבל אותו, על מה נשענת נאמנותו, ומי מוסמך להתיר את השחיטה?",
+        "reading": "הדף פותח בצמצום הסתמכות קודמת על רבי מאיר. הגמרא שואלת: גם אם רבי מאיר אמר לחששא, האם אמר גם שמחזיקים על פיה חזקה קבועה? זהו מהלך מתודי. חשש יכול להצדיק זהירות, אבל הגמרא מסתייגת מלהפוך חשש למעמד מוכרע בלי ראיה ברורה יותר."
+      },
+      "revision": "742ea6fe0febe2f03dd763b052ab1b327075d0d112dd03265246c627da642f50",
+      "sources": [
+        {
+          "en": "Bekhorot 36a",
+          "he": "בכורות ל״ו א",
+          "url": "https://www.sefaria.org/Bekhorot_36a"
+        },
+        {
+          "en": "Bekhorot 36b",
+          "he": "בכורות ל״ו ב",
+          "url": "https://www.sefaria.org/Bekhorot_36b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-37": {
+      "en": {
+        "discuss": "Why does the daf bother to restate that the halakhah does not follow Rabbi Yosei, if the many already disagree with the one?",
+        "question": "The Torah names lameness and blindness. How do the sages learn that a tear in the cartilage of a firstborn animal’s ear can also permit its slaughter?",
+        "reading": "The daf opens by finishing an earlier discussion about annulment of vows. A baraita is read against two positions: not like Rabbi Yosei, who requires a larger courtlike body, and not like Rabbi Yehuda, who says one of the three must be a sage. The plain teaching here is that three can release a vow in a place where no sage is available. The sugya begins, then, by defining competence and limits rather than by giving an unrestricted procedure."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע הדף טורח לומר שוב שאין הלכה כרבי יוסי, אם ממילא רבים חולקים על היחיד?",
+        "question": "התורה מזכירה פיסח ועיוור. כיצד לומדים חכמים שגם סדק בסחוס אוזנו של בכור יכול להתיר את שחיטתו?",
+        "reading": "הדף פותח בסיום דיון קודם על התרת נדרים. הברייתא נדרשת כמוציאה משתי שיטות: לא כרבי יוסי, הדורש הרכב גדול יותר, ולא כרבי יהודה, האומר שאחד מן השלושה צריך להיות חכם. לפי פשוטו של נוסח כאן, שלושה מתירים את הנדר במקום שאין חכם. כבר בפתיחה הסוגיה עוסקת בהגדרת סמכות וגבולותיה, ולא בהליך פתוח בלא סייגים."
+      },
+      "revision": "b5b86e203f0afa3e9dc481503ebc2dc081a20cab0e27bac377012268b45105de",
+      "sources": [
+        {
+          "en": "Bekhorot 37a",
+          "he": "בכורות ל״ז א",
+          "url": "https://www.sefaria.org/Bekhorot_37a"
+        },
+        {
+          "en": "Bekhorot 37b",
+          "he": "בכורות ל״ז ב",
+          "url": "https://www.sefaria.org/Bekhorot_37b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-55": {
+      "ben_yehoyada": {
+        "en": "The Gemara identifies the river flowing out of Eden with the original Euphrates, which divides into three other rivers while retaining a branch of its own. Ben Yehoyada reads Yaakov’s blessing of Yosef, ben porat, as an allusion to this pattern. Drawing on the Arizal, he sees Yosef as inseparable from Yaakov, so that the tribes of Leah, Bilhah and Zilpah can be reckoned with him. Together with his own sons, Ephraim and Menashe, they make four branches, like the rivers of Eden.",
+        "he": "הגמרא מזהה את הנהר היוצא מעדן עם הפרת המקורי, שממנו נפרדים שלושה נהרות ולצדם נותר חלק הנקרא פרת. בן יהוידע קורא את ברכת יעקב ליוסף, ״בן פורת״, כרמז למבנה זה. על פי האר״י, יוסף שייך ליעקב עד שאפשר לייחס אליו גם את שבטי לאה, בלהה וזלפה. שלוש קבוצות אלה, יחד עם בניו ממש, אפרים ומנשה, הן ארבעה ענפים בדוגמת נהרות עדן.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "Why might a bridge change whether the Jordan divides?",
+        "question": "Why does the Jordan divide the flock for tithe, and what does the Gemara learn along the way about rivers and their sources?",
+        "reading": "A baraita: five in Kfar Ḥananya and five in Kfar Otnai do not combine unless he has one in Tzippori, refuting Rav. Shmuel explains for Rav: nine on each side and one in the middle, fit for both. Rav Pappa says for Shmuel even the shepherd or his tools combine them; Rav Ashi asks about the shepherd’s dog, unresolved."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע עשוי גשר לשנות אם הירדן מפסיק?",
+        "question": "מדוע מפסיק הירדן את הצאן לעניין מעשר, ומה לומדת הגמרא אגב כך על נהרות ומקורותיהם?",
+        "reading": "ברייתא: היו לו חמש בכפר חנניה וחמש בכפר עותני, אין מצטרפות עד שיהא לו אחת בציפורי, ותיובתא דרב. שמואל מתרגם לשיטת רב: תשע מכאן ותשע מכאן ואחת באמצע, שראויה לכאן ולכאן. רב פפא אומר שלשמואל אפילו הרועה או כליו מצרפים; רב אשי שואל על כלבו של רועה, ונשאר בתיקו."
+      },
+      "revision": "891e6303fb919c688eefb8e852a9a89a017a779f08fa4e175c156f059c467e56",
+      "sources": [
+        {
+          "en": "Bekhorot 55a",
+          "he": "בכורות נ״ה א",
+          "url": "https://www.sefaria.org/Bekhorot_55a"
+        },
+        {
+          "en": "Bekhorot 55b",
+          "he": "בכורות נ״ה ב",
+          "url": "https://www.sefaria.org/Bekhorot_55b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-56": {
+      "en": {
+        "discuss": "Why is the firstborn son the model for exempting bought animals?",
+        "question": "Why are bought animals and partnerships exempt from animal tithe, and when do brothers who inherited together count as partners?",
+        "reading": "As one’s sons are not bought or received as a gift, so too one’s cattle and sheep. The verse refers to the firstborn, but “you shall do” is irrelevant there, since it is sanctified from the womb, so it applies to animal tithe. The alternatives of sin and guilt offerings, burnt and peace offerings, and the pilgrim’s offering are each rejected by the comparison to a son."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע בכור אדם הוא הדגם לפטור לקוח?",
+        "question": "מדוע לקוח ושותפות פטורים ממעשר בהמה, ומתי נחשבים אחים שירשו יחד לשותפים?",
+        "reading": "מה בניך אינם בלקוח ובמתנה, אף צאנך ובקרך אינם בלקוח ובמתנה. הפסוק נאמר בבכור, אבל \"תעשה\" אינו שייך שם, שהרי ברחם קדוש, ולכן תנהו עניין למעשר בהמה. החלופות של חטאת ואשם, עולה ושלמים ועולת ראייה נדחות כל אחת בהשוואה לבנך."
+      },
+      "revision": "c44f2fa6e6205e59565505a1202860fcccd544c738ed0dfd53e69fd657feac90",
+      "sources": [
+        {
+          "en": "Bekhorot 56a",
+          "he": "בכורות נ״ו א",
+          "url": "https://www.sefaria.org/Bekhorot_56a"
+        },
+        {
+          "en": "Bekhorot 56b",
+          "he": "בכורות נ״ו ב",
+          "url": "https://www.sefaria.org/Bekhorot_56b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-57": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada reads the fallen egg of the bar yokhni as an image of shevirat ha-kelim, the breaking of the vessels. Why, then, does the Gemara ask whether this bird ever casts away an egg? He explains that even a mashal must fit the creature it names. Rav Ashi answers that the bird casts away an egg that will not hatch. That deliberate act is part of the remez: the breaking of the vessels took place under divine providence.",
+        "he": "בן יהוידע מפרש את נפילת ביצת הבר־יוכני כרמז לשבירת הכלים. מדוע אפוא שואלת הגמרא אם עוף זה משליך את ביצתו? לדבריו, גם המשל צריך להתאים לטבע העוף שנזכר בו. רב אשי משיב שהעוף משליך ביצה שאין עתיד לצאת ממנה אפרוח. ההשלכה המכוונת היא חלק מן הרמז: שבירת הכלים אירעה בהשגחה מכוונת.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "Why does a blemish determine whether moral taint disqualifies?",
+        "question": "Which animals are tithed, why are some included despite moral taint, and when are the deadlines for animal tithe?",
+        "reading": "Rabbi Yoḥanan holds brothers who divided are buyers and return at the Jubilee; both statements are needed, one for tithe, where “like your son” requires certainty, and one for land, where only sale returns. An objection from partners who divided ten and nine with a dog, where the share with the dog is forbidden, is answered by Rav Ashi: the shares are unequal, and the dog’s small surplus spreads into all."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע המום קובע אם פסול מוסרי פוסל?",
+        "question": "אילו בהמות מתעשרות, מדוע חלקן נכללות למרות פסול מוסרי, ומתי מועדי מעשר הבהמה?",
+        "reading": "רבי יוחנן סובר שהאחים שחלקו לקוחות הם ומחזירים ביובל; שתי המימרות צריכות, אחת למעשר, שבו \"דומיא דבנך\" מחייב ברור, ואחת לשדה, שבה רק מכר חוזר. קושיה משותפים שחלקו עשרה ותשעה עם כלב, שהחלק שעם הכלב אסור, מתורצת על ידי רב אשי: החלקים אינם שווים, והמשהו של הכלב נמשך בכולם."
+      },
+      "revision": "0568b0ed516a0e752b5d16ffd89352fac4aae87ee2547d7fc98f0955fd17f4bf",
+      "sources": [
+        {
+          "en": "Bekhorot 57a",
+          "he": "בכורות נ״ז א",
+          "url": "https://www.sefaria.org/Bekhorot_57a"
+        },
+        {
+          "en": "Bekhorot 57b",
+          "he": "בכורות נ״ז ב",
+          "url": "https://www.sefaria.org/Bekhorot_57b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-58": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada reads Ben Azzai’s expression domim alai as reporting what the sages thought about him. Since he did not marry, they compared him to a garlic peel, which in the comparison lacks the garlic’s power to increase seed. Ben Azzai answers that his Torah study brings forth souls and thereby increases the seed of Israel in a spiritual sense. Rabbi Akiva is the exception because he understands this form of increase through his own Torah study.",
+        "he": "בן יהוידע מפרש את לשון בן עזאי ״דומים עלי״ כמוסבת על מה שסברו עליו החכמים. מאחר שלא נשא אשה, המשילוהו לקליפת השום, שאין בה כוחו של השום להרבות זרע. תשובת בן עזאי היא שבלימוד תורתו הוא מוליד נשמות, ובמובן זה מרבה את זרע ישראל. רבי עקיבא הוא היוצא מן הכלל, מפני שהוא מכיר דרך ריבוי זו מתוך עסק התורה שלו עצמו.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "Why should tithe animals be available before the festivals?",
+        "question": "Why are the tithing deadlines set where they are, and how is animal tithe actually counted?",
+        "reading": "Rabba bar Sheila says three times correspond to winter, spring and summer; Rabbi Tanḥum of Kfar Akko says before the festivals so that animals are available for pilgrims. Though one may sell before the threshing time, the owner wants the mitzva done with his property first. It is called a threshing floor because it makes the animals untithed like grain."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע צריכות בהמות המעשר להיות מצויות לפני הרגלים?",
+        "question": "מדוע נקבעו מועדי המעשר כפי שנקבעו, וכיצד מונים בפועל את מעשר הבהמה?",
+        "reading": "רבה בר שילא אומר שהשלוש הן כנגד חורף, אביב וקיץ; רבי תנחום איש כפר עכו אומר לפני הרגלים, כדי שתהא בהמה מצויה לעולי רגלים. אף שמותר למכור לפני הגורן, ניחא ליה לאדם שתיעשה מצוה בממונו. הוא נקרא גורן משום שהוא קובע את הבהמה לטבל כגורן."
+      },
+      "revision": "e905dc804f4591bd690fa49a5e0211ab4f5f8965cd00ef78d94e2f281e304179",
+      "sources": [
+        {
+          "en": "Bekhorot 58a",
+          "he": "בכורות נ״ח א",
+          "url": "https://www.sefaria.org/Bekhorot_58a"
+        },
+        {
+          "en": "Bekhorot 58b",
+          "he": "בכורות נ״ח ב",
+          "url": "https://www.sefaria.org/Bekhorot_58b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-59": {
+      "en": {
+        "discuss": "What does taking tithe “by thought” imply about the role of intention?",
+        "question": "Does the tenth animal become holy automatically, and can a count that was fit to be made exempt animals even if it was never completed?",
+        "reading": "Abba Elazar ben Gomel reads “your teruma shall be reckoned for you” as two terumot, great teruma and the tithe of the tithe, both taken by estimate and thought; animal tithe is compared to grain tithe, so it too can be taken by estimate. Later authorities discuss the power of thought in sanctification."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מה מלמדת נטילת מעשר \"במחשבה\" על תפקיד הכוונה?",
+        "question": "האם העשירי מתקדש מאליו, והאם מניין שהיה ראוי להיעשות פוטר בהמות אף אם לא הושלם?",
+        "reading": "אבא אלעזר בן גומל קורא \"ונחשב לכם תרומתכם\" כשתי תרומות, תרומה גדולה ותרומת מעשר, ששתיהן ניטלות באומד ובמחשבה; מעשר בהמה הוקש למעשר דגן, ולכן גם הוא ניטל באומד ובמחשבה. פוסקים מאוחרים דנים בכוח המחשבה בהקדשה."
+      },
+      "revision": "a20186827280902534677b4ea1d3925c1c0d4ca616ceb4aadb55199b8a21176a",
+      "sources": [
+        {
+          "en": "Bekhorot 59a",
+          "he": "בכורות נ״ט א",
+          "url": "https://www.sefaria.org/Bekhorot_59a"
+        },
+        {
+          "en": "Bekhorot 59b",
+          "he": "בכורות נ״ט ב",
+          "url": "https://www.sefaria.org/Bekhorot_59b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-60": {
+      "en": {
+        "discuss": "Why does a mistaken name still create sanctity?",
+        "question": "What happens when the count is mixed up, when the wrong animal is called tenth, or when two animals leave the pen at once?",
+        "reading": "A baraita on nineteen lambs says that after taking one from ten, the rest are exempt, unlike fifteen. Rav Huna bar Seḥora explained before Rava: a pen with two openings, nine leaving from each, and one fit for either side. The Gemara notes other answers would require holding that the tenth is holy by itself or by the count of animals; Rav Naḥman bar Yitzḥak praised his mother for his fitting answer."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע שם שנאמר בטעות עדיין יוצר קדושה?",
+        "question": "מה קורה כשהמניין משתבש, כשקוראים לבהמה הלא נכונה עשירי, או כששתי בהמות יוצאות מן הדיר כאחת?",
+        "reading": "ברייתא על תשעה עשר טלאים אומרת שלאחר שנטל אחד מעשרה, השאר פטורים, שלא כחמשה עשר. רב הונא בר סחורה תירץ לפני רבא: בריגלא, דיר שיש לו שני פתחים, ויצאו תשעה בפתח זה ותשעה בפתח זה, ואחד ראוי לכאן ולכאן. הגמרא מעירה שתשובות אחרות היו מחייבות לסבור שעשירי מאליו קדוש או למניין בהמות; רב נחמן בר יצחק אמר: זכאי אמו של רב הונא בר סחורה, ששנה שמועה כשמועתה."
+      },
+      "revision": "0b27221dcf6b534280d31e65a541320eefd6770e114a4944d20d5d48247cf5fc",
+      "sources": [
+        {
+          "en": "Bekhorot 60a",
+          "he": "בכורות ס׳ א",
+          "url": "https://www.sefaria.org/Bekhorot_60a"
+        },
+        {
+          "en": "Bekhorot 60b",
+          "he": "בכורות ס׳ ב",
+          "url": "https://www.sefaria.org/Bekhorot_60b"
+        }
+      ]
+    },
     "cycle-14-bekhorot-61": {
       "en": {
         "discuss": "How do the three baraitot reflect different views on disqualified sacrifices?",
         "question": "How are the conflicting rulings about two tithed animals reconciled, and what happens when an agent makes a mistake while tithing?",
         "reading": "One baraita says they graze, following the Rabbis that one does not bring sacrifices into a state of disqualification; one says they are offered, following Rabbi Shimon that one may; and one says they die, following Rabbi Yehuda, who holds a mistake in tithe is an exchange, and an exchange of tithe dies."
       },
+      "extract_version": 2,
       "he": {
         "discuss": "כיצד משקפות שלוש הברייתות שיטות שונות בקדשים שנפסלו?",
         "question": "כיצד מתיישבים הפסקים הסותרים על שתי בהמות שיצאו בעשירי, ומה דינו של שליח שטעה במעשר?",
         "reading": "ברייתא אחת אומרת ירעו, כרבנן, האומרים שאין מביאים קדשים לבית הפסול; אחת אומרת יקריבו, כרבי שמעון, האומר שמביאים; ואחת אומרת ימותו, כרבי יהודה, הסובר שטעות מעשר תמורה הויא, ותמורת מעשר מתה."
       },
-      "revision": "4ec3652d2131ea7abff0f1732aa4719aa629720d19e824aa901c8008f30b4f6a",
+      "revision": "0961270a3955c058b1a6c72fcba25d628a1224d90693173824ebf88cae161b01",
       "sources": [
         {
           "en": "Bekhorot 61a",
           "he": "בכורות ס״א א",
           "url": "https://www.sefaria.org/Bekhorot_61a"
+        }
+      ]
+    },
+    "cycle-14-keritot-10": {
+      "en": {
+        "discuss": "Why might Rabbi Yehuda hold only stringencies?",
+        "question": "How does Rabbi Yehuda count purity days after a second birth, and how does the sliding-scale offering vary by wealth?",
+        "reading": "They asked whether Rabbi Yehuda, who treats a second birth as absent for offerings, also does so for impurity, or holds only stringencies. Rav Huna of Sura cites a baraita that one slaughters for her on the fortieth or eightieth day, which Rav Ḥisda attributes to Rabbi Yehuda; it may refer to a Pesaḥ offered in impurity, or, for Rava, the days of formation following Rabbi Yishmael."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע רבי יהודה עשוי לסבור חומרא ולא קולא?",
+        "question": "כיצד רבי יהודה מונה ימי טהרה לאחר ולד שני, וכיצד קרבן עולה ויורד משתנה לפי העושר?",
+        "reading": "איבעיא להו: האם רבי יהודה, הרואה ולד שני כמאן דליתיה לעניין קרבן, סובר כך גם לעניין טומאה, או שחומרא אית ליה וקולא לית ליה? רב הונא מסורא מביא ברייתא שיולדת שוחטים וזורקים עליה ביום ארבעים או שמונים, ורב חסדא מעמידה כרבי יהודה; אפשר שמדובר בפסח הבא בטומאה, או, לרבא, בימי היצירה כרבי ישמעאל."
+      },
+      "revision": "09d54aa83b3d0bd9cd4cd3b553db4c97f74f9e4f7d0471ba7ec24b8bbc7400c5",
+      "sources": [
+        {
+          "en": "Keritot 10a",
+          "he": "כריתות י׳ א",
+          "url": "https://www.sefaria.org/Keritot_10a"
+        },
+        {
+          "en": "Keritot 10b",
+          "he": "כריתות י׳ ב",
+          "url": "https://www.sefaria.org/Keritot_10b"
+        }
+      ]
+    },
+    "cycle-14-keritot-11": {
+      "en": {
+        "discuss": "Why is the maidservant treated differently?",
+        "question": "How does the betrothed maidservant differ from other forbidden relations, and when must one bring an offering on the word of witnesses?",
+        "reading": "The Mishna: the betrothed maidservant differs from all forbidden relations, which bring a female sin offering, while she brings a male guilt offering; in others man and woman are equal in lashes and offerings, but here not; and the intentional is treated as unintentional."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע השפחה נידונת אחרת?",
+        "question": "במה שונה שפחה חרופה משאר העריות, ומתי חייבים להביא קרבן על פי עדים?",
+        "reading": "המשנה: שפחה חרופה שונה מכל העריות, שהן בחטאת נקבה, והיא באשם זכר; בכל העריות שווים האיש והאשה במכות ובקרבן, וכאן לא; ועשה בה את המזיד כשוגג."
+      },
+      "revision": "a857826a692540ef191d36983ca5c53e5b16a43baa307f71627f8222fa758477",
+      "sources": [
+        {
+          "en": "Keritot 11a",
+          "he": "כריתות י״א א",
+          "url": "https://www.sefaria.org/Keritot_11a"
+        },
+        {
+          "en": "Keritot 11b",
+          "he": "כריתות י״א ב",
+          "url": "https://www.sefaria.org/Keritot_11b"
+        }
+      ]
+    },
+    "cycle-14-keritot-12": {
+      "en": {
+        "discuss": "Why is a person believed about himself more than a hundred?",
+        "question": "Why are the Sages lenient with one who denies two witnesses, and when does eating over time combine into one act?",
+        "reading": "They asked whether the Sages exempt one who denies two witnesses because a person is believed about himself more than a hundred, or by migo, since he could have said he sinned intentionally. The difference is impurity: old impurity has a migo of “I immersed,” new does not. A baraita says a person is believed about himself, but Rabbi Ami reads it as a migo. Later authorities discuss credibility against witnesses."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע אדם נאמן על עצמו יותר ממאה איש?",
+        "question": "מדוע חכמים מקילים במי שמכחיש שני עדים, ומתי אכילה ממושכת מצטרפת למעשה אחד?",
+        "reading": "איבעיא להו: האם חכמים פוטרים את המכחיש שניים משום שאדם נאמן על עצמו יותר ממאה איש, או משום מיגו, שאם רצה היה אומר מזיד הייתי? הנפקא מינה בטומאה: בטומאה ישנה יש מיגו של \"טבלתי\", ובחדשה אין. ברייתא אומרת שאדם נאמן על עצמו, ורבי אמי מפרשה כמיגו. פוסקים מאוחרים דנים בנאמנות נגד עדים."
+      },
+      "revision": "56bad536754e04db7ee47f6644555aabb53a1250bb5ee6ed18b07e352d5403c1",
+      "sources": [
+        {
+          "en": "Keritot 12a",
+          "he": "כריתות י״ב א",
+          "url": "https://www.sefaria.org/Keritot_12a"
+        },
+        {
+          "en": "Keritot 12b",
+          "he": "כריתות י״ב ב",
+          "url": "https://www.sefaria.org/Keritot_12b"
+        }
+      ]
+    },
+    "cycle-14-keritot-13": {
+      "en": {
+        "discuss": "Why might the time of eating define one act?",
+        "question": "How do foods and drinks combine within the time of eating, and what may a kohen or a scholar do after drinking wine?",
+        "reading": "Ravnai in Shmuel’s name says impure foods combine even over a whole day; Rav Pappa explains as long as an olive’s bulk was eaten within the time of eating half a loaf. A baraita refutes him: foods and drinks that disqualify the body combine only within that time. Later authorities discuss eating on Yom Kippur for the ill."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע כדי אכילת פרס מגדיר מעשה אחד?",
+        "question": "כיצד אוכלים ומשקים מצטרפים בכדי אכילת פרס, ומה מותר לכהן ולחכם לאחר שתיית יין?",
+        "reading": "רבנאי אמר שמואל אומר שאוכלים טמאים מצטרפים אפילו כל היום כולו; רב פפא מסביר: והוא שאכל כזית בכדי אכילת פרס. ברייתא היא תיובתא: אוכלים ומשקים הפוסלים את הגוויה מצטרפים רק בכדי אכילת פרס. פוסקים מאוחרים דנים באכילה לחולה ביום הכיפורים."
+      },
+      "revision": "fe29d895f41d0f94748a0bd62f41d2fda71f74acbd6c90e73c590a5c3326b984",
+      "sources": [
+        {
+          "en": "Keritot 13a",
+          "he": "כריתות י״ג א",
+          "url": "https://www.sefaria.org/Keritot_13a"
+        },
+        {
+          "en": "Keritot 13b",
+          "he": "כריתות י״ג ב",
+          "url": "https://www.sefaria.org/Keritot_13b"
+        }
+      ]
+    },
+    "cycle-14-keritot-14": {
+      "en": {
+        "discuss": "What is the difference between an inclusive and an additional prohibition?",
+        "question": "How can one act incur several sin offerings according to Rabbi Meir, and when does one prohibition take effect on another?",
+        "reading": "Rabbi Meir does not hold that one prohibition takes effect on another, but he does hold an inclusive or additional prohibition: impurity adds to fat, consecration adds benefit, notar adds for the Temple, and Yom Kippur adds for ordinary food. Later authorities discuss when prohibitions overlap."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מה ההבדל בין איסור כולל לאיסור מוסיף?",
+        "question": "כיצד מעשה אחד מחייב כמה חטאות לשיטת רבי מאיר, ומתי איסור חל על איסור?",
+        "reading": "רבי מאיר אינו סובר איסור חל על איסור, אבל סובר איסור כולל ואיסור מוסיף: הטומאה מוסיפה על החלב, ההקדש מוסיף איסור הנאה, הנותר מוסיף לגבי גבוה, ויום הכיפורים מוסיף לגבי חולין. פוסקים מאוחרים דנים מתי איסורים חלים זה על זה."
+      },
+      "revision": "c8049fd1407856151f3f1cf80d4e5006c6b93a23d09d3794cdf3d92aa3b7b82a",
+      "sources": [
+        {
+          "en": "Keritot 14a",
+          "he": "כריתות י״ד א",
+          "url": "https://www.sefaria.org/Keritot_14a"
+        },
+        {
+          "en": "Keritot 14b",
+          "he": "כריתות י״ד ב",
+          "url": "https://www.sefaria.org/Keritot_14b"
+        }
+      ]
+    },
+    "cycle-14-keritot-15": {
+      "ben_yehoyada": {
+        "en": "Keritot 15a records Rabbi Akiva questioning Rabban Gamliel and Rabbi Yehoshua at the market in Emmaus, where they had gone to buy an animal for Rabban Gamliel’s son’s banquet. Ben Yehoyada discusses the same market visit in Chullin, where Rabbi Akiva asks a different halachic question. He explains why the nasi went to make the purchase in person. Drawing on the Arizal’s reading of Yaakov returning for his small jars, he says that treating even a small possession with care honors the One who provided it. Yaakov went himself because doing a mitzvah personally is preferable to sending an agent. Rabbi Akiva saw that same care in Rabban Gamliel’s conduct. That reading gives meaning to the Mishnah’s otherwise surprising detail about where the encounter took place.",
+        "he": "בכריתות טו ע״א שאל רבי עקיבא את רבן גמליאל ואת רבי יהושע באטליז של עימאום, שאליו באו לקנות בהמה למשתה בנו של רבן גמליאל. בן יהוידע דן באותו ביקור באטליז בפירושו לחולין, שבו שאל רבי עקיבא שאלה הלכתית אחרת. הוא מסביר מדוע הלך הנשיא לקנות בעצמו. על פי ביאור האר״י לחזרת יעקב על פכים קטנים, השמירה אף על חפץ מועט מבטאת כבוד למי שנתנו. יעקב חזר בעצמו משום שמצווה בו יותר מבשלוחו. רבי עקיבא ראה אותה הקפדה במעשה רבן גמליאל. פירוש זה נותן טעם לפרט המפתיע במשנה על המקום שבו אירע המפגש.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "What does it teach that great scholars discussed Torah while shopping?",
+        "question": "What did Rabbi Akiva ask Rabban Gamliel and Rabbi Yehoshua, and how do separate names, bodies and dishes divide liability?",
+        "reading": "Rabbi Akiva asked Rabban Gamliel and Rabbi Yehoshua in the market of Emmaus, when they went to buy an animal for Rabban Gamliel’s son’s feast, whether one relative under three names brings one offering or three. They had not heard, but had heard that five wives in separation bring five, and saw an a fortiori; the Gemara learns it from the verse instead. Later authorities discuss studying Torah during errands."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מה מלמד שגדולי חכמים דנו בתורה בשעת קנייה?",
+        "question": "מה שאל רבי עקיבא את רבן גמליאל ואת רבי יהושע, וכיצד שמות, גופים ותמחויים מחלקים את החיוב?",
+        "reading": "רבי עקיבא שאל את רבן גמליאל ואת רבי יהושע באיטליס של עימאום, כשהלכו לקנות בהמה למשתה בנו של רבן גמליאל, אם קרובה בשלושה שמות מחייבת אחת או שלוש. לא שמעו, אבל שמעו בחמש נשיו נדות שחייב על כל אחת, וראו קל וחומר; הגמרא לומדת זאת מן הפסוק. פוסקים מאוחרים דנים בלימוד תורה בשעת עסקים."
+      },
+      "revision": "86c421c3d237d1f549e1e5d35f52b9939286d4d488592caa9b035f0d90945ca6",
+      "sources": [
+        {
+          "en": "Keritot 15a",
+          "he": "כריתות ט״ו א",
+          "url": "https://www.sefaria.org/Keritot_15a"
+        },
+        {
+          "en": "Keritot 15b",
+          "he": "כריתות ט״ו ב",
+          "url": "https://www.sefaria.org/Keritot_15b"
+        }
+      ]
+    },
+    "cycle-14-keritot-7": {
+      "ben_yehoyada": {
+        "en": "Keritot 7a sets out a dispute about how far Yom Kippur atones when a person has yet to do teshuvah. Ben Yehoyada’s commentary in Yoma 86a clarifies what teshuvah does in the related teaching about a person who has already repented for violating a prohibition. Yoma says that teshuvah holds the matter in suspense and Yom Kippur completes the atonement. Ben Yehoyada explains that a sin held in suspense remains on the account, yet is set aside when the person’s other sins are weighed against his merits. He finds an allusion in Hoshea’s description of a people suspended in relation to returning. The distinction clarifies why, in this teaching, a genuine change of heart already has an effect before the day of atonement completes the process.",
+        "he": "בכריתות ז ע״א נחלקו עד היכן מגיעה כפרת יום הכיפורים כשאדם עדיין לא עשה תשובה. בפירושו ליומא פו ע״א מבאר בן יהוידע את פעולת התשובה במאמר המקביל על אדם שעבר על לא תעשה וכבר שב. ביומא נאמר שהתשובה תולה ויום הכיפורים מכפר. לדבריו, העוון התלוי טרם נמחק, ואף על פי כן אינו מצטרף לחשבון העוונות האחרים הנזקקים לזכויות כנגדם. הוא מוצא לכך רמז בלשון הושע על עם התלוי ביחס לשיבה. הבחנה זו מבהירה מדוע לפי מאמר זה תשובה אמיתית כבר פועלת את פעולתה קודם שישלים יום הכיפורים את הכפרה.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "Can Yom Kippur atone without repentance?",
+        "question": "Does Yom Kippur atone for one who does not repent, and why is the blasphemer exempt from an offering?",
+        "reading": "Rabbi Meir and the Sages differ on a kohen’s daughter married to an Israelite or to a disqualified man who ate teruma, consistent with their views on anointing kings and kohanim. Rav Ḥananya taught that a High Priest who put oil from his head on his body is liable, unlike teruma, since “the crown of the anointing oil is upon him.”"
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "האם יום הכיפורים מכפר בלי תשובה?",
+        "question": "האם יום הכיפורים מכפר על מי שאינו שב, ומדוע המגדף פטור מקרבן?",
+        "reading": "רבי מאיר וחכמים נחלקים בבת כהן שנישאה לישראל או לפסול ואכלה בתרומה, כשיטתם במלכים וכהנים. רב חנניה שנה שכהן גדול שנטל משמן המשחה שעל ראשו ונתן על בני מעיו חייב, שלא כבתרומה, ש\"נזר שמן משחת אלהיו עליו\"."
+      },
+      "revision": "608b281f97ea558f8b599630125ce1a44d434069853c5523a6d1e43a23ad5ce7",
+      "sources": [
+        {
+          "en": "Keritot 7a",
+          "he": "כריתות ז׳ א",
+          "url": "https://www.sefaria.org/Keritot_7a"
+        },
+        {
+          "en": "Keritot 7b",
+          "he": "כריתות ז׳ ב",
+          "url": "https://www.sefaria.org/Keritot_7b"
+        }
+      ]
+    },
+    "cycle-14-keritot-8": {
+      "en": {
+        "discuss": "Why was Bar Kappara disappointed by Rabbi Hoshaya’s silence?",
+        "question": "How many offerings does a woman with several births or emissions bring, and who lacks atonement?",
+        "reading": "Beit Hillel learn from “for a daughter” to include the night of the eighty-first. Rabbi Hoshaya, who left Bar Kappara for Rabbi Ḥiyya, was asked about a zav who saw three times on the eighth night and fell silent; Bar Kappara said “we need the old man’s words.” The baraitot are explained by a zav of two or three sightings, and Rabbi Yoḥanan on one at night and two by day."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע בר קפרא התאכזב משתיקת רבי הושעיא?",
+        "question": "כמה קרבנות מביאה אשה שיש עליה לידות או זיבות רבות, ומי הם מחוסרי כפרה?",
+        "reading": "בית הלל לומדים מ\"לבת\" לרבות אור שמונים ואחד. רבי הושעיא, שעזב את בר קפרא והלך לרבי חייא, נשאל על זב שראה שלוש ראיות בליל שמיני ושתק; בר קפרא אמר \"צריכים לדברי עייא\". הברייתות מתבארות בזב בעל שתי ראיות או שלוש, ורבי יוחנן אומר אחת בלילה ושתיים ביום מביא."
+      },
+      "revision": "0007752d9487d3f6379afe8df969a49d5e70f5a8d00fc822708fd23ff8dcff48",
+      "sources": [
+        {
+          "en": "Keritot 8a",
+          "he": "כריתות ח׳ א",
+          "url": "https://www.sefaria.org/Keritot_8a"
+        },
+        {
+          "en": "Keritot 8b",
+          "he": "כריתות ח׳ ב",
+          "url": "https://www.sefaria.org/Keritot_8b"
+        }
+      ]
+    },
+    "cycle-14-keritot-9": {
+      "en": {
+        "discuss": "What do circumcision, immersion and blood represent?",
+        "question": "How does a convert enter the covenant, and when does one offering suffice for many transgressions?",
+        "reading": "A convert’s bird offering is learned from “whatever is wholly to the Lord”; one bird does not suffice for an obligation. Rebbi says as your ancestors entered by circumcision, immersion and sprinkled blood, so converts; immersion is learned from the sprinkling at Sinai. Without the Temple converts are still accepted, “when a stranger dwells with you.” Later authorities discuss whether a convert needs an offering."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מה מייצגות מילה, טבילה והרצאת דם?",
+        "question": "כיצד גר נכנס לברית, ומתי קרבן אחד מספיק לעבירות רבות?",
+        "reading": "קרבן העוף של הגר נלמד מ\"אשה ריח ניחוח לה׳\", דבר שכולו לה׳; פרידה אחת אינה מספיקה לחובה. רבי אומר: מה אבותיכם לא נכנסו לברית אלא במילה, טבילה והרצאת דם, אף הם; הטבילה נלמדת מן ההזאה בסיני. גם בלי מקדש מקבלים גרים, \"וכי יגור אתכם גר\". פוסקים מאוחרים דנים אם הגר צריך קרבן."
+      },
+      "revision": "484e1cca42ef5076c8b8e7febb814ed8422f8820e936f63d30f6c86eb7079c23",
+      "sources": [
+        {
+          "en": "Keritot 9a",
+          "he": "כריתות ט׳ א",
+          "url": "https://www.sefaria.org/Keritot_9a"
+        },
+        {
+          "en": "Keritot 9b",
+          "he": "כריתות ט׳ ב",
+          "url": "https://www.sefaria.org/Keritot_9b"
+        }
+      ]
+    },
+    "cycle-14-temurah-2": {
+      "en": {
+        "discuss": "Why does the exchange take effect if it is forbidden?",
+        "question": "Who can effect an exchange of a consecrated animal, and why is one who does so punished though the exchange takes effect?",
+        "reading": "All may exchange, men and women alike; not that one is permitted to exchange, but if he did, the exchange takes effect and he receives forty lashes. Since “all exchange” seems to permit it, Rav Yehuda explains: all can bring an animal into sanctity through exchange, but one may not do so. Later authorities discuss the two prohibitions in the verse."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע התמורה חלה אם היא אסורה?",
+        "question": "מי יכול לעשות תמורה בבהמה מוקדשת, ומדוע הממיר לוקה אף שהתמורה חלה?",
+        "reading": "הכל ממירין, אחד אנשים ואחד נשים; לא שאדם רשאי להמיר, אלא שאם המיר מומר וסופג את הארבעים. הואיל ו\"הכל ממירין\" נשמע כהיתר, רב יהודה מסביר: הכל מתפיסין בתמורה, אבל אין אדם רשאי להמיר. פוסקים מאוחרים דנים בשני הלאוין שבפסוק."
+      },
+      "revision": "ec21c523d9ec1d5a0a2a933289111bd150c5edef43de297d1a9a04635b220640",
+      "sources": [
+        {
+          "en": "Temurah 2a",
+          "he": "תמורה ב׳ א",
+          "url": "https://www.sefaria.org/Temurah_2a"
+        },
+        {
+          "en": "Temurah 2b",
+          "he": "תמורה ב׳ ב",
+          "url": "https://www.sefaria.org/Temurah_2b"
+        }
+      ]
+    },
+    "cycle-14-temurah-3": {
+      "ben_yehoyada": {
+        "en": "Temurah 3b cites Rav Giddel in Rav’s name about swearing to fulfill a mitzvah. The parallel discussion in Nedarim asks how such an oath makes sense when Israel was already bound at Sinai. Ben Yehoyada reads the objection and its answer as part of Rav’s own explanation of the verse in Tehillim. The later oath gives a person an added incentive to fulfill the duty already in force. His son, Rabbi Yaakov, offers another reading. The verse itself could describe an oath to take on a new safeguard in order to keep an existing mitzvah. On that reading the Gemara’s objection is to Rav’s formulation, which speaks broadly about swearing to fulfill the mitzvah and leaves any new safeguard unstated.",
+        "he": "בתמורה ג ע״ב מובאים דברי רב גידל בשם רב על שבועה לקיים מצווה. בסוגיה המקבילה בנדרים נשאל מדוע יש מקום לשבועה זו, והרי ישראל כבר מושבעים ועומדים מהר סיני. בן יהוידע מפרש שהקושיה ותירוצה הם מדברי רב עצמו בביאור הפסוק בתהלים. השבועה הנוספת באה לזרז את האדם לקיים את המצווה שהוא כבר מחויב בה. בנו, רבי יעקב, מציע דרך אחרת. את הפסוק מצד עצמו אפשר לפרש בשבועה לקבל סייג חדש כדי לשמור מצווה שכבר נתחייב בה. לפי דרך זו מקשה הגמרא על לשונו הכללית של רב, שדיבר על שבועה לקיים את המצווה ולא הזכיר קבלת סייג חדש.",
+        "sources": []
+      },
+      "en": {
+        "discuss": "Why does speech count as an action in exchange?",
+        "question": "Why are some prohibitions punished by lashes even without an action, and what makes an oath, an exchange and a curse such cases?",
+        "reading": "Misuse is learned from teruma, which speaks of the children of Israel; piggul, notar and impurity likewise apply only to them; exchange is excluded because the passage opens with the children of Israel, or because it is compared to grain tithe. Gentiles bring no libations, but their burnt offering requires them; Rabbi Yose is stringent in all, “to the Lord.”"
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע דיבור נחשב מעשה בתמורה?",
+        "question": "מדוע יש לאוין שלוקים עליהם אף בלי מעשה, ומה הופך שבועה, תמורה וקללה למקרים כאלה?",
+        "reading": "מעילה נלמדת מתרומה, הנאמרת בבני ישראל; פיגול, נותר וטמא נוהגים רק בהם; תמורה ממועטת משום שהענין פותח בבני ישראל, או משום שהוקשה למעשר דגן. גוי אינו מביא נסכים, אבל עולתו טעונה נסכים; רבי יוסי רואה בכולן להחמיר, משום \"לה׳\"."
+      },
+      "revision": "01579428a6601f7e9f66b10ee0568019f3c7ec5b9d270fac7c683579b781b9ee",
+      "sources": [
+        {
+          "en": "Temurah 3a",
+          "he": "תמורה ג׳ א",
+          "url": "https://www.sefaria.org/Temurah_3a"
+        },
+        {
+          "en": "Temurah 3b",
+          "he": "תמורה ג׳ ב",
+          "url": "https://www.sefaria.org/Temurah_3b"
+        }
+      ]
+    },
+    "cycle-14-temurah-4": {
+      "en": {
+        "discuss": "Why might speech alone deserve lashes?",
+        "question": "When does a prohibition that can be corrected by a positive command carry no lashes, and does a forbidden act take effect?",
+        "reading": "Cursing another has its warning in “do not curse the deaf,” and invoking the Name in vain has only a positive warning, “fear the Lord your God.” Rabbi Yose son of Rabbi Ḥanina learns from “your fullness and your juice you shall not delay” that one may not put teruma before first fruits. Later authorities discuss writing the Name in vain."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע דיבור לבדו עשוי להביא מלקות?",
+        "question": "מתי לאו הניתק לעשה אינו מביא מלקות, והאם מעשה שנאסר חל?",
+        "reading": "המקלל את חבירו אזהרתו מ\"לא תקלל חרש\", והמוציא שם שמים לבטלה אין לו אלא אזהרת עשה, \"את ה׳ אלהיך תירא\". רבי יוסי ברבי חנינא לומד מ\"מלאתך ודמעך לא תאחר\" שאין להקדים תרומה לביכורים. פוסקים מאוחרים דנים בכתיבת השם לבטלה."
+      },
+      "revision": "024a41bc0e5cf52b950c5590e7a8e14ad1e86441770d55c75f1f195343d6fd40",
+      "sources": [
+        {
+          "en": "Temurah 4a",
+          "he": "תמורה ד׳ א",
+          "url": "https://www.sefaria.org/Temurah_4a"
+        },
+        {
+          "en": "Temurah 4b",
+          "he": "תמורה ד׳ ב",
+          "url": "https://www.sefaria.org/Temurah_4b"
+        }
+      ]
+    },
+    "cycle-14-temurah-5": {
+      "en": {
+        "discuss": "Why does each case have its own verse?",
+        "question": "How do Abaye and Rava each explain the cases where a forbidden act does or does not take effect?",
+        "reading": "One whom the Torah obliged to marry and who then divorced: an Israelite remarries and is not lashed. This challenges Rava, but “all his days” teaches that he must take her back; for Abaye, without it one might think he merely did a prohibition. In another version it challenges Abaye, and Rava explains the verse makes it a prohibition linked to a positive command."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע לכל מקרה יש פסוק משלו?",
+        "question": "כיצד מסבירים אביי ורבא את המקרים שבהם מעשה אסור חל או אינו חל?",
+        "reading": "מי שהתורה חייבה אותו לישא ואחר כך גירש: ישראל מחזיר ואינו לוקה. זו קושיה לרבא, אבל \"כל ימיו\" מלמד שעומד ומחזיר; ולאביי, בלעדיו היה אפשר לומר שאיסורא בלבד עבד. בלישנא אחרינא זו קושיה לאביי, ורבא מסביר שהפסוק הופך זאת ללאו הניתק לעשה."
+      },
+      "revision": "9f99f6b4b4134b65fab1325db88ed75dd737304826302a36fd734eacaebae5e5",
+      "sources": [
+        {
+          "en": "Temurah 5a",
+          "he": "תמורה ה׳ א",
+          "url": "https://www.sefaria.org/Temurah_5a"
+        },
+        {
+          "en": "Temurah 5b",
+          "he": "תמורה ה׳ ב",
+          "url": "https://www.sefaria.org/Temurah_5b"
+        }
+      ]
+    },
+    "cycle-14-temurah-6": {
+      "en": {
+        "discuss": "Why might interest not be returnable?",
+        "question": "How do Abaye and Rava explain theft, pledges and pe’a, what is their dispute really about, and which prohibitions apply to a blemished offering?",
+        "reading": "One who consecrates unblemished animals for Temple maintenance transgresses, yet it takes effect; for Rava this is included with blemished animals for the altar. One who stole wood and made vessels pays as at the time of theft, against Rava; Rava learns from “what he stole.” A pledge taken by entering the house must be returned, “you shall surely return”; for Abaye, lest one think it is only a prohibition."
+      },
+      "extract_version": 2,
+      "he": {
+        "discuss": "מדוע רבית עשויה שלא להיות מוחזרת?",
+        "question": "כיצד אביי ורבא מסבירים גזל, משכון ופאה, במה באמת נחלקו, ואילו לאוין חלים על בעל מום שהוקרב?",
+        "reading": "המקדיש תמימים לבדק הבית עובר, ובכל זאת מה שעשה עשוי; לרבא ממקום שנתרבו בעלי מומין למזבח נתרבו תמימים לבדק הבית. הגוזל עצים ועשאן כלים משלם כשעת הגזילה, קושיה לרבא; רבא לומד מ\"אשר גזל\". משכון שנלקח בכניסה לבית חוזר, \"השב תשיב\"; לאביי, שלא תאמר איסורא בלבד."
+      },
+      "revision": "16012f3c52ee523f5b478479acec78c23751672b7f9892f51ad5ce38421f2df1",
+      "sources": [
+        {
+          "en": "Temurah 6a",
+          "he": "תמורה ו׳ א",
+          "url": "https://www.sefaria.org/Temurah_6a"
+        },
+        {
+          "en": "Temurah 6b",
+          "he": "תמורה ו׳ ב",
+          "url": "https://www.sefaria.org/Temurah_6b"
         }
       ]
     },
