@@ -4161,6 +4161,321 @@
         }
       ]
     },
+    "cycle-14-niddah-10": {
+      "en": {
+        "discuss": "How many times create a presumption?",
+        "question": "How many sightings establish a presumption for a young girl, and do the leniencies of pregnancy and nursing last throughout?",
+        "reading": "If she then sees at regular periods, Rav Gidel in Rav’s name says the first and second suffice her time and the third reaches back; after another three missed periods, the first suffices and the second reaches back. This follows Rebbi, who holds two times establish a presumption, while the missed periods follow Rabbi Eliezer."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כמה פעמים קובעות חזקה?",
+        "question": "כמה ראיות קובעות חזקה אצל תינוקת, והאם קולות המעוברת והמניקה חלות כל הזמן?",
+        "reading": "אם חזרה וראתה בעונות, רב גידל אמר רב: ראשונה ושנייה דיה שעתה, שלישית מטמאה מעת לעת; ואחר שלוש עונות נוספות, ראשונה דיה שעתה ושנייה מטמאה. זה כרבי, הסובר בתרי זימני הוי חזקה, והעונות כרבי אליעזר."
+      },
+      "revision": "ca40d520cc02b7bee855eded13ab3c544d3a71769f5c173fef3741761be52fa4",
+      "sources": [
+        {
+          "en": "Niddah 10a",
+          "he": "נדה י׳ א",
+          "url": "https://www.sefaria.org/Niddah_10a"
+        },
+        {
+          "en": "Niddah 10b",
+          "he": "נדה י׳ ב",
+          "url": "https://www.sefaria.org/Niddah_10b"
+        }
+      ]
+    },
+    "cycle-14-niddah-11": {
+      "en": {
+        "discuss": "Can an external cause set a cycle?",
+        "question": "Can a fixed cycle be set by an external cause, and when must a woman examine herself even though her time suffices?",
+        "reading": "Rabbi Meir says pregnant and nursing women who bleed repeatedly need only their time throughout; Rabbi Yose, Rabbi Yehuda and Rabbi Shimon say only for the first sighting. Rav Huna says three times jumping and seeing set a cycle; Rav Ashi explains when the day, not the jump, appears to be the cause."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם גורם חיצוני יכול לקבוע וסת?",
+        "question": "האם וסת נקבע על ידי גורם חיצוני, ומתי צריכה אשה לבדוק אף שדיה שעתה?",
+        "reading": "רבי מאיר אומר מעוברת ומניקה שהיו שופעות דם, דיין כל ימי עיבורן ומניקותן; רבי יוסי, רבי יהודה ורבי שמעון אומרים רק בראייה ראשונה. רב הונא אומר קפצה וראתה שלוש פעמים קבעה לה וסת; רב אשי מסביר מתי מתברר שהיום הוא הגורם ולא הקפיצה."
+      },
+      "revision": "a600bbfa800953faee546ad96215f88884e85d0e98d8e191790e41b839c1022a",
+      "sources": [
+        {
+          "en": "Niddah 11a",
+          "he": "נדה י״א א",
+          "url": "https://www.sefaria.org/Niddah_11a"
+        },
+        {
+          "en": "Niddah 11b",
+          "he": "נדה י״א ב",
+          "url": "https://www.sefaria.org/Niddah_11b"
+        }
+      ]
+    },
+    "cycle-14-niddah-12": {
+      "en": {
+        "discuss": "Can too much checking be harmful?",
+        "question": "Should a woman examine herself before relations, and what is the law of a woman without a fixed cycle?",
+        "reading": "Rabbi Zeira asked Rav Yehuda whether a woman should examine for her husband; he said no, for then his heart would trouble him and he would separate. Rabbi Abba asked about examining to establish a husband’s liability; the moment of a cycle is too brief, likened to an attendant standing at the doorway, so it applies only to wiping."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם בדיקה מרובה עלולה להזיק?",
+        "question": "האם אשה צריכה לבדוק עצמה לפני תשמיש, ומה דינה של אשה שאין לה וסת?",
+        "reading": "רבי זירא שאל את רב יהודה אם תבדוק אשה לבעלה; השיב לא תבדוק, שאם כן לבו נוקפו ופורש. רבי אבא שאל על בדיקה כשיעור וסת לחייב את בעלה; שיעור וסת קצר מדי, כמשל לשמש העומד בצד המשקוף, ולכן אינו אלא לקינוח."
+      },
+      "revision": "88e15866a8ff5f0cc9517f6a96f65539f3ef80aa3f899c5a86fcc4440de10820",
+      "sources": [
+        {
+          "en": "Niddah 12a",
+          "he": "נדה י״ב א",
+          "url": "https://www.sefaria.org/Niddah_12a"
+        },
+        {
+          "en": "Niddah 12b",
+          "he": "נדה י״ב ב",
+          "url": "https://www.sefaria.org/Niddah_12b"
+        }
+      ]
+    },
+    "cycle-14-niddah-13": {
+      "ben_yehoyada": {
+        "en": "In Niddah 13a, the Sages speak of a person making himself wicked before God for a single hour. Ben Yehoyada asks why they say an hour when the act itself can occur in an instant. He pictures each hour as a body and its moments as limbs. A deed in one moment can affect the hour to which it belongs. He also sees mercy in the way the hours are divided. Each has a standing of its own, so the damage belonging to one hour does not spread through the entire day. The expression marks both the reach of a deed and the boundary of its effect.",
+        "he": "בנדה יג ע״א הזהירו חז״ל שלא יעשה אדם את עצמו רשע שעה אחת לפני המקום. בן יהוידע שואל מדוע אמרו ״שעה״, והרי המעשה עצמו יכול להיעשות ברגע אחד. הוא מדמה כל שעה לגוף בפני עצמו ואת רגעיה לאיבריו. מעשה שנעשה ברגע אחד יכול לפגום בשעה שהרגע שייך לה. בחלוקת היום לשעות הוא רואה גם חסד. כל שעה עומדת בפני עצמה, ועל כן הפגם השייך לשעה אחת אינו מתפשט בכל היום. הלשון מלמדת אפוא הן על היקף פעולתו של המעשה הן על הגבול שניתן לפעולתו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 13a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף י״ג ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L109"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why should sensation decide the rule?",
+        "question": "Why is frequent self-examination praised in women but discouraged in men, and how do women unable to examine themselves eat teruma?",
+        "reading": "The Mishna: a hand that examines frequently is praiseworthy in women and condemned in men. Women do not sense discharge, men do; a baraita limits this to seed, while for a zav’s discharge examination is praiseworthy for men too, with a shard or a thick cloth."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ההרגשה קובעת את הדין?",
+        "question": "מדוע בדיקה מרובה משובחת בנשים ופסולה באנשים, וכיצד אוכלות תרומה נשים שאינן יכולות לבדוק את עצמן?",
+        "reading": "המשנה: כל היד המרבה לבדוק בנשים משובחת ובאנשים תקצץ. נשים לאו בנות הרגשה נינהו, אנשים בני הרגשה; ברייתא מצמצמת לעניין שכבת זרע, אבל לעניין זוב אף באיש משובח, בצרור או במטלית עבה."
+      },
+      "revision": "773624f5692b6dad7419c7c50d1188c4ed3db999f19258858ebcf4f2befcad07",
+      "sources": [
+        {
+          "en": "Niddah 13a",
+          "he": "נדה י״ג א",
+          "url": "https://www.sefaria.org/Niddah_13a"
+        },
+        {
+          "en": "Niddah 13b",
+          "he": "נדה י״ג ב",
+          "url": "https://www.sefaria.org/Niddah_13b"
+        }
+      ]
+    },
+    "cycle-14-niddah-14": {
+      "ben_yehoyada": {
+        "en": "Niddah 14a places Rabbi Yehoshua ben Levi’s denunciation of sleeping flat on one’s back alongside Rav Yosef’s rule about reciting Shema in that position. Commenting on the same exchange in Berakhot, Ben Yehoyada pursues the concern that a sleeper may be seen in an embarrassing state. Why would this concern apply when he is by himself in a closed room or when the room is dark? A posture repeatedly adopted in private, he answers, can become a habit that the sleeper falls back into without noticing. Even someone who is careful as he falls asleep among others can turn onto his back once he is sound asleep.",
+        "he": "בנדה יד ע״א סמוכה קללתו של רבי יהושע בן לוי על הישן פרקדן לדברי רב יוסף על קריאת שמע באותה תנוחה. בפירושו לאותה סוגיה בברכות דן בן יהוידע בחשש שמא יראוהו בשנתו במצב שיש בו גנאי. מדוע נוהג חשש זה גם כשהוא ישן לבדו בחדר סגור או בחושך? כשהאדם מתרגל לישון כך בצנעה, משיב בן יהוידע, הוא עלול לחזור לתנוחה זו מתוך שנתו בלי שירגיש. אף אם נזהר בתחילת שנתו כשהוא שוכב בין הבריות, לאחר שישקע בשינה הוא עשוי להתהפך על גבו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Berachos, Daf 13b (parallel to Niddah 14a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ברכות, דף י״ג ע״ב (מקבילה לנדה י״ד ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Berakhot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L358"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why use separate cloths?",
+        "question": "What does blood found on an examination cloth after relations mean, and how is a cloth discovered later judged?",
+        "reading": "Camel riders are forbidden to eat teruma, a baraita adds that sailors are righteous and donkey drivers vary. Rabbi Yehoshua ben Levi cursed one who sleeps on his back; Rav Yosef limits this to reciting Shema, and Rabbi Yoḥanan was large. Later authorities discuss sleeping positions."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע משתמשים בעדים נפרדים?",
+        "question": "מה משמעות דם שנמצא בעד לאחר תשמיש, וכיצד נדון עד שנמצא אחר כך?",
+        "reading": "רוכבי גמלים אסורים לאכול בתרומה, וברייתא מוסיפה שהספנים כולם צדיקים והחמרים מהם רשעים ומהם צדיקים. רבי יהושע בן לוי לייט אמאן דגני אפרקיד; רב יוסף מצמצם לקריאת שמע, ורבי יוחנן בעל בשר היה. פוסקים מאוחרים דנים בתנוחת השינה."
+      },
+      "revision": "d6248a826049b62f59557a1c44895bbd76cc62b5987a3677d80281b46cb62f55",
+      "sources": [
+        {
+          "en": "Niddah 14a",
+          "he": "נדה י״ד א",
+          "url": "https://www.sefaria.org/Niddah_14a"
+        },
+        {
+          "en": "Niddah 14b",
+          "he": "נדה י״ד ב",
+          "url": "https://www.sefaria.org/Niddah_14b"
+        }
+      ]
+    },
+    "cycle-14-niddah-15": {
+      "en": {
+        "discuss": "Why does a returning husband rely on presumption?",
+        "question": "May a husband returning from a journey presume his wife is pure, and are fixed cycles a Torah law?",
+        "reading": "The Sages of Yavne explained: if she waited less than the time to step down and wash, it is within the time, impure by doubt and liable for a suspended guilt offering; if she waited longer, it is after the time. Rabbi Yehuda son of Rabban Yoḥanan ben Zakkai says her husband may even enter the Sanctuary and offer incense."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בעל השב מן הדרך סומך על חזקה?",
+        "question": "האם בעל השב מן הדרך רשאי להחזיק את אשתו בטהרה, והאם וסתות מן התורה?",
+        "reading": "כך פירשו חכמים ביבנה: לא שהתה כדי שתרד מן המטה ותדיח פניה, תוך זמן הוא זה, וטמאין מספק וחייבין באשם תלוי; שהתה כדי כך, אחר הזמן הוא זה. רבי יהודה בנו של רבן יוחנן בן זכאי אומר בעלה נכנס להיכל ומקטיר קטורת."
+      },
+      "revision": "b4d7a3ceb51e25a20ffa044663893ebb05e92b10928b35135e5932078bd80706",
+      "sources": [
+        {
+          "en": "Niddah 15a",
+          "he": "נדה ט״ו א",
+          "url": "https://www.sefaria.org/Niddah_15a"
+        },
+        {
+          "en": "Niddah 15b",
+          "he": "נדה ט״ו ב",
+          "url": "https://www.sefaria.org/Niddah_15b"
+        }
+      ]
+    },
+    "cycle-14-niddah-16": {
+      "ben_yehoyada": {
+        "en": "Niddah 16b depicts the angel called Laylah bringing the beginning of a life before God and asking about its future strength, wisdom and wealth. Ben Yehoyada understands what the angel brings as the spiritual power attached to the drop. He reads the order of the questions as a movement from the outside inward and then beyond the person. Strength belongs to the outward limbs. Wisdom belongs to the inner faculties, which he locates in the mind and heart. Wealth belongs to what lies outside the body. The order gives shape to the range of capacities and circumstances imagined in the scene.",
+        "he": "בנדה טז ע״ב מתואר המלאך ששמו לילה כמביא את ראשית חיי האדם לפני הקב״ה ושואל על גבורתו, חכמתו ועושרו. בן יהוידע מפרש שהמלאך מביא את הכוח הרוחני הדבוק בטיפה. את סדר השאלות הוא קורא כמעבר מן החוץ אל הפנים ומשם אל מה שמחוץ לאדם. הגבורה שייכת לאיברים החיצוניים. החכמה שייכת לכוחות הפנימיים שבמוח ובלב. העושר הוא כוח הנפרד מן הגוף. בדרך זו סדר השאלות מבליט את הכוחות השונים ואת התנאים החיצוניים שהסוגיה מונה בראשית חיי האדם.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 16b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף ט״ז ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L145"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is the visitor said to come on time?",
+        "question": "Are fixed cycles a Torah law, and how often must a woman examine during one night?",
+        "reading": "The kohen looked into the pit to learn whether a miscarriage or wind had been cast, and only then whether male or female; alternatively, since weasels and martens were common there, they certainly dragged it away. Thus doubt did not override certainty."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נאמר שאורח בזמנו בא?",
+        "question": "האם וסתות מן התורה, וכמה פעמים צריכה אשה לבדוק בלילה אחד?",
+        "reading": "הכהן הציץ בבור לידע אם נפל הפילה אם רוח הפילה, ואם תמצי לומר נפל, לידע אם זכר אם נקבה; ואיבעית אימא, כיון שחולדה וברדלס מצויים שם, ודאי גררוהו. נמצא שאין ספק מוציא מידי ודאי."
+      },
+      "revision": "97550afeb13121082a7b22b1ec65a3775603aa1504e228d3ae24d57e27cb0bb7",
+      "sources": [
+        {
+          "en": "Niddah 16a",
+          "he": "נדה ט״ז א",
+          "url": "https://www.sefaria.org/Niddah_16a"
+        },
+        {
+          "en": "Niddah 16b",
+          "he": "נדה ט״ז ב",
+          "url": "https://www.sefaria.org/Niddah_16b"
+        }
+      ]
+    },
+    "cycle-14-niddah-17": {
+      "ben_yehoyada": {
+        "en": "The Gemara describes Rabbah bar Rav Huna making a sound at his bed canopy. Rashi takes this to be the ringing of bells so that the household would leave. Ben Yehoyada observes that, on this reading, the signal itself would reveal the private purpose for which their absence was wanted. He therefore favors the textual reading attributed to Rabbenu Tam, in which the sage drove insects from the canopy. Ben Yehoyada sees the gesture as a lesson for anyone who noticed it. Such conspicuous care over the privacy of the room would prompt the household to take the demands of modesty seriously.",
+        "he": "הגמרא מספרת על רבה בר רב הונא שעשה מעשה בכילתו. רש״י מפרש שקשקש בפעמוניה כדי שיסתלקו בני הבית. בן יהוידע מעיר שלפי פירוש זה האות עצמו מגלה לבני הבית את הצורך הפרטי שבגללו מבקשים שיצאו. לפיכך הוא מעדיף את נוסחת רבנו תם, שלפיה גירש החכם חרקים מן הכילה. בן יהוידע מפרש את המעשה כלימוד למי שהבחין בו. הזהירות המופלגת בשמירת פרטיותו של החדר מעוררת את בני הבית לנהוג בעצמם בצניעות רבה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 17a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף י״ז ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L152"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why include health warnings in a tractate on purity?",
+        "question": "Which everyday habits did the Sages consider dangerous, and how does the Mishna’s parable locate the source of blood?",
+        "reading": "Rabbi Shimon bar Yoḥai lists five things whose doer endangers himself: eating peeled garlic, onion or egg left overnight, drinking diluted drinks left overnight in metal vessels, sleeping in a cemetery, discarding nail clippings in a public place, and neglecting health after bloodletting. The Gemara explains each and limits it, for example when the peel or root was left."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נכללות אזהרות בריאות במסכת של טהרה?",
+        "question": "אילו הרגלים יומיומיים ראו חכמים כמסוכנים, וכיצד המשל שבמשנה מאתר את מקור הדם?",
+        "reading": "רבי שמעון בן יוחאי מונה חמשה דברים שהעושה אותן מתחייב בנפשו: האוכל שום קלוף, בצל קלוף וביצה קלופה שעבר עליהם הלילה, השותה משקין מזוגין שלנו בכלי מתכות, הלן בבית הקברות, הנוטל צפרניו וזורקן לרשות הרבים, והמקיז דם ואינו נזהר. הגמרא מבארת כל אחד ומצמצמת, כגון כשנשאר עיקרן או קליפתן."
+      },
+      "revision": "b0251505535864fa98ac1b1c02bf9469a0cc69e42c47eb35d6e2e6c10e7c2337",
+      "sources": [
+        {
+          "en": "Niddah 17a",
+          "he": "נדה י״ז א",
+          "url": "https://www.sefaria.org/Niddah_17a"
+        },
+        {
+          "en": "Niddah 17b",
+          "he": "נדה י״ז ב",
+          "url": "https://www.sefaria.org/Niddah_17b"
+        }
+      ]
+    },
+    "cycle-14-niddah-18": {
+      "en": {
+        "discuss": "When is a majority as strong as certainty?",
+        "question": "Where did the Sages treat a majority as certainty, and why are other majorities excluded from the list?",
+        "reading": "According to Rav Huna, Rabbi Ḥiya and Rav Ketina do not disagree: one speaks inside the passage and the other outside it. According to Rami bar Shmuel and Rav Yitzḥak, the difference is whether the blood was found on the floor of the corridor or on its roof."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מתי רוב חזק כודאי?",
+        "question": "היכן עשו חכמים את הרוב כודאי, ומדוע רובים אחרים אינם נמנים ברשימה?",
+        "reading": "לרב הונא לא פליגי: כאן מן הלול ולפנים, כאן מן הלול ולחוץ. לרמי בר שמואל ולרב יצחק בריה דרב יהודה, ההבדל הוא אם נמצא בקרקע פרוזדור או בגג פרוזדור."
+      },
+      "revision": "a4797b1f581c149d55ce41b1089291c25ecbd55f4a0b5b2bdffdc0970e122b23",
+      "sources": [
+        {
+          "en": "Niddah 18a",
+          "he": "נדה י״ח א",
+          "url": "https://www.sefaria.org/Niddah_18a"
+        },
+        {
+          "en": "Niddah 18b",
+          "he": "נדה י״ח ב",
+          "url": "https://www.sefaria.org/Niddah_18b"
+        }
+      ]
+    },
+    "cycle-14-niddah-19": {
+      "ben_yehoyada": {
+        "en": "The Mishnah on Niddah 19a sets one of its colour standards by mixing two parts water with one part Sharon wine. Ben Yehoyada explicitly invokes this measure in Gittin, where the Sages describe water and blood in the same proportion after a massacre. He understands the proportion as a sign of divine providence, pointing to the victims as people devoted to Torah. Torah is compared to wine, and the Mishnah gives the measure of such wine when diluted. He also relates the proportion to the table of a talmid chacham, which the Gemara describes as two-thirds covered and one-third bare.",
+        "he": "המשנה בנדה יט ע״א קובעת אחד ממראות הדמים על פי מזיגת שני חלקים מים וחלק אחד מיין השרוני. בן יהוידע מפנה במפורש לשיעור זה בפירושו בגיטין, שם שיערו חכמים את המים והדם לאחר הטבח באותו יחס. הוא רואה ביחס הזה אות להשגחה פרטית, המלמד שדמם של בעלי תורה הוא. התורה נמשלה ליין, והמשנה מלמדת מהו שיעור מזיגת היין. בן יהוידע קושר שיעור זה גם לתיאור שולחנו של תלמיד חכם בגמרא, ששני שלישיו מכוסים ושלישו מגולה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Gittin, Daf 57a (parallel to Niddah 19a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת גיטין, דף נ״ז ע״א (מקבילה לנדה י״ט ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Gittin%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L529"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why must there be pure blood for a dispute to exist?",
+        "question": "Which colors of blood are impure, and how does the Torah show that some blood of a woman is pure?",
+        "reading": "Rabbi Yehuda holds one who does not know what she miscarried follows the majority of pieces. The Mishna: five bloods are impure: red, black, like a crocus stalk, like earthy water and like diluted wine. Beit Shammai add fenugreek water and roast-meat juice, Beit Hillel rule them pure; Akavya ben Mahalalel declares green impure and the Sages pure."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צריך שיהיה דם טהור כדי שתהיה מחלוקת?",
+        "question": "אילו מראות דם טמאים, וכיצד התורה מראה שיש דם טהור באשה?",
+        "reading": "רבי יהודה סובר שהמפלת ואינה יודעת מה הפילה זיל בתר רוב חתיכות. המשנה: חמשה דמים טמאים באשה: האדום, השחור, כקרן כרכום, כמימי אדמה וכמזוג. בית שמאי מוסיפים כמימי תלתן וכמימי בשר צלי, ובית הלל מטהרים; הירוק עקביא בן מהללאל מטמא וחכמים מטהרין."
+      },
+      "revision": "8925cfed396d9c573e429a25c7205b1fe6603b2c695e5a18d63226da0469b943",
+      "sources": [
+        {
+          "en": "Niddah 19a",
+          "he": "נדה י״ט א",
+          "url": "https://www.sefaria.org/Niddah_19a"
+        },
+        {
+          "en": "Niddah 19b",
+          "he": "נדה י״ט ב",
+          "url": "https://www.sefaria.org/Niddah_19b"
+        }
+      ]
+    },
     "cycle-14-niddah-2": {
       "en": {
         "discuss": "Why should a discovery reach back in time?",
@@ -4184,6 +4499,310 @@
           "en": "Niddah 2b",
           "he": "נדה ב׳ ב",
           "url": "https://www.sefaria.org/Niddah_2b"
+        }
+      ]
+    },
+    "cycle-14-niddah-20": {
+      "ben_yehoyada": {
+        "en": "Rabbi Elazar initially hesitates to judge the color of a blood sample and then takes Rabbi Chanina’s example to heart. Ben Yehoyada explains how humility can be present at both stages. This field calls for training, a teacher’s authorization and judgment refined by experience. A scholar may know the material and still fear that a subtle comparison will mislead him. Rabbi Chanina’s willingness to take responsibility shows Rabbi Elazar that concern for his own standing cannot decide the matter. When a scholar has the competence to answer, humility includes accepting the burden of using it for the person who came to ask.",
+        "he": "רבי אלעזר מהסס תחילה לדון במראה דם, ואחר כך לומד ממעשיו של רבי חנינא. בן יהוידע מסביר כיצד מידת הענווה שייכת לשני השלבים. הוראה במראות מצריכה חכמה, שימוש וקבלת סמכות מן הרבנים. גם חכם היודע את ההלכות עשוי לחוש שמא יטעה בדימוי מראה אחד לחברו. מנכונותו של רבי חנינא לקבל את האחריות למד רבי אלעזר שהשאלה כיצד ייראה בעיני אחרים אינה מכריעה. כשיש לחכם היכולת להורות, אף קבלת עול ההוראה לצורך השואל היא ממידת הענווה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 20b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף כ׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L181"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might knowing coins not mean knowing blood?",
+        "question": "How did the Sages define the shades of blood, and why did some refrain from ruling on them?",
+        "reading": "Amemar saw blood from a bloodletter and called it red, then said it changed; Rav Ashi said one who cannot tell these apart should not examine blood. Black like ink means the sediment of ink, and Rabbi Ami tested with a dry lump. Shmuel lists shades deeper and lighter, Ulla compares a garment, and examination is done on a white cloth."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ידיעה במטבעות אינה ידיעה בדם?",
+        "question": "כיצד הגדירו חכמים את גווני הדם, ומדוע נמנעו חלקם מלהורות בהם?",
+        "reading": "אמימר ראה דם אצל אומנא ואמר אדום, ושוב אמר אשתני; רב אשי אמר כגון אנא דלא ידענא בין האי להאי לא מבעי לי למחזי דמא. שחור כחרת הוא חרותא דדיותא, ורבי אמי פלי קורטא דדיותא ובדיק. שמואל מונה עמוק ודיהה, עולא משווה לבגד, ואין בודקין אלא על גבי מטלית לבנה."
+      },
+      "revision": "4afd961376a72f55525b453fce235e2c2cc48ce27b01777037a91bb8bd18a10c",
+      "sources": [
+        {
+          "en": "Niddah 20a",
+          "he": "נדה כ׳ א",
+          "url": "https://www.sefaria.org/Niddah_20a"
+        },
+        {
+          "en": "Niddah 20b",
+          "he": "נדה כ׳ ב",
+          "url": "https://www.sefaria.org/Niddah_20b"
+        }
+      ]
+    },
+    "cycle-14-niddah-21": {
+      "en": {
+        "discuss": "Why does the vessel affect how a color is judged?",
+        "question": "Is a miscarried mass accompanied by blood, and must blood touch the body to render impure?",
+        "reading": "The diluted wine is Sharon wine, two parts water to one part wine, fresh rather than aged. Rav Yitzḥak bar Avudimi says all are examined in a thin Tiberian cup, which holds much with little glass and so shows the color best. Thus ends the second chapter."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הכלי משפיע על הערכת המראה?",
+        "question": "האם חתיכה שהפילה אשה באה עם דם, והאם הדם צריך לצאת בבשרה כדי לטמא?",
+        "reading": "המזוג הוא יין שרוני, שני חלקים מים ואחד יין, לא חדש ולא ישן. רב יצחק בר אבודימי אומר וכולן אין בודקין אלא בכוס טבריא פשוט, שאיידי דקליש ידיע ביה טפי. בכך מסתיים פרק כל היד."
+      },
+      "revision": "1a7ca344727695394a540989b5cdd1c0d59fd10fa481c51147beafe7584c26d4",
+      "sources": [
+        {
+          "en": "Niddah 21a",
+          "he": "נדה כ״א א",
+          "url": "https://www.sefaria.org/Niddah_21a"
+        },
+        {
+          "en": "Niddah 21b",
+          "he": "נדה כ״א ב",
+          "url": "https://www.sefaria.org/Niddah_21b"
+        }
+      ]
+    },
+    "cycle-14-niddah-22": {
+      "en": {
+        "discuss": "Can a woman be pure while her blood is impure?",
+        "question": "Does dry blood render impure, and how did the Sages use physicians’ knowledge in deciding?",
+        "reading": "Abaye says the dispute concerns whether a piece usually brings blood; Rava says all agree it does not, and the dispute is whether the woman is pure but the blood impure, since it passed through the source. Rabba asked Rav Huna about an emission through a splinter; he answered that a man becomes impure once it reaches the outer opening."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם אשה יכולה להיות טהורה ודמה טמא?",
+        "question": "האם דם יבש מטמא, וכיצד השתמשו חכמים בידיעת הרופאים בהכרעתם?",
+        "reading": "אביי אומר נחלקו אם דרכה של אשה לראות דם בחתיכה; רבא אומר דכולי עלמא אין דרכה, ונחלקו אם אשה טהורה ודם טמא, שהרי בא דרך מקור. רבה שאל את רב הונא ברואה קרי בקיסם; השיב שהוא עצמו אינו מטמא אלא בחתימת פי האמה."
+      },
+      "revision": "976476733a6247f1656ab8e0a62e2c0d42ff0404d5afb2e77268e9f1c8c2eefd",
+      "sources": [
+        {
+          "en": "Niddah 22a",
+          "he": "נדה כ״ב א",
+          "url": "https://www.sefaria.org/Niddah_22a"
+        },
+        {
+          "en": "Niddah 22b",
+          "he": "נדה כ״ב ב",
+          "url": "https://www.sefaria.org/Niddah_22b"
+        }
+      ]
+    },
+    "cycle-14-niddah-23": {
+      "en": {
+        "discuss": "Why may an analogy free on both sides not be refuted?",
+        "question": "What is the reasoning behind Rabbi Meir’s view on an animal-like form, and what features define a human face?",
+        "reading": "Rav Aḥa son of Rava presents the rules leniently: an analogy not free at all may be learned and refuted; free on one side, Rabbi Yishmael learns without refuting and the Sages refute; free on both sides, all learn without refuting. Here one could refute, for a person imparts impurity while alive."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גזרה שוה מופנה משני צדדין אין משיבין עליה?",
+        "question": "מה טעמו של רבי מאיר במפלת כמין בהמה, ואילו סימנים מגדירים פני אדם?",
+        "reading": "רב אחא בריה דרבא מתני לקולא: גזרה שוה שאינה מופנה כל עיקר למדין ומשיבין; מופנה מצד אחד, לרבי ישמעאל למדין ואין משיבין, לרבנן למדין ומשיבין; מופנה משני צדדין, דברי הכל למדין ואין משיבין. כאן יש לפרוך, מה לאדם שכן מטמא מחיים."
+      },
+      "revision": "9c78bc28980e092543a8e4e02fd555708cd74e799cbc66e580f5d71ac12e1ae2",
+      "sources": [
+        {
+          "en": "Niddah 23a",
+          "he": "נדה כ״ג א",
+          "url": "https://www.sefaria.org/Niddah_23a"
+        },
+        {
+          "en": "Niddah 23b",
+          "he": "נדה כ״ג ב",
+          "url": "https://www.sefaria.org/Niddah_23b"
+        }
+      ]
+    },
+    "cycle-14-niddah-24": {
+      "ben_yehoyada": {
+        "en": "Abba Shaul describes chasing a deer through an enormous thighbone and reaching neither the deer nor the end of the bone. Ben Yehoyada reads the scene as a riddle about recovering sparks of holiness. The bone represents a domain of the kelipot, and the deer, tzvi, has the numerical value 102, which he connects with the mystical repairs he identifies in the story. The animal stays out of reach because the full repair extends beyond any individual. Each righteous person can complete the part that belongs to the root of their own soul, working alongside others who share that root.",
+        "he": "אבא שאול מספר שרדף אחר צבי בתוך קולית עצומה, והצבי לא הגיע והקולית לא כלתה. בן יהוידע קורא את המעשה כחידה על בירור ניצוצות הקדושה. הקולית רומזת למדור הקליפות, ומניין ״צבי״ הוא ק״ב, כמניין הבחינות שהוא קושר לתיקון הנרמז במעשה. העובדה שלא השיג את הצבי מלמדת שהתיקון כולו גדול מחלקו של אדם יחיד. כל צדיק יכול להשלים את החלק השייך לשורש נשמתו, בשותפות עם אחרים השייכים אף הם לאותו השורש.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 24b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף כ״ד ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L217"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "When does a stringency lead to leniency?",
+        "question": "Which malformed births give birth impurity, and why should a scholar state the reason for his ruling?",
+        "reading": "A closed body is defined as one so missing that a living creature would die: Rabbi Zakkai to the knee, Rabbi Yannai to the openings, Rabbi Yoḥanan to the navel. Rav Pappa says the dispute is from below; from above any lack makes her pure. Rabbi Yoḥanan and Reish Lakish dispute an unformed face, and Rabbi Ḥiya told his sons that stringency here brings leniency, granting days of purity."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מתי חומרא באה לידי קולא?",
+        "question": "אילו לידות של צורות חריגות מטמאות טומאת לידה, ומדוע ראוי לתלמיד חכם לומר טעם להוראתו?",
+        "reading": "גוף אטום מוגדר כדי שינטל מן החי וימות: רבי זכאי עד הארכובה, רבי ינאי עד לנקביו, רבי יוחנן עד מקום טבורו. רב פפא אומר מחלוקת מלמטה למעלה, אבל מלמעלה למטה אפילו כל דהו טהורה. רבי יוחנן וריש לקיש נחלקים בפנים טוחות, ורבי חייא אמר לבניו חומרא דאתיא לידי קולא היא, שנותנים לה ימי טוהר."
+      },
+      "revision": "3f96dee8ecf93c1bd8639b4ca6311c60c55a474c15c3a67022e49bada9ad0a53",
+      "sources": [
+        {
+          "en": "Niddah 24a",
+          "he": "נדה כ״ד א",
+          "url": "https://www.sefaria.org/Niddah_24a"
+        },
+        {
+          "en": "Niddah 24b",
+          "he": "נדה כ״ד ב",
+          "url": "https://www.sefaria.org/Niddah_24b"
+        }
+      ]
+    },
+    "cycle-14-niddah-25": {
+      "ben_yehoyada": {
+        "en": "Rabbi Yehoshua ben Chananya uses the verse about garments of skin to discuss when skin forms in the development of a fetus. Ben Yehoyada asks why the passage introduces the teaching with the emphatic words “this is what Rabbi Yehoshua taught.” Later in Niddah, the Sages count skin among the contributions of the mother, and Avot famously praises the woman who bore Rabbi Yehoshua. On Ben Yehoyada’s reading, Rabbi Yehoshua knew how much of his own ability to learn and teach he owed to his mother. A teaching specifically about skin gave him an occasion to honor her contribution in the very subject of his derashah.",
+        "he": "רבי יהושע בן חנניה דורש מן הפסוק על כתנות העור מתי נוצר העור בהתהוות הוולד. בן יהוידע שואל מדוע הקדימו בלשון ההדגשה ״את זו דרש רבי יהושע״. בהמשך המסכת נמנה העור עם החלקים הבאים מן האם, ובמסכת אבות נאמר על רבי יהושע ״אשרי יולדתו״. לפי ביאור בן יהוידע, רבי יהושע הכיר בזכות אמו שבכוחה נעשה חכם ודרשן. הדרשה על העור זימנה לו דרך לכבד את חלקה של אמו דווקא בנושא שבו עוסקת הדרשה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 25a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף כ״ה ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L221"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why weigh a new teaching more heavily?",
+        "question": "When is a miscarried sac considered a child, and how did the Sages describe early fetal development?",
+        "reading": "Asked about a sac full of flesh, Rebbi said he had not heard; Rabbi Yishmael son of Rabbi Yose reported his father: full of blood, niddah; full of flesh, birth impurity. Rebbi said had he said something new in his father’s name they would have listened; perhaps this follows Rabbi Yehoshua, whose view is not followed."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לתת משקל רב יותר לדבר חדש?",
+        "question": "מתי שפיר שהפילה אשה נחשב ולד, וכיצד תיארו חכמים את תחילת התפתחות העובר?",
+        "reading": "שאלו לפני רבי המפלת שפיר מלא בשר מהו, ואמר לא שמעתי; רבי ישמעאל ברבי יוסי אמר משום אביו: מלא דם טמאה נדה, מלא בשר טמאה לידה. אמר לו אילמלי דבר חדש אמרת לנו משום אביך שמענוך; שמא כרבי יהושע אמרה, ואין הלכה כרבי יהושע."
+      },
+      "revision": "449471112dda3795019c6ae5136f2b0a9a3cf3375e4751d57fcefc2ccb713a1e",
+      "sources": [
+        {
+          "en": "Niddah 25a",
+          "he": "נדה כ״ה א",
+          "url": "https://www.sefaria.org/Niddah_25a"
+        },
+        {
+          "en": "Niddah 25b",
+          "he": "נדה כ״ה ב",
+          "url": "https://www.sefaria.org/Niddah_25b"
+        }
+      ]
+    },
+    "cycle-14-niddah-26": {
+      "en": {
+        "discuss": "Why mention a case that never stands alone?",
+        "question": "Why is the sandal mentioned in other tractates, and which laws are measured by a handbreadth?",
+        "reading": "The sandal is not without a twin; it is mentioned to teach that the order of birth or of sunset affects counting. In Bekhorot it teaches that the next child is a firstborn for inheritance but not for the kohen; in Keritot it addresses an offering, explained by Rabbi Yirmeya as a twin born before and after conversion."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע להזכיר מקרה שאינו בא לבדו?",
+        "question": "מדוע הסנדל נזכר במסכתות אחרות, ואילו דינים שיעורם טפח?",
+        "reading": "אין סנדל שאין עמו ולד; הוזכר ללמד שסדר הלידה או שקיעת החמה משפיעים על המניין. בבכורות מלמד שהבא אחריו בכור לנחלה ואינו בכור לכהן; בכריתות לעניין קרבן, ורבי ירמיה מעמיד כשילדה ולד בהיותה גויה וסנדל לאחר שנתגיירה."
+      },
+      "revision": "2356da8c478af12fd374144271b384fc60ac123ae45ff34b9a75af7cd15d07ab",
+      "sources": [
+        {
+          "en": "Niddah 26a",
+          "he": "נדה כ״ו א",
+          "url": "https://www.sefaria.org/Niddah_26a"
+        },
+        {
+          "en": "Niddah 26b",
+          "he": "נדה כ״ו ב",
+          "url": "https://www.sefaria.org/Niddah_26b"
+        }
+      ]
+    },
+    "cycle-14-niddah-27": {
+      "ben_yehoyada": {
+        "en": "When Rav Pappa mentions that Rabbi Yehuda and Rabbi Yosei share Rabbi Shimon’s reasoning, the other sages laugh because the baraita already puts the three names together. Ben Yehoyada hears a pointed question in Rav Pappa’s words. The Mishnah names Rabbi Shimon alone, but the baraita names the other two before him. Rav Pappa is asking why Rav Beivai singled out Rabbi Shimon in explaining the ruling when the explanation belongs to all three. The apparent statement of the obvious raises a question of attribution, since an explanation of a shared position can name all who hold it.",
+        "he": "כשרב פפא אומר שטעמם של רבי יהודה ורבי יוסי כטעמו של רבי שמעון, צוחקים עליו מפני שכבר נזכרו שלושתם יחד בברייתא. בן יהוידע שומע בדבריו קושיה מכוונת. במשנה נזכר רבי שמעון לבדו, ואילו הברייתא מקדימה לו את רבי יהודה ואת רבי יוסי. שאלת רב פפא היא מדוע ייחד רב ביבי את רבי שמעון בביאור הדין, בשעה שהטעם שייך לשלושתם. מה שנשמע כחזרה על דבר פשוט מעורר שאלה על ייחוס הדברים, שכן בביאור שיטה משותפת אפשר להזכיר את כל האומרים אותה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 27a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף כ״ז ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L240"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might one drop form two children at different times?",
+        "question": "How long may one twin delay after another, and why does Rabbi Shimon rule an afterbirth in the house pure?",
+        "reading": "Shmuel reports a case where an afterbirth was attributed to a child up to ten days later; Rabbi Yoḥanan reports twenty-three, and Rabbi Yitzḥak a twin delayed thirty-three days. Rav Yosef corrects each by one day, and the Gemara reconciles with births at seven and nine months."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע טיפה אחת עשויה ליצור שני ולדות בזמנים שונים?",
+        "question": "כמה זמן יכול ולד להשתהות אחר חבירו, ומדוע רבי שמעון מטהר שליא בבית?",
+        "reading": "שמואל מספר מעשה ותלו את השליא בולד עד עשרה ימים; רבי יוחנן עד עשרים ושלשה, ורבי יצחק ונשתהה הולד אחר חבירו שלשים ושלשה יום. רב יוסף מתקן כל אחד ביום אחד, והגמרא מיישבת עם יולדת לשבעה ולתשעה."
+      },
+      "revision": "fc5b5bbef2a8ab33b9d8739daf4345fdb7230cf58bc819dd3988d09b66e0f47d",
+      "sources": [
+        {
+          "en": "Niddah 27a",
+          "he": "נדה כ״ז א",
+          "url": "https://www.sefaria.org/Niddah_27a"
+        },
+        {
+          "en": "Niddah 27b",
+          "he": "נדה כ״ז ב",
+          "url": "https://www.sefaria.org/Niddah_27b"
+        }
+      ]
+    },
+    "cycle-14-niddah-28": {
+      "en": {
+        "discuss": "Why does a lost form change impurity?",
+        "question": "At what point is a child considered born, and how does the Torah treat one whose sex is uncertain?",
+        "reading": "Rabbi Yoḥanan asks Reish Lakish how we know such a body is pure. From a burned body whose skeleton remains, which renders impure? One may infer the opposite, and Rabbi Yoḥanan follows Rabbi Eliezer on ash. Abaye, Rava and Ravina define such burning."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אובדן צורה משנה טומאה?",
+        "question": "מאיזו נקודה ולד נחשב ילוד, וכיצד התורה מתייחסת למי שמינו מסופק?",
+        "reading": "רבי יוחנן שואל את ריש לקיש מנלן שמת שנתבלבלה צורתו טהור. ממת שנשרף ושלדו קיימת שהוא טמא? אדרבה, דוק מינה להאי גיסא, ורבי יוחנן כרבי אליעזר באפר שרופין. אביי, רבא ורבינא מגדירים שריפה כזו."
+      },
+      "revision": "eda8354e3d2d9b12a626d948bc5e3080a0af9ef5ac008722d683c59b60d9afb7",
+      "sources": [
+        {
+          "en": "Niddah 28a",
+          "he": "נדה כ״ח א",
+          "url": "https://www.sefaria.org/Niddah_28a"
+        },
+        {
+          "en": "Niddah 28b",
+          "he": "נדה כ״ח ב",
+          "url": "https://www.sefaria.org/Niddah_28b"
+        }
+      ]
+    },
+    "cycle-14-niddah-29": {
+      "en": {
+        "discuss": "Why might the head be decisive?",
+        "question": "Does the head count as the majority of the body, and how is a woman treated when it is unknown what she miscarried?",
+        "reading": "Rabbi Elazar says birth is determined by the majority even if the head is among the pieces; Rabbi Yoḥanan says if the head emerged, it is decisive. The Gemara relates this to Shmuel, who says the head does not exempt in non-viable births, and offers versions in which they dispute a severed or an intact fetus."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הראש עשוי להכריע?",
+        "question": "האם הראש נחשב כרוב אברים, וכיצד נוהגת אשה כשאין ידוע מה הפילה?",
+        "reading": "רבי אלעזר אומר משיצא רובו הרי הוא כילוד אפילו הראש עמהן; רבי יוחנן אומר הראש עמהן, הראש פוטר. הגמרא מקשרת לשמואל, האומר אין הראש פוטר בנפלים, ומביאה לשונות שבהן נחלקו במחותך או בשלם."
+      },
+      "revision": "918184ba28ed7ce05da45418bc5ed3cace524c4bc590679101ec06548841e098",
+      "sources": [
+        {
+          "en": "Niddah 29a",
+          "he": "נדה כ״ט א",
+          "url": "https://www.sefaria.org/Niddah_29a"
+        },
+        {
+          "en": "Niddah 29b",
+          "he": "נדה כ״ט ב",
+          "url": "https://www.sefaria.org/Niddah_29b"
         }
       ]
     },
@@ -4213,6 +4832,321 @@
         }
       ]
     },
+    "cycle-14-niddah-30": {
+      "ben_yehoyada": {
+        "en": "Niddah 30b likens the fetus to a folded notebook. Ben Yehoyada reads the image through Avot’s teaching that the ledger is open and the hand is writing. The folded notebook anticipates the record of a person’s deeds once life outside the womb begins. He also reads the hands resting near the head as a reminder to join thought to action. The hands represent deeds, the head intention. Their proximity evokes the teaching that God joins a good intention to the deed. The posture thus becomes a lesson in how a person can shape the record that is about to open.",
+        "he": "בנדה ל ע״ב מדמים את הוולד לפנקס מקופל. בן יהוידע מפרש את הדימוי על פי דברי המשנה באבות שהפנקס פתוח והיד כותבת. הפנקס המקופל רומז לחשבון המעשים העתיד להיפתח משעה שהאדם יוצא לאוויר העולם. אף מנוחת הידיים סמוך לראש מלמדת על חיבור המחשבה והמעשה. הידיים רומזות למעשים והראש לכוונה, וסמיכותם רומזת לכך שהקב״ה מצרף מחשבה טובה למעשה. בדרך זו תנוחת הוולד נעשית לימוד על האופן שבו יוכל האדם לעצב את חשבון המעשים שעתיד להיפתח לפניו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 30b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף ל׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L268"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is immersion at its time a mitzva?",
+        "question": "When is a fetus considered formed, and what does the Gemara teach about the soul before birth?",
+        "reading": "Rav Yirmeya of Difti explains the ninety-fifth immersion as for one who came at twilight; for Beit Hillel the thirty-five are for the night after each day of the fifth week. The Gemara shows why certain immersions are not counted."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע טבילה בזמנה מצוה?",
+        "question": "מתי עובר נחשב נוצר, ומה מלמדת הגמרא על הנשמה לפני הלידה?",
+        "reading": "רב ירמיה מדפתי מסביר את הטבילה התשעים וחמש כגון שבאת לפנינו בין השמשות; לבית הלל, שלשים וחמש הן טבילות כל ליליא בשבוע החמישי ובעשרים ושמונה. הגמרא מראה מדוע טבילות מסוימות אינן נמנות."
+      },
+      "revision": "4a16565f92e1a292ccfaf62aa2ea4322f0c48cc0c22af184c94494b5f89b793b",
+      "sources": [
+        {
+          "en": "Niddah 30a",
+          "he": "נדה ל׳ א",
+          "url": "https://www.sefaria.org/Niddah_30a"
+        },
+        {
+          "en": "Niddah 30b",
+          "he": "נדה ל׳ ב",
+          "url": "https://www.sefaria.org/Niddah_30b"
+        }
+      ]
+    },
+    "cycle-14-niddah-31": {
+      "ben_yehoyada": {
+        "en": "Niddah 31a compares the fetus to a nut resting in a bowl of water, liable to move in either direction. Ben Yehoyada finds two possibilities in the Hebrew name of the nut. Egoz has the numerical value seventeen, the value both of tov, good, and of chet, sin, when chet is written without its silent alef. He associates the two possible movements with a person’s moral capacity. Before birth, the person has yet to put that capacity into action. The same image can point toward good or wrongdoing because neither possibility has yet been realized in a deed.",
+        "he": "בנדה לא ע״א מדמים את הוולד לאגוז המונח בספל של מים, היכול לנוע לכאן ולכאן. בן יהוידע מוצא שתי אפשרויות בשם ״אגוז״. מניינו שבעה עשר, כמניין ״טוב״ וכמניין ״חט״, כתיבת ״חטא״ בלא האל״ף שאינה נשמעת. את שתי תנועות האגוז הוא קושר לשתי האפשרויות שבכוחו של האדם. קודם הלידה עדיין לא יצא אותו כוח אל הפועל. הדימוי האחד יכול אפוא לרמוז לטוב או לחטא, כי עדיין לא נתגשמה אחת משתי האפשרויות במעשה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 31a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף ל״א ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L273"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "What does the partnership in a person imply for honoring parents?",
+        "question": "What partnership forms a person, and why did the Torah give reasons for its laws of birth and niddah?",
+        "reading": "A baraita: there are three partners in a person, God, his father and his mother; the parents provide the body, and God gives spirit and soul, the face’s form, sight, hearing, speech, movement and understanding. When his time comes, God takes His share and leaves theirs. Rav Ḥinena bar Pappa contrasts God’s works with human ones: a fetus is kept safe in an open vessel facing downward."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה משמעות השותפות באדם לכיבוד הורים?",
+        "question": "איזו שותפות יוצרת אדם, ומדוע נתנה התורה טעמים לדיני לידה ונדה?",
+        "reading": "תנו רבנן: שלשה שותפין יש באדם, הקדוש ברוך הוא, אביו ואמו; ההורים נותנים את הגוף, והקדוש ברוך הוא נותן בו רוח ונשמה, קלסתר פנים, ראיית העין, שמיעת האוזן, דבור פה, הלוך רגלים, בינה והשכל. כיון שהגיע זמנו, נוטל חלקו ומניח חלק אביו ואמו. רב חיננא בר פפא מנגיד מדת הקדוש ברוך הוא למדת בשר ודם: צר העובר בנאד פתוח ופיו למטה ומשתמר."
+      },
+      "revision": "ddc1235a03b383473f401b63d5f76c786f96e6ee74a2637a8a63c70c9ea3ae47",
+      "sources": [
+        {
+          "en": "Niddah 31a",
+          "he": "נדה ל״א א",
+          "url": "https://www.sefaria.org/Niddah_31a"
+        },
+        {
+          "en": "Niddah 31b",
+          "he": "נדה ל״א ב",
+          "url": "https://www.sefaria.org/Niddah_31b"
+        }
+      ]
+    },
+    "cycle-14-niddah-32": {
+      "en": {
+        "discuss": "When should a minority be taken into account?",
+        "question": "Why are the daughters of the Kutim treated as impure from infancy, and how do traditions relate to verses?",
+        "reading": "Rabbi Meir rules that minors do not perform levirate marriage, lest a boy prove unable to father or a girl unable to bear; the Sages follow the majority. The Gemara asks whether he considers even an uncommon minority, and shows that infant bleeding is a common minority from cases in Ein Bul, Beit She’arim and Pumbedita."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מתי יש לחשוש למיעוט?",
+        "question": "מדוע בנות כותים נדות מעריסתן, וכיצד הלכות קשורות לפסוקים?",
+        "reading": "רבי מאיר אומר קטן וקטנה לא חולצין ולא מיבמין, שמא ימצא סריס או אילונית; וחכמים אומרים זיל בתר רובא. הגמרא שואלת אם חושש אף למיעוטא דלא שכיח, ומראה שזה מיעוטא דשכיח, ממעשים בעין בול, בבית שערים ובפומבדיתא שהטבילו תינוקת קודם לאמה."
+      },
+      "revision": "b029aeab67fb3d79f00710c02c5a90db9a25a7398489cfb7cf8647d0a5294217",
+      "sources": [
+        {
+          "en": "Niddah 32a",
+          "he": "נדה ל״ב א",
+          "url": "https://www.sefaria.org/Niddah_32a"
+        },
+        {
+          "en": "Niddah 32b",
+          "he": "נדה ל״ב ב",
+          "url": "https://www.sefaria.org/Niddah_32b"
+        }
+      ]
+    },
+    "cycle-14-niddah-33": {
+      "ben_yehoyada": {
+        "en": "Rav Pappa already wanted to greet a local scholar when an elderly woman blessed him with the wish that he might become like Rav Shmuel. He took the blessing to indicate that Rav Shmuel was a God-fearing man and went to him. Why did he need this further indication? Ben Yehoyada distinguishes the visit Rav Pappa first had in mind, an encounter at the study hall, from the visit he ultimately paid at Rav Shmuel’s home. Learning warranted the first visit. What he learned about Rav Shmuel’s reverence for Heaven moved him to make the more personal gesture. Rav Shmuel answered it with hospitality of his own.",
+        "he": "רב פפא כבר ביקש להקביל פני חכם מקומי כשבירכה אותו זקנה שיהא כרב שמואל. מן הברכה הסיק שרב שמואל ירא שמים והלך אצלו. מדוע נזקק לידיעה זו? בן יהוידע מחלק בין הפגישה שתכנן רב פפא תחילה בבית המדרש לבין הביקור שערך לבסוף בביתו של רב שמואל. חכמת התורה הספיקה לפגישה הראשונה. משנודע לו על יראת השמים של רב שמואל, נהג בו כבוד יתר והלך לביתו. רב שמואל השיב על הכבוד בקבלת פנים ובסעודה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 33b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף ל״ג ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L304"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "How do distance and context shape a derivation?",
+        "question": "How is the impurity of lower bedding derived, and how were the daughters of the Tzedukim regarded?",
+        "reading": "What is above a zav is derived from “whatever is under him” read as what the zav is under, rendering only food and drink impure. For one who had relations with a niddah, a baraita derives that he renders people and earthenware impure like her, but his bedding only food and drink. Abaye says a general and particular far apart are not treated as such; Rava says they are, as an inclusion."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מרחק והקשר מעצבים לימוד?",
+        "question": "כיצד נלמדת טומאת משכב תחתון, וכיצד התייחסו לבנות צדוקין?",
+        "reading": "עליונו של זב נלמד מ\"כל אשר יהיה תחתיו\", כל אשר יהיה הזב תחתיו, ואינו מטמא אלא אוכלין ומשקין. בבועל נדה, ברייתא לומדת שהוא מטמא אדם וכלי חרס כמוה, ומשכבו אינו מטמא אלא אוכלין ומשקין. אביי אומר כלל ופרט המרוחקין זה מזה אין דנין אותו בכלל ופרט; רבא אומר לעולם דנין, וכל ריבויא הוא."
+      },
+      "revision": "1ac0e03188f98ccd1335aded29da49857cae7c92ecf7cd0cb49fc7ccb04c28f6",
+      "sources": [
+        {
+          "en": "Niddah 33a",
+          "he": "נדה ל״ג א",
+          "url": "https://www.sefaria.org/Niddah_33a"
+        },
+        {
+          "en": "Niddah 33b",
+          "he": "נדה ל״ג ב",
+          "url": "https://www.sefaria.org/Niddah_33b"
+        }
+      ]
+    },
+    "cycle-14-niddah-34": {
+      "en": {
+        "discuss": "Why make a ruling recognizable as rabbinic?",
+        "question": "Why do Beit Shammai and Beit Hillel differ on the blood of a gentile woman and of a woman after birth, and how do rabbinic decrees create distinctions?",
+        "reading": "It was a festival, when the Sages treated the impurity of the unlearned as purity, as it says “all Israel gathered to the city as one man,” making them all ḥaverim. Later authorities discuss festival leniencies."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לעשות היכר לגזירה דרבנן?",
+        "question": "מדוע נחלקו בית שמאי ובית הלל בדם גויה ובדם יולדת, וכיצד גזירות חכמים יוצרות היכר?",
+        "reading": "רגל הוה, וטומאת עם הארץ ברגל כטהרה שוינהו רבנן, דכתיב \"ויאסף כל איש ישראל אל העיר כאיש אחד חברים\", הכתוב עשאן כולן חברים. פוסקים מאוחרים דנים בקולות הרגל."
+      },
+      "revision": "768e9be7a4f4d9e9cf9d8f830f8544ff04f7dc875c7578c7597d1044015f5863",
+      "sources": [
+        {
+          "en": "Niddah 34a",
+          "he": "נדה ל״ד א",
+          "url": "https://www.sefaria.org/Niddah_34a"
+        },
+        {
+          "en": "Niddah 34b",
+          "he": "נדה ל״ד ב",
+          "url": "https://www.sefaria.org/Niddah_34b"
+        }
+      ]
+    },
+    "cycle-14-niddah-35": {
+      "en": {
+        "discuss": "Can something impart impurity while remaining pure?",
+        "question": "Is the blood of purity after birth from the same source as impure blood, and how does this affect the law?",
+        "reading": "Rava infers that a zav’s source is not a true source, since a verse was needed for the second sighting. Rav Yehuda of Diskarta objects from the scapegoat, which imparts impurity to others while itself pure; Abaye answers that the extra words include the metzora, compared to a full zav who renders impure by carrying."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם דבר יכול לגרום טומאה כשהוא עצמו טהור?",
+        "question": "האם דם טוהר שאחר הלידה בא מאותו מעין כדם הטמא, וכיצד הדבר משפיע על הדין?",
+        "reading": "רבא מסיק שמקום זיבה לאו מעין הוא, שהרי איצטריך קרא לרבויי בראייה שניה. רב יהודה מדסקרתא מקשה משעיר המשתלח, שגורם טומאה לאחרים והוא עצמו טהור; אביי משיב שהמילים היתרות מרבות מצורע, ואקשיה רחמנא לזב גמור המטמא במשא."
+      },
+      "revision": "a396889d491cea4486d5f899c4fcad78a42b2078d027ed003f4468b6ce9a0dc6",
+      "sources": [
+        {
+          "en": "Niddah 35a",
+          "he": "נדה ל״ה א",
+          "url": "https://www.sefaria.org/Niddah_35a"
+        },
+        {
+          "en": "Niddah 35b",
+          "he": "נדה ל״ה ב",
+          "url": "https://www.sefaria.org/Niddah_35b"
+        }
+      ]
+    },
+    "cycle-14-niddah-36": {
+      "ben_yehoyada": {
+        "en": "When Sheila challenges Rav Asi over his ruling, he asks whether Rav Asi fears his deleikta, his fire. Rashi takes this as a reference to being burned by his coals. Ben Yehoyada asks why Sheila used the less direct word. He rearranges the letters of deleikta to read lo dikat, “you were insufficiently precise.” On this reading, Sheila is criticizing the imprecise understanding of Rav’s teaching on which the ruling rests. Rav Asi’s appeal to his teacher’s authority therefore leaves the question open. The wordplay locates the dispute in how a received teaching was understood and applied.",
+        "he": "כששילא מערער על הוראת רב אסי, הוא שואל אם אינו חושש מן ״דליקתא״ שלו. רש״י מפרש שייכווה בגחלתו. בן יהוידע שואל מדוע נקט שילא דווקא לשון עקיפה זו. הוא מצרף את האותיות ״דליקתא״ וקורא בהן ״לא דיקת״, כלומר לא דייקת. לפי פירושו, שילא טוען שההוראה מבוססת על הבנה בלתי מדויקת של דברי רב. הסתמכותו של רב אסי על סמכות רבו משאירה אפוא את השאלה במקומה. צירוף האותיות מעמיד את המחלוקת על ההבנה והיישום של השמועה שקיבל מרבו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 36b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף ל״ו ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L328"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why rule strictly with both opinions?",
+        "question": "Is bleeding during difficult labor considered zav blood, and how is a dispute resolved after a teacher’s death?",
+        "reading": "The Gemara tests Rav and Levi against counting pregnancy and nursing periods together and against one who sees after pure blood, whose time suffices; Levi explains each case as requiring some stoppage. Ravina reports Mar Zutra ruled like Rav and like Levi for stringency; Rav Ashi and Mareimar rule like Rav in all cases."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לפסוק לחומרא כשתי השיטות?",
+        "question": "האם דם הבא בשעת קושי הלידה נחשב דם זיבה, וכיצד מוכרעת מחלוקת לאחר פטירת הרב?",
+        "reading": "הגמרא בוחנת את רב ולוי מול ימי עיבורה העולים לימי מניקותה, ומול הרואה אחר דם טוהר שדיה שעתה; לוי מסביר שבכל מקרה צריכה שתפסוק משהו. רבינא מוסר שמר זוטרא דרש הלכה כרב לחומרא וכלוי לחומרא; רב אשי ומרימר פוסקים הלכה כרב בין לקולא בין לחומרא."
+      },
+      "revision": "96114046b95787a52a73a4d631f95d4ed9ace5ce562a99dd818715a391f35653",
+      "sources": [
+        {
+          "en": "Niddah 36a",
+          "he": "נדה ל״ו א",
+          "url": "https://www.sefaria.org/Niddah_36a"
+        },
+        {
+          "en": "Niddah 36b",
+          "he": "נדה ל״ו ב",
+          "url": "https://www.sefaria.org/Niddah_36b"
+        }
+      ]
+    },
+    "cycle-14-niddah-37": {
+      "en": {
+        "discuss": "What does the myrtle symbolize?",
+        "question": "Do labor or birth interrupt a zava’s count of clean days, and what happens when labor ceases?",
+        "reading": "Sheila asked his wife to prepare provisions so Rav Asi would not speak against him before Rav; Sheila died, and a myrtle was seen flying from one bier to the other, which they took as a sign that the Sages had made peace."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מסמל ההדס?",
+        "question": "האם קושי או לידה סותרים את ספירת הזבה, ומה הדין כששפתה מן הקושי?",
+        "reading": "שילא אמר לדביתהו צבית לי זוודתא, דלא ליזיל ולימא ליה לרב מילי עילואי; נח נפשיה דשילא, וחזו דפרחא אסא מהאי פוריא להאי פוריא, ואמרו שמע מינה עבדו רבנן פייסא."
+      },
+      "revision": "2521379d8d5808a3895e02b0d99e27cfce86d469b61f5c327e73a3098388bd38",
+      "sources": [
+        {
+          "en": "Niddah 37a",
+          "he": "נדה ל״ז א",
+          "url": "https://www.sefaria.org/Niddah_37a"
+        },
+        {
+          "en": "Niddah 37b",
+          "he": "נדה ל״ז ב",
+          "url": "https://www.sefaria.org/Niddah_37b"
+        }
+      ]
+    },
+    "cycle-14-niddah-38": {
+      "ben_yehoyada": {
+        "en": "The early pious men described in Niddah 38a chose the night that begins Wednesday, hoping to keep the expected birth from falling on Shabbat. Ben Yehoyada asks why they singled out Wednesday when Thursday or Friday could also serve that aim according to the reckoning used in the passage. He answers that their choice also gave a positive significance to the anticipated day of birth. They favored Sunday because it still carries something of the added nefesh, ruach and neshamah associated with Shabbat. In this reading, the practice takes account of the sanctity of the day that follows Shabbat as well as of Shabbat itself.",
+        "he": "החסידים הראשונים הנזכרים בנדה לח ע״א בחרו בליל רביעי כדי שהלידה הצפויה לא תחול בשבת. בן יהוידע שואל מדוע ייחדו את יום רביעי, והרי גם חמישי ושישי יכלו להשיג מטרה זו לפי החשבון שבסוגיה. הוא משיב שבבחירתם נתנו חשיבות גם ליום שבו קיוו שתתרחש הלידה. הם העדיפו את יום ראשון, שעדיין יש בו חלק מתוספת נפש, רוח ונשמה של שבת. לפי ביאורו, המנהג מתחשב בקדושת היום שלאחר השבת נוסף על השמירה על השבת עצמה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 38a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף ל״ח ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L341"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is there no labor for a miscarriage?",
+        "question": "How long can labor last without zava blood, and how does the principle “sufficient to be like its source” limit a fortiori reasoning?",
+        "reading": "Levi says the child purifies only days fit for major zava status, from “many days”; Rav says even minor ones. Rabbi Meir says a woman may labor a hundred and fifty days without zava status, by counting the days of niddah, pure days and the days the child purifies; they object that then it could be all her life, and he answers that a miscarriage has no labor."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין קושי לנפלים?",
+        "question": "כמה זמן יכול הקישוי להימשך בלא דם זיבה, וכיצד מגביל הכלל \"דיו לבא מן הדין להיות כנדון\" את הקל וחומר?",
+        "reading": "לוי אומר אין הולד מטהר אלא ימים הראויין להיות בהן זבה גדולה, מ\"ימים רבים\"; רב אומר אפילו זבה קטנה. רבי מאיר אומר יש מקשה מאה וחמשים יום ואין זיבה עולה בהן, בחשבון ימי נדה, ימי טוהר וימים שהולד מטהר; אמרו לו אם כן כל ימיה, והשיב אין קושי לנפלים."
+      },
+      "revision": "b47ee818fa0bad482233d0f7363710a7d6bbb9bcd23dd5984620f159ad7e4290",
+      "sources": [
+        {
+          "en": "Niddah 38a",
+          "he": "נדה ל״ח א",
+          "url": "https://www.sefaria.org/Niddah_38a"
+        },
+        {
+          "en": "Niddah 38b",
+          "he": "נדה ל״ח ב",
+          "url": "https://www.sefaria.org/Niddah_38b"
+        }
+      ]
+    },
+    "cycle-14-niddah-39": {
+      "en": {
+        "discuss": "How can fear affect the body?",
+        "question": "Why are the eleven days presumed pure, and can a woman establish a cycle during her zava days?",
+        "reading": "The Mishna: all eleven days are presumed pure; if she did not examine, whether inadvertently, under duress or deliberately, she is pure. If the time of her cycle came and she did not examine, she is impure; Rabbi Meir says if she was in hiding she is pure, for fear holds back the blood. The days of a zav and zava are presumed impure."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד חרדה משפיעה על הגוף?",
+        "question": "מדוע אחד עשר יום בחזקת טהרה, והאם אשה קובעת וסת בתוך ימי זיבתה?",
+        "reading": "המשנה: כל אחד עשר יום בחזקת טהרה; ישבה ולא בדקה, שגגה, נאנסה או הזידה, טהורה. הגיע שעת וסתה ולא בדקה, טמאה; רבי מאיר אומר אם היתה במחבא טהורה, מפני שחרדה מסלקת את הדמים. ימי הזב והזבה בחזקת טומאה."
+      },
+      "revision": "f31886db660c4abd0bdaeb037d840afc6f2c2c5cef863a64e0f0b33a94c61aa0",
+      "sources": [
+        {
+          "en": "Niddah 39a",
+          "he": "נדה ל״ט א",
+          "url": "https://www.sefaria.org/Niddah_39a"
+        },
+        {
+          "en": "Niddah 39b",
+          "he": "נדה ל״ט ב",
+          "url": "https://www.sefaria.org/Niddah_39b"
+        }
+      ]
+    },
     "cycle-14-niddah-4": {
       "en": {
         "discuss": "Why judge impurity as it is found?",
@@ -4236,6 +5170,288 @@
           "en": "Niddah 4b",
           "he": "נדה ד׳ ב",
           "url": "https://www.sefaria.org/Niddah_4b"
+        }
+      ]
+    },
+    "cycle-14-niddah-40": {
+      "en": {
+        "discuss": "Why should the manner of birth matter?",
+        "question": "Does a child born through the abdominal wall give birth impurity, and how do the Sages and Rabbi Shimon read the verses?",
+        "reading": "The Mishna: for a child born through the side, the mother does not observe days of impurity and purity and brings no offering; Rabbi Shimon says it is like a birth. Women become impure once blood reaches the outer chamber, from “in her flesh,” while a man becomes impure only once it emerges; the Mishna adds the law of one eating teruma."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אופן הלידה חשוב?",
+        "question": "האם ולד יוצא דופן מטמא טומאת לידה, וכיצד קוראים חכמים ורבי שמעון את הפסוקים?",
+        "reading": "המשנה: יוצא דופן אין יושבין עליו ימי טומאה וימי טהרה ואין חייבין עליו קרבן; רבי שמעון אומר הרי זה כילוד. כל הנשים מטמאות בבית החיצון, שנאמר \"בבשרה\", אבל הזב ובעל קרי אינן מטמאין עד שתצא טומאתן לחוץ; והמשנה מוסיפה דין האוכל בתרומה."
+      },
+      "revision": "65da46b5bbb53b88d5c88df2cb72a00f2fd922c27c4f68445e80c5885433ad00",
+      "sources": [
+        {
+          "en": "Niddah 40a",
+          "he": "נדה מ׳ א",
+          "url": "https://www.sefaria.org/Niddah_40a"
+        },
+        {
+          "en": "Niddah 40b",
+          "he": "נדה מ׳ ב",
+          "url": "https://www.sefaria.org/Niddah_40b"
+        }
+      ]
+    },
+    "cycle-14-niddah-41": {
+      "en": {
+        "discuss": "Why repeat a law in two places?",
+        "question": "Where does a woman’s impurity begin, and what is the status of blood that did not come through the usual way?",
+        "reading": "Rav Huna son of Rav Natan suggests the exclusion concerns a firstborn, but a firstborn is excluded from “opening the womb.” The Gemara concludes two verses are needed, one for an ordinary animal later consecrated and one for a consecrated animal’s offspring, just as other disqualifications appear twice."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לחזור על דין בשני מקומות?",
+        "question": "היכן מתחילה טומאת האשה, ומה דינו של דם שלא יצא בדרכו?",
+        "reading": "רב הונא בריה דרב נתן מציע שמדובר ביוצא דופן דבכור, אבל בכור מפטר רחם נפקא. הגמרא מסיקה שאיצטריכו תרי קראי, חד לבהמת חולין שהוקדשה וחד לבהמת קדשים, כשם שפסולים אחרים כתובים פעמיים."
+      },
+      "revision": "01e15e5306b1d57ac731166aa87845802fbc5db6132fa9928424f1c0e04290b2",
+      "sources": [
+        {
+          "en": "Niddah 41a",
+          "he": "נדה מ״א א",
+          "url": "https://www.sefaria.org/Niddah_41a"
+        },
+        {
+          "en": "Niddah 41b",
+          "he": "נדה מ״א ב",
+          "url": "https://www.sefaria.org/Niddah_41b"
+        }
+      ]
+    },
+    "cycle-14-niddah-42": {
+      "en": {
+        "discuss": "Why might all three sages give the same answer?",
+        "question": "Is an internal impurity “absorbed” and ineffective, or “concealed” and still transmitted by carrying?",
+        "reading": "Rav Shmuel bar Bisna asked Abaye whether a woman who expels seed is considered as one who sees or one who touches, which affects interrupting her count and the minimal amount. Abaye, Rava and Rav Yosef all answered “one who sees,” and Abaye remarked that they all spat with one spittle; he explained that Rabbi Shimon’s leniency applies only to impurity inside."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שלושה חכמים עשויים להשיב אותה תשובה?",
+        "question": "האם טומאה פנימית היא בלועה ואינה מטמאה, או בית הסתרים המטמא במשא?",
+        "reading": "רב שמואל בר ביסנא שאל את אביי פולטת שכבת זרע רואה הויא או נוגעת הויא, ונפקא מינה לסתור ולטמא במשהו. אביי, רבא ורב יוסף השיבו כולם רואה הויא, ואביי אמר כולכו ברוקא חדא תפיתו; הוא הסביר שקולת רבי שמעון אינה אלא לטמא בפנים כבחוץ."
+      },
+      "revision": "b2bf1d56b24f6c4f9bbe682e6cf4d0b1c72e93f8456e7d0a3f4e59bd757ea83c",
+      "sources": [
+        {
+          "en": "Niddah 42a",
+          "he": "נדה מ״ב א",
+          "url": "https://www.sefaria.org/Niddah_42a"
+        },
+        {
+          "en": "Niddah 42b",
+          "he": "נדה מ״ב ב",
+          "url": "https://www.sefaria.org/Niddah_42b"
+        }
+      ]
+    },
+    "cycle-14-niddah-43": {
+      "ben_yehoyada": {
+        "en": "Niddah 43a cites the Torah’s description of a man who is “not pure” after an emission. The Gemara derives from the verse that even an emission incapable of causing conception can impart ritual impurity. Ben Yehoyada comments on the wording of this very verse in Pesachim. The Torah says “among you,” addressing the listener directly, so it has particular reason to speak with delicacy. He uses that point to explain why Rabbi Yehoshua ben Levi draws his broader lesson about refined speech from the description of the animals in Noah’s ark, where the same kind of phrasing occurs in a passage that does not address the listener directly.",
+        "he": "בנדה מג ע״א מביאים את לשון התורה על האיש ״אשר לא יהיה טהור״ מחמת קרי. מן הפסוק דורשת הגמרא שאף קרי שאינו מזריע עשוי לטמא. על לשונו של אותו פסוק עומד בן יהוידע בפסחים. התורה אומרת ״בך״ ומדברת אל השומע לנוכח, ובדיבור כזה יש טעם מיוחד לנקוט לשון נקייה. מכאן הוא מבאר מדוע רבי יהושע בן לוי למד את הכלל הרחב בדבר לשון נקייה דווקא מתיאור בעלי החיים בתיבת נח, שבו מצינו לשון כזאת גם בפסוק שאינו פונה אל השומע לנוכח.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 3a (parallel to Niddah 43a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ג׳ ע״א (מקבילה לנדה מ״ג ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Pesachim%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L31"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why must moving be external?",
+        "question": "How is impurity transmitted by moving, and how much emission renders impure?",
+        "reading": "Reish Lakish says if a zav held a reed in a fold and moved a pure person, he is pure; if a pure person held it and moved the zav, impure. The verse speaks of moving as touching with “his hands,” so it must be external. A zav and one with an emission become impure only once the discharge emerges, as the verses state."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע היסט צריך להיות מבחוץ?",
+        "question": "כיצד עוברת טומאה בהיסט, וכמה פליטה מטמאה?",
+        "reading": "ריש לקיש אומר קנה בקומטו של זב והסיט בו את הטהור, טהור; קנה בקומטו של טהור והסיט בו את הזב, טמא. הכתוב הוציא היסט בלשון נגיעה \"וידיו\", מה התם מאבראי אף הכא מאבראי. הזב ובעל קרי אינן מטמאין עד שתצא טומאתן לחוץ, כמפורש בפסוקים."
+      },
+      "revision": "b9772641f90c3c96f76f9a6b0863ca605149b2535a2d0960c09a2c91673c0a65",
+      "sources": [
+        {
+          "en": "Niddah 43a",
+          "he": "נדה מ״ג א",
+          "url": "https://www.sefaria.org/Niddah_43a"
+        },
+        {
+          "en": "Niddah 43b",
+          "he": "נדה מ״ג ב",
+          "url": "https://www.sefaria.org/Niddah_43b"
+        }
+      ]
+    },
+    "cycle-14-niddah-44": {
+      "en": {
+        "discuss": "Why grant full legal status from the first day?",
+        "question": "Which legal statuses apply from the first day of life, and why does a fetus differ from a newborn?",
+        "reading": "The Mishna: a girl one day old can be impure as a niddah, ten days as a zava; a boy one day old as a zav, with leprosy and with corpse impurity. He creates a levirate bond and exempts from it, enables and disqualifies eating teruma, inherits and bequeaths, and one who kills him is liable; he is to his family like a complete bridegroom."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ניתן מעמד משפטי מלא מן היום הראשון?",
+        "question": "אילו מעמדות משפטיים חלים מן היום הראשון לחיים, ומדוע עובר שונה מתינוק שנולד?",
+        "reading": "המשנה: תינוקת בת יום אחד מטמאה בנדה, בת עשרה ימים בזיבה; תינוק בן יום אחד מטמא בזיבה, בנגעים ובטמא מת. זוקק ליבום ופוטר מן היבום, מאכיל בתרומה ופוסל מן התרומה, נוחל ומנחיל, וההורגו חייב, והרי הוא לאביו ולאמו ולכל קרוביו כחתן שלם."
+      },
+      "revision": "b6223aedb97a3f80a924e140ee33df9fa5970d1c7690e4574b9380f992d67e26",
+      "sources": [
+        {
+          "en": "Niddah 44a",
+          "he": "נדה מ״ד א",
+          "url": "https://www.sefaria.org/Niddah_44a"
+        },
+        {
+          "en": "Niddah 44b",
+          "he": "נדה מ״ד ב",
+          "url": "https://www.sefaria.org/Niddah_44b"
+        }
+      ]
+    },
+    "cycle-14-niddah-45": {
+      "ben_yehoyada": {
+        "en": "The word vayiven in the account of Eve’s creation is read in Niddah 45b as an allusion to the way her hair was braided before she was brought to Adam. Ben Yehoyada explains that the picture belongs to the decree that gave her hair its form. He then asks why the image should be that of a braid. In his symbolic reading, the separate strands represent forces of din, the attribute of judgment. Braiding ties the strands together, and that binding represents the restraint of the forces they signify. The detail in the derashah thus carries its own account of what the act of arranging accomplishes.",
+        "he": "את המילה ״ויבן״ שבבריאת חוה דורשים בנדה מה ע״ב כרמז לכך שקלע הקב״ה את שערה קודם שהביאה לאדם. בן יהוידע מפרש שצורה זו נקבעה בגזרה שנתנה לשערה את צורתו. הוא מבאר מדוע נבחר דווקא דימוי הקליעה. לשיטתו השערות הנפרדות רומזות לכוחות הדין. הקליעה קושרת את השערות זו בזו, והקשירה מורה על עקידת הכוחות שהן מסמלות ועל ריסונם. נמצא שפרט זה בדרשה מבאר מה פועלת עצם נתינת הסדר בשערות.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 45b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף מ״ה ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L402"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why examine understanding rather than rely on age alone?",
+        "question": "At what age are a child’s vows binding, and why might girls mature earlier than boys?",
+        "reading": "Rabbi Yoḥanan’s view that thirty days in a year count as a year has a tannaitic source, as does the view that one day counts as a year; Rabbi Yannai’s view of the eve of Rosh Hashana remains difficult. The Gemara concludes the earlier discussion and turns to the next Mishna."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לבדוק הבנה ולא לסמוך על הגיל בלבד?",
+        "question": "מאיזה גיל נדרי ילד קיימים, ומדוע בנות עשויות להתבגר לפני בנים?",
+        "reading": "לשיטת רבי יוחנן ששלשים יום בשנה חשובין שנה יש מקור בתנאים, כשם שיש תנא שאומר יום אחד בשנה חשוב שנה; אבל לרבי ינאי, ערב ראש השנה, קשיא. הגמרא מסיימת את הדיון ועוברת למשנה הבאה."
+      },
+      "revision": "f0dd5765185f4064a4950cb114562accf2b082bc4d215c0670eb96d28dc997fc",
+      "sources": [
+        {
+          "en": "Niddah 45a",
+          "he": "נדה מ״ה א",
+          "url": "https://www.sefaria.org/Niddah_45a"
+        },
+        {
+          "en": "Niddah 45b",
+          "he": "נדה מ״ה ב",
+          "url": "https://www.sefaria.org/Niddah_45b"
+        }
+      ]
+    },
+    "cycle-14-niddah-46": {
+      "en": {
+        "discuss": "Why might physical signs need to persist?",
+        "question": "When do physical signs establish adulthood, and is the vow of a near-adult binding by Torah law?",
+        "reading": "Rabbi Zeira cites “a man who vows”: thirteen years and a day, whose vows stand even if he cannot articulate, implying that within the time is like before. Rav Naḥman cites a tannaitic dispute: signs from nine to twelve years and a day are a mole, while Rabbi Yose son of Rabbi Yehuda says a sign; Rabbi Karospedai adds, if they remain."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סימנים גופניים צריכים להישאר?",
+        "question": "מתי סימנים גופניים קובעים בגרות, והאם נדר מופלא סמוך לאיש מן התורה?",
+        "reading": "רבי זירא מביא \"איש כי יפליא לנדר\": לרבות בן שלש עשרה ויום אחד שאף על פי שאינו יודע להפליא נדריו קיימין, ומשמע תוך זמן כלפני זמן. רב נחמן מביא מחלוקת תנאים: סימנים מבן תשע ועד שתים עשרה ויום אחד שומא, ורבי יוסי ברבי יהודה אומר סימן; רבי כרוספדאי מוסיף והוא שעודן בו."
+      },
+      "revision": "81195324894c3d9bbcc9a9a9b776a222256e744826918de18881b6006b8cc518",
+      "sources": [
+        {
+          "en": "Niddah 46a",
+          "he": "נדה מ״ו א",
+          "url": "https://www.sefaria.org/Niddah_46a"
+        },
+        {
+          "en": "Niddah 46b",
+          "he": "נדה מ״ו ב",
+          "url": "https://www.sefaria.org/Niddah_46b"
+        }
+      ]
+    },
+    "cycle-14-niddah-47": {
+      "en": {
+        "discuss": "Why does a father’s authority end at maturity?",
+        "question": "How does the Mishna describe the stages of a girl’s maturity, and how are years counted for legal purposes?",
+        "reading": "Rabbi Yose exempts dough mixed with teruma from challa. Rav Huna son of Rav Yehoshua heard the study hall say that even if teruma today is rabbinic, challa is Torah law; he argued the opposite, since “when you come” requires all of Israel to enter, and not all went up with Ezra."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סמכות האב מסתיימת בבגרות?",
+        "question": "כיצד מתארת המשנה את שלבי בגרותה של נערה, וכיצד נמנות שנים לעניין דין?",
+        "reading": "רבי יוסי פוטר עיסה שנדמעה מן החלה. רב הונא בריה דרב יהושע שמע את רבנן דבי רב אומרים אפילו למאן דאמר תרומה בזמן הזה דרבנן חלה דאורייתא; והוא טען להפך, ש\"בבאכם\" בביאת כולכם, וכי אסקינהו עזרא לא כולהו סלוק."
+      },
+      "revision": "d5254f6955f5b9e0acba189b0e4bd016a83b3cb2ab6fa8862e5af9a90daad058",
+      "sources": [
+        {
+          "en": "Niddah 47a",
+          "he": "נדה מ״ז א",
+          "url": "https://www.sefaria.org/Niddah_47a"
+        },
+        {
+          "en": "Niddah 47b",
+          "he": "נדה מ״ז ב",
+          "url": "https://www.sefaria.org/Niddah_47b"
+        }
+      ]
+    },
+    "cycle-14-niddah-48": {
+      "en": {
+        "discuss": "Why travel to hear a ruling from its author?",
+        "question": "Who determines a young woman’s legal maturity, and how far is a woman’s testimony believed?",
+        "reading": "Rav Gidel in Rav’s name applies the years of son and daughter to valuations; Rav Yosef applies them to the chapter on birth through the side, and Abaye shows they do not disagree. Rabbi Elazar rules like Rabbi Yose ben Kifar, and Rabbi Zeira said, “May I merit to go up and learn it from the master’s mouth.” He went up, and Rabbi Elazar explained his reasoning. Thus ends the fifth chapter."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לנסוע כדי לשמוע פסק מפי בעליו?",
+        "question": "מי קובע את בגרותה המשפטית של נערה, ועד כמה נאמנת עדות אשה?",
+        "reading": "רב גידל אמר רב: שבבן ושבבת לענין ערכין; רב יוסף אמר לפרקין דיוצא דופן, ואביי מראה שלא פליגי. רבי אלעזר פוסק כרבי יוסי בן כיפר, ורבי זירא אמר אזכה ואיסק ואגמר לשמעתא מפומיה דמרא. סליק, ורבי אלעזר הסביר את טעמו. בכך מסתיים פרק יוצא דופן."
+      },
+      "revision": "125268daf419d35c26f84c5f3e47e557d25dba04018335240c9f19d8a15f2475",
+      "sources": [
+        {
+          "en": "Niddah 48a",
+          "he": "נדה מ״ח א",
+          "url": "https://www.sefaria.org/Niddah_48a"
+        },
+        {
+          "en": "Niddah 48b",
+          "he": "נדה מ״ח ב",
+          "url": "https://www.sefaria.org/Niddah_48b"
+        }
+      ]
+    },
+    "cycle-14-niddah-49": {
+      "en": {
+        "discuss": "What do “every … but some” rules teach?",
+        "question": "What do the Mishna’s “similar” rules teach about general principles and their exceptions?",
+        "reading": "Why repeat the Sages’ reason? Lest one think Rabbi Meir’s view is more reasonable since verses support it; or to introduce a series of similar rules. The Mishna lists: every earthenware vessel that lets liquid in lets it out, but some let out and not in; every limb with a nail has bone, but some have bone without a nail; whatever is impure as a seat is impure with corpse impurity, but not the reverse."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמדים כללי \"כל … ויש\"?",
+        "question": "מה מלמדים כללי \"כיוצא בו\" שבמשנה על כללים ויוצאים מן הכלל?",
+        "reading": "מדוע לחזור על טעם חכמים? מהו דתימא מסתברא טעמא דרבי מאיר דמסייע ליה קראי; או משום דקא בעי למתני כיוצא בו. המשנה מונה: כל כלי חרס שהוא מכניס מוציא, ויש שמוציא ואינו מכניס; כל אבר שיש בו צפורן יש בו עצם, ויש שיש בו עצם ואין בו צפורן; כל המטמא מדרס מטמא טמא מת, ויש שמטמא טמא מת ואינו מטמא מדרס."
+      },
+      "revision": "7eeea334e1876bab5592fe9d49aea1cfc4eabd043be42c1aa3b80e7f75e6dea9",
+      "sources": [
+        {
+          "en": "Niddah 49a",
+          "he": "נדה מ״ט א",
+          "url": "https://www.sefaria.org/Niddah_49a"
+        },
+        {
+          "en": "Niddah 49b",
+          "he": "נדה מ״ט ב",
+          "url": "https://www.sefaria.org/Niddah_49b"
         }
       ]
     },
@@ -4265,6 +5481,277 @@
         }
       ]
     },
+    "cycle-14-niddah-50": {
+      "en": {
+        "discuss": "Why compare disputes to afflictions?",
+        "question": "Why did Rabbi Yoḥanan allow a blind neighbor to judge, and when does intention determine whether something is food?",
+        "reading": "Rabbi Meir compares disputes to afflictions: as afflictions are seen by day and not by a blind person, so are disputes; and as disputes are not judged by relatives, neither are afflictions. Yet not three, for one kohen suffices to see an affliction."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע להקיש ריבים לנגעים?",
+        "question": "מדוע לא מחה רבי יוחנן בשכנו הסומא שדן, ומתי מחשבה קובעת אם דבר הוא אוכל?",
+        "reading": "רבי מאיר מקיש ריבים לנגעים: מה נגעים ביום ושלא בסומא, אף ריבים ביום ושלא בסומא; ומה ריבים שלא בקרובים, אף נגעים שלא בקרובים. אבל לא בשלשה, שאפילו כהן אחד רואה את הנגעים."
+      },
+      "revision": "43dd1733704328a85a93cbd10fff79503aab835a450b3308483bee7f5ca4d22e",
+      "sources": [
+        {
+          "en": "Niddah 50a",
+          "he": "נדה נ׳ א",
+          "url": "https://www.sefaria.org/Niddah_50a"
+        },
+        {
+          "en": "Niddah 50b",
+          "he": "נדה נ׳ ב",
+          "url": "https://www.sefaria.org/Niddah_50b"
+        }
+      ]
+    },
+    "cycle-14-niddah-51": {
+      "en": {
+        "discuss": "Why are spices treated differently from food?",
+        "question": "What do the Mishna’s general rules teach about tithes, the Sabbatical year, kosher signs and blessings?",
+        "reading": "The Sages answered that a severe impurity does not create its like; Abaye objects that this makes it a fortiori; Rav Sheshet explains it needs no preparation by liquid, and the Gemara cites the school of Rabbi Yishmael. Rava or Rav Pappa says it is simply called severe and light."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע תבלינים שונים מאוכל?",
+        "question": "מה מלמדים כללי המשנה על מעשרות, שביעית, סימני טהרה וברכות?",
+        "reading": "חכמים השיבו שטומאה חמורה אינה עושה כיוצא בה; אביי מקשה שזה כל דכן; רב ששת מסביר שאינה צריכה הכשר, והגמרא מביאה את תנא דבי רבי ישמעאל. רבא או רב פפא אומר שום טומאה חמורה בעולם, שום טומאה קלה בעולם."
+      },
+      "revision": "bd1df00302744139c52f75cc31968f4ccbf258de0e81f23a7a296eb50315ffd9",
+      "sources": [
+        {
+          "en": "Niddah 51a",
+          "he": "נדה נ״א א",
+          "url": "https://www.sefaria.org/Niddah_51a"
+        },
+        {
+          "en": "Niddah 51b",
+          "he": "נדה נ״א ב",
+          "url": "https://www.sefaria.org/Niddah_51b"
+        }
+      ]
+    },
+    "cycle-14-niddah-52": {
+      "ben_yehoyada": {
+        "en": "Niddah 52a records Job’s question whether a storm had led to an exchange between Iyyov, Job, and oyev, an enemy. Ben Yehoyada asks how Job could attribute ordinary confusion to God. He takes the exchange that Job imagines to be deliberate. Job wonders whether another soul’s liability has been visited upon his own body. This remains a serious accusation. Ben Yehoyada hears the reply about each hair having its own channel as an image of exact providence. If even such minute distinctions are attended to, a person’s suffering cannot be explained by supposing that the judgment belonging to someone else was assigned to him.",
+        "he": "בנדה נב ע״א שואל איוב אם עברה רוח סערה ונתחלף ״איוב״ ב״אויב״. בן יהוידע שואל כיצד יכול איוב לייחס לקב״ה בלבול כדרך בני אדם. הוא מפרש שאיוב העלה על דעתו חילוף מכוון. שמא הוטל על גופו עונש השייך לנפש אחרת. גם מחשבה זו נחשבת חירוף. בן יהוידע שומע בתשובה שלכל שערה גומה בפני עצמה רמז לדיוק ההשגחה. אם אף חילוקים דקים כאלה נתונים בהשגחה, אין לבאר את ייסוריו של אדם כאילו נמסר לו הדין השייך לאדם אחר.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 52a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף נ״ב ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L454"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "What changes when one becomes obligated?",
+        "question": "When does a young person become obligated in all the mitzvot, and do stains bring a woman to zava status?",
+        "reading": "The Mishna: a girl with signs of adulthood may perform ḥalitza or levirate marriage and is obligated in all the mitzvot of the Torah; so too a boy, who may be a rebellious son during a limited period. The Gemara explains the girl’s clause excludes Rabbi Yose, and the boy’s is stated alongside. Later authorities discuss the age of obligation."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה משתנה כשאדם מתחייב במצוות?",
+        "question": "מתי נער או נערה מתחייבים בכל המצוות, והאם כתמים מביאים לידי זיבה?",
+        "reading": "המשנה: תינוקת שהביאה סימנים, או חולצת או מתיבמת, וחייבת בכל מצות האמורות בתורה; וכן תינוק, וראוי להיות בן סורר ומורה בתקופה מוגבלת. הגמרא מסבירה שבתינוקת הדבר בא לאפוקי מרבי יוסי, ובתינוק איידי דפריש מילי דתינוקת. פוסקים מאוחרים דנים בגיל החיוב."
+      },
+      "revision": "210fb47bfd540bcd36254599058b60e17e02f8201f94cc8b4e0c51c3b73d9fe9",
+      "sources": [
+        {
+          "en": "Niddah 52a",
+          "he": "נדה נ״ב א",
+          "url": "https://www.sefaria.org/Niddah_52a"
+        },
+        {
+          "en": "Niddah 52b",
+          "he": "נדה נ״ב ב",
+          "url": "https://www.sefaria.org/Niddah_52b"
+        }
+      ]
+    },
+    "cycle-14-niddah-53": {
+      "en": {
+        "discuss": "Why is twilight a source of doubt?",
+        "question": "How does the uncertainty of twilight affect the status of a stain, and how should a woman who saw at twilight count?",
+        "reading": "Rebbi said Rabbi Yehuda ben Agra’s view is reasonable when she did not examine, and the Sages’ when she did. Rava found the scholars explaining examination at Rabbi Yehuda’s twilight but not Rabbi Yose’s; he objected that she may have seen as she lifted her hands, and they answered that she kept watch throughout."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בין השמשות הוא מקור לספק?",
+        "question": "כיצד ספק בין השמשות משפיע על דין הכתם, וכיצד תמנה אשה שראתה בין השמשות?",
+        "reading": "רבי אמר נראין דברי רבי יהודה בן אגרא בשלא בדקה, ודברי חכמים בשבדקה. רבא מצא את רבנן דבי רב מסבירים שבדקה בבין השמשות דרבי יהודה ולא בדרבי יוסי; הוא הקשה שמא עם סלוק ידיה ראתה, והשיבו כשנתנה ידיה בעיניה כל בין השמשות."
+      },
+      "revision": "6f3609ca7f8810947d3efb6049226f399ee0b858c2c0e263f521f2f86a805d80",
+      "sources": [
+        {
+          "en": "Niddah 53a",
+          "he": "נדה נ״ג א",
+          "url": "https://www.sefaria.org/Niddah_53a"
+        },
+        {
+          "en": "Niddah 53b",
+          "he": "נדה נ״ג ב",
+          "url": "https://www.sefaria.org/Niddah_53b"
+        }
+      ]
+    },
+    "cycle-14-niddah-54": {
+      "en": {
+        "discuss": "Why count days so carefully?",
+        "question": "How does a woman with alternating pure and impure days count, and why does niddah blood render impure even when dry?",
+        "reading": "The Gemara reads “confused women.” A baraita: one with one impure day and one pure day may be with her husband on the eighth day; two and two, on the eighth, twelfth, sixteenth and twentieth. Rav Sheshet says not the nineteenth, for one is not to be overeager; Rav Ashi says the tenth must be watched."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע למנות ימים בקפידה כה רבה?",
+        "question": "כיצד מונה אשה שימיה טמאים וטהורים לסירוגין, ומדוע דם הנדה מטמא אף כשהוא יבש?",
+        "reading": "הגמרא גורסת טועות. ברייתא: יום אחד טמא ויום אחד טהור, משמשת שמיני ולילו עמו; שני ימים טמאין ושני ימים טהורין, משמשת שמיני, שנים עשר, ששה עשר ועשרים. רב ששת אומר לא בתשסר, זאת אומרת גרגרן אסור; רב אשי אומר עשירי מיהא בעי שימור."
+      },
+      "revision": "c99f696f6cb409d2e42834facade23280b214a364a01ca1a69b68f8a71b7d062",
+      "sources": [
+        {
+          "en": "Niddah 54a",
+          "he": "נדה נ״ד א",
+          "url": "https://www.sefaria.org/Niddah_54a"
+        },
+        {
+          "en": "Niddah 54b",
+          "he": "נדה נ״ד ב",
+          "url": "https://www.sefaria.org/Niddah_54b"
+        }
+      ]
+    },
+    "cycle-14-niddah-55": {
+      "en": {
+        "discuss": "Why does regrowth affect impurity?",
+        "question": "Which parts of a corpse render impure, and how are the impure fluids of a zav derived?",
+        "reading": "Rav Ashi limits the impurity of her blood from “carrying them.” Reish Lakish derives dry corpse flesh from “all his impurity”; Rabbi Yoḥanan from a person’s bone, which is dry. They differ on flesh that crumbled, which is pure since it became dust."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צמיחה מחדש משפיעה על טומאה?",
+        "question": "אילו חלקים של מת מטמאים, וכיצד נלמדים משקי הזב הטמאים?",
+        "reading": "רב אשי ממעט את דמה מ\"והנושא אותם\". ריש לקיש לומד בשר המת היבש מ\"לכל טמאתו\"; רבי יוחנן מ\"או בעצם אדם\", מה עצם יבש אף כאן יבש. נפקא מינה דאפריך אפרוכי, וטהור שהוי עפרא."
+      },
+      "revision": "2c5d90d3c38f73032ad0b941cdf133c4f048e67280017a53c19e50fec49ed503",
+      "sources": [
+        {
+          "en": "Niddah 55a",
+          "he": "נדה נ״ה א",
+          "url": "https://www.sefaria.org/Niddah_55a"
+        },
+        {
+          "en": "Niddah 55b",
+          "he": "נדה נ״ה ב",
+          "url": "https://www.sefaria.org/Niddah_55b"
+        }
+      ]
+    },
+    "cycle-14-niddah-56": {
+      "en": {
+        "discuss": "Why does the swallowing test define impure fluids?",
+        "question": "How long does a found creeping creature or stain render impure retroactively, and when are the Kutim believed?",
+        "reading": "Urine is derived as impure even though blood from the opening, which comes from an impure place, is pure. Rabbi Yoḥanan in Rabbi Shimon bar Yoḥai’s name explains: like saliva, which gathers, emerges and can be swallowed, excluding blood and human milk."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מבחן הבליעה מגדיר משקין טמאים?",
+        "question": "עד מתי שרץ או כתם שנמצאו מטמאים למפרע, ומתי נאמנים כותים?",
+        "reading": "מימי רגליו נלמדים לטומאה אף על פי שדם היוצא מפי האמה, הבא ממקום טמא, טהור. רבי יוחנן משום רבי שמעון בן יוחאי מסביר: דומיא דרוק, מה רוק מתעגל ויוצא וחוזר ונבלע, יצא דם, יצא חלב שבאשה."
+      },
+      "revision": "e41ed3c0f281ccefa7aae645d415d0d5f893f441e1214cae805fb440986c6f45",
+      "sources": [
+        {
+          "en": "Niddah 56a",
+          "he": "נדה נ״ו א",
+          "url": "https://www.sefaria.org/Niddah_56a"
+        },
+        {
+          "en": "Niddah 56b",
+          "he": "נדה נ״ו ב",
+          "url": "https://www.sefaria.org/Niddah_56b"
+        }
+      ]
+    },
+    "cycle-14-niddah-57": {
+      "en": {
+        "discuss": "Why are written laws better kept?",
+        "question": "What are the Kutim believed about, and must a woman feel her flow for it to render her impure?",
+        "reading": "The Kutim expound “do not move your neighbor’s boundary” to mean a field with burial has a boundary. Why are they believed about burial despite “do not place a stumbling block”? Rabbi Avahu says when a kohen stands there; the novelty is that they know about forms. They are believed on a firstborn animal when they shear and work it, and on grave markers because they are written."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מצוות כתובות נשמרות יותר?",
+        "question": "על מה נאמנים הכותים, והאם אשה צריכה להרגיש כדי שתטמא?",
+        "reading": "הכותים דורשים \"לא תסיג גבול רעך\": כל שיש לו נחלה יש לו גבול. מדוע נאמנים לומר קברנו, והלא לית להו ולפני עור? רבי אבהו אומר בכהן עומד שם; והחידוש שבקיאי ביצירה. נאמנים על הבהמה בגוזז ועובד, ועל ציון משום דכתיבא."
+      },
+      "revision": "bfb14af271765651729b683c20841a95c73a0aa941c9afb37bdabe7eb815aa5f",
+      "sources": [
+        {
+          "en": "Niddah 57a",
+          "he": "נדה נ״ז א",
+          "url": "https://www.sefaria.org/Niddah_57a"
+        },
+        {
+          "en": "Niddah 57b",
+          "he": "נדה נ״ז ב",
+          "url": "https://www.sefaria.org/Niddah_57b"
+        }
+      ]
+    },
+    "cycle-14-niddah-58": {
+      "en": {
+        "discuss": "Why may one attribute a stain to almost anything?",
+        "question": "To what may a woman attribute a stain, and why did the Sages rule leniently on stains?",
+        "reading": "Rav Ashi says Shmuel follows Rabbi Neḥemya: whatever cannot receive impurity does not receive stains, so the ground is pure. A heel touches that place, and a toe is reached in walking; one does not otherwise presume impurity moved, though hands are busy and touch everything."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אפשר לתלות כתם כמעט בכל דבר?",
+        "question": "במה רשאית אשה לתלות כתם, ומדוע הקלו חכמים בכתמים?",
+        "reading": "רב אשי אומר שמואל כרבי נחמיה, שכל דבר שאינו מקבל טומאה אינו מקבל כתמים, ולכן קרקע טהורה. עקבה נוגעת באותו מקום, וראש גודלה בהדי דפסעה; אין מחזקינן טומאה ממקום למקום, אבל ידים עסקניות הן."
+      },
+      "revision": "8a86cf708dd8b56f142e556c6bdab4fba7df38b9ca0acda2a7d0e7a30ce24326",
+      "sources": [
+        {
+          "en": "Niddah 58a",
+          "he": "נדה נ״ח א",
+          "url": "https://www.sefaria.org/Niddah_58a"
+        },
+        {
+          "en": "Niddah 58b",
+          "he": "נדה נ״ח ב",
+          "url": "https://www.sefaria.org/Niddah_58b"
+        }
+      ]
+    },
+    "cycle-14-niddah-59": {
+      "en": {
+        "discuss": "Why may a louse explain the extra but not the whole?",
+        "question": "How far may a woman attribute a stain to a louse, and why is the power of leniency preferred?",
+        "reading": "If a stain was a bean and more, with a crushed louse in the extra part, Rabbi Ḥanina rules impure, since only a bean is attributed; Rabbi Yannai rules pure, since the louse shows the extra is its blood and the rest is attributed as usual. Rabbi Yirmeya asks about one who handled a bean of blood."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מאכולת מסבירה את העוד ולא את הכל?",
+        "question": "עד כמה רשאית אשה לתלות כתם במאכולת, ומדוע כח דהיתרא עדיף?",
+        "reading": "נמצא עליה כגריס ועוד ואותו עוד רצופה בו מאכולת: רבי חנינא אומר טמאה, כי תליא בכגריס ולא בכגריס ועוד; רבי ינאי אומר טהורה, שמוכחא מילתא דהאי ועוד דם מאכולת, ופש ליה כגריס, ותליא. רבי ירמיה שואל בנתעסקה בכגריס."
+      },
+      "revision": "7bda8b19381a01c42e1885087a6e0385762e1ad1b7ba06728cb428bf2cdd1e4c",
+      "sources": [
+        {
+          "en": "Niddah 59a",
+          "he": "נדה נ״ט א",
+          "url": "https://www.sefaria.org/Niddah_59a"
+        },
+        {
+          "en": "Niddah 59b",
+          "he": "נדה נ״ט ב",
+          "url": "https://www.sefaria.org/Niddah_59b"
+        }
+      ]
+    },
     "cycle-14-niddah-6": {
       "en": {
         "discuss": "What makes a situation “pressing need”?",
@@ -4291,6 +5778,299 @@
         }
       ]
     },
+    "cycle-14-niddah-60": {
+      "en": {
+        "discuss": "Why may one woman be fixed and another disrupted?",
+        "question": "When may a woman attribute a stain to another woman, and how does Rabbi Neḥemya’s rule apply?",
+        "reading": "The Mishna: one who lent her garment to a gentile or a niddah may attribute a stain to her; three women who wore one garment or sat on one bench are all impure; on a stone bench Rabbi Neḥemya rules pure. Rav says a gentile who sees; Rav Sheshet says Rav spoke while lying down, and Rava shows Rabbi Meir was lenient, attributing even to one fit to see."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אשה אחת מתוקנת וחברתה מקולקלת?",
+        "question": "מתי רשאית אשה לתלות כתם באשה אחרת, וכיצד חל כלל רבי נחמיה?",
+        "reading": "המשנה: השאילה חלוקה לנכרית או לנדה, תולה בה; שלש נשים שלבשו חלוק אחד או ישבו על ספסל אחד, כולן טמאות; ספסל של אבן, רבי נחמיה מטהר. רב אומר בנכרית הרואה; רב ששת אומר כי ניים ושכיב רב אמרה, ורבא מראה שרבי מאיר לקולא, ותולה אף בראויה לראות."
+      },
+      "revision": "6fa72ec67a113c95a09ddd8e7681430edb067e357959f32d95b9d64b09e97ef6",
+      "sources": [
+        {
+          "en": "Niddah 60a",
+          "he": "נדה ס׳ א",
+          "url": "https://www.sefaria.org/Niddah_60a"
+        },
+        {
+          "en": "Niddah 60b",
+          "he": "נדה ס׳ ב",
+          "url": "https://www.sefaria.org/Niddah_60b"
+        }
+      ]
+    },
+    "cycle-14-niddah-61": {
+      "ben_yehoyada": {
+        "en": "In Niddah 61b, permission to make burial shrouds from cloth containing kilayim prompts Rav Yosef’s inference that mitzvot will cease in the future. Ben Yehoyada explicitly cites the debate in his explanation of the day Rabbi Akiva expounded the Song at the Sea. On that same day, he says, the academy took the promised return of Ammon to be still in the future. In his reading, the promise has a practical point because the restriction on Ammonites would still apply upon their return. That assumption made it unnecessary to derive a future obligation to sing from lemor, freeing Rabbi Akiva to read it as Israel’s response to Moshe.",
+        "he": "בנדה סא ע״ב למד רב יוסף מן ההיתר לעשות תכריכים מבגד שיש בו כלאים שמצוות בטלות לעתיד לבוא. בן יהוידע מפנה במפורש לסוגיה זו בביאורו ליום שבו דרש רבי עקיבא את שירת הים. לדבריו, בו ביום קיבלו בבית המדרש ששיבת בני עמון שהובטחה בנביא עדיין עתידה לבוא. לשיטתו יש להבטחה זו נפקא מינה, שכן איסור ביאת עמוני בקהל יעמוד בתוקפו גם לאחר שישובו. לפי הנחה זו אין צורך לדרוש מ״לאמר״ חיוב לומר את השירה לעתיד לבוא, ורבי עקיבא דורש ממנה שישראל ענו בשירה אחרי משה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sotah, Daf 30b (parallel to Niddah 61b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוטה, דף ל׳ ע״ב (מקבילה לנדה ס״א ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sotah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L426"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "How thorough must an examination be?",
+        "question": "When does an examination remove a presumption of impurity, and how should one react to evil reports?",
+        "reading": "The Mishna: blood found under the middle of three women makes all impure; under the inner, the two inner; under the outer, the two outer, if they exited at the foot of the bed. If all three examined and were pure, all are impure, like an impure heap mixed with pure ones, per Rabbi Meir, while the Sages say one examines until reaching rock or virgin soil."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "עד כמה יסודית צריכה להיות בדיקה?",
+        "question": "מתי בדיקה מסלקת חזקת טומאה, וכיצד יש להגיב ללשון הרע?",
+        "reading": "המשנה: נמצא דם תחת האמצעית, כולן טמאות; תחת הפנימית, שתים הפנימיות; תחת החיצונה, שתים החיצונות, בזמן שעברו דרך מרגלות המטה. בדקו שלשתן ומצאו טהורות, כולן טמאות, כגל טמא שנתערב בין שני גלים טהורים, דברי רבי מאיר; וחכמים אומרים בודק עד שמגיע לסלע או לבתולה."
+      },
+      "revision": "01566375d2afe0fb1cae2e339418e583a0fa6aea4654769c025c949239f3de33",
+      "sources": [
+        {
+          "en": "Niddah 61a",
+          "he": "נדה ס״א א",
+          "url": "https://www.sefaria.org/Niddah_61a"
+        },
+        {
+          "en": "Niddah 61b",
+          "he": "נדה ס״א ב",
+          "url": "https://www.sefaria.org/Niddah_61b"
+        }
+      ]
+    },
+    "cycle-14-niddah-62": {
+      "en": {
+        "discuss": "Why must the agents be applied in order?",
+        "question": "How is a stain distinguished from dye, and does a person’s concern determine whether absorbed matter counts?",
+        "reading": "The Mishna: the seven agents are tasteless saliva, bean water, aged urine, natron, soap, kimonia and ashlag. If one immersed the garment, prepared purity items on it, and the stain did not fade, it is dye; if it faded, it is a stain and the items are impure. Each agent is rubbed three times in order; out of order or all at once, it does nothing."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יש להעביר את הסמנים כסדרן?",
+        "question": "כיצד מבחינים בין כתם לצבע, והאם קפידת האדם קובעת אם דבר בלוע נחשב?",
+        "reading": "המשנה: שבעה סמנין מעבירין על הכתם: רוק תפל, מי גריסין, מי רגלים, נתר, בורית, קמוניא ואשלג. הטבילו ועשה על גביו טהרות, והעביר ולא עבר, הרי זה צבע והטהרות טהורות; עבר או שדיהה, הרי זה כתם והטהרות טמאות. צריך לכסכס שלש פעמים לכל אחד, ושלא כסדרן או כאחת לא עשה ולא כלום."
+      },
+      "revision": "1dcee93b1da5f4433e9a0e87eff9f90d5273083ca749c728a5063056d484850b",
+      "sources": [
+        {
+          "en": "Niddah 62a",
+          "he": "נדה ס״ב א",
+          "url": "https://www.sefaria.org/Niddah_62a"
+        },
+        {
+          "en": "Niddah 62b",
+          "he": "נדה ס״ב ב",
+          "url": "https://www.sefaria.org/Niddah_62b"
+        }
+      ]
+    },
+    "cycle-14-niddah-63": {
+      "ben_yehoyada": {
+        "en": "On Niddah 63a the Gemara asks how we know that over can mean “before,” in Rabbi Yehuda’s instructions for preparing bean water. It cites Achimaatz overtaking the Cushite and Yaakov passing before his family, among other proofs. Ben Yehoyada explains the same exchange in Sukkah, where the issue is the timing of a blessing. The verse about Yaakov is from the Torah, yet “before them” could mean that he proceeded within sight of his family, reassuring them that he was on the move, even if they had set out ahead of him. In the case of Achimaatz, overtaking the other runner clearly puts him ahead.",
+        "he": "בנדה סג ע״א שואלת הגמרא מניין ש״עובר״ לשון הקדמה הוא, בהוראת רבי יהודה להכנת מי גריסין. בין הראיות הובאו אחימעץ שעבר את הכושי ויעקב שעבר לפני משפחתו. בן יהוידע מבאר את אותו משא ומתן בסוכה, שם מדובר על זמן אמירת הברכה. הפסוק ביעקב הוא מן התורה, אבל אפשר לפרש ״לפניהם״ שעבר לנגד עיני בני משפחתו כדי לחזק את לבם שיראוהו הולך, אף אם כבר יצאו לדרך לפניו. באחימעץ ברור שעקף את הרץ האחר והקדים אותו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 39a (parallel to Niddah 63a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף ל״ט ע״א (מקבילה לנדה ס״ג ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L345"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "How does rest affect the body’s chemistry?",
+        "question": "How are the agents for stains prepared, and which bodily signs can establish a cycle?",
+        "reading": "Tasteless saliva is from one who has not eaten since the evening before; Rabbi Yoḥanan adds after midnight and sleep. Rav Ashi describes dozing: asleep and not asleep, awake and not awake, answering when called but unable to reason. One who rose early and reviewed his chapter for most of three hours no longer has it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מנוחה משפיעה על הגוף?",
+        "question": "כיצד מכינים את הסמנים לכתם, ואילו סימני גוף יכולים לקבוע וסת?",
+        "reading": "רוק תפל, כל שלא טעם כלום מבערב; רבי יוחנן מוסיף כל שעבר עליו חצות לילה ובשינה. רב אשי מתאר מתנמנם: נים ולא נים, תיר ולא תיר, דקרו ליה ועני ולא ידע לאהדורי סברא. השכים ושנה פרקו, כל שיצא רוב דבורו של שלש שעות, אין זה רוק תפל."
+      },
+      "revision": "b6407c7603e47e31cbafafe9922e068d4fde158b62a605e4512ba51a7a510241",
+      "sources": [
+        {
+          "en": "Niddah 63a",
+          "he": "נדה ס״ג א",
+          "url": "https://www.sefaria.org/Niddah_63a"
+        },
+        {
+          "en": "Niddah 63b",
+          "he": "נדה ס״ג ב",
+          "url": "https://www.sefaria.org/Niddah_63b"
+        }
+      ]
+    },
+    "cycle-14-niddah-64": {
+      "en": {
+        "discuss": "Why require three occurrences?",
+        "question": "How is a skipping cycle established and uprooted, and how do women differ by nature?",
+        "reading": "The Mishna: one accustomed to the fifteenth who changed to the twentieth, both are forbidden; after three times on the twentieth, the fifteenth is released, for a cycle is set only by three times and uprooted only by three. If she saw on the fifteenth, sixteenth and seventeenth, Rav says a skipping cycle is set, Shmuel requires three skips."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נדרשות שלש פעמים?",
+        "question": "כיצד נקבע ונעקר וסת הדילוג, וכיצד נשים שונות זו מזו בטבען?",
+        "reading": "המשנה: היתה למודה לראות יום חמשה עשר ושינתה ליום עשרים, זה וזה אסורין; שינתה שלש פעמים, הותר חמשה עשר, שאין אשה קובעת וסת עד שתקבענה שלש פעמים, ואינה מטהרת עד שתעקר שלש פעמים. ראתה בחמשה עשר, ששה עשר ושבעה עשר, רב אומר קבעה וסת לדילוג, ושמואל אומר עד שתשלש בדילוג."
+      },
+      "revision": "8e8ba2fdaa6b59695a2dc555457b501bdfa84d5b1d1f1baac25bceeaf33c1f2e",
+      "sources": [
+        {
+          "en": "Niddah 64a",
+          "he": "נדה ס״ד א",
+          "url": "https://www.sefaria.org/Niddah_64a"
+        },
+        {
+          "en": "Niddah 64b",
+          "he": "נדה ס״ד ב",
+          "url": "https://www.sefaria.org/Niddah_64b"
+        }
+      ]
+    },
+    "cycle-14-niddah-65": {
+      "en": {
+        "discuss": "Why respect a teacher’s authority in his locale?",
+        "question": "How long is a “full period” of time, and how did the Sages respond to rulings given in a teacher’s locale?",
+        "reading": "Menyamin of Saksana was traveling to Shmuel’s place and intended to rule there like Rav; he died on the road, and Shmuel applied “no harm befalls the righteous.” Rav Ḥinena bar Shelamya in Rav’s name says when a person’s teeth are lost his sustenance diminishes, from “cleanness of teeth… and lack of bread.” Later authorities discuss ruling in a teacher’s locale."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לכבד את סמכות הרב במקומו?",
+        "question": "כמה זמן היא \"עונה שלמה\", וכיצד הגיבו חכמים להוראה שניתנה במקומו של רב אחר?",
+        "reading": "מנימין סקסנאה היה הולך למקומו של שמואל וסבר למעבד עובדא כוותיה דרב; קדים שכיב באורחא, וקרי שמואל עליה דרב \"לא יאנה לצדיק כל און\". רב חיננא בר שלמיא משמיה דרב אומר כיון שנתקו שניו של אדם נתמעטו מזונותיו, מ\"נקיון שנים… וחסר לחם\". פוסקים מאוחרים דנים בהוראה במקום רב אחר."
+      },
+      "revision": "a5d362ab5f57545acecaa63d5f0a4f923b9099b5ab736eea169373f4c9750676",
+      "sources": [
+        {
+          "en": "Niddah 65a",
+          "he": "נדה ס״ה א",
+          "url": "https://www.sefaria.org/Niddah_65a"
+        },
+        {
+          "en": "Niddah 65b",
+          "he": "נדה ס״ה ב",
+          "url": "https://www.sefaria.org/Niddah_65b"
+        }
+      ]
+    },
+    "cycle-14-niddah-66": {
+      "ben_yehoyada": {
+        "en": "In Niddah 66a, Rabbi Yochanan explains why what happens in one marriage does not settle what will happen in another. His phrase is that not all fingers are alike. Ben Yehoyada explicitly borrows that phrase in his discussion of yibbum, levirate marriage, in Ketubot. He reads the blessing of peace in Israel as including a household spared the strains that can accompany yibbum. One strain he singles out is the uncertainty of harmony between the new spouses in their intimate life. A new pairing brings together people with their own dispositions. Ben Yehoyada thus gives the principle from Niddah a place in his account of peace within a household.",
+        "he": "בנדה סו ע״א מבאר רבי יוחנן מדוע אי אפשר ללמוד ממקרה שאירע בנישואין אחדים מה יקרה בנישואין אחרים, ואומר שאין כל האצבעות שוות. בן יהוידע מביא לשון זו במפורש בדבריו על הייבום בכתובות. הוא מפרש שברכת ״שלום על ישראל״ כוללת גם בית שנחסכו ממנו המתחים שהייבום עשוי להביא עמו. אחד המתחים שהוא מונה הוא שאין השלום מובטח בין היבם ליבמה בחיי האישות. בזיווג החדש נפגשים שני בני אדם שלכל אחד מהם מזג משלו. כך נותן בן יהוידע מקום לכלל שבנדה בביאורו לשלום שבבית.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Kesubos, Daf 50a (parallel to Niddah 66a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת כתובות, דף נ׳ ע״א (מקבילה לנדה ס״ו ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Ketubot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L422"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why share personal distress with others?",
+        "question": "How did the custom of seven clean days arise, and how should a woman prepare for immersion?",
+        "reading": "She examines with a tube to determine whether blood is from the source; with a wound she may attribute to it, unless its blood differs. Rebbi believes her about a wound in the source; Rabban Shimon ben Gamliel rules such blood impure, and Ulla explains they differ on whether the source’s place is impure. Reish Lakish and Rabbi Yoḥanan discuss why counts restart."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לשתף אחרים בצער אישי?",
+        "question": "כיצד נוצר המנהג של שבעה נקיים, וכיצד אשה מתכוננת לטבילה?",
+        "reading": "היא בודקת בשפופרת לברר אם הדם בא מן המקור; אם יש לה מכה תולה בה, אלא אם דם מכתה משונה. רבי אומר נאמנת לומר מכה יש לי במקור; רבן שמעון בן גמליאל אומר דם מכה הבא מן המקור טמא, ועולא מסביר שנחלקו במקור מקומו טמא. ריש לקיש ורבי יוחנן דנים מדוע המניין מתחיל מחדש."
+      },
+      "revision": "175871db4c2c92bed45a3a96337ecd1056ca9215ea5064d66ba4eb0e972fb089",
+      "sources": [
+        {
+          "en": "Niddah 66a",
+          "he": "נדה ס״ו א",
+          "url": "https://www.sefaria.org/Niddah_66a"
+        },
+        {
+          "en": "Niddah 66b",
+          "he": "נדה ס״ו ב",
+          "url": "https://www.sefaria.org/Niddah_66b"
+        }
+      ]
+    },
+    "cycle-14-niddah-67": {
+      "en": {
+        "discuss": "Why does minding something make it intervene?",
+        "question": "What constitutes an intervening substance, and why must a niddah immerse at night?",
+        "reading": "Shmuel’s father made mikva’ot for his daughters in Nisan and mats in Tishrei. Rav says if food was between her teeth when she immersed, the immersion is invalid. Mar Ukva says wet eye matter does not intervene, dry does; Shmuel says kohl inside the eye does not, on it does. Rabbi Yoḥanan says eyes shut too tightly or opened too wide invalidate it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הקפדה הופכת דבר לחוצץ?",
+        "question": "מה נחשב חציצה, ומדוע נדה טובלת בלילה?",
+        "reading": "אבוה דשמואל עבד לבנתיה מקוואות ביומי ניסן ומפצי ביומי תשרי. רב אומר נתנה תבשיל לבנה וטבלה, לא עלתה לה טבילה. מר עוקבא אומר לפלוף שבעין לח אינו חוצץ ויבש חוצץ; שמואל אומר כחול שבתוך העין אינו חוצץ ושעל גבי העין חוצץ. רבי יוחנן אומר פתחה עיניה ביותר או עצמה ביותר לא עלתה לה טבילה."
+      },
+      "revision": "b14262f80c844df0fb02d561d862156fe015e71d7167fe9c085b1d7b9ab7d2ca",
+      "sources": [
+        {
+          "en": "Niddah 67a",
+          "he": "נדה ס״ז א",
+          "url": "https://www.sefaria.org/Niddah_67a"
+        },
+        {
+          "en": "Niddah 67b",
+          "he": "נדה ס״ז ב",
+          "url": "https://www.sefaria.org/Niddah_67b"
+        }
+      ]
+    },
+    "cycle-14-niddah-68": {
+      "en": {
+        "discuss": "What does a public retraction teach?",
+        "question": "Why did Rava publicly retract his ruling, and what is a woman’s status if she did not examine at the end of her seventh day?",
+        "reading": "Rava taught that a woman may wash on Friday and immerse Saturday night; Rav Pappa cited Ravin’s letter forbidding it, since immersion must follow washing closely. Rava appointed a speaker and taught: “The things I said before you were errors on my part.” The rulings to wash by day and to wash at night are reconciled by whether it is possible. Later authorities discuss this practice."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמדת חזרה ברבים?",
+        "question": "מדוע חזר בו רבא ברבים, ומה דינה של אשה שלא הפרישה בטהרה בסוף היום השביעי?",
+        "reading": "רבא דרש אשה חופפת בערב שבת וטובלת במוצאי שבת; רב פפא הביא את אגרת רבין האוסרת, שבעינן סמוך לחפיפה טבילה. הדר אוקי רבא אמורא עליה ודרש: דברים שאמרתי לפניכם טעות הן בידי. ההלכות לחוף ביום ולחוף בלילה מתיישבות בהא דאפשר הא דלא אפשר. פוסקים מאוחרים דנים במנהג זה."
+      },
+      "revision": "22f06b1a496a03a528f08bebe5ad8f72b5727a28cbd417cd429a381f2c8a3ddf",
+      "sources": [
+        {
+          "en": "Niddah 68a",
+          "he": "נדה ס״ח א",
+          "url": "https://www.sefaria.org/Niddah_68a"
+        },
+        {
+          "en": "Niddah 68b",
+          "he": "נדה ס״ח ב",
+          "url": "https://www.sefaria.org/Niddah_68b"
+        }
+      ]
+    },
+    "cycle-14-niddah-69": {
+      "en": {
+        "discuss": "Why does an injustice repeat itself?",
+        "question": "Must clean days be counted in our presence, and what did the people of Alexandria ask Rabbi Yehoshua?",
+        "reading": "If a zav examined on the first and eighth days, Rav says for Rabbi Eliezer the beginning suffices without the end; Rabbi Ḥanina requires both. Rav says a zava who stopped in purity on her third day counts it toward seven; Rav Sheshet said this sounds like the Kutim, and the Gemara explains Rav meant one who did not examine until the seventh."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עוול חוזר על עצמו?",
+        "question": "האם צריך ספורים בפנינו, ומה שאלו אנשי אלכסנדריא את רבי יהושע?",
+        "reading": "זב שבדק יום ראשון ויום שמיני, רב אומר לרבי אליעזר תחלתן אף על פי שאין סופן; רבי חנינא אומר תחלתן וסופן בעינן. רב אומר זבה שהפרישה בטהרה בשלישי שלה סופרתו למנין שבעה; רב ששת אמר רב ככותאי אמרה, והגמרא מסבירה שמדובר בשלא בדקה עד שביעי."
+      },
+      "revision": "9af800ace3f628c33f1d9dd20aedb653b57118a148dfe58e6a6029c92a15f64e",
+      "sources": [
+        {
+          "en": "Niddah 69a",
+          "he": "נדה ס״ט א",
+          "url": "https://www.sefaria.org/Niddah_69a"
+        },
+        {
+          "en": "Niddah 69b",
+          "he": "נדה ס״ט ב",
+          "url": "https://www.sefaria.org/Niddah_69b"
+        }
+      ]
+    },
     "cycle-14-niddah-7": {
       "en": {
         "discuss": "Why are these four women different?",
@@ -4314,6 +6094,127 @@
           "en": "Niddah 7b",
           "he": "נדה ז׳ ב",
           "url": "https://www.sefaria.org/Niddah_7b"
+        }
+      ]
+    },
+    "cycle-14-niddah-70": {
+      "ben_yehoyada": {
+        "en": "One of the questions put to Rabbi Yehoshua ben Chananya concerns wealth. He advises engaging in trade and dealing be-emunah, and then speaks of asking for mercy from the One to whom wealth belongs. Ben Yehoyada asks what emunah adds to the instruction, since the Torah already forbids theft and robbery. He reads the word as trust in God within the business itself. A trader may work skillfully and make a profit, while recognizing that the power to succeed is granted by God. Read this way, the first answer already prepares for the second. The habit of acknowledging the source of success makes prayer natural alongside work.",
+        "he": "אחת השאלות שנשאל רבי יהושע בן חנניה עוסקת בעושר. הוא מייעץ להרבות בסחורה ולשאת ולתת באמונה, ואחר כך אומר לבקש רחמים ממי שהעושר שלו. בן יהוידע שואל מה מוסיפה ״אמונה״ להוראה, שהרי גזל וגניבה כבר נאסרו בתורה. הוא מפרש את האמונה כביטחון בה׳ בתוך עסקי המסחר עצמם. אדם יכול לנהל את עסקיו בתבונה ולהרוויח, ובה בעת להכיר שהכוח לעשות חיל ניתן לו מאת ה׳. כך התשובה הראשונה מכינה לשנייה. הכרת מקור ההצלחה מביאה מאליה לתפילה לצד ההשתדלות.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 70b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף ע׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L602"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why are children not punished for a parent’s act?",
+        "question": "How did Rabbi Yehoshua answer the people of Alexandria, and what do his answers teach about effort and prayer?",
+        "reading": "Rabbi Yehoshua answered that a divorced woman remarried is an abomination, but her children are not. For two metzora’im whose offerings mixed and one died, the other should give his property away, become poor, and bring a bird offering for doubt. Shmuel adds this is after his guilt offering was brought, and Rav Sheshet questions whose view this follows."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הבנים אינם נענשים על מעשה ההורים?",
+        "question": "כיצד השיב רבי יהושע לאנשי אלכסנדריא, ומה מלמדות תשובותיו על השתדלות ותפילה?",
+        "reading": "רבי יהושע השיב בבת משולחת: היא תועבה ואין בניה תועבין. שני מצורעין שנתערבו קרבנותיהן ומת אחד, כותב נכסיו לאחרים והוי עני, ומביא חטאת העוף הבא על הספק. שמואל מוסיף כשקרב אשמו, ורב ששת תמה כמאן."
+      },
+      "revision": "1c9647b24596e49727dc728621e4c44b6136ab5f7f39d3896bde539dc74a7d4f",
+      "sources": [
+        {
+          "en": "Niddah 70a",
+          "he": "נדה ע׳ א",
+          "url": "https://www.sefaria.org/Niddah_70a"
+        },
+        {
+          "en": "Niddah 70b",
+          "he": "נדה ע׳ ב",
+          "url": "https://www.sefaria.org/Niddah_70b"
+        }
+      ]
+    },
+    "cycle-14-niddah-71": {
+      "en": {
+        "discuss": "Why are effort and prayer both needed for children?",
+        "question": "Why did the Sages enact the same treatment for all the dead, and when does blood from the dead impart impurity?",
+        "reading": "To have children, Rabbi Yehoshua said to marry a fitting wife and conduct oneself in holiness; they said many did so without success, and he answered: pray to the One who owns children, as “children are a heritage of the Lord,” for one without the other does not suffice."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נחוצות השתדלות ותפילה לבנים?",
+        "question": "מדוע תיקנו חכמים יחס שווה לכל המתים, ומתי דם מן המת מטמא?",
+        "reading": "מה יעשה אדם ויהיו לו בנים? ישא אשה ההוגנת לו ויקדש עצמו; אמרו הרבה עשו כן ולא הועילו, והשיב יבקש רחמים ממי שהבנים שלו, שנאמר \"הנה נחלת ה׳ בנים\", דהא בלא הא לא סגי."
+      },
+      "revision": "03afe520ad4f963107457c7ad10ee3c8191a81f99661e4797efde14894de4d30",
+      "sources": [
+        {
+          "en": "Niddah 71a",
+          "he": "נדה ע״א א",
+          "url": "https://www.sefaria.org/Niddah_71a"
+        },
+        {
+          "en": "Niddah 71b",
+          "he": "נדה ע״א ב",
+          "url": "https://www.sefaria.org/Niddah_71b"
+        }
+      ]
+    },
+    "cycle-14-niddah-72": {
+      "en": {
+        "discuss": "Why must one’s rulings be consistent?",
+        "question": "How do Beit Shammai and Beit Hillel treat the eleventh day, and is the eleven-day period a tradition or derived from verses?",
+        "reading": "The Mishna: one who saw on the eleventh day and immersed that evening, Beit Shammai say they render bedding impure and are liable for an offering; Beit Hillel exempt from the offering. If she immersed the next day, Beit Shammai render bedding impure but exempt, Beit Hillel call it improper eagerness; all agree within the eleven days."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הוראות צריכות להיות עקביות?",
+        "question": "כיצד מתייחסים בית שמאי ובית הלל ליום אחד עשר, והאם אחד עשר יום הלכה או קראי?",
+        "reading": "המשנה: הרואה יום אחד עשר וטבלה לערב, בית שמאי אומרים מטמאין משכב ומושב וחייבין בקרבן, ובית הלל פוטרין מן הקרבן. טבלה ביום של אחריו, בית שמאי אומרים מטמאין ופטורין, ובית הלל אומרים הרי זה גרגרן; ומודים ברואה בתוך אחד עשר יום."
+      },
+      "revision": "fb51ac8b767a0d3ee38847a058a52e5d3e86d387e1ace7268758df5f3b061c96",
+      "sources": [
+        {
+          "en": "Niddah 72a",
+          "he": "נדה ע״ב א",
+          "url": "https://www.sefaria.org/Niddah_72a"
+        },
+        {
+          "en": "Niddah 72b",
+          "he": "נדה ע״ב ב",
+          "url": "https://www.sefaria.org/Niddah_72b"
+        }
+      ]
+    },
+    "cycle-14-niddah-73": {
+      "ben_yehoyada": {
+        "en": "Niddah closes with the promise that one who studies halakhot every day is a ben olam haba. Ben Yehoyada, drawing on the Arizal, distinguishes being a child of the world to come from having a share in it. The former can ascend by virtue of their own merit. He explains the promise as measure for measure. Learning practical halakhah enables the student to show other people what to do and how to conduct themselves. A person who helps others find their way through that learning is given a standing of their own and can even carry the benefit of others’ deeds upward.",
+        "he": "מסכת נדה נחתמת בהבטחה שהשונה הלכות בכל יום הרי הוא בן העולם הבא. בן יהוידע מביא בשם האר״י חילוק בין מי שיש לו חלק לעולם הבא לבין מי שנקרא בן העולם הבא. האחרון יכול לעלות בזכות עצמו. את ההבטחה הוא מבאר במידה כנגד מידה. לימוד הלכה למעשה נותן ללומד כוח להורות לאחרים את הדרך שילכו בה ואת המעשה שיעשו. מי שמסייע לאחרים למצוא את דרכם בכוח לימודו זוכה למעמד בפני עצמו, ואף יכול להעלות עמו את זכות מעשיהם של אחרים.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Niddah, Daf 73a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת נדה, דף ע״ג ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Niddah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L622"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might a law be both derived and traditional?",
+        "question": "How are the eleven days derived from the verses, and what reward is promised to one who studies halakhot every day?",
+        "reading": "The baraita derives from “not in the time of her niddah” that three days near her niddah make her a zava, and from “or if it flows” one day apart; it includes the tenth day, fit for counting and for zava status. It includes the eleventh, fit for counting “or if it flows,” and excludes the twelfth, which is not."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דין עשוי להיות גם נלמד וגם מסורת?",
+        "question": "כיצד נלמדים אחד עשר הימים מן הפסוקים, ואיזה שכר מובטח לשונה הלכות בכל יום?",
+        "reading": "הברייתא לומדת מ\"בלא עת נדתה\" שהרואה שלשה ימים סמוך לנדתה זבה, ומ\"או כי תזוב\" מופלג יום אחד; היא מרבה עד העשירי, שראוי לספירה וראוי לזיבה. ומרבה אחד עשר, שראוי לספירת \"או כי תזוב\", ומוציאה שנים עשר, שאינו ראוי."
+      },
+      "revision": "fe71b1cd483143e580674a974d84cf02901dccdae6d420a19d10b6f6c527609c",
+      "sources": [
+        {
+          "en": "Niddah 73a",
+          "he": "נדה ע״ג א",
+          "url": "https://www.sefaria.org/Niddah_73a"
         }
       ]
     },
