@@ -28093,6 +28093,277 @@
         }
       ]
     },
+    "cycle-15-pesachim-10": {
+      "en": {
+        "discuss": "Why is it decisive that the search is rabbinic?",
+        "question": "How does the Gemara map doubts about ḥametz onto known disputes about impurity and money?",
+        "reading": "One might object that “I say” works for rabbinic terumah, but ḥametz is Torah law. The answer: the search itself is rabbinic, since by Torah law nullification suffices. One pile and two searched houses, with a mouse that entered one of them, is like the two paths, one impure and one pure: Rabbi Yehuda says if each walker asked separately both are pure, if together both impure, and Rabbi Yosei says impure either way. Rava, or Rabbi Yoḥanan, explains that they differ only when one person asks about himself and his fellow."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מכריע הדבר שבדיקת חמץ היא מדרבנן?",
+        "question": "כיצד ממפה הגמרא ספקות בחמץ על מחלוקות ידועות בטומאה ובממון?",
+        "reading": "אפשר להקשות ש\"שאני אומר\" מועיל בתרומה דרבנן, אבל חמץ דאורייתא הוא. התשובה: בדיקת חמץ עצמה דרבנן, שהרי מדאורייתא בביטול בעלמא סגי. ציבור אחד ושני בתים בדוקים, ועכבר שנכנס לאחד מהם, הרי זה כשני שבילין, אחד טמא ואחד טהור: רבי יהודה אומר שאם נשאלו זה בפני עצמו וזה בפני עצמו טהורים, בבת אחת טמאים, ורבי יוסי אומר בין כך ובין כך טמאים. רבא, ואיתימא רבי יוחנן, מסביר שלא נחלקו אלא בבא להישאל עליו ועל חברו."
+      },
+      "revision": "2a0b2aaeac74e13bfa104be5425724292581b94742b6d2c1b7a235a016d06968",
+      "sources": [
+        {
+          "en": "Pesachim 10a",
+          "he": "פסחים י׳ א",
+          "url": "https://www.sefaria.org/Pesachim_10a"
+        },
+        {
+          "en": "Pesachim 10b",
+          "he": "פסחים י׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_10b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-11": {
+      "en": {
+        "discuss": "Why does Abaye say people keep away from new grain but not from ḥametz?",
+        "question": "What makes a decree necessary in one case and unnecessary in another?",
+        "reading": "After the Omer, Jerusalem’s markets filled with flour and roasted grain; Rabbi Yehuda says this was with the Sages’ consent and does not decree lest people eat new grain earlier. Rava answers that since new grain is permitted only after reaping, one remembers. Abaye objects from grinding and sifting, and from the mishnah permitting reaping in irrigated fields. Abaye concludes that people keep away from new grain but not from ḥametz. Rava adds that one who searches to burn might eat what he finds. Rav Ashi’s answer, that the mishnah speaks only of flour and roasted grain, is called a fabrication."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אביי אומר שחדש בדיל מיניה וחמץ לא?",
+        "question": "מה הופך גזירה להכרחית במקרה אחד ולמיותרת במקרה אחר?",
+        "reading": "לאחר העומר היו שוקי ירושלים מלאים קמח וקלי; רבי יהודה אומר שברצון חכמים היו עושים, ואינו גוזר שמא יבואו לאכול מן החדש קודם הזמן. רבא משיב שהחדש מותר רק על ידי קטוף, ולכן הוא זכור. אביי מקשה מן הטחינה וההרקדה, ומן המשנה המתירה לקצור בית השלחין. אביי מסיק שחדש בדיל מיניה, חמץ לא בדיל מיניה. רבא מוסיף שהמחזר לשורפו מיכל קאכיל מיניה. תשובת רב אשי, שהמשנה עוסקת רק בקמח ובקלי, מכונה בדותא."
+      },
+      "revision": "e36bd0c315a533567e3a0aa4cc8224a80a9c4fae815cb8c951e9da1aaa770ca8",
+      "sources": [
+        {
+          "en": "Pesachim 11a",
+          "he": "פסחים י״א א",
+          "url": "https://www.sefaria.org/Pesachim_11a"
+        },
+        {
+          "en": "Pesachim 11b",
+          "he": "פסחים י״א ב",
+          "url": "https://www.sefaria.org/Pesachim_11b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-12": {
+      "ben_yehoyada": {
+        "en": "Pesachim places the meal of talmidei chachamim in the sixth hour when it corrects the order of the eating times. Ben Yehoyada cites this daf in Beitzah to explain why the advice to stay in the beis midrash singles out even one hour. He takes it as a reference to the familiar hour for the scholars' meal. A scholar who needs to eat can have the food brought there and continue to be present in the beis midrash. On that reading, the time given here becomes the specific occasion for the advice in Beitzah. The meal and keeping one's place in the beis midrash can both be provided for.",
+        "he": "בסוגיית פסחים נקבעה השעה השישית כשעת סעודת תלמידי חכמים לאחר שהגמרא תיקנה את סדר זמני האכילה. בן יהוידע מביא דף זה בביצה כדי לפרש למה נקטו שלא ימנע אדם עצמו מבית המדרש אפילו שעה אחת. לדבריו, הלשון מרמזת לשעה הידועה של סעודת תלמידי חכמים. הצריך לסעוד יכול להביא את סעודתו לשם ולהישאר בבית המדרש. לפי זה, השעה הנקובה בפסחים היא ההזדמנות המסוימת שעליה נאמרה ההוראה בביצה. כך אפשר לדאוג גם לסעודה וגם להמשך השהייה בבית המדרש.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 24b (on Pesachim 12b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף כ״ד ע״ב (על פסחים י״ב ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Beitzah.24b.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "How does “the congregation shall save” shape Rava’s margin of error?",
+        "question": "How does a measure of human error in testimony become a measure for the deadline of ḥametz?",
+        "reading": "Rav Huna son of Rav Yehuda reported Abaye’s approach before Rava, who objected: if we examined these witnesses precisely and found one said the start of the third hour and the other the end of the fifth, their testimony would be contradicted and we would not execute; shall we then execute out of doubt, when the Torah says “the congregation shall judge and the congregation shall save”? Rava therefore sets the margin wide: for Rabbi Meir a person may err two hours less a moment, for Rabbi Yehuda three hours less a moment."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מעצב \"והצילו העדה\" את מרווח הטעות של רבא?",
+        "question": "כיצד הופך שיעור הטעות האנושית בעדות לשיעור למועד איסור החמץ?",
+        "reading": "רב הונא בריה דרב יהודה אמר את השמועה של אביי לפני רבא, ורבא הקשה: אילו דייקנו בעדים אלה ומצאנו שזה אמר שלוש בתחילת שלוש וזה חמש בסוף חמש, הייתה עדות מוכחשת ולא היינו הורגים; ואנו נקום ונהרוג מספק, והתורה אמרה \"ושפטו העדה והצילו העדה\"? לכן קובע רבא מרווח רחב: לדברי רבי מאיר אדם טועה שתי שעות חסר משהו, ולדברי רבי יהודה שלוש שעות חסר משהו."
+      },
+      "revision": "12007574cfae0f8d41f06b7c0aa7a5eccb78047916588fb83edcb1c05e11f2af",
+      "sources": [
+        {
+          "en": "Pesachim 12a",
+          "he": "פסחים י״ב א",
+          "url": "https://www.sefaria.org/Pesachim_12a"
+        },
+        {
+          "en": "Pesachim 12b",
+          "he": "פסחים י״ב ב",
+          "url": "https://www.sefaria.org/Pesachim_12b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-13": {
+      "en": {
+        "discuss": "Why is a mishnah with a difficult word not treated as an anonymous ruling?",
+        "question": "How is a ruling reached when one opinion seems anonymous and another seems to decide between views?",
+        "reading": "The previous discussion closes: one who says “during sunrise” might have stood in the open and seen only the first glimmer. Rav Naḥman rules in Rav’s name that the halakha follows Rabbi Yehuda. Rava asks why not Rabbi Meir, since an anonymous mishnah says “whenever one may eat, one may feed”; the answer is that the wording “permitted” is difficult, so it is not truly anonymous. Why not Rabban Gamliel, who seems to decide between them? He is not a decider but states his own view."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע משנה שיש בה לשון קשה אינה נחשבת סתם משנה?",
+        "question": "כיצד מגיעים לפסק כאשר שיטה אחת נראית סתמית ואחרת נראית מכרעת?",
+        "reading": "הדיון הקודם נחתם: האומר \"בתוך הנץ החמה\" שמא בגילויי הוה קאי, וזהרורי בעלמא הוא דחזא. רב נחמן פוסק בשם רב שהלכה כרבי יהודה. רבא שואל מדוע לא כרבי מאיר, שהרי משנה סתמית אומרת \"כל שעה שמותר לאכול, מאכיל\"; התשובה היא שהלשון \"מותר\" קשה, ולכן אין זו סתמא אמיתית. מדוע לא כרבן גמליאל, הנראה מכריע ביניהם? אין הוא מכריע, אלא טעם דנפשיה קאמר."
+      },
+      "revision": "e8ee978b2cc55b608620aab192211951a3b1dd7c99a345401bd3784e154f6403",
+      "sources": [
+        {
+          "en": "Pesachim 13a",
+          "he": "פסחים י״ג א",
+          "url": "https://www.sefaria.org/Pesachim_13a"
+        },
+        {
+          "en": "Pesachim 13b",
+          "he": "פסחים י״ג ב",
+          "url": "https://www.sefaria.org/Pesachim_13b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-14": {
+      "en": {
+        "discuss": "Why would the priests not mind adding impurity to meat that will be burned?",
+        "question": "May one deliberately raise the level of impurity of something that will be burned anyway?",
+        "reading": "Abba Shaul’s version of the signal: two cows plowed on the Mount of Olives; while both plowed all ate, when one was taken they suspended, when both were taken all burned. The mishnah: Rabbi Ḥanina Segan HaKohanim says priests never refrained from burning meat defiled by a derivative impurity together with meat defiled by a primary one, though this adds impurity. Rabbi Akiva adds that they lit oil disqualified by a tevul yom in a lamp defiled by a corpse. Rabbi Meir infers that pure terumah may be burned with impure on Pesaḥ; Rabbi Yosei says this is not the same measure. Rabbi Eliezer and Rabbi Yehoshua agree each is burned separately and dispute suspended with impure."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לא היו הכהנים נמנעים מלהוסיף טומאה לבשר העומד להישרף?",
+        "question": "האם מותר להוסיף בידיים טומאה על טומאתו של דבר העומד ממילא להישרף?",
+        "reading": "נוסחו של אבא שאול לסימן: שתי פרות היו חורשות בהר המשחה; כל זמן ששתיהן חורשות כל העם אוכלים, ניטלה אחת תולים, ניטלו שתיהן התחילו כל העם שורפים. המשנה: רבי חנינא סגן הכהנים אומר שמימיהם של כהנים לא נמנעו מלשרוף את הבשר שנטמא בוולד הטומאה עם הבשר שנטמא באב הטומאה, אף על פי שמוסיפים טומאה על טומאתו. רבי עקיבא מוסיף שלא נמנעו מלהדליק את השמן שנפסל בטבול יום בנר שנטמא בטמא מת. רבי מאיר לומד ששורפים תרומה טהורה עם הטמאה בפסח; רבי יוסי אומר אינה היא המידה. רבי אליעזר ורבי יהושע מודים ששורפים זו לעצמה וזו לעצמה, ונחלקו בתלויה ובטמאה."
+      },
+      "revision": "da049c438062ed0eb37fff1474e07e7b0843cc6241b6f750f4d9bb19573a38ee",
+      "sources": [
+        {
+          "en": "Pesachim 14a",
+          "he": "פסחים י״ד א",
+          "url": "https://www.sefaria.org/Pesachim_14a"
+        },
+        {
+          "en": "Pesachim 14b",
+          "he": "פסחים י״ד ב",
+          "url": "https://www.sefaria.org/Pesachim_14b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-15": {
+      "en": {
+        "discuss": "Why is uncovering a barrel different from defiling it by hand?",
+        "question": "When is a small loss worth guarding against, and when is a large loss decisive?",
+        "reading": "Reish Lakish in Bar Kappara’s name says both impurities are Torah law, and Rabbi Meir learned from Rabbi Eliezer and Rabbi Yehoshua. Not from their dispute about a barrel in doubt, where Rabbi Yehoshua would leave it exposed, which is only indirect. Rather from a barrel of terumah broken in the upper winepress, with impure ordinary wine below: both agree one saves a quarter-log in purity if possible; if not, Rabbi Eliezer says let it fall and become impure but not be defiled by hand, and Rabbi Yehoshua says one may even defile it by hand. Later authorities discuss whether this applies only to a great loss, but the mishnah states the dispute without that limit."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גילוי חבית שונה מטימוי ביד?",
+        "question": "מתי ראוי להישמר מהפסד קטן, ומתי הפסד מרובה הוא המכריע?",
+        "reading": "ריש לקיש בשם בר קפרא אומר ששתי הטומאות דאורייתא, ורבי מאיר למד מדברי רבי אליעזר ורבי יהושע. לא ממחלוקתם בחבית שנולד לה ספק טומאה, שבה רבי יהושע היה מגלה אותה, שהרי שם גרמא בעלמא. אלא מחבית של תרומה שנשברה בגת העליונה, ובתחתונה חולין טמאים: הכול מודים שאם יכול להציל ממנה רביעית בטהרה יציל; ואם לאו, רבי אליעזר אומר תרד ותיטמא ואל יטמאנה ביד, ורבי יהושע אומר אף יטמאנה ביד. פוסקים מאוחרים דנים אם הדבר חל רק בהפסד מרובה, אך המשנה מוסרת את המחלוקת בלי הגבלה זו."
+      },
+      "revision": "92ce9705b9dae0f38d30d1cb516c9e0ff9e550fceb247246b0ce4dbe58b78dd6",
+      "sources": [
+        {
+          "en": "Pesachim 15a",
+          "he": "פסחים ט״ו א",
+          "url": "https://www.sefaria.org/Pesachim_15a"
+        },
+        {
+          "en": "Pesachim 15b",
+          "he": "פסחים ט״ו ב",
+          "url": "https://www.sefaria.org/Pesachim_15b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-16": {
+      "en": {
+        "discuss": "What exactly did Yosei ben Yo’ezer testify, according to Rav and to Shmuel?",
+        "question": "Is the impurity of liquids a Torah law, and what did the testimony that the slaughterhouse liquids are “clean” mean?",
+        "reading": "The baraita completes Rabbi Yirmeya’s proof: doubtful liquids are impure for themselves and pure for defiling others, according to Rabbi Meir, and Rabbi Elazar agrees; Rabbi Yehuda says impure for everything; Rabbi Yosei and Rabbi Shimon say impure for food, pure for vessels. But Rabbi Elazar says elsewhere that liquids have no impurity at all, citing Yosei ben Yo’ezer of Tzereda, who testified that the ayil kamtza locust is kosher and that the liquids of the Temple slaughterhouse are clean. Rav Naḥman bar Yitzḥak says Rabbi Elazar agrees on one point only, and the Gemara leaves the wording “and so” as a difficulty."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "על מה בדיוק העיד יוסי בן יועזר, לפי רב ולפי שמואל?",
+        "question": "האם טומאת משקין היא מן התורה, ומה פירושה של העדות שמשקי בית מטבחיא \"דכן\"?",
+        "reading": "הברייתא משלימה את ראיית רבי ירמיה: ספק משקין ליטמא טמא, לטמא אחרים טהור, דברי רבי מאיר, וכן היה רבי אלעזר אומר; רבי יהודה אומר לכל טמא; רבי יוסי ורבי שמעון אומרים לאוכלין טמאין, לכלים טהורין. אבל רבי אלעזר אומר במקום אחר שאין טומאה למשקין כל עיקר, ומביא את יוסי בן יועזר איש צרידה, שהעיד על איל קמצא דכי ועל משקי בית מטבחיא דכן. רב נחמן בר יצחק אומר שרבי אלעזר מסכים לו רק בדבר אחד, והגמרא משאירה את הלשון \"וכן\" בקושיה."
+      },
+      "revision": "d35adcf8ecb2f2e23e916fca1c2712bdf6d7b8284092630f9138a7b3739ce693",
+      "sources": [
+        {
+          "en": "Pesachim 16a",
+          "he": "פסחים ט״ז א",
+          "url": "https://www.sefaria.org/Pesachim_16a"
+        },
+        {
+          "en": "Pesachim 16b",
+          "he": "פסחים ט״ז ב",
+          "url": "https://www.sefaria.org/Pesachim_16b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-17": {
+      "en": {
+        "discuss": "Why does the counting of items in Ḥaggai’s question matter so much?",
+        "question": "Did the priests err in answering the prophet, and what does their answer reveal about degrees of impurity?",
+        "reading": "Ḥaggai asked whether holy meat carried in a garment’s corner sanctifies bread, stew, wine or oil that the corner touches, and the priests said no. Rav says the priests erred: he asked about a fourth degree in sacred food, which is unfit, and they said pure. Shmuel says they did not err: he asked about a fifth degree, which is indeed pure. Rav counts four items; Shmuel reads “touched with his corner” as what touched the corner, adding a step. On the second question, about a corpse, the priests answered rightly; Rav Naḥman says they knew corpse impurity but not sheretz impurity, and Ravina says there it was fourth, here third."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ספירת הדברים בשאלת חגי חשובה כל כך?",
+        "question": "האם טעו הכהנים בתשובתם לנביא, ומה מגלה תשובתם על דרגות הטומאה?",
+        "reading": "חגי שאל אם בשר קודש הנישא בכנף הבגד מקדש לחם, נזיד, יין או שמן שנגע בהם הכנף, והכהנים ענו לא. רב אומר שנשתבשו הכהנים: הוא שאל ברביעי בקודש, שהוא פסול, והם אמרו טהור. שמואל אומר שלא נשתבשו: הוא שאל בחמישי בקודש, שהוא אכן טהור. רב מונה ארבעה דברים; שמואל קורא \"ונגע בכנפו\" כמה שנגע בכנפו, ומוסיף שלב. בשאלה השנייה, על טמא נפש, ענו הכהנים כהלכה; רב נחמן אומר שבקיאים הם בטומאת מת ואינם בקיאים בטומאת שרץ, ורבינא אומר שם רביעי, כאן שלישי."
+      },
+      "revision": "3a1cd35b94f385177ff1ca52f704c4900b80ee334c496ac73fc0037e4645bb86",
+      "sources": [
+        {
+          "en": "Pesachim 17a",
+          "he": "פסחים י״ז א",
+          "url": "https://www.sefaria.org/Pesachim_17a"
+        },
+        {
+          "en": "Pesachim 17b",
+          "he": "פסחים י״ז ב",
+          "url": "https://www.sefaria.org/Pesachim_17b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-18": {
+      "en": {
+        "discuss": "Why does spoiled liquid lose its impurity entirely?",
+        "question": "How do two occurrences of the same word in one verse create a whole system of degrees?",
+        "reading": "A baraita: a cow that drank purification water has impure meat; Rabbi Yehuda says the water is nullified in its intestines. If Rabbi Yehuda retracted only for vessels and holds for food like Rabbi Yosei and Rabbi Shimon, why fully nullified? It should still impart a lighter impurity. Perhaps “nullified” means only from the severe impurity, but then the first tanna would hold the severe impurity applies, while he says only “its meat is impure.” The Gemara reads the whole baraita as Rabbi Yehuda with a missing clause. Rav Ashi says it is fully nullified because it became spoiled liquid."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע משקה סרוח מאבד את טומאתו לגמרי?",
+        "question": "כיצד יוצרות שתי הופעות של אותה מילה בפסוק אחד מערכת שלמה של דרגות?",
+        "reading": "ברייתא: פרה ששתתה מי חטאת, בשרה טמא; רבי יהודה אומר בטלו במעיה. אם רבי יהודה חזר בו רק מכלים, ובאוכלין סובר כרבי יוסי ורבי שמעון, מדוע בטלו לגמרי? היו צריכים לטמא לפחות טומאה קלה. שמא \"בטלו\" פירושו רק מטומאה חמורה, אבל אז תנא קמא סובר שגם טומאה חמורה מטמאה, והוא אומר רק \"בשרה טמא\". הגמרא קוראת את כל הברייתא כרבי יהודה בחסורי מחסרא. רב אשי אומר שבטלו לגמרי משום שהוה ליה משקה סרוח."
+      },
+      "revision": "72d593aea9fb4551a2d20770e703e20dc704c7c9be210f1a7c74087ef03778d9",
+      "sources": [
+        {
+          "en": "Pesachim 18a",
+          "he": "פסחים י״ח א",
+          "url": "https://www.sefaria.org/Pesachim_18a"
+        },
+        {
+          "en": "Pesachim 18b",
+          "he": "פסחים י״ח ב",
+          "url": "https://www.sefaria.org/Pesachim_18b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-19": {
+      "en": {
+        "discuss": "Why do the degrees stop at third in terumah and fourth in sacred food?",
+        "question": "Why does Rabbi Akiva rejoice that there is no impurity of hands in the Temple, and how far does that leniency reach?",
+        "reading": "If Rabbi Yosei held like Rabbi Akiva that each degree adds one, he would teach a fourth in terumah and a fifth in sacred food. How do we know Rabbi Akiva does not hold like Rabbi Yosei? Rav Ashi, or Rav Kahana, found a mishnah: a vessel combines its contents for sacred food but not for terumah, a fourth in sacred food is disqualified, a third in terumah. Rabbi Yoḥanan says this follows Rabbi Akiva’s testimony that a tevul yom touching part of flour, incense, frankincense or coals disqualifies all. So the degrees stop at fourth and third, combining is rabbinic, against Rabbi Ḥanin, who derives it from “one spoon full of incense.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נעצרות הדרגות בשלישי בתרומה וברביעי בקודש?",
+        "question": "מדוע שמח רבי עקיבא שאין טומאת ידיים במקדש, ועד היכן מגיעה קולא זו?",
+        "reading": "אילו רבי יוסי היה סובר כרבי עקיבא שכל דרגה מוסיפה אחת, היה שונה רביעי בתרומה וחמישי בקודש. ומנלן שרבי עקיבא אינו סובר כרבי יוסי? רב אשי, ואיתימא רב כהנא, מצא משנה: הכלי מצרף את מה שבתוכו לקודש אבל לא לתרומה, והרביעי בקודש פסול, והשלישי בתרומה. רבי יוחנן אומר שמשנה זו נשנית מעדותו של רבי עקיבא, שטבול יום שנגע במקצת הסולת, הקטורת, הלבונה והגחלים פסל את כולן. לכן הדרגות נעצרות ברביעי ובשלישי, וצירוף דרבנן, כנגד רבי חנין הלומד אותו מ\"כף אחת עשרה זהב מלאה קטרת\"."
+      },
+      "revision": "b95bb160e95fe953728697606cfb0ea481fcb63fa8efadb1f56e9450d0dca3a2",
+      "sources": [
+        {
+          "en": "Pesachim 19a",
+          "he": "פסחים י״ט א",
+          "url": "https://www.sefaria.org/Pesachim_19a"
+        },
+        {
+          "en": "Pesachim 19b",
+          "he": "פסחים י״ט ב",
+          "url": "https://www.sefaria.org/Pesachim_19b"
+        }
+      ]
+    },
     "cycle-15-pesachim-2": {
       "ben_yehoyada": {
         "en": "The opening Mishnah gives the night of the fourteenth as the time to search for chametz. Ben Yehoyada reads the wording as a hint to David's longing for light. The numerical value of David is fourteen. Joined to or, light, it makes 221, the value of revayah, the overflowing cup of Psalm 23. He then reads the search as a splitting open of the letters of chametz. From those letters he draws two forms of humility, one in material affairs and one in spiritual affairs, each inward and outward. In this reading, the lamp by which one searches also points to three unifications of Divine names whose values together equal ner.",
@@ -28130,6 +28401,310 @@
         }
       ]
     },
+    "cycle-15-pesachim-20": {
+      "en": {
+        "discuss": "Why does Shmuel need a cow led through a river?",
+        "question": "How does the Gemara reconcile Rabbi Yehoshua’s rulings across three different cases?",
+        "reading": "Rabbi Yoḥanan says doubtful impurity brought by a human hand is treated like something with awareness, even in a vessel on the ground. But how did the meat become susceptible? Not by blood, which does not make sacred food susceptible, nor by slaughterhouse liquids, which also do not. If by the dearness of holiness, that may disqualify it but would not allow counting first and second, a question Reish Lakish left open. Rav Yehuda in Shmuel’s name answers: a peace-offering cow was led through a river and slaughtered while water still moistened it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נזקק שמואל לפרה שהעבירוה בנהר?",
+        "question": "כיצד מיישבת הגמרא את פסקיו של רבי יהושע בשלושה מקרים שונים?",
+        "reading": "רבי יוחנן אומר שספק טומאה הבאה בידי אדם נשאלין עליה, אפילו בכלי המונח על גבי קרקע, כדבר שיש בו דעת לישאל. אבל במה הוכשר הבשר? לא בדם, שדם קדשים אינו מכשיר, וגם לא במשקי בית מטבחיא, שאינם מכשירים. אם בחיבת הקודש, היא אולי מועילה לפוסלו, אבל לא למנות בו ראשון ושני, שאלה שריש לקיש השאיר פתוחה. רב יהודה בשם שמואל משיב: פרה של זבחי שלמים העבירוה בנהר ושחטוה ועדיין משקה טופח עליה."
+      },
+      "revision": "73aa59a3209a7b619617e42e05be41e8b1646a2abe8971e9f654ab914254bbd9",
+      "sources": [
+        {
+          "en": "Pesachim 20a",
+          "he": "פסחים כ׳ א",
+          "url": "https://www.sefaria.org/Pesachim_20a"
+        },
+        {
+          "en": "Pesachim 20b",
+          "he": "פסחים כ׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_20b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-21": {
+      "en": {
+        "discuss": "Why does a hundred se’ah change the dispute of the winepress?",
+        "question": "What may still be done with ḥametz before its deadline, and from which word is benefit forbidden after it?",
+        "reading": "The Sages tell Rabbi Yishmael son of Rabbi Yosei that a third opinion does not decide. Rabbi Yosei son of Rabbi Ḥanina limits the dispute of the winepress to less than a hundred se’ah of impure ordinary wine; with a hundred, the terumah would be nullified anyway, so all agree it should fall and not be defiled by hand. A baraita says “Rabbi Eliezer agrees with Rabbi Yehoshua” there; Rava reverses it, and Rav Huna son of Rav Yehoshua keeps it, explaining a vessel whose inside is pure and outside impure. The first chapter ends."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע משנים מאה סאה את מחלוקת הגת?",
+        "question": "מה עוד מותר לעשות בחמץ לפני זמנו, ומאיזו מילה נאסרת ההנאה ממנו לאחר זמנו?",
+        "reading": "חכמים אומרים לרבי ישמעאל ברבי יוסי: אין הכרעה שלישית מכרעת. רבי יוסי ברבי חנינא מגביל את מחלוקת הגת לפחות ממאה סאה חולין טמאין; כשיש מאה, התרומה ממילא בטלה, ולכן הכול מודים שתרד ותיטמא ואל יטמאנה ביד. ברייתא אומרת שם \"מודה רבי אליעזר לרבי יהושע\"; רבא הופך את הלשון, ורב הונא בריה דרב יהושע משאיר אותה, ומסביר בכלי שתוכו טהור וגבו טמא. כאן מסתיים הפרק הראשון."
+      },
+      "revision": "62a59a918582024465f3845d2838d798e2c2ee6394427b3bbb21d324a0cc2bdf",
+      "sources": [
+        {
+          "en": "Pesachim 21a",
+          "he": "פסחים כ״א א",
+          "url": "https://www.sefaria.org/Pesachim_21a"
+        },
+        {
+          "en": "Pesachim 21b",
+          "he": "פסחים כ״א ב",
+          "url": "https://www.sefaria.org/Pesachim_21b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-22": {
+      "ben_yehoyada": {
+        "en": "Shimon HaAmsoni stops expounding the word es when he reaches the command to fear HaShem. Rabbi Akiva later includes talmidei chachamim in that command. Ben Yehoyada asks why the final interpretation was reserved for Rabbi Akiva. He first suggests that stopping gave Shimon HaAmsoni a merit of its own. He gave up his series of interpretations out of concern for Divine honor and could therefore speak of reward for restraint as well as for exposition. On a second reading, the merit was especially apt for Rabbi Akiva. By teaching honor for talmidei chachamim, he repaired the hostility toward them that he remembered from his years before learning Torah.",
+        "he": "שמעון העמסוני פרש מדרישת ״את״ כשהגיע למצוות יראת השם, ורבי עקיבא בא אחריו וריבה תלמידי חכמים. בן יהוידע שואל מפני מה נשתיירה דרשה זו לרבי עקיבא. לפי ביאורו הראשון, שמעון זכה לשכר מיוחד על מה שפירש מכל סדר דרשותיו מפני כבוד המקום, כשם שקיבל שכר על הדרישה. לפי ביאורו השני, היה ראוי לזכות את רבי עקיבא דווקא בדרשה זו. בדרישת כבודם של תלמידי חכמים תיקן את השנאה כלפיהם שסיפר עליה מימי היותו עם הארץ.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 22b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף כ״ב ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.22b.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does “it” carry different meanings for Rabbi Yehuda and Rabbi Meir?",
+        "question": "How does Rabbi Abahu defend his rule that “do not eat” also forbids benefit, against a series of counterexamples?",
+        "reading": "For Rabbi Yehuda, “throw it to the dog” teaches: it you throw to the dog, but not all other prohibitions of the Torah. For Rabbi Meir, who derives benefit from nevela, “it” excludes ordinary animals slaughtered in the Temple courtyard. Rabbi Yehuda answers that such animals are not forbidden by Torah law. The single word “it” thus carries a different load in each system, depending on where else the rule of benefit is learned."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נושאת המילה \"אותו\" משמעויות שונות לרבי יהודה ולרבי מאיר?",
+        "question": "כיצד מגן רבי אבהו על כללו ש\"לא יאכל\" אוסר גם הנאה, מול סדרה של דוגמאות נגד?",
+        "reading": "לרבי יהודה, \"לכלב תשליכון אותו\" מלמד: אותו אתה משליך לכלב, ואי אתה משליך לכלב כל איסורים שבתורה. לרבי מאיר, הלומד את ההנאה מנבלה, \"אותו\" בא להוציא חולין שנשחטו בעזרה. רבי יהודה משיב שחולין שנשחטו בעזרה לאו דאורייתא נינהו. המילה האחת \"אותו\" נושאת משקל שונה בכל שיטה, לפי המקום שבו נלמד דין ההנאה."
+      },
+      "revision": "cb5cdf4c06ddd494857a5e5080814719b940271643e417c1cfd37030cb2e529c",
+      "sources": [
+        {
+          "en": "Pesachim 22a",
+          "he": "פסחים כ״ב א",
+          "url": "https://www.sefaria.org/Pesachim_22a"
+        },
+        {
+          "en": "Pesachim 22b",
+          "he": "פסחים כ״ב ב",
+          "url": "https://www.sefaria.org/Pesachim_22b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-23": {
+      "en": {
+        "discuss": "Why does Rabbi Yehuda treat two inclusions as a limitation?",
+        "question": "How does a small possessive word turn a prohibition of eating into a permission of benefit?",
+        "reading": "Orlah needs “its foreskin” to forbid benefit, so perhaps “do not eat” alone means only eating. The answer: “for you” would suggest it remains yours, and the extra words exclude that; “for you” itself includes a tree planted for the public, while Rabbi Yehuda sees two inclusions and reads them as a limitation. Terumah is forbidden to non-priests, yet an eruv may be made for an Israelite with terumah: Rav Pappa says “your terumah,” yours it shall be. A nazirite’s wine may be used for an eruv because Mar Zutra reads “his nazirite vow,” his own; Rav Ashi’s proof from “holy shall he be” is rejected."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רואה רבי יהודה בשני ריבויים מיעוט?",
+        "question": "כיצד הופכת מילת שייכות קטנה איסור אכילה להיתר הנאה?",
+        "reading": "ערלה נצרכת ל\"וערלתם ערלתו\" כדי לאסור הנאה, ומשמע ש\"לא יאכל\" לבדו הוא רק איסור אכילה. התשובה: \"לכם\" היה מרמז ששלכם יהא, והמילים היתרות מוציאות זאת; \"לכם\" עצמו מרבה את הנטוע לרבים, ורבי יהודה רואה כאן ריבוי אחר ריבוי ומפרשו למעט. תרומה אסורה לזר, ובכל זאת מערבים לישראל בתרומה: רב פפא אומר \"תרומתכם\", שלכם תהא. ביין של נזיר מערבים משום שמר זוטרא קורא \"נזרו\", שלו יהא; ראייתו של רב אשי מ\"קדוש יהיה\" נדחית."
+      },
+      "revision": "6fb5953907f2baca278f8be9e756bc7fc23046633be2158442c7b4eef860f8b0",
+      "sources": [
+        {
+          "en": "Pesachim 23a",
+          "he": "פסחים כ״ג א",
+          "url": "https://www.sefaria.org/Pesachim_23a"
+        },
+        {
+          "en": "Pesachim 23b",
+          "he": "פסחים כ״ג ב",
+          "url": "https://www.sefaria.org/Pesachim_23b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-24": {
+      "en": {
+        "discuss": "What does “if it is not needed for itself” assume about the Torah’s language?",
+        "question": "How does a verse that seems redundant become the source of a rule for all prohibitions?",
+        "reading": "Rabbi Yehoshua ben Levi’s source: “every sin offering whose blood is brought… shall be burned in fire.” The verse is not needed for itself, since burning was already stated, so it applies to all Torah prohibitions; not needed for eating, so it applies to benefit. Must all prohibitions then be burned? “In the holy place it shall be burned”: only sacred things are burned. But Rabbi Shimon needs “in the holy place” to teach that disqualified most-holy offerings and the parts of lesser offerings are burned in the holy place."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מניח \"אם אינו ענין לגופו\" על לשון התורה?",
+        "question": "כיצד הופך פסוק הנראה מיותר למקור לכלל בכל האיסורים שבתורה?",
+        "reading": "מקורו של רבי יהושע בן לוי: \"וכל חטאת אשר יובא מדמה... באש תשרף\". הפסוק אינו נצרך לגופו, שהרי השריפה כבר נאמרה, ולכן תנהו ענין לכל איסורים שבתורה; ואם אינו ענין לאכילה, תנהו ענין לאיסור הנאה. אם כן כל האיסורים בשריפה? \"בקודש באש תשרף\": בקודש בשריפה, ואין כל האיסורים בשריפה. אבל רבי שמעון צריך את \"בקודש\" ללמד שפסולי קודשי קודשים ואימורי קדשים קלים נשרפים בקודש."
+      },
+      "revision": "1e2ca47ad44f90f069166e276348f8dd7a30f5f2c6411b82e80bdca7ee47f3fa",
+      "sources": [
+        {
+          "en": "Pesachim 24a",
+          "he": "פסחים כ״ד א",
+          "url": "https://www.sefaria.org/Pesachim_24a"
+        },
+        {
+          "en": "Pesachim 24b",
+          "he": "פסחים כ״ד ב",
+          "url": "https://www.sefaria.org/Pesachim_24b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-25": {
+      "ben_yehoyada": {
+        "en": "The Gemara explains that loving HaShem with all one's means speaks even to a person who prizes money over his body. Ben Yehoyada asks how this can be regarded as a mistaken preference if the Sages say that tzaddikim cherish their property more than their bodies. He distinguishes a tzaddik's actual judgment from the value he appears to assign his property. A body made in the Divine image is dearer to him. Yet he treats his property as the finest asset before the accusing powers, so that a debt for wrongdoing might be collected from his possessions in place of his body. The analogy is damages collected from the best land.",
+        "he": "הגמרא דורשת ״בכל מאדך״ במי שממונו חביב עליו מגופו. בן יהוידע שואל כיצד זו נחשבת סברה נפסדת, והרי אמרו שהצדיקים מחבבים ממונם מגופם. הוא מחלק בין מחשבת הצדיק באמת ובין החביבות שהוא מראה כלפי חוץ. הגוף שנברא בצלם אלקים חביב עליו יותר, אלא שלעיני המקטרגים הוא מחשיב את ממונו כעידית, כדי שייפרע חוב העוון מן הממון במקום מן הגוף. המשל לכך הוא דין הניזקין הנגבים מן העידית.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 25a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף כ״ה ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.25a.2"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "What does the refutation from kilayim reveal about when their prohibition begins?",
+        "question": "Where does saving a life override every prohibition, and where does it stop?",
+        "reading": "Orlah never had a time of permission, unlike meat with milk; ḥametz shows something once permitted can be forbidden for benefit; ḥametz carries karet, but kilayim, which does not, is forbidden for benefit. Why not refute: kilayim draws lashes even in an unusual manner? Abaye answers that eating is not written in meat with milk either. Why not refute that kilayim never had a time of permission? Rav Ada bar Ahava infers that kilayim become forbidden from their roots, having been permitted before rooting. Rav Shemaya objects from a perforated pot carried through a vineyard, forbidden only if it grew a two-hundredth; Rava explains two verses, “the seed” and “the fullness,” for seeds sown and plants already growing."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מגלה הפירכה מכלאי הכרם על מתי מתחיל איסורם?",
+        "question": "היכן גוברת הצלת נפשות על כל איסור, והיכן היא נעצרת?",
+        "reading": "לערלה לא הייתה שעת הכושר, בניגוד לבשר בחלב; חמץ בפסח יוכיח שהייתה לו שעת הכושר ואסור בהנאה; חמץ ענוש כרת, אבל כלאי הכרם יוכיחו שאינם ענושים כרת ואסורים בהנאה. מדוע לא לפרוך שבכלאי הכרם לוקים אפילו שלא כדרך הנאתן? אביי משיב שגם בבשר בחלב אכילה לא כתיבה ביה. מדוע לא לפרוך שלכלאי הכרם לא הייתה שעת הכושר? רב אדא בר אהבה לומד שכלאי הכרם עיקרן נאסרין, הואיל והייתה להן שעת הכושר קודם השרשה. רב שמעיה מקשה מעציץ נקוב שהעבירוהו בכרם, שאסור רק אם הוסיף מאתיים; רבא מסביר שני פסוקים, \"הזרע\" ו\"המלאה\", לזרוע מעיקרו ולזרוע ובא."
+      },
+      "revision": "eca80951760f5f873b6675d17a875b054363a85d4db10ab919d4b41b471bfd43",
+      "sources": [
+        {
+          "en": "Pesachim 25a",
+          "he": "פסחים כ״ה א",
+          "url": "https://www.sefaria.org/Pesachim_25a"
+        },
+        {
+          "en": "Pesachim 25b",
+          "he": "פסחים כ״ה ב",
+          "url": "https://www.sefaria.org/Pesachim_25b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-26": {
+      "ben_yehoyada": {
+        "en": "The Gemara distinguishes sound, sight, and scent from the tangible use of consecrated property that incurs me'ilah. Ben Yehoyada rearranges their initials to form rekem and hears in it an echo of reikam, empty, because these pleasures have no palpable substance. He links the three senses to the enjoyment of the tzaddikim in Gan Eden. They draw sustenance from the scent of the garden, hear Torah taught by HaShem, and delight in the radiance of the Shechinah. The legal grouping is thus also a hint to three kinds of pleasure in holiness. Ear, eye, and nose give him the earthly counterpart of those three experiences.",
+        "he": "הגמרא מחלקת בין קול, מראה וריח ובין הנאה ממשית מן ההקדש שיש בה מעילה. בן יהוידע מצרף את ראשי תיבותיהם ל״רק״ם״, ושומע בהם לשון ״ריקם״, לפי שאין בהנאות הללו ממש. הוא מקביל אותן להנאת הצדיקים בגן עדן. הם ניזונים מריח הגן, שומעים תורה מפי הגבורה ונהנים מזיו השכינה. שלוש ההנאות שנמנו כאן יחד בדין מעילה הן אפוא גם רמז לשלוש הנאות שבקדושה. האוזן, העין והחוטם נותנים להן דוגמה בעולם הזה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 26a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף כ״ו ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.26a.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the purpose of the Sanctuary decide Abaye’s proof?",
+        "question": "When does benefit one did not seek, or work one did not intend, still count?",
+        "reading": "Rava says Rabbi Yehuda treats an unintended act as intended only to be strict, not an intended act as unintended to be lenient. Abaye proves his view from Rabban Yoḥanan ben Zakkai, who sat in the shade of the Sanctuary and taught all day, though he could not avoid the shade and enjoyed it; Rava answers that the Sanctuary was built for its interior. Rava proves his view from the openings in the upper chamber through which workers were lowered in boxes so their eyes would not feast on the Holy of Holies. But Bar Kappara says sound, sight and smell carry no me’ila, so that was only an added stringency."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מכריעה מטרת ההיכל את ראייתו של אביי?",
+        "question": "מתי נחשבים הנאה שלא ביקש אדם או מלאכה שלא התכוון אליה?",
+        "reading": "רבא אומר שרבי יהודה לא אמר שאין מתכוון כמתכוון אלא לחומרא, אבל מתכוון כשאין מתכוון לקולא לא. אביי מוכיח את שיטתו מרבן יוחנן בן זכאי, שהיה יושב בצילו של היכל ודורש כל היום כולו, אף שלא אפשר ומכוון; רבא משיב שהיכל לתוכו עשוי. רבא מוכיח את שיטתו מן הלולים שבעליית בית קודשי הקודשים, שבהם משלשלים את האומנים בתיבות כדי שלא יזונו עיניהם מבית קודשי הקודשים. אבל בר קפרא אומר שקול, מראה וריח אין בהם משום מעילה, ולכן זו הייתה רק מעלה."
+      },
+      "revision": "f92b6ae0af22ec1e89670a38cf2f93a22f3cac0c815cc936825661415bdebbe8",
+      "sources": [
+        {
+          "en": "Pesachim 26a",
+          "he": "פסחים כ״ו א",
+          "url": "https://www.sefaria.org/Pesachim_26a"
+        },
+        {
+          "en": "Pesachim 26b",
+          "he": "פסחים כ״ו ב",
+          "url": "https://www.sefaria.org/Pesachim_26b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-27": {
+      "en": {
+        "discuss": "Why is “I follow the last” different from “this and that cause”?",
+        "question": "Is a product forbidden when a permitted and a forbidden cause together produced it?",
+        "reading": "Not Rabbi Eliezer of leaven: for him, permitted and forbidden leaven that leavened dough together forbid only if the forbidden was not removed first, as Abaye explains, but his reason may be “I follow the last,” which says nothing about simultaneous causes. Rather it is Rabbi Eliezer of asherah wood: an oven heated with it, new is demolished, old cooled; bread baked in it is forbidden, and he says one should cast the benefit into the Dead Sea. A baraita states that he forbade likewise in all Torah prohibitions. Abaye explains that if “this and that cause” forbids, Rebbi is Rabbi Eliezer; if it permits and Rebbi forbids for the wood’s improvement, then dishes made in such a kiln are forbidden, and they differ only in oven and pot."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע \"אחר אחרון אני בא\" שונה מ\"זה וזה גורם\"?",
+        "question": "האם דבר נאסר כאשר גורם מותר וגורם אסור יצרו אותו יחד?",
+        "reading": "לא רבי אליעזר של שאור: לשיטתו, שאור של חולין ושל תרומה שחימצו עיסה יחד אוסרים רק כשלא קדם וסילק את האיסור, כפי שמסביר אביי, אבל ייתכן שטעמו הוא \"אחר אחרון אני בא\", ואין בכך דבר על גורמים בבת אחת. אלא זה רבי אליעזר של עצי אשירה: הסיק בהם את התנור, חדש יותץ, ישן יוצן; אפה בו את הפת, אסורה בהנאה; ורבי אליעזר אומר יוליך הנאה לים המלח. ברייתא מפורשת אומרת שכך היה רבי אליעזר אוסר בכל איסורים שבתורה. אביי מסביר: אם זה וזה גורם אסור, רבי היינו רבי אליעזר; ואם זה וזה גורם מותר, ורבי אוסר משום שבח עצים, הרי קערות, כוסות וצלוחיות אסורים, ונחלקו רק בתנור וקדירה."
+      },
+      "revision": "f59d625e3dd1f4285ea2e4f879967a800119a9b61f4e1246e0a17c9400864bb7",
+      "sources": [
+        {
+          "en": "Pesachim 27a",
+          "he": "פסחים כ״ז א",
+          "url": "https://www.sefaria.org/Pesachim_27a"
+        },
+        {
+          "en": "Pesachim 27b",
+          "he": "פסחים כ״ז ב",
+          "url": "https://www.sefaria.org/Pesachim_27b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-28": {
+      "ben_yehoyada": {
+        "en": "Three sayings in the Gemara describe someone's own implement being turned against him. Ben Yehoyada reads each as a different kind of challenge in the beis midrash. Mustard burns the mouth but remains edible, like an interpretation that survives a challenge only under strain. The carpenter's feet are caught in the stocks, but they might be freed, like a position refuted for now whose underlying argument could be repaired by a new distinction. The archer killed by his own arrows stands for a final refutation, where the premise used against him is secured by decisive evidence. The three proverbs tell us how much room each objection leaves for a reply.",
+        "he": "שלושה משלים בגמרא מתארים כיצד אדם נפגע בכלי שלו עצמו. בן יהוידע מוצא בכל אחד מהם סוג אחר של השגה בבית המדרש. החרדל שורף את הפה אך עודנו נאכל, כדעה שלא נדחתה לגמרי והיא מתקיימת בדוחק. רגלי הנגר נתונות בסד ואפשר שיוציאום ממנו, כדעה שנדחתה לפי שעה אך חילוק חדש עשוי לקיימה. הקשת שנהרג בחציו משול למי שדבריו נדחו בראיה מכרעת שאין בידו לבטלה. כל משל מלמד אפוא כמה מקום משאירה ההשגה לתשובה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 28a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף כ״ח ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.28a.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the example of the doubtful guilt offering silence Rabbi Yehuda?",
+        "question": "How does the mishnah’s rule on ḥametz after Pesaḥ depend on how each tanna reads the verses of the prohibition?",
+        "reading": "Rabbi Yehuda argues once more: notar is under “you shall not leave over,” and so is ḥametz; as notar is burned, so ḥametz. The Sages answer: a doubtful guilt offering and a bird sin offering brought in doubt are also under “you shall not leave over,” and we say they are burned while you say they are buried. Rabbi Yehuda was silent. Rav Yosef quotes a proverb about a ladle of sin with a carpenter’s tool inside, Abaye one about stocks sitting on stocks, and Rava one about an arrow killed by arrows, all describing an argument defeated by its own kind."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הדוגמה של אשם תלוי משתיקה את רבי יהודה?",
+        "question": "כיצד תלוי דין המשנה בחמץ שעבר עליו הפסח באופן שבו כל תנא קורא את פסוקי האיסור?",
+        "reading": "רבי יהודה טוען פעם נוספת: נותר ישנו בבל תותירו, וחמץ ישנו בבל תותירו; מה נותר בשריפה, אף חמץ בשריפה. חכמים משיבים: אשם תלוי וחטאת העוף הבאה על הספק, לדבריך, יוכיחו, שהם בבל תותירו, ואנו אומרים בשריפה ואתה אומר בקבורה. שתק רבי יהודה. רב יוסף מביא משל עממי על כף החטא שנגר בתוכה, אביי על סדן היושב בסדנים, ורבא על חץ הנהרג בחצים, וכולם מתארים טיעון שנפל בכלי שלו."
+      },
+      "revision": "54e7a9de2734f9edaa91fdaf9c13ed3867b1bfb5c3df54e47be584766945ad10",
+      "sources": [
+        {
+          "en": "Pesachim 28a",
+          "he": "פסחים כ״ח א",
+          "url": "https://www.sefaria.org/Pesachim_28a"
+        },
+        {
+          "en": "Pesachim 28b",
+          "he": "פסחים כ״ח ב",
+          "url": "https://www.sefaria.org/Pesachim_28b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-29": {
+      "en": {
+        "discuss": "What is the difference between a Torah prohibition and a penalty for ḥametz after Pesaḥ?",
+        "question": "Is the prohibition of a Jew’s ḥametz after Pesaḥ a Torah law or a penalty, and how small an amount forbids a mixture?",
+        "reading": "The mishnah cannot be Rabbi Yehuda, who forbids any ḥametz, nor Rabbi Shimon, who permits a Jew’s ḥametz after Pesaḥ, nor Rabbi Yosei HaGelili, who permits benefit even during it. Rav Aḥa bar Yaakov says it is Rabbi Yehuda, who compares eating leaven to seeing leaven: yours you may not see, but others’, and so yours you may not eat but others’ you may. Rava says it is Rabbi Shimon, who imposes a penalty because the owner transgressed “not seen and not found.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין איסור תורה לבין קנס בחמץ שעבר עליו הפסח?",
+        "question": "האם איסור חמצו של ישראל לאחר הפסח הוא דין תורה או קנס, וכמה מועט שיעור האוסר תערובת?",
+        "reading": "המשנה אינה יכולה להיות כרבי יהודה, שאוסר כל חמץ, ולא כרבי שמעון, שמתיר חמצו של ישראל לאחר הפסח, ולא כרבי יוסי הגלילי, שמתיר בהנאה אפילו בתוך זמנו. רב אחא בר יעקב אומר שהיא כרבי יהודה, הלומד שאור דאכילה משאור דראייה: שלך אי אתה רואה, אבל אתה רואה של אחרים, ולכן שלך אי אתה אוכל, אבל אתה אוכל של אחרים ושל גבוה. רבא אומר שהיא כרבי שמעון, וקנסא קניס, הואיל ועבר עליה בבל יראה ובל ימצא."
+      },
+      "revision": "0e1ecbab2dbb168bd8b5f517a4e6c7059a65f72cdbd7ee4dfbd20d91cad0040a",
+      "sources": [
+        {
+          "en": "Pesachim 29a",
+          "he": "פסחים כ״ט א",
+          "url": "https://www.sefaria.org/Pesachim_29a"
+        },
+        {
+          "en": "Pesachim 29b",
+          "he": "פסחים כ״ט ב",
+          "url": "https://www.sefaria.org/Pesachim_29b"
+        }
+      ]
+    },
     "cycle-15-pesachim-3": {
       "ben_yehoyada": {
         "en": "The Gemara says a person should always avoid putting a coarse expression into words. Ben Yehoyada gives force to always. The rule reaches both sacred and ordinary conversation, so the speech of the marketplace is also subject to it. He reads the spelling of safah, lip, as a mnemonic. When the three letter names are written out, he associates their added letters with na'eh, fitting or becoming. He finds a second mnemonic when one spelling of the letter names of peh, mouth, yields hayafeh, the beautiful. The two wordplays make the faculty of speech itself a reminder to choose fitting language wherever one speaks.",
@@ -28164,6 +28739,1359 @@
           "en": "Pesachim 3b",
           "he": "פסחים ג׳ ב",
           "url": "https://www.sefaria.org/Pesachim_3b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-30": {
+      "en": {
+        "discuss": "Why does Rava distinguish a penalty on ḥametz itself from a mixture?",
+        "question": "What must be done with vessels that absorbed ḥametz, and when may they be used again?",
+        "reading": "Rava rules: during its time, ḥametz with its kind or another forbids in any amount, like Rav; after its time, both are permitted, like Rabbi Shimon. But Rava said Rabbi Shimon imposes a penalty because the owner transgressed “not seen.” That applies to ḥametz as it is, not in a mixture. Rava is consistent, for he said that when they were with Rav Naḥman, at the end of the seven days he told them to go and buy the soldiers’ ḥametz, which had belonged to gentiles."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מבחין רבא בין קנס על החמץ בעיניה לבין תערובת?",
+        "question": "מה יש לעשות בכלים שבלעו חמץ, ומתי מותר להשתמש בהם שוב?",
+        "reading": "רבא פוסק: חמץ בזמנו, בין במינו בין שלא במינו, אסור במשהו, כרב; שלא בזמנו, בין במינו בין שלא במינו, מותר, כרבי שמעון. אבל רבא אמר שרבי שמעון קנסא קניס הואיל ועבר עליו בבל יראה. הני מילי בעיניה, אבל על ידי תערובת לא. רבא הולך לשיטתו, שהרי אמר שכשהיו אצל רב נחמן, כשיצאו שבעת ימי הפסח אמר להם: צאו וקנו חמירא דבני חילא, שהיה של נכרים."
+      },
+      "revision": "5f4e359bbf121e0a000496bdb1a56cc107de0dcf3182312d0ac640fca9f716ad",
+      "sources": [
+        {
+          "en": "Pesachim 30a",
+          "he": "פסחים ל׳ א",
+          "url": "https://www.sefaria.org/Pesachim_30a"
+        },
+        {
+          "en": "Pesachim 30b",
+          "he": "פסחים ל׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_30b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-31": {
+      "en": {
+        "discuss": "How does the sense of “collection” decide whose ḥametz it was?",
+        "question": "How do the laws of debts and pledges decide whose ḥametz it was during Pesaḥ?",
+        "reading": "If the debtor consecrated or sold, the creditor seizes, and in consecrated property redeems with an added dinar. They differ where the creditor sold or consecrated. Abaye says he collects retroactively: once the due date passed unpaid, it is revealed that the land was his from the start, so his sale and consecration stand. Rava says from now on: had the debtor had money, he could have paid in coins, so the creditor acquires only now."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מכריע אופי הגבייה של מי היה החמץ?",
+        "question": "כיצד מכריעים דיני חוב ומשכון של מי היה החמץ בפסח?",
+        "reading": "אם הלווה הקדיש או מכר, המלווה טורף, ובהקדש מוסיף עוד דינר ופודה. כי פליגי דזבין מלווה וקדיש מלווה. אביי אומר למפרע הוא גובה: כיוון שהגיע זמנו ולא פרעו, איגלאי מילתא שמעיקרא ברשותו הייתה, ושפיר אקדיש ושפיר זבין. רבא אומר מכאן ולהבא: אילו היו ללווה זוזי היה מסלקו בזוזי, ולכן המלווה קונה רק עכשיו."
+      },
+      "revision": "c4b37dcbc98abd4506b22ca7a2c1eb0e8b37d5c9e463c004fcace9c3c8d16bd9",
+      "sources": [
+        {
+          "en": "Pesachim 31a",
+          "he": "פסחים ל״א א",
+          "url": "https://www.sefaria.org/Pesachim_31a"
+        },
+        {
+          "en": "Pesachim 31b",
+          "he": "פסחים ל״א ב",
+          "url": "https://www.sefaria.org/Pesachim_31b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-32": {
+      "en": {
+        "discuss": "Why does a robber’s rule decide the case where value dropped?",
+        "question": "What exactly does one who ate terumah by mistake owe the priest, and what if the terumah was ḥametz on Pesaḥ?",
+        "reading": "One who eats terumah, drinks it or anoints with it, pure or impure, pays a fifth and a fifth of the fifth. Does he pay by measure or value? If it was worth four zuz and dropped to one, he pays the original value, no worse than a robber. If it rose from one to four? Rav Yosef cites: one who ate dried figs and paid dates, a blessing comes upon him, which fits measure, since he paid a better measure. Abaye answers that it is value, and the blessing is because dates sell more quickly. Later authorities discuss which rate the payment follows, but the Gemara leaves the question with this exchange."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דין גזלן מכריע במקרה שהשער ירד?",
+        "question": "מה בדיוק חייב לכהן מי שאכל תרומה בשוגג, ומה הדין כאשר התרומה הייתה חמץ בפסח?",
+        "reading": "האוכל תרומה, השותה והסך, אחד תרומה טמאה ואחד טהורה, משלם חומש וחומשא דחומשא. האם משלם לפי מידה או לפי דמים? אם שווה היה ארבעה זוזים וירד לזוז, משלם כשעת האכילה, שהרי לא גרע מגזלן. ואם עלה מזוז לארבעה? רב יוסף מביא: אכל גרוגרות ושילם לו תמרים, תבוא עליו ברכה, והדבר מתאים לפי מידה, שהרי שילם מידה טובה יותר. אביי משיב שלעולם לפי דמים, והברכה משום שהתמרים קפיץ עליהם זבינייהו. פוסקים מאוחרים דנים לפי איזה שער נעשה התשלום, אך הגמרא משאירה את השאלה בחילופי דברים אלה."
+      },
+      "revision": "5f88d1cc738b83b571e31bda3aa11a2058a64a39aa767571fe8eb26da3394778",
+      "sources": [
+        {
+          "en": "Pesachim 32a",
+          "he": "פסחים ל״ב א",
+          "url": "https://www.sefaria.org/Pesachim_32a"
+        },
+        {
+          "en": "Pesachim 32b",
+          "he": "פסחים ל״ב ב",
+          "url": "https://www.sefaria.org/Pesachim_32b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-33": {
+      "ben_yehoyada": {
+        "en": "In reporting the sages' decision about leavened detached wheat, the Gemara invokes Daniel's verse about the decree of the watchers. Ben Yehoyada distinguishes the two halves of the quotation. In Daniel the watchers are angels, and she'elta refers to a decree on which they first take counsel with HaShem. The Gemara likens the sages to angels through the first half, which Ben Yehoyada associates with those who learn Torah lishmah. The second half completes the verse being quoted. He reads Rashi's identification of the quotation precisely at that point as a signal that the reference to taking counsel belongs to Daniel's account of angels.",
+        "he": "הגמרא מביאה בקביעת דינם של חיטים שהחמיצו בתלוש את הפסוק ״בגזרת עירין פתגמא״ שבדניאל. בן יהוידע מחלק בין שני חלקי הפסוק. בדניאל העירין הם מלאכים, ו״שאלתא״ היא גזרה שנמלכים עליה תחילה בהקב״ה. הגמרא מדמה את החכמים למלאכים בחלק הראשון, ובן יהוידע קושר זאת ללימוד תורה לשמה. החלק השני מובא להשלמת הפסוק. בכך הוא מבאר מדוע רש״י הודיע דווקא שם שזהו מקרא בדניאל, לפי שעניין ההימלכות שייך למלאכים שבמקרא.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 33a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ל״ג ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.33a.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "How does learning “sin” from terumah also fix the measure of me’ila?",
+        "question": "Can something that was never fit for the priest become holy, and where are liquids inside fruit held?",
+        "reading": "Who holds that intentional me’ila carries death? Rebbi, against the Sages who say only a warning. Rabbi Abahu explains that Rebbi learns “sin” from terumah: as terumah carries death, so me’ila, and as terumah requires an olive, so me’ila. Rav Pappa asks why Rebbi might not hold like Abba Shaul, who requires only a peruta; but Rav Pappa himself said Abba Shaul requires both, so he must have retracted. Mar son of Ravna reads the argument differently: unintended acts in me’ila count, as one who meant to warm himself with ordinary fleece and used fleece of a burnt offering; Rav Naḥman bar Yitzḥak gives the case of one who reached for a vessel and smeared his hand with sacred oil."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד הלימוד \"חטא חטא\" מתרומה קובע גם את שיעור המעילה?",
+        "question": "האם דבר שמעולם לא היה ראוי לכהן יכול להתקדש, והיכן נמצאים המשקים שבתוך הפרי?",
+        "reading": "מי סובר שהזיד במעילה במיתה? רבי, כנגד חכמים האומרים באזהרה. רבי אבהו מסביר שרבי לומד \"חטא חטא\" מתרומה: מה תרומה במיתה, אף מעילה במיתה; ומינה, מה תרומה בכזית, אף מעילה בכזית. רב פפא שואל מדוע לא יסבור רבי כאבא שאול, הדורש רק שווה פרוטה; אבל רב פפא עצמו אמר שאבא שאול תרתי בעי, ולכן שמע מינה הדר ביה. מר בריה דרבנא קורא את הטענה אחרת: במעילה עשה שאין מתכוון כמתכוון, כמי שנתכוון להתחמם בגיזי חולין ונתחמם בגיזי עולה; רב נחמן בר יצחק נותן את המקרה של מי שהושיט ידו לכלי ליטול חפץ וסך ידו בשמן של קודש."
+      },
+      "revision": "a3303933899970c66b1ff0ce0c345c44c3ce3e9b57f4cf33fde8a8cda7bad6aa",
+      "sources": [
+        {
+          "en": "Pesachim 33a",
+          "he": "פסחים ל״ג א",
+          "url": "https://www.sefaria.org/Pesachim_33a"
+        },
+        {
+          "en": "Pesachim 33b",
+          "he": "פסחים ל״ג ב",
+          "url": "https://www.sefaria.org/Pesachim_33b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-34": {
+      "en": {
+        "discuss": "Why would Elijah’s declaration matter for the kind of disqualification?",
+        "question": "Does inattention to terumah make it impure or intrinsically unfit, and does planting purify holy things?",
+        "reading": "Rav Ashi explains that the wheat is boiled and repulsive, and the same answer is given for Abba Shaul, the kneader in Rebbi’s house, who heated water with impure terumah wheat to knead dough in purity. Abaye bar Avin and Rav Ḥananya bar Avin were asked about a mishnah: impure terumah plants that were replanted are pure from transmitting impurity but forbidden to eat. Why forbidden if pure? Rabba said forbidden to non-priests, but that is already known. Rav Sheshet explains: forbidden to priests, since they were disqualified by inattention."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הכרזתו של אליהו חשובה לסוג הפסול?",
+        "question": "האם היסח הדעת מתרומה מטמא אותה או פוסל את גופה, והאם זריעה מטהרת קודשים?",
+        "reading": "רב אשי מסביר בשליקתא ומאיסתא, ואותה תשובה ניתנת לאבא שאול, שהיה גבל של בית רבי, והיו מחמים לו חמין בחיטים של תרומה טמאה ללוש בהן עיסה בטהרה. אביי בר אבין ורב חנניא בר אבין נשאלו על משנה: שתילי תרומות שנטמאו ושתלן, טהורים מלטמא ואסורים מלאכול. מדוע אסורים אם טהורים? רבה אמר אסורים לזרים, אבל זה כבר ידוע. רב ששת מסביר: אסורים לכהנים, הואיל ואיפסילו להו בהיסח הדעת."
+      },
+      "revision": "d22e30e4baeb02ee1ea756b857690647b57c414e3da4ae0485d768a560db4bd1",
+      "sources": [
+        {
+          "en": "Pesachim 34a",
+          "he": "פסחים ל״ד א",
+          "url": "https://www.sefaria.org/Pesachim_34a"
+        },
+        {
+          "en": "Pesachim 34b",
+          "he": "פסחים ל״ד ב",
+          "url": "https://www.sefaria.org/Pesachim_34b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-35": {
+      "en": {
+        "discuss": "What do the three proofs of stringency share?",
+        "question": "Why can matza be made only from grain that could also become ḥametz?",
+        "reading": "Rava proves the stringency from “living water into a vessel”: the water must be detached, yet consecration of the spring is possible, so it is a stringency. Rav Shimi bar Ashi brings the one who immersed: he eats second tithe, after sunset terumah, but not sacred food, though pure, a stringency. Rav Ashi brings “the meat,” including wood and frankincense, which cannot become impure. The mishnah: one fulfills matza with wheat, barley, spelt, rye and oats, with demai, first tithe whose terumah was taken, redeemed second tithe and consecrated food, and priests with ḥallah and terumah; not with tevel or unredeemed food, and Todah loaves or nazirite wafers made for oneself do not count, made for sale they do."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה משותף לשלוש הראיות למעלה?",
+        "question": "מדוע אפשר לעשות מצה רק ממין שעשוי גם להיעשות חמץ?",
+        "reading": "רבא מוכיח את המעלה מ\"ונתן עליו מים חיים אל כלי\": המים צריכים להיות תלושים, ובכל זאת אפשר לקדשם במחובר, אלא מעלה. רב שימי בר אשי מביא את הטובל: טבל ועלה אוכל במעשר, העריב שמשו אוכל בתרומה, אבל לא בקודשים, אף שטהור הוא, אלא מעלה. רב אשי מביא את \"והבשר\", לרבות עצים ולבונה, שאינם בני איטמויי. המשנה: אדם יוצא ידי חובתו בפסח בחיטים, בשעורים, בכוסמין, בשיפון ובשיבולת שועל, ויוצאים בדמאי, במעשר ראשון שנטלה תרומתו, במעשר שני והקדש שנפדו, והכהנים בחלה ובתרומה; אבל לא בטבל ולא בשלא נפדו, וחלות התודה ורקיקי נזיר עשאן לעצמו אינו יוצא בהן, עשאן למכור בשוק יוצא בהן."
+      },
+      "revision": "6671044eb4ec430533953e8d14f751ce946dc45f049bc79955012d798461bb4c",
+      "sources": [
+        {
+          "en": "Pesachim 35a",
+          "he": "פסחים ל״ה א",
+          "url": "https://www.sefaria.org/Pesachim_35a"
+        },
+        {
+          "en": "Pesachim 35b",
+          "he": "פסחים ל״ה ב",
+          "url": "https://www.sefaria.org/Pesachim_35b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-36": {
+      "ben_yehoyada": {
+        "en": "The Gemara preserves two explanations of the word ashishah, one treating it as a sixth of a bull and another as a sixth of an ephah. Ben Yehoyada reads each interpretation through the letters of the form given in the discussion. In ashpar, alef begins achas, one, shin begins shishah, six, and the remaining letters spell par, bull. In ashishah, alef begins ephah and the remaining letters give shishah, yielding a sixth of an ephah. The letter divisions show how each reading contains both the fraction and the thing being measured, even though the same verse prompts two different accounts of the gift.",
+        "he": "בגמרא שני פירושים למתנת ״אשישה״, אם עניינה שישית הפר או שישית האיפה. בן יהוידע דורש בדרך נוטריקון את שתי הצורות הנזכרות בסוגיה. ב״אשפר״ האל״ף רומזת ל״אחת״, השי״ן ל״ששה״, והאותיות הנותרות הן ״פר״. ב״אשישה״ האל״ף רומזת ל״איפה״ והנותר הוא ״ששה״, כלומר שישית האיפה. כך נמצא בכל אחת משתי הצורות רמז הן לשיעור הן לדבר הנמדד, אף ששני הפירושים יוצאים מאותו מקרא.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 36b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ל״ו ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.36b.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does Ravina’s suggestion fail on the word “only”?",
+        "question": "What does “bread of affliction” exclude, and which matza is still valid?",
+        "reading": "Rav Sheshet cites Rabbi Shimon’s baraita: one who eats nevela on Yom Kippur is exempt from the Yom Kippur penalty, since the second prohibition does not take effect. Ravina suggests even the Sages could hold the baraita on tevel, reading it as “one whose prohibition is only ḥametz,” but “only” is not written, so Rav Sheshet’s explanation stands."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נכשלת הצעתו של רבינא במילה \"בלבד\"?",
+        "question": "מה מוציא \"לחם עוני\", ואיזו מצה עדיין כשרה?",
+        "reading": "רב ששת מביא את ברייתת רבי שמעון: האוכל נבלה ביום הכיפורים פטור, שאין איסור יום הכיפורים חל על איסור נבלה. רבינא מציע שאפילו רבנן יכולים לקבל את הברייתא בטבל, ולקרוא בה \"מי שאיסורו משום בל תאכל חמץ בלבד\", אבל \"בלבד\" לא כתיב, ולכן הסברו של רב ששת עומד."
+      },
+      "revision": "e90a95041cc65eca77bdfa8bd7299d6c33d203df26fa9f2056e51a01c1ebbb40",
+      "sources": [
+        {
+          "en": "Pesachim 36a",
+          "he": "פסחים ל״ו א",
+          "url": "https://www.sefaria.org/Pesachim_36a"
+        },
+        {
+          "en": "Pesachim 36b",
+          "he": "פסחים ל״ו ב",
+          "url": "https://www.sefaria.org/Pesachim_36b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-37": {
+      "en": {
+        "discuss": "Why does Rav Yosef doubt that the showbread can be a model for ordinary people?",
+        "question": "What makes a baked thing “bread” for matza and for ḥallah?",
+        "reading": "Beit Hillel permit thick bread. Rav Huna defines thick as a handbreadth, as the showbread was. Rav Yosef objects: if priests were trusted, being zealous, with kneaded dough, dry wood, a hot oven and a metal oven, may ordinary people with loose dough, wet wood, a cold oven and an earthen oven be trusted? Rabbi Yirmeya bar Abba, or Rav, asked Rebbi privately and was told thick bread means much bread, called thick because of the extra kneading, or so it was called in that tanna’s place. The reason is unnecessary effort on the festival, and indeed a baraita says this of any festival."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מטיל רב יוסף ספק בכך שלחם הפנים יכול להיות דגם לבני אדם רגילים?",
+        "question": "מה הופך מאפה ל\"לחם\" לעניין מצה ולעניין חלה?",
+        "reading": "בית הלל מתירים פת עבה. רב הונא מגדיר עבה כטפח, שכן מצינו בלחם הפנים טפח. רב יוסף מקשה: אם אמרו בזריזין, יאמרו בשאינם זריזין? אם אמרו בפת עמילה, בעצים יבשים, בתנור חם ובתנור של מתכת, יאמרו בפת שאינה עמילה, בעצים לחים, בתנור צונן ובתנור של חרס? רבי ירמיה בר אבא, ואיתימא רב, שאל את רבי ביחוד, ונענה שפת עבה היא פת מרובה, ונקראת עבה משום דנפישא בלישה, או שכך קראו לה באתריה דההוא תנא. הטעם הוא טרחה שאינה צריכה ביום טוב, וברייתא אכן אומרת זאת בכל יום טוב."
+      },
+      "revision": "ea7d651be00a482a56214e996a1c0b8b383d0ee1f09a06431241e9e65240c9bd",
+      "sources": [
+        {
+          "en": "Pesachim 37a",
+          "he": "פסחים ל״ז א",
+          "url": "https://www.sefaria.org/Pesachim_37a"
+        },
+        {
+          "en": "Pesachim 37b",
+          "he": "פסחים ל״ז ב",
+          "url": "https://www.sefaria.org/Pesachim_37b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-38": {
+      "en": {
+        "discuss": "Why does Rabbi Meir’s view of second tithe affect matza and etrog?",
+        "question": "Must matza be one’s own, and must it be made for the sake of matza?",
+        "reading": "Rav Asi says that according to Rabbi Meir, who holds second tithe belongs to the Temple, dough of second tithe is exempt from ḥallah, its matza does not fulfill the obligation, and its etrog does not fulfill the festival; according to the Sages all three apply. Rav Pappa asks: dough has “your dough,” etrog “take for yourselves,” but where is “your matza”? Rava, or Rav Yeimar bar Shelamya, answers with a gezera shava of “bread” from “bread of affliction” and “bread of the land,” which must be yours. The dispute on dough might not extend to the others, since “your dough” is written twice."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע משפיעה שיטת רבי מאיר במעשר שני על מצה ועל אתרוג?",
+        "question": "האם המצה צריכה להיות של האדם, והאם צריכה להיעשות לשם מצה?",
+        "reading": "רב אסי אומר שלדברי רבי מאיר, הסובר מעשר שני ממון גבוה, עיסה של מעשר שני פטורה מן החלה, מצה שלו אין יוצאים בה בפסח, ואתרוג שלו אין יוצאים בו ביום טוב; לדברי חכמים כל השלושה חלים. רב פפא שואל: בעיסה כתוב \"עריסותיכם\", באתרוג \"ולקחתם לכם\", אבל היכן כתוב \"מצתכם\"? רבא, ואיתימא רב יימר בר שלמיא, משיב בגזירה שווה \"לחם לחם\" מ\"לחם עוני\" ו\"מלחם הארץ\", שצריך להיות משלכם. ייתכן שהמחלוקת בעיסה אינה מתפשטת לאחרים, שהרי \"עריסותיכם\" כתוב פעמיים."
+      },
+      "revision": "f21186055c2e5200047ae3657477dbbd858d81bc807a1e608ab8666c6eafc027",
+      "sources": [
+        {
+          "en": "Pesachim 38a",
+          "he": "פסחים ל״ח א",
+          "url": "https://www.sefaria.org/Pesachim_38a"
+        },
+        {
+          "en": "Pesachim 38b",
+          "he": "פסחים ל״ח ב",
+          "url": "https://www.sefaria.org/Pesachim_38b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-39": {
+      "ben_yehoyada": {
+        "en": "The Gemara identifies chazeres, used for maror, with chasa. Ben Yehoyada reads both names as necessary to the memory of Egypt. Chazeres hints at chazarah, the return of exile under later kingdoms, because Israel left Egypt before the decreed term had run its course. Chasa hints at HaShem taking pity. Had Israel remained for the full term, it would have become so absorbed into Egypt that its name would have disappeared. The two names thus hold together the mercy of an early release and the continuation of exile in later times. He reads the repeated ehyeh in HaShem's words to Moshe against that background.",
+        "he": "הגמרא מזהה את החזרת שיוצאים בה ידי מרור עם ״חסא״. בן יהוידע מפרש ששני השמות נצרכים לזכר מצרים. ״חזרת״ רומזת לחזרת הגלות בשעבוד מלכויות אחרות, מפני שישראל יצאו ממצרים קודם שנשלם זמנה. ״חסא״ רומזת לכך שחס הקב״ה עליהם. אילו שהו במצרים כל אותו הזמן, היו נטמעים עד שלא היה נזכר שם ישראל. שני השמות כוללים אפוא את רחמי היציאה המוקדמת ואת המשך הגלות לאחר מכן. על רקע זה הוא קורא גם את כפל לשון ״אהיה״ שנאמר למשה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 39a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ל״ט ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.39a.2"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "What do the tannaim’s criteria of sap and pale face try to capture?",
+        "question": "Which vegetables fulfill maror, and why is the mildest one preferred?",
+        "reading": "The mishnah: one fulfills maror with ḥazeret, tamkha, ḥarḥavina, olshin and maror, fresh or dry, but not pickled, boiled or cooked; they combine to an olive’s measure, the stalk counts, and demai, first tithe whose terumah was taken, and redeemed second tithe and consecrated food are valid. The Gemara identifies them: ḥazeret is lettuce, olshin endives, tamkha what Rabbah bar bar Ḥana calls tamkhta, ḥarḥavina, according to Reish Lakish, a plant that winds around palms, and maror a bitter herb."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מנסות אמות המידה של שרף ופנים מכסיפים לתפוס?",
+        "question": "אילו ירקות יוצאים בהם ידי חובת מרור, ומדוע דווקא העדין שבהם עדיף?",
+        "reading": "המשנה: אלו ירקות שאדם יוצא בהם ידי חובתו בפסח: בחזרת, בתמכא, בחרחבינא, בעולשין ובמרור, בין לחים בין יבשים, אבל לא כבושים, לא שלוקים ולא מבושלים; ומצטרפים לכזית, ויוצאים בקלח שלהם, ובדמאי, במעשר ראשון שנטלה תרומתו ובמעשר שני והקדש שנפדו. הגמרא מזהה: חזרת היא חסא, עולשין הינדבי, תמכא מה שרבה בר בר חנה קורא תמכתא, חרחבינא לדברי ריש לקיש אצוותא דדיקלא, ומרור מרירתא."
+      },
+      "revision": "187dc35ee6642b096d18728f762789b0a163c69803605fd906d9a542b42af903",
+      "sources": [
+        {
+          "en": "Pesachim 39a",
+          "he": "פסחים ל״ט א",
+          "url": "https://www.sefaria.org/Pesachim_39a"
+        },
+        {
+          "en": "Pesachim 39b",
+          "he": "פסחים ל״ט ב",
+          "url": "https://www.sefaria.org/Pesachim_39b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-4": {
+      "ben_yehoyada": {
+        "en": "Two remarks lead the Gemara to identify a person's tribe. The habitual litigant is taken to descend from Dan, while the man who praises the seashore is checked before his descent from Zevulun is established. Ben Yehoyada finds the reason in the narration. The first is described as someone who used to say it, while the second was heard saying it on one occasion. He offers a second distinction based on how unusual each trait is. Many people enjoy sitting by the sea, but turning to beis din even over a small matter runs against the ordinary reluctance to litigate. The two reports therefore call for different levels of scrutiny.",
+        "he": "בשני מעשים הגמרא לומדת על ייחוסו של אדם מדבריו. הרגיל לתבוע דין מוחזק כבא מדן, ואילו את מי ששיבח את הישיבה על שפת הים בדקו עד שנמצא מזבולון. בן יהוידע מדייק שהראשון מתואר כמי שהיה אומר כך בקביעות, והשני כמי שנשמע אומר כך בהזדמנות אחת. עוד הוא מפרש שחיבת שפת הים מצויה אצל בני אדם רבים, ואילו הפנייה לבית דין אף בדבר מועט חורגת מן המנהג הרגיל להימנע מכך. משום כך יש מקום לבדיקה במקרה השני.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 4a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ד׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.4a.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "What does Rabbi Ḥiyya’s conduct teach beyond the laws learned from it?",
+        "question": "What considerations shape the time of the search, and who carries the obligation when a house changes hands?",
+        "reading": "When Rav went up to the Land of Israel, Rabbi Ḥiyya asked about his brother Aibu and his sister, Rav’s parents; Rav answered each question with the other, and Rabbi Ḥiyya understood both had died. He told his servant to remove his shoes and bring his things to the bathhouse, and the Gemara learns three rules: a mourner may not wear shoes, distant news is mourned for one day, and part of the day counts as all of it. A man who kept saying “judge my case” was traced to Dan, and one who spoke of seas and ships to Zevulun."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמדת התנהגותו של רבי חייא מעבר לדינים הנלמדים ממנה?",
+        "question": "אילו שיקולים מעצבים את זמן הבדיקה, ועל מי מוטלת החובה כאשר בית עובר מיד ליד?",
+        "reading": "כשעלה רב לארץ ישראל, שאל אותו רבי חייא על אחיו אייבו ועל אחותו, הוריו של רב; רב השיב על כל שאלה בשאלה האחרת, ורבי חייא הבין ששניהם נפטרו. הוא אמר לשמשו לחלוץ את מנעליו ולהוליך כליו לבית המרחץ, והגמרא לומדת שלושה דברים: אבל אסור בנעילת הסנדל, שמועה רחוקה אינה נוהגת אלא יום אחד, ומקצת היום ככולו. אדם שהיה אומר \"דונו דיני\" התברר שהוא משבט דן, ומי שדיבר על חוף ים וספינות משבט זבולון."
+      },
+      "revision": "37b0d89e2d2dfb772e4f116b874d4989f0d6e47e1874b387fb890d47583757a7",
+      "sources": [
+        {
+          "en": "Pesachim 4a",
+          "he": "פסחים ד׳ א",
+          "url": "https://www.sefaria.org/Pesachim_4a"
+        },
+        {
+          "en": "Pesachim 4b",
+          "he": "פסחים ד׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_4b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-40": {
+      "en": {
+        "discuss": "Why does fruit juice not cause leavening?",
+        "question": "When must the guarding of matza begin, and what may be done with grain that may have leavened?",
+        "reading": "Rav Yosef warns not to scald two grains together, lest one settle in the crease of the other where water does not reach, and it leaven. Abaye warns not to singe two ears together, lest moisture from one be absorbed by the other. Rava objects that even one ear has two ends, and explains that the moisture is fruit juice, which does not leaven. Abaye retracted from his view that what is attached does not leaven, as he said a pot of roasted grain upside down is permitted, upright forbidden; Rava permits even upright, since it is fruit juice."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מי פירות אינם גורמים לחימוץ?",
+        "question": "מתי צריך להתחיל שימור המצה, ומה עושים בתבואה שאולי החמיצה?",
+        "reading": "רב יוסף מזהיר שלא יחלוט איניש תרי חיטי בהדי הדדי, שמא תשב אחת בציריא של חברתה ולא יגיעו המים מארבע רוחות ותחמיץ. אביי מזהיר שלא יחרוך תרי שבולי בהדי הדדי, שמא יצאו מים מזו ויבלעו בזו. רבא מקשה שאפילו שיבולת אחת יש לה שני ראשים, ומסביר שמי פירות נינהו, ומי פירות אינם מחמיצים. אביי חזר בו מההיא דכל אגב מדלייהו לא מחמצי, שאמר שחצבא דאבישנא סחיפא שרי וזקיפא אסור; רבא מתיר אפילו זקיפא, שמי פירות נינהו."
+      },
+      "revision": "1273d6e7ff811e477fbb09624fb15bcf335ca3f49942745255663051dc11cb49",
+      "sources": [
+        {
+          "en": "Pesachim 40a",
+          "he": "פסחים מ׳ א",
+          "url": "https://www.sefaria.org/Pesachim_40a"
+        },
+        {
+          "en": "Pesachim 40b",
+          "he": "פסחים מ׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_40b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-41": {
+      "en": {
+        "discuss": "Why does vinegar’s effect on grain decide the case of ḥaroset?",
+        "question": "What exactly does the Torah forbid when it says the Paschal lamb must be roasted by fire?",
+        "reading": "Rav Naḥman bar Yitzḥak asked Rav Huna son of Rav Yehuda whether Shmuel’s ruling like the Sages referred to ḥaroset or mustard. What difference? Rav Kahana’s view that in ḥaroset all agree it is burned. Rav Huna said: I did not hear it, meaning I do not hold it. Rav Ashi says Rav Kahana is reasonable, since Shmuel said the halakha is not like Rabbi Yosei, implying vinegar does not contract but does leaven. The Gemara answers: perhaps it neither contracts nor leavens."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע השפעת החומץ על התבואה מכריעה את דין החרוסת?",
+        "question": "מה בדיוק אוסרת התורה כשהיא אומרת שהפסח צריך להיות צלי אש?",
+        "reading": "רב נחמן בר יצחק שאל את רב הונא בריה דרב יהודה אם פסקו של שמואל כחכמים נאמר על החרוסת או על החרדל. מאי נפקא מינה? לדברי רב כהנא שבחרוסת לדברי הכול יישרף מיד. רב הונא אמר: לא שמיע לי, כלומר לא סבירא לי. רב אשי אומר שכוותיה דרב כהנא מסתברא, מדאמר שמואל אין הלכה כרבי יוסי, ומשמע שהחומץ אינו צומת אלא מחמיץ. הגמרא משיבה: דילמא לא מצמת צמית ולא חמוע מחמע."
+      },
+      "revision": "9791e6677c433565c02bb7cc8dec7c74d8666914d34460ca25e20ccaa1b34b65",
+      "sources": [
+        {
+          "en": "Pesachim 41a",
+          "he": "פסחים מ״א א",
+          "url": "https://www.sefaria.org/Pesachim_41a"
+        },
+        {
+          "en": "Pesachim 41b",
+          "he": "פסחים מ״א ב",
+          "url": "https://www.sefaria.org/Pesachim_41b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-42": {
+      "ben_yehoyada": {
+        "en": "The Mishnah names Babylonian kutach among the mixtures removed for Pesach, and the Gemara gives its components. Ben Yehoyada cites this passage in Shabbos when explaining an account of a person dancing before a bowl of kutach. He follows the ingredients given here, then mentions a preparation with laban, salt, and za'atar and allows that there may be different kinds. His explanation turns on what happens after mixing. The mixture may need to stand for several hours before it is finished, like a cultured dairy food. This waiting time is what he uses to explain the setting of the practice described in Shabbos.",
+        "he": "המשנה מונה כותח הבבלי בתערובות העוברים עליהן בפסח, והגמרא מונה את מרכיביו. בן יהוידע מביא סוגיה זו בשבת כשהוא מבאר את עניינה של המרקדת לכותח. הוא מזכיר את המרכיבים שנמנו כאן, ומביא גם הכנה בלב״ן, מלח וזעתר, לפי שאפשר שיש כמה מינים. עיקר פירושו תלוי במה שאחר העירוב. התערובת צריכה לעמוד כמה שעות עד שייגמר תיקונה, בדומה למאכל חלב שמעמידים אותו. זמן ההמתנה הזה משמש לו לבאר את נסיבות המעשה המתואר בשבת.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Shabbos, Daf 67b (on Pesachim 42a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת שבת, דף ס״ז ע״ב (על פסחים מ״ב ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Shabbat.67b.4"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "How does “saying” turn a whole passage into a prohibition?",
+        "question": "How much care does kneading matza require, and which mixtures containing grain are forbidden?",
+        "reading": "Rav Ḥisda says the baraita on roasted meat by day follows Rabbi Yehuda, who teaches that one who dedicates unblemished animals to Temple maintenance violates a positive commandment, and also a negative one, since “the Lord spoke to Moshe saying” at the start teaches that the whole passage carries a negative commandment. Rebbi asked Bar Kappara how this is implied; he answered that “saying” means “say it in words,” and the school of Rav read “lemor” as “lav emor,” a negative stated. The mishnah’s baker’s water is poured on a slope, not where it pools, and a baraita permitting a pit refers to a small amount that does not collect."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד הופכת המילה \"לאמר\" פרשה שלמה לאיסור?",
+        "question": "כמה זהירות מצריכה לישת המצה, ואילו תערובות שיש בהן דגן אסורות?",
+        "reading": "רב חסדא אומר שהברייתא בצלי מבעוד יום היא כרבי יהודה, המלמד שהמתפיס תמימים לבדק הבית עובר בעשה, וגם בלא תעשה, שהרי \"וידבר ה׳ אל משה לאמר\" שבראש הפרשה לימד על כל הפרשה כולה שתהא בלא תעשה. רבי שאל את בר קפרא מאי משמע; הוא השיב ש\"לאמר\" פירושו לא נאמר בדברים, ובי רב קראו \"לאמר\" כ\"לאו אמור\". מי תשמישו של נחתום שבמשנה נשפכים במקום מדרון ולא במקום האישבורן, וברייתא המתירה במקום האישבורן עוסקת בכמות קטנה דלא קוו."
+      },
+      "revision": "b501b72429c651af9fe15a709d641600658d5bf44c1e51043396da9429f1e641",
+      "sources": [
+        {
+          "en": "Pesachim 42a",
+          "he": "פסחים מ״ב א",
+          "url": "https://www.sefaria.org/Pesachim_42a"
+        },
+        {
+          "en": "Pesachim 42b",
+          "he": "פסחים מ״ב ב",
+          "url": "https://www.sefaria.org/Pesachim_42b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-43": {
+      "en": {
+        "discuss": "Why does the flour of a cosmetic matter for Pesaḥ?",
+        "question": "Which tanna holds that a mixture of real ḥametz and spoiled ḥametz on its own are both under a warning?",
+        "reading": "Rav Yehuda in Rav’s name says that when Jewish girls reach maturity before their years, the poor treat them with lime, the rich with fine flour and princesses with oil of myrrh, as it says of Esther’s time, “six months with oil of myrrh.” Rav Huna bar Yirmeya identifies myrrh oil as stakte, Rav Yirmeya bar Abba as oil of olives not a third ripe. A baraita in Rabbi Yehuda’s name calls this anpikanin, used because it removes hair and softens the skin. Fine flour makes such a cosmetic a grain product subject to the mishnah."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הסולת שבתמרוק חשובה לעניין הפסח?",
+        "question": "איזה תנא סובר שחמץ דגן גמור בתערובת וחמץ נוקשה בעיניו שניהם באזהרה?",
+        "reading": "רב יהודה בשם רב אומר שבנות ישראל שהגיעו לפרקן ולא הגיעו לשנים, בנות עניים טופלות אותן בסיד, בנות עשירים בסולת, ובנות מלכים בשמן המור, שנאמר \"ששה חדשים בשמן המור\". רב הונא בר ירמיה מזהה את שמן המור כסטכת, ורב ירמיה בר אבא כשמן זית שלא הביא שליש. ברייתא בשם רבי יהודה קוראת לו אנפיקנין, וסכים אותו מפני שמשיר את השיער ומעדן את הבשר. הסולת הופכת תמרוק כזה למוצר דגן הנכלל במשנה."
+      },
+      "revision": "9be1f0e825c285096257c9a7eca060ec2aa887056ec76bff868ff005118680bc",
+      "sources": [
+        {
+          "en": "Pesachim 43a",
+          "he": "פסחים מ״ג א",
+          "url": "https://www.sefaria.org/Pesachim_43a"
+        },
+        {
+          "en": "Pesachim 43b",
+          "he": "פסחים מ״ג ב",
+          "url": "https://www.sefaria.org/Pesachim_43b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-44": {
+      "en": {
+        "discuss": "How does the measure of half a loaf differ from permitted joining forbidden?",
+        "question": "Does the taste of a forbidden food count like the food itself, and from where is this learned?",
+        "reading": "Ze’iri’s addition also applies to ḥametz on Pesaḥ, and it excludes Abaye’s view that burning on the altar applies to less than an olive. Rav Dimi taught Rabbi Yoḥanan’s rule, and Abaye objected from a mishnah: a dip of terumah with ordinary garlic and oil, touched in part by a tevul yom, is all disqualified, while ordinary dip with terumah spices is disqualified only where touched. Why the place touched, if the spices are nullified? Rabbah bar bar Ḥana said: because a non-priest receives lashes for an olive’s measure of it. Rav Dimi answers this is not permitted joining forbidden but an olive within the time of eating half a loaf, which he holds is Torah law."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה שונה שיעור כזית בכדי אכילת פרס מהיתר מצטרף לאיסור?",
+        "question": "האם טעמו של מאכל אסור נחשב כעיקרו, ומניין נלמד הדבר?",
+        "reading": "תוספתו של זעירי חלה גם על חמץ בפסח, והיא באה להוציא את שיטת אביי שיש הקטרה לפחות מכזית. רב דימי שנה את כללו של רבי יוחנן, ואביי הקשה ממשנה: המקפה של תרומה, והשום והשמן של חולין, ונגע טבול יום במקצתם, פסל את כולם; המקפה של חולין, והשום והשמן של תרומה, לא פסל אלא מקום מגעו. מקום מגעו מדוע פסול, והרי בטלו התבלין ברוב? רבה בר בר חנה אמר: הואיל וזר לוקה עליהן בכזית. רב דימי משיב שאין זה היתר מצטרף לאיסור, אלא כזית בכדי אכילת פרס, שהוא סובר שהוא מדאורייתא."
+      },
+      "revision": "2dcf8f4f9dc9aa1d2882a03209d429cb6e1e247f4fd5fc56480f46b8b391c7fb",
+      "sources": [
+        {
+          "en": "Pesachim 44a",
+          "he": "פסחים מ״ד א",
+          "url": "https://www.sefaria.org/Pesachim_44a"
+        },
+        {
+          "en": "Pesachim 44b",
+          "he": "פסחים מ״ד ב",
+          "url": "https://www.sefaria.org/Pesachim_44b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-45": {
+      "en": {
+        "discuss": "Why do two verses that teach the same thing not teach a general rule?",
+        "question": "When does a little dough stuck in a vessel count as ḥametz that must be removed?",
+        "reading": "Rav Ashi answers: for Rabbi Akiva, the nazirite and the sin offering are two verses that come together and do not teach. The sin offering’s verse, “whatever touches its flesh shall become holy,” teaches that what absorbed from it becomes like it. The Sages say both are needed: the sin offering for joining, since ordinary food is not learned from sacred food, and “soaking” for taste like substance for the whole Torah. For Rabbi Akiva both teach joining, so they are two verses that do not teach. Rav Ashi then explains why a nazirite’s prohibitions combine: permitted and forbidden combine at once, prohibitions one after the other."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שני כתובים המלמדים אותו דבר אינם מלמדים כלל?",
+        "question": "מתי בצק מועט הדבוק בכלי נחשב חמץ שחייבים לבערו?",
+        "reading": "רב אשי משיב: לרבי עקיבא, נזיר וחטאת הם שני כתובים הבאים כאחד ואין מלמדים. פסוק החטאת, \"כל אשר יגע בבשרה יקדש\", מלמד שמה שבלע ממנה נעשה כמוה. חכמים אומרים שמיצרך צריכי: חטאת להיתר מצטרף לאיסור, וחולין מקודשים לא גמרינן, ו\"משרת\" ליתן טעם כעיקר לכל התורה. לרבי עקיבא שניהם להיתר מצטרף לאיסור, ולכן הם שני כתובים שאין מלמדים. רב אשי מסביר אחר כך מדוע איסורי נזיר מצטרפים: איסור והיתר בבת אחת, איסור ואיסור בזה אחר זה."
+      },
+      "revision": "1bf4fa0a8236bc286213f6da28036091ec2d4572cc3781f408c890b68b7d564c",
+      "sources": [
+        {
+          "en": "Pesachim 45a",
+          "he": "פסחים מ״ה א",
+          "url": "https://www.sefaria.org/Pesachim_45a"
+        },
+        {
+          "en": "Pesachim 45b",
+          "he": "פסחים מ״ה ב",
+          "url": "https://www.sefaria.org/Pesachim_45b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-46": {
+      "en": {
+        "discuss": "How does each reading of the impurity clause understand “interposes”?",
+        "question": "How is a time or distance fixed when there is no visible sign, and what does “since” permit on a festival?",
+        "reading": "Abaye reads the clause as joining for impurity: on Pesaḥ, when the dough’s prohibition is significant, it joins less than an egg of food that touched it; during the year it depends on whether one minds it. Rava objects that the mishnah says “interposes,” and reads it as raising the trough’s purity: on Pesaḥ it interposes for immersion, during the year it depends on one’s attitude. Rav Pappa objects that the mishnah speaks of impurity, not purity, and reads it as bringing impurity down to the trough: on Pesaḥ, if a sheretz touched the dough it interposes and the trough stays pure."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מבינה כל קריאה בסעיף הטומאה את המילה \"חוצץ\"?",
+        "question": "כיצד קובעים זמן או מרחק כאשר אין סימן נראה, ומה מתיר \"הואיל\" ביום טוב?",
+        "reading": "אביי קורא את הסעיף כצירוף טומאה: בפסח, שאיסורו חשוב, הבצק מצטרף לפחות מכביצה אוכלים שנגעו בו; בשאר ימות השנה בקפידא תליא מילתא. רבא מקשה שהמשנה אומרת \"חוצץ\", וקורא אותה כהעלאת טהרה לעריבה: בפסח הוא חוצץ לעניין טבילה, ובשאר ימות השנה תלוי בקפידה. רב פפא מקשה שהמשנה מדברת בטומאה ולא בטהרה, וקורא אותה כהורדת טומאה לעריבה: בפסח, אם נגע שרץ בבצק, הוא חוצץ והעריבה נשארת טהורה."
+      },
+      "revision": "80ca7b8525e5b23b3a052f71ef5fe045cad59fcb579a200602a5ace7f9200e1f",
+      "sources": [
+        {
+          "en": "Pesachim 46a",
+          "he": "פסחים מ״ו א",
+          "url": "https://www.sefaria.org/Pesachim_46a"
+        },
+        {
+          "en": "Pesachim 46b",
+          "he": "פסחים מ״ו ב",
+          "url": "https://www.sefaria.org/Pesachim_46b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-47": {
+      "en": {
+        "discuss": "What is the difference between a near and a distant rabbinic rule?",
+        "question": "How far does the argument of “since” reach, and where do the sources resist it?",
+        "reading": "The showbread is eaten on the ninth, tenth or eleventh day: normally baked on Friday and eaten the next Shabbat, on the ninth; if a festival falls on Friday, on the tenth; with two days of Rosh Hashana, on the eleventh, since its baking overrides neither Shabbat nor festival. If Shabbat needs may be prepared on a festival, why not bake it on the festival? Rav Ḥisda answers: the Sages permitted a rabbinic rule close to the need, not one far from it. For Rabban Shimon ben Gamliel, who says it overrides the festival, they differ on whether a distant rabbinic rule was also permitted."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין שבות קרובה לשבות רחוקה?",
+        "question": "עד היכן מגיע הטיעון של \"הואיל\", והיכן המקורות מתנגדים לו?",
+        "reading": "לחם הפנים נאכל לתשעה, לעשרה ולאחד עשר: כדרכו נאפה בערב שבת ונאכל בשבת הבאה, לתשעה; חל יום טוב בערב שבת, לעשרה; שני ימים טובים של ראש השנה, לאחד עשר, לפי שאינו דוחה לא את השבת ולא את יום הטוב. אם צורכי שבת נעשים ביום טוב, מדוע לא לאפותו ביום טוב? רב חסדא משיב: שבות קרובה התירו, שבות רחוקה לא התירו. לרבן שמעון בן גמליאל, האומר שדוחה את יום טוב, נחלקו אם גם שבות רחוקה התירו."
+      },
+      "revision": "c6950221e3f37eea3c9ec194375891603f9e513e6914945ada87cfcf1c035857",
+      "sources": [
+        {
+          "en": "Pesachim 47a",
+          "he": "פסחים מ״ז א",
+          "url": "https://www.sefaria.org/Pesachim_47a"
+        },
+        {
+          "en": "Pesachim 47b",
+          "he": "פסחים מ״ז ב",
+          "url": "https://www.sefaria.org/Pesachim_47b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-48": {
+      "en": {
+        "discuss": "Why does the difference between tevel and muktze matter for Rabba?",
+        "question": "How is dough kept from leavening while it is worked, and when does it become ḥametz?",
+        "reading": "The derivation continues: “from the two hundred” teaches that orlah is nullified in two hundred; “from the drink of Israel,” from what is permitted to Israel, so libations are not brought from tevel. One might think not from muktze either, but tevel is excluded because its own substance is forbidden, while muktze is forbidden through something else; if muktze were Torah law, there would be no difference. Moreover, Rabba holds there is no division of labors on a festival. So remove kindling and count asherah wood, with its warning “nothing of the ḥerem shall cleave to your hand.” Rav Aḥa son of Rava asks: then add “do not bring an abomination into your house.” So count consecrated wood instead, from “you shall not do so to the Lord your God.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ההבדל בין טבל למוקצה חשוב לשיטת רבה?",
+        "question": "כיצד שומרים על בצק שלא יחמיץ בשעת עבודתו, ומתי הוא נעשה חמץ?",
+        "reading": "הדרשה נמשכת: \"מן המאתים\" מלמד שערלה בטלה במאתיים; \"ממשקה ישראל\", מן המותר לישראל, ומכאן שאין מביאים נסכים מן הטבל. יכול לא יביא מן המוקצה, אבל טבל יצא מפני שאיסור גופו גרם לו, ומוקצה איסור דבר אחר גרם לו; ואם איסור מוקצה דאורייתא, מה לי איסור גופו מה לי איסור דבר אחר. ועוד, רבה הוא שאמר אין חילוק מלאכות ליום טוב. לכן אפיק הבערה ועייל עצי אשירה, ואזהרתו \"ולא ידבק בידך מאומה מן החרם\". רב אחא בריה דרבא שואל: ונלקי נמי משום \"ולא תביא תועבה אל ביתך\". לכן עייל עצי הקדש, מ\"לא תעשון כן לה' אלהיכם\"."
+      },
+      "revision": "23e5bb1dd7849d1126427e1677aaf9b868e34d9fca70e6f96de56d30850fdae0",
+      "sources": [
+        {
+          "en": "Pesachim 48a",
+          "he": "פסחים מ״ח א",
+          "url": "https://www.sefaria.org/Pesachim_48a"
+        },
+        {
+          "en": "Pesachim 48b",
+          "he": "פסחים מ״ח ב",
+          "url": "https://www.sefaria.org/Pesachim_48b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-49": {
+      "ben_yehoyada": {
+        "en": "The Gemara compares studying Torah before an am ha'aretz to violating his betrothed in front of him. Ben Yehoyada asks why the Torah is called the betrothed of someone who has yet to learn it. His answer is that each person in Israel received a particular portion of Torah at Sinai, according to his capacity and root. At that point the portion belongs to him as a betrothed woman belongs to her future husband. When he studies that portion, the relationship becomes like marriage. Thus the image of betrothal itself recognizes that the person who has yet to study has a portion of his own.",
+        "he": "הגמרא מדמה את העוסק בתורה בפני עם הארץ למי שבא על ארוסתו בפניו. בן יהוידע שואל מפני מה נקראת התורה ארוסתו של מי שעדיין לא עסק בה. לדבריו, לכל אחד מישראל ניתן בסיני חלק מסוים בתורה לפי כוחו ושורשו. בתחילה זיקתו לחלקו דומה לאירוסין, ומשהוא עוסק באותו החלק נעשית הזיקה כדוגמת נישואין. עצם משל האירוסין מורה אפוא שגם למי שטרם למד יש חלק בתורה השייך לו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 49b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף מ״ט ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.49b.7"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does Rabbi Elazar bar Tzadok distinguish terumah from ordinary food?",
+        "question": "When must one turn back to remove ḥametz, and when is nullifying it in the heart enough?",
+        "reading": "The mishnah: when the fourteenth falls on Shabbat, all is removed before Shabbat in Rabbi Meir’s words; the Sages say at its time; Rabbi Elazar bar Tzadok says terumah before Shabbat and ordinary food at its time. A baraita: Rabbi Elazar bar Tzadok recounts that his father once stayed in Yavne when the fourteenth fell on Shabbat, Zonin, Rabban Gamliel’s overseer, came and said the time to remove ḥametz had arrived, and he went with his father and they removed it. Terumah is treated differently because few may eat it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מבחין רבי אלעזר בר צדוק בין תרומה לחולין?",
+        "question": "מתי חייבים לחזור לבער חמץ, ומתי די בביטול בלב?",
+        "reading": "המשנה: ארבעה עשר שחל להיות בשבת, מבערים את הכול מלפני השבת, דברי רבי מאיר; וחכמים אומרים בזמנו; רבי אלעזר בר צדוק אומר תרומה מלפני השבת וחולין בזמנן. ברייתא: רבי אלעזר בר צדוק מספר שפעם אחת שבת אביו ביבנה וחל ארבעה עשר להיות בשבת, ובא זונין ממונה של רבן גמליאל ואמר הגיע עת לבער את החמץ, והלך אחר אביו וביערו את החמץ. התרומה נידונה אחרת מפני שמעטים רשאים לאכלה."
+      },
+      "revision": "975b1dd68e02cf7a3ee98cbd870c10e4faaf73fed3b0556aa57060bb9dca94a7",
+      "sources": [
+        {
+          "en": "Pesachim 49a",
+          "he": "פסחים מ״ט א",
+          "url": "https://www.sefaria.org/Pesachim_49a"
+        },
+        {
+          "en": "Pesachim 49b",
+          "he": "פסחים מ״ט ב",
+          "url": "https://www.sefaria.org/Pesachim_49b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-5": {
+      "ben_yehoyada": {
+        "en": "The Gemara sets three mitzvos called first alongside three rewards called first. Ben Yehoyada pairs Pesach with future redemption from Edom, the sukkah with the future Mikdash, and the bound species of the lulav with the name of Mashiach. He pauses over the last pairing. The initials of kohanim, Levi'im, and Yisraelim spell keli, a vessel, which he connects with a Divine name hinted at in Mashiach. If the groups are divided, they resemble fragments of a vessel. When they are joined, they can receive blessing. The four species taken together give visible form to the unity on which this last reward depends.",
+        "he": "הגמרא מעמידה שלוש מצוות שנאמר בהן ״ראשון״ כנגד שלושה דברים שישראל זוכים בהם הנקראים ״ראשון״. בן יהוידע מקביל את פסח לגאולה העתידה מאדום, את הסוכה לבית המקדש העתיד, ואת אגודת הלולב ומיניו לשמו של משיח. בביאור ההקבלה האחרונה הוא דורש שראשי התיבות של כהנים, לויים וישראלים הם ״כלי״, שם קדוש הרמוז בשמו של משיח. כשהם נפרדים הרי הם כשברי כלי, וכשהם מאוחדים הם ראויים לקבל ברכה. ארבעת המינים הניטלים יחד נותנים ביטוי לאחדות שעליה תלויה הזכייה הזאת.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 5a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ה׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.5a.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the verse say “on the day” and “only,” and what does each exclude?",
+        "question": "How does the Gemara anchor the deadline in verses, and whose ḥametz does the prohibition of owning reach?",
+        "reading": "The night of the fifteenth needs no added verse, since removal of leaven is linked to the prohibition of eating ḥametz, and that to eating matza, which applies “in the evening.” Why not include the night of the fourteenth? Because the verse says “on the day.” Why not from the morning? Because “akh,” only, divides the day. The school of Rabbi Yishmael brings a verse that calls the fourteenth “first,” and Rav Naḥman bar Yitzḥak reads “first” as earlier, as in “were you born before Adam.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הפסוק אומר \"ביום\" ו\"אך\", ומה כל אחד מהם מוציא?",
+        "question": "כיצד מעגנת הגמרא את המועד בפסוקים, ועד היכן מגיע איסור החזקת חמץ לגבי חמצם של אחרים?",
+        "reading": "ליל חמשה עשר אינו צריך פסוק, שהרי השבתת שאור הוקשה לאכילת חמץ, ואכילת חמץ לאכילת מצה, הנוהגת \"בערב\". מדוע לא לרבות ליל ארבעה עשר? משום ש\"ביום\" כתיב. מדוע לא מן הבוקר? משום ש\"אך\" חלק. דבי רבי ישמעאל מביאים פסוק שבו ארבעה עשר נקרא \"ראשון\", ורב נחמן בר יצחק קורא \"ראשון\" במובן של מעיקרא, כמו \"הראשון אדם תולד\"."
+      },
+      "revision": "73b297dd9524ebe006dce4d9a5dc25b0e96395eaa15d91b2dac08900efc24c1c",
+      "sources": [
+        {
+          "en": "Pesachim 5a",
+          "he": "פסחים ה׳ א",
+          "url": "https://www.sefaria.org/Pesachim_5a"
+        },
+        {
+          "en": "Pesachim 5b",
+          "he": "פסחים ה׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_5b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-50": {
+      "ben_yehoyada": {
+        "en": "In the account of the world to come, the fortunate person arrives with his learning in his hand. Ben Yehoyada takes the mention of the hand to point to deeds. Following the Shelah, he links the ten fingers to the Ten Commandments, which contain the 613 mitzvos in condensed form. Their mark is set on the hand, the instrument of action, so the learner will understand that thought and speech have to issue in practice. An extra or missing finger illustrates the command neither to add to nor subtract from the mitzvos. He also offers another reading of one's own learning, Torah a person has made his own through chiddushim.",
+        "he": "בתיאור העולם הבא אשרי מי שבא ותלמודו בידו. בן יהוידע דורש את היד על קיום המצוות במעשה. בעקבות השל״ה הוא מקביל את עשר האצבעות לעשרת הדיברות, שתרי״ג מצוות כלולות בהם. הרמז נקבע ביד, שהיא כלי המעשה, ללמד שהמחשבה והדיבור צריכים להביא לידי מעשה. אצבע יתירה או חסרה משמשת אצלו משל לאיסור להוסיף על המצוות או לגרוע מהן. בפירוש אחר הוא קורא ״תלמודו״ על תורה שהלומד קנה לעצמו על ידי חידושיו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 50a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף נ׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.50a.3"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "What does the upside-down world teach about honor in this world?",
+        "question": "How does custom shape what is permitted, and what makes work or earnings bring blessing?",
+        "reading": "Rabbi Yehuda holds that return is like the prohibition: as its prohibition is an olive, so its return is an olive. Rabbi Natan says two eggs for both, and the Sages did not agree. On “there shall be no light of yekarot and kippa’on,” Rabbi Elazar says light that is precious in this world will be light in the next; Rabbi Yoḥanan says the laws of leprous marks and tents, weighty here and simple there; Rabbi Yehoshua ben Levi says people honored here and lowly there. His son Rav Yosef fell ill and fainted, and on waking said he saw an upside-down world, the upper below and the lower above; his father said he saw a clear world. He heard there: happy is one who comes with his learning in hand, and none can stand in the place of those killed by the kingdom, the martyrs of Lod."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמד העולם ההפוך על הכבוד בעולם הזה?",
+        "question": "כיצד המנהג מעצב את המותר, ומה גורם למלאכה או לשכר להביא ברכה?",
+        "reading": "רבי יהודה סובר חזרתו כאיסורו: מה איסורו בכזית, אף חזרתו בכזית. רבי נתן אומר זה וזה כשתי ביצים, ולא הודו לו חכמים. על \"לא יהיה אור יקרות וקפאון\" אומר רבי אלעזר: זה אור שיקר בעולם הזה וקפוי לעולם הבא; רבי יוחנן אומר: אלו נגעים ואהלות, שיקרים בעולם הזה וקפויים לעולם הבא; רבי יהושע בן לוי אומר: אלו בני אדם שיקרים בעולם הזה וקפויים לעולם הבא. רב יוסף בנו חלה ואיתנגיד, וכשחזר אמר עולם הפוך ראיתי, עליונים למטה ותחתונים למעלה; אמר לו אביו עולם ברור ראית. ושמע שם: אשרי מי שבא לכאן ותלמודו בידו, והרוגי מלכות אין אדם יכול לעמוד במחיצתם, הם הרוגי לוד."
+      },
+      "revision": "9afeb9f6256ddab14313035f4f7f41d772e492217d243cd512793f48f80c6e59",
+      "sources": [
+        {
+          "en": "Pesachim 50a",
+          "he": "פסחים נ׳ א",
+          "url": "https://www.sefaria.org/Pesachim_50a"
+        },
+        {
+          "en": "Pesachim 50b",
+          "he": "פסחים נ׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_50b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-51": {
+      "ben_yehoyada": {
+        "en": "The Gemara asks how a traveler from a place that refrains from work can follow the practice of a place that works on Erev Pesach when the Mishnah imposes the stringencies of both places. Ben Yehoyada asks why the objection cites both halves when only the stringency of the place of origin seems decisive. The other half already rules out the need for a proposed reading of the Mishnah's final clause. The restrictions of the destination explain what the traveler does there, so the warning about discord cannot simply be there to explain what he does on returning home. The order of the quotation prepares the objection before stating its decisive premise.",
+        "he": "הגמרא שואלת כיצד יעשה מלאכה בערב פסח מי שבא ממקום שאין עושים בו למקום שעושים בו, והרי המשנה נותנת עליו את חומרי שני המקומות. בן יהוידע שואל למה הובאו בקושיה שני חלקי הדין, שעיקר הקושיה הוא מחומרי מקום יציאתו. החלק האחר נצרך כדי לשלול פירוש אפשרי לסוף המשנה. חומרי המקום שאליו הלך כבר מבארים מה יעשה שם, וממילא אין צורך באזהרה מפני המחלוקת רק כדי ללמד מה יעשה כשישוב למקומו. סדר הציטוט מקדים אפוא את סילוק התירוץ לגופה של הקושיה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 51b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף נ״א ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.51b.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does Rav Ashi decide by what most people eat?",
+        "question": "When may one show others that a practice they keep as forbidden is in fact permitted?",
+        "reading": "Abaye cited a baraita: things permitted that others treated as forbidden, you may not permit before them. Rav Yosef answered that Rav Ḥisda limited it to Kutim, who extend matters; Abaye replied that these people also extend matters. Rav Ashi says: we look; if most of them eat rice, a non-priest should not eat it before them, lest the law of ḥallah be forgotten; if most eat grain, a non-priest should eat it before them, lest they separate from the obligated for the exempt and the reverse."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מכריע רב אשי לפי מה שרוב האנשים אוכלים?",
+        "question": "מתי מותר להראות לאחרים שמנהג שהם נוהגים בו איסור מותר באמת?",
+        "reading": "אביי הביא ברייתא: דברים המותרים ואחרים נהגו בהם איסור, אי אתה רשאי להתירם בפניהם. רב יוסף השיב שרב חסדא העמיד זאת בכותאי, משום דמסרכי מילתא; אביי השיב שגם הנך אינשי סרכי מילתא. רב אשי אומר: חזינן; אם רובם אורז אוכלים, לא ניכלה זר באפייהו, דילמא משתכחא תורת חלה מינייהו; ואם רובם דגן אוכלים, ניכלה זר באפייהו, דילמא אתי לאפרושי מן החיוב על הפטור ומן הפטור על החיוב."
+      },
+      "revision": "76427b023b79d5679eb62f1eeeb3ff44e550373c90a8f18b8e77aa0baa589455",
+      "sources": [
+        {
+          "en": "Pesachim 51a",
+          "he": "פסחים נ״א א",
+          "url": "https://www.sefaria.org/Pesachim_51a"
+        },
+        {
+          "en": "Pesachim 51b",
+          "he": "פסחים נ״א ב",
+          "url": "https://www.sefaria.org/Pesachim_51b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-52": {
+      "en": {
+        "discuss": "Why is the second festival day kept even by those who know the calendar?",
+        "question": "How are a custom and a removal deadline tied to a place, and what happens when people or fruit move?",
+        "reading": "Rav Safra asked Rabbi Abba: we who know the fixing of the months, in a settled place we do not work because of dispute; what about the wilderness? He answered in Rabbi Ami’s name: in a settled place it is forbidden, in the wilderness permitted. Rav Natan bar Asya went from the study hall to Pumbedita on the second day of Shavuot, and Rav Yosef placed him under a ban; Abaye asked why not lashes, and he answered that for a scholar the ban is better, since in the West they vote on lashing a student but not on banning. In another version Rav Yosef lashed him, and to Abaye’s question about the ban of Rav and Shmuel he answered that the better course for a scholar was chosen."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שומרים יום טוב שני גם מי שיודעים את הקביעות?",
+        "question": "כיצד קשורים מנהג וזמן ביעור למקום, ומה קורה כשאנשים או פירות עוברים ממקומם?",
+        "reading": "רב ספרא שאל את רבי אבא: כגון אנן דידעינן בקביעא דירחא, ביישוב לא עבידנא מפני שינוי המחלוקת; במדבר מאי? השיב לו בשם רבי אמי: ביישוב אסור, במדבר מותר. רב נתן בר אסיא הלך מבי רב לפומבדיתא ביום טוב שני של עצרת, ושמתיה רב יוסף; אביי שאל מדוע לא ינגדוהו, והשיב שעדיפא עבדי ליה, דבמערבא מימנו אנגידא דבר בי רב ולא מימנו אשמתא. לשון אחרת: נגדיה רב יוסף, ולשאלת אביי על נידוי של רב ושמואל השיב שלצורבא מרבנן טבא ליה עבדי."
+      },
+      "revision": "f51f1cc417e0dd3129eb6bcc71f29a9803d591e02765fb4f5e95c8d725b2cbaa",
+      "sources": [
+        {
+          "en": "Pesachim 52a",
+          "he": "פסחים נ״ב א",
+          "url": "https://www.sefaria.org/Pesachim_52a"
+        },
+        {
+          "en": "Pesachim 52b",
+          "he": "פסחים נ״ב ב",
+          "url": "https://www.sefaria.org/Pesachim_52b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-53": {
+      "ben_yehoyada": {
+        "en": "Todos of Rome draws a kal vachomer from the frogs that went into the Egyptian ovens to Chananyah, Mishael, and Azaryah. Ben Yehoyada asks what can be learned from creatures whose conduct HaShem directed by a miracle. He reads the inference as turning on the miracle of their survival. If the frogs lived through the heat despite having no commandment of kiddush HaShem, the three could hope that the mitzvah would protect them. Ben Yehoyada also considers the tradition that Yechezkel told them they would not be saved. On that reading the inference explains their confidence before consulting him, while their later resolve stood even in the face of death.",
+        "he": "תודוס איש רומי דורש קל וחומר מן הצפרדעים שנכנסו לתנורי מצרים לחנניה, מישאל ועזריה. בן יהוידע שואל מה ראיה מבעלי חיים שהקב״ה הטביע בהם מעשה זה בדרך נס. לדבריו, הראיה היא מן הנס שנשארו בחיים. אם הצפרדעים, שלא נצטוו על קידוש השם, ניצלו מחום התנור, יכלו השלושה לקוות שהמצווה תגן עליהם. בן יהוידע דן גם במסורת שלפיה יחזקאל אמר להם שלא יינצלו. לפיה הקל וחומר מבאר את ביטחונם קודם ששאלוהו, ואילו לאחר מכן עמדו בהחלטתם אף מול המיתה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 53b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף נ״ג ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.53b.3"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the measure for eating follow the last fruit in a region?",
+        "question": "How can a custom that resembles a sacrifice outside the Temple be permitted or forbidden?",
+        "reading": "A mishnah: from when may trees not be cut in the Sabbatical year? Beit Hillel say carobs from when they form chains, vines from when the grapes form, olives from when they blossom, and other trees from when they produce; Rav Asi says the unripe fruit is the measure of a white bean. This view, that unripe fruit counts but semadar does not, is the Sages’, and they speak of other trees. The answer: Rabbi Ilai cut barren palms."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע זמן האכילה נקבע לפי הפרי האחרון באזור?",
+        "question": "כיצד יכול מנהג הדומה לקודשים בחוץ להיות מותר או אסור?",
+        "reading": "משנה: מאימתי אין קוצצים את האילנות בשביעית? בית הלל אומרים החרובים משישרשרו, והגפנים משיגריעו, והזיתים משיניצו, ושאר כל האילנות משיוציאו; רב אסי אומר שהבוסר הוא הגירוע, ושיעורו כפול הלבן. השיטה שבוסר אין וסמדר לא היא של רבנן, והם מדברים בשאר אילנות. התשובה: רבי אילעאי בדניסחני קץ."
+      },
+      "revision": "77a7a1fd84f28e0a4e961f727a0b586d867d1fb5e5e1fa6251d6e8ccf9b985a4",
+      "sources": [
+        {
+          "en": "Pesachim 53a",
+          "he": "פסחים נ״ג א",
+          "url": "https://www.sefaria.org/Pesachim_53a"
+        },
+        {
+          "en": "Pesachim 53b",
+          "he": "פסחים נ״ג ב",
+          "url": "https://www.sefaria.org/Pesachim_53b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-54": {
+      "ben_yehoyada": {
+        "en": "The Gemara says that after the first Shabbos, Adam was given the understanding to strike two stones together and draw out fire. Ben Yehoyada reads the stones as a lesson about Adam's work in the world. Inanimate matter is the first level from which sparks of holiness are to be separated, so the light coming from stone shows him that work in its simplest form. The account also describes Adam making a mule by joining two kinds of animal. For Ben Yehoyada, the two acts show different things a combination can produce. One brings light out of matter, while the other yields a problematic mixture.",
+        "he": "הגמרא אומרת שבמוצאי שבת הראשונה ניתנה לאדם הראשון בינה להוציא אור משתי אבנים. בן יהוידע קורא באבנים הוראה על עבודתו של אדם בעולם. הדומם הוא המדרגה הראשונה בבירור ניצוצות הקדושה, והאור היוצא מן האבן מראה לו את העבודה הזאת בצורתה הראשונה. עוד מסופר שאדם הרכיב שני מיני בהמות ויצא מהם פרד. לפי בן יהוידע שני המעשים מראים מה עשוי לצאת מחיבור. חיבור אחד מוציא אור מתוך החומר, וחיבור אחר מוציא הרכבה של פסול.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 54a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף נ״ד ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.54a.2"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does fire that rested differ from new fire after Yom Kippur?",
+        "question": "Why is the blessing over fire tied to the end of Shabbat, and how does Tisha Be’av compare with other fasts?",
+        "reading": "“Deep waters are counsel in a man’s heart” is Ulla, “a man of understanding draws it out” is Rabba bar bar Ḥana. They held like Rabbi Binyamin bar Yefet in Rabbi Yoḥanan’s name, that one blesses over fire both after Shabbat and after Yom Kippur, and so the people practice. A baraita says only after Shabbat, as soon as one sees it, while Rabbi Yehuda says one arranges it over the cup, and Rabbi Yoḥanan rules like him. The answer: after Yom Kippur one blesses over fire that rested, not over fire from wood or stones; after Shabbat over both. Rebbi blessed each as it came, Rabbi Ḥiyya gathered them; Rebbi then repeated them over the cup for his household."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אור ששבת שונה מאור חדש במוצאי יום הכיפורים?",
+        "question": "מדוע ברכת האור קשורה למוצאי שבת, וכיצד משתווה תשעה באב לתעניות אחרות?",
+        "reading": "\"מים עמוקים עצה בלב איש\" זה עולא, \"ואיש תבונה ידלנה\" זה רבה בר בר חנה. הם סברו כרבי בנימין בר יפת בשם רבי יוחנן, שמברכים על האור בין במוצאי שבת בין במוצאי יום הכיפורים, וכן עמא דבר. ברייתא אומרת רק במוצאי שבת, וכיון שרואה מברך מיד, ורבי יהודה אומר סודרן על הכוס, ורבי יוחנן פוסק כרבי יהודה. התשובה: במוצאי יום הכיפורים מברכים על אור ששבת, ולא על אור היוצא מן העצים ומן האבנים; במוצאי שבת על שניהם. רבי מפזרן, רבי חייא מכנסן; ורבי חוזר וסודרן על הכוס כדי להוציא בניו ובני ביתו."
+      },
+      "revision": "0e234061fae5543f8484867bd2e8a868c6dccdef2339ac2fc1955ad3bb3f73ae",
+      "sources": [
+        {
+          "en": "Pesachim 54a",
+          "he": "פסחים נ״ד א",
+          "url": "https://www.sefaria.org/Pesachim_54a"
+        },
+        {
+          "en": "Pesachim 54b",
+          "he": "פסחים נ״ד ב",
+          "url": "https://www.sefaria.org/Pesachim_54b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-55": {
+      "en": {
+        "discuss": "Why does refraining from work look like arrogance only in some cases?",
+        "question": "Which work may still be done on the fourteenth, and what does it learn from the intermediate days?",
+        "reading": "Rav Pappa answers that the baraita lists only leniencies. The mishnah implies that Rabban Shimon ben Gamliel is not concerned about arrogance and the Sages are, yet regarding a groom reciting Shema on his wedding night their positions are reversed. Rabbi Yoḥanan says the views are reversed. Rav Shisha son of Rav Idi distinguishes: for the Sages, refraining when all work looks arrogant, while reciting when all recite does not; for Rabban Shimon ben Gamliel, the groom needs concentration that all know he lacks, while here an observer says he has no work, go see how many idle people there are in the market."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הימנעות ממלאכה נראית כיוהרא רק במקרים מסוימים?",
+        "question": "איזו מלאכה מותרת עדיין בארבעה עשר, ומה היא לומדת מחול המועד?",
+        "reading": "רב פפא משיב שהתנא קולי קולי קתני. מן המשנה משמע שרבן שמעון בן גמליאל אינו חושש ליוהרא וחכמים חוששים, ואילו בחתן הקורא קריאת שמע בלילה הראשון שיטותיהם הפוכות. רבי יוחנן אומר מוחלפת השיטה. רב שישא בריה דרב אידי מבחין: לחכמים, כשכולם עושים מלאכה והוא אינו עושה מיחזי כיוהרא, וכשכולם קוראים והוא קורא לא; לרבן שמעון בן גמליאל, החתן צריך כוונה ואנן סהדי דלא מצי מכוון, ואילו כאן אומרים מלאכה היא דלית ליה, פוק חזי כמה בטלני איכא בשוקא."
+      },
+      "revision": "a0b15849682bdd8e9ebaade267c7b0fc9b34ba6b215d7b9eeb96d358dda2c93f",
+      "sources": [
+        {
+          "en": "Pesachim 55a",
+          "he": "פסחים נ״ה א",
+          "url": "https://www.sefaria.org/Pesachim_55a"
+        },
+        {
+          "en": "Pesachim 55b",
+          "he": "פסחים נ״ה ב",
+          "url": "https://www.sefaria.org/Pesachim_55b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-56": {
+      "ben_yehoyada": {
+        "en": "The Gemara says the Sages placed Baruch shem after Shema in a whisper because Moshe did not say it in the Torah. The Midrash says that Moshe brought the praise down from the angels. Ben Yehoyada reconciles the accounts by distinguishing where the praise was said. Moshe instituted its recital aloud within the Mishkan and Mikdash, where the Shechinah dwelled. The Sages instituted its quiet recital outside that setting, a form consistent with its absence from Moshe's written words. He applies the same distinction to Yom Kippur. On that day Israel resembles the ministering angels, and Moshe could institute saying the praise aloud in every place.",
+        "he": "הגמרא תולה את אמירת ״ברוך שם״ בלחש לאחר שמע בכך שמשה לא אמרו בתורה, ואילו במדרש נאמר שמשה הוריד שבח זה מן המלאכים. בן יהוידע מיישב את שתי המסורות על ידי הבחנה בין המקומות. משה תיקן לאומרו בקול בתוך המשכן והמקדש, מקום השראת השכינה. חכמים תיקנו לאומרו גם מחוץ למקום זה, בלחש, לפי שמשה לא אמרו בתורה. בדרך זו הוא מבאר גם את יום הכיפורים, שבו ישראל דומים למלאכי השרת ומשה יכול היה לתקן שיאמרו את השבח בקול בכל מקום.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 56a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף נ״ו ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.56a.8"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did the Sages agree with Hezekiah on some deeds and not on others?",
+        "question": "When did the Sages protest a community’s practice, and when did they let it stand?",
+        "reading": "The mishnah ends: the people of Jericho also ate fallen fruit on Shabbat and gave pe’ah from vegetables, and the Sages protested. A baraita: King Hezekiah did six things, and the Sages agreed with three: he dragged his father’s bones on a bed of ropes, crushed the bronze serpent, and hid the book of remedies. They did not agree with three: he cut off the doors of the Sanctuary and sent them to the king of Assyria, stopped the waters of the upper Giḥon, and intercalated Nisan in Nisan."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הודו חכמים לחזקיה בחלק מן הדברים ולא בחלק אחר?",
+        "question": "מתי מיחו חכמים במנהג של ציבור, ומתי הניחו לו?",
+        "reading": "המשנה מסיימת: ואוכלים מתחת הנשרים בשבת, ונותנים פאה לירק, ומיחו בידם חכמים. ברייתא: ששה דברים עשה חזקיה המלך, ועל שלושה הודו לו: גירר עצמות אביו על מטה של חבלים, כיתת נחש הנחושת, וגנז ספר רפואות. ועל שלושה לא הודו לו: קיצץ דלתות של היכל ושיגרן למלך אשור, סתם מי גיחון העליון, ועיבר ניסן בניסן."
+      },
+      "revision": "8313af1e9cf6e79014872240a9685bcc268912768a3651d953d3329dd3e37f0e",
+      "sources": [
+        {
+          "en": "Pesachim 56a",
+          "he": "פסחים נ״ו א",
+          "url": "https://www.sefaria.org/Pesachim_56a"
+        },
+        {
+          "en": "Pesachim 56b",
+          "he": "פסחים נ״ו ב",
+          "url": "https://www.sefaria.org/Pesachim_56b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-57": {
+      "ben_yehoyada": {
+        "en": "The king and queen ask the Kohen Gadol to settle their dispute about kid and lamb. Ben Yehoyada asks why any of the wealthy people who ate both meats could not answer. In his reading, the king already granted that ordinary lamb was the better meat. The dispute concerned whether an exceptionally rich kid could surpass the richer lamb. The Kohen Gadol ate choice sacrificial meat of both kinds close together in time, so he was particularly able to compare them. Ben Yehoyada also reads his hand movement as a gesture directed at the king's position, conveying that he rejected it.",
+        "he": "המלך והמלכה מבקשים מכהן גדול להכריע במחלוקתם על בשר גדי וכבש. בן יהוידע שואל למה לא שאלו אחד מן העשירים שאכלו משני המינים. לדבריו, אף המלך הודה שסתם בשר כבש עדיף. המחלוקת הייתה אם גדי שמן ומובחר עשוי לעלות על כבש שמן. הכהן הגדול אכל מבשר הקרבנות המובחר משני המינים בסמיכות זמן, והיה בידו להבחין ביניהם יפה. בן יהוידע מפרש גם את תנועת ידו כמחווה כלפי דברי המלך, המורה שהוא דוחה אותם.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 57a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף נ״ז ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.57a.3"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did the father of the son of Bohayin explain his reason to the poor?",
+        "question": "How does the Talmud remember priests who used the Temple for force or for greed?",
+        "reading": "One baraita says at first they gave pe’ah from turnips and cabbage, Rabbi Yosei adds leeks; another says turnips and leeks, Rabbi Shimon adds cabbage. Are there three tanna’im? No, two: the first tanna of each is the other named sage, and “adds” refers to the first item. The son of Bohayin gave pe’ah from vegetables; his father found the poor laden at the garden gate and said: my sons, throw it off and I will give you double in tithed produce, not because I am stingy but because the Sages said pe’ah is not given from vegetables. He explained himself so they would not say he was putting them off."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הסביר אביו של בן בוהיין את טעמו לעניים?",
+        "question": "כיצד זוכר התלמוד כהנים שהשתמשו במקדש לכוח או לחמדנות?",
+        "reading": "ברייתא אחת אומרת בראשונה היו נותנים פאה ללפת ולכרוב, ורבי יוסי אומר אף לקפלוט; אחרת אומרת ללפת ולקפלוט, ורבי שמעון אומר אף לכרוב. האם שלושה תנאים הם? לא, שניים: תנא קמא של כל אחת הוא החכם השני, ו\"אף\" אקמייתא. בן בוהיין נתן פאה לירק; בא אביו ומצא את העניים טעונים ירק ועומדים על פתח הגינה, ואמר להם: בניי, השליכו מעליכם ואני נותן לכם כפליים במעושר, לא מפני שעיני צרה, אלא מפני שאמרו חכמים אין נותנים פאה לירק. הוא הסביר זאת כדי שלא יאמרו שהוא דוחה אותם."
+      },
+      "revision": "4a8bb3360ec1c12a82b55d471d9f3c9253585bf2b1f8913b82e6a0473e36795b",
+      "sources": [
+        {
+          "en": "Pesachim 57a",
+          "he": "פסחים נ״ז א",
+          "url": "https://www.sefaria.org/Pesachim_57a"
+        },
+        {
+          "en": "Pesachim 57b",
+          "he": "פסחים נ״ז ב",
+          "url": "https://www.sefaria.org/Pesachim_57b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-58": {
+      "en": {
+        "discuss": "Why does Rava define the time from the shadows rather than by fixed hours?",
+        "question": "Why is the afternoon daily offering moved earlier on the eve of Pesaḥ, and what order governs the afternoon service?",
+        "reading": "The mishnah: the daily offering is slaughtered at eight and a half hours and offered at nine and a half; on the eve of Pesaḥ at seven and a half and offered at eight and a half, on a weekday or Shabbat; if the eve of Pesaḥ falls on Friday, at six and a half and offered at seven and a half, with the Pesaḥ after it. Rabbi Yehoshua ben Levi divides “between the evenings” into two and a half hours on each side with one hour for the service. Rava objects that it could not then be moved earlier, and says its mitzvah begins when the evening shadows lean, from when the sun begins to set. During the year it is delayed two hours for vows and freewill offerings, since “upon it” all offerings are completed; on the eve of Pesaḥ one hour for the Pesaḥ; on Friday it keeps its own time for the roasting. Later authorities connect these hours to the times of the afternoon prayer, but the daf speaks of the offering."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מגדיר רבא את הזמן לפי הצללים ולא לפי שעות קבועות?",
+        "question": "מדוע מקדימים את תמיד של בין הערבים בערב פסח, ואיזה סדר קובע את עבודת אחר הצהריים?",
+        "reading": "המשנה: תמיד נשחט בשמונה ומחצה וקרב בתשע ומחצה; בערבי פסחים נשחט בשבע ומחצה וקרב בשמונה ומחצה, בין בחול בין בשבת; חל ערב פסח להיות בערב שבת, נשחט בשש ומחצה וקרב בשבע ומחצה, והפסח אחריו. רבי יהושע בן לוי מחלק את \"בין הערבים\" לשתי שעות ומחצה לכאן ושתי שעות ומחצה לכאן ושעה אחת לעשייתו. רבא מקשה שאם כן לא היו מקדימים אותו, ואומר שמצוות התמיד משינטו צללי ערב, מעידנא דמתחיל שמשא למערב. בשאר ימות השנה מאחרים אותו שתי שעות לנדרים ולנדבות, ש\"עליה\" השלם כל הקרבנות כולם; בערב פסח שעה אחת לפסח; ובערב שבת מוקמינן ליה אדיניה משום הצלייה. פוסקים מאוחרים קושרים שעות אלו לזמני תפילת המנחה, אך הדף מדבר על הקרבן."
+      },
+      "revision": "e2edcdc48f4369d2a72920595379ee7066ed2e8227da445cef19473c86ee95e2",
+      "sources": [
+        {
+          "en": "Pesachim 58a",
+          "he": "פסחים נ״ח א",
+          "url": "https://www.sefaria.org/Pesachim_58a"
+        },
+        {
+          "en": "Pesachim 58b",
+          "he": "פסחים נ״ח ב",
+          "url": "https://www.sefaria.org/Pesachim_58b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-59": {
+      "ben_yehoyada": {
+        "en": "Pesachim teaches that the kohanim eat and the owners receive atonement. Ben Yehoyada cites this daf in Bava Metzia to distinguish two kinds of requirement in sacred service. A prescribed quantity can be required of the person bringing the offering even if the portions eaten by individual kohanim fall below the ordinary measure for eating. Their eating still completes the owner's atonement. He compares this to pidyon haben, where the father must give the full five sela'im, even when they are divided among several kohanim. The comparison explains how the act of the recipients can matter without requiring each to receive the measure that the giver must provide.",
+        "he": "בפסחים נאמר שהכהנים אוכלים והבעלים מתכפרים. בן יהוידע מביא דף זה בבבא מציעא כדי להבחין בין שני דינים בעבודת הקודש. השיעור הקבוע מוטל על המביא, אף כשכל כהן מקבל באכילתו פחות משיעור אכילה רגיל. אכילת הכהנים עדיין משלימה את כפרת הבעלים. לכך הוא מקביל את פדיון הבן, שאבי הבן צריך ליתן חמישה סלעים שלמים גם אם חילקם לכמה כהנים. נמצא שיש משמעות למעשה המקבלים, אף שאין צריך שיהא לכל אחד מהם השיעור המוטל על הנותן.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Bava Metzia, Daf 96a (on Pesachim 59b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת בבא מציעא, דף צ״ו ע״א (על פסחים נ״ט ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Bava_Metzia.96a.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does “him” limit what may be done from evening to morning?",
+        "question": "What may still be done after the afternoon daily offering, and why?",
+        "reading": "The reason for the order: what is said with “in the evening” and “between the evenings” comes after what is said only with “between the evenings.” Then should incense and lamps not precede the Pesaḥ? The lamps are different, for the Torah limits them: “from evening until morning,” give it its measure to burn from evening to morning, and no other service is valid from evening to morning, from the word “him.” Incense is compared to lamps. Another baraita gives the order daily offering, incense, lamps, Pesaḥ, reading “him” to exclude the inner service: one might think lamps first and incense after, so “him” excludes it, and the verse means that incense is burned when the lamps are lit."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע \"אותו\" מגביל את מה שנעשה מערב עד בוקר?",
+        "question": "מה עוד מותר לעשות אחר תמיד של בין הערבים, ומדוע?",
+        "reading": "טעם הסדר: יאוחר דבר שנאמר בו \"בערב\" ו\"בין הערבים\" לדבר שלא נאמר בו אלא \"בין הערבים\" בלבד. אם כן, יקדמו קטורת ונרות לפסח? שאני נרות, דמיעט רחמנא \"אותו\": \"מערב ועד בוקר\", תן לה מדתה שתהא דולקת מערב עד בוקר, ואין עבודה אחרת כשרה מערב עד בוקר. ואיתקש קטורת לנרות. ברייתא אחרת נותנת את הסדר תמיד, קטורת, נרות, פסח, ודורשת \"אותו\" למעט עבודה שבפנים: סלקא דעתך נדליק נרות ברישא והדר נקטיר קטורת, מיעט רחמנא \"אותו\", והפסוק אומר שבעידן דמדלקת נרות תהא מקטרא קטורת."
+      },
+      "revision": "1bca3e88bbe1b7c4b661bf468c222d7797af1519d90ef38d34bd9d020fd96813",
+      "sources": [
+        {
+          "en": "Pesachim 59a",
+          "he": "פסחים נ״ט א",
+          "url": "https://www.sefaria.org/Pesachim_59a"
+        },
+        {
+          "en": "Pesachim 59b",
+          "he": "פסחים נ״ט ב",
+          "url": "https://www.sefaria.org/Pesachim_59b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-6": {
+      "en": {
+        "discuss": "Why does an animal’s noise make a difference to the firstborn law?",
+        "question": "When does ḥametz that belongs to someone else, or that lies far away, still obligate a Jew?",
+        "reading": "The second version completes yesterday’s argument: even for those who say that what causes liability is not like money, “it shall not be found” is needed, lest one think a deposit that is returned as it is does not stand in one’s domain. Rava is asked whether an animal set aside for the royal tax, arnona, is subject to the firstborn law. Where it can be redeemed with money, it is liable; where not, exempt. In another version Rava says the animal is exempt even if it can be redeemed, while such dough is liable to ḥallah even if it cannot, because an animal makes a noise and dough does not."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קולה של הבהמה משנה את דין הבכורה?",
+        "question": "מתי חמץ השייך לאחר, או הנמצא רחוק, עדיין מחייב את היהודי?",
+        "reading": "הלשון השנייה משלימה את הטיעון: אפילו למאן דאמר דבר הגורם לממון לאו כממון דמי, \"לא ימצא\" נצרך, שלא תאמר שפיקדון החוזר בעינו לאו ברשותו קאי. שואלים את רבא אם בהמת ארנונא, המיועדת למס המלך, חייבת בבכורה. היכא דמצי מסלק ליה בזוזי, חייבת; היכא דלא, פטורה. בלשון אחרת אומר רבא שבהמת ארנונא פטורה אף על פי שמצי מסלק ליה, ועיסת ארנונא חייבת בחלה אף על פי שלא מצי מסלק ליה, משום שבהמה אית לה קלא ועיסה לית לה קלא."
+      },
+      "revision": "2d5f00343b51ec72e1ec3aa654d4989719e3b70469cdf7cbc99ba8924e0bc8c3",
+      "sources": [
+        {
+          "en": "Pesachim 6a",
+          "he": "פסחים ו׳ א",
+          "url": "https://www.sefaria.org/Pesachim_6a"
+        },
+        {
+          "en": "Pesachim 6b",
+          "he": "פסחים ו׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_6b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-60": {
+      "en": {
+        "discuss": "Why can the first clause not refer to all four services?",
+        "question": "How does a mixed intention affect the Pesaḥ, and what is a Pesaḥ when it is slaughtered outside its time?",
+        "reading": "Or perhaps the mishnah speaks of two services, and even Rabbi Meir, who follows the first expression, agrees that across two services the offering is invalid. To which clause does the question apply? Not to “not for its sake and for its sake,” which is invalid in any case from the first words; rather to “for its sake and not for its sake.” Come and hear the first clause: if one intended not for its sake in all four services, why list them all, when the first already invalidates? Rather it means not for its sake in any one of them, slaughtering for its sake and sprinkling not for its sake, which is two services."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין הרישא יכולה להתייחס לכל ארבע העבודות?",
+        "question": "כיצד משפיעה מחשבה מעורבת על הפסח, ומה מעמדו של פסח הנשחט שלא בזמנו?",
+        "reading": "או דילמא בשתי עבודות תנן, ואפילו לרבי מאיר, האומר תפוס לשון ראשון, הני מילי בעבודה אחת, אבל בשתי עבודות מודה דמיפסיל. על איזה סעיף נשאלת השאלה? לא על \"שלא לשמו ולשמו\", שבכל מקרה איפסיל ליה מקמייתא, אלא על \"לשמו ושלא לשמו\". תא שמע מן הרישא: אם חישב שלא לשמו בכל ארבע העבודות, למה לי עד דמחשב לכולהו, מקמייתא איפסיל ליה? אלא הכי קתני: שלא לשמו באחת מהן, כגון שחטו לשמו וזרק שלא לשמו, דהויא לה שתי עבודות."
+      },
+      "revision": "fd6f0d7916cbf1bf48439a59b7e7783eb6fdbc08d24490f9bab2fe0c727a4578",
+      "sources": [
+        {
+          "en": "Pesachim 60a",
+          "he": "פסחים ס׳ א",
+          "url": "https://www.sefaria.org/Pesachim_60a"
+        },
+        {
+          "en": "Pesachim 60b",
+          "he": "פסחים ס׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_60b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-61": {
+      "en": {
+        "discuss": "Why does a change of owners outside the time make the Pesaḥ ownerless?",
+        "question": "Whose intention can disqualify the Pesaḥ, and at which service?",
+        "reading": "Even if two of Rava’s distinctions are not exact, two are. Why is change of owners not a defect in the offering itself, when it too is a mere intention, like change of sanctity? And Rav Pinḥas son of Rav Ami holds that change of owners applies even after death. Still, two distinctions hold. Rava concludes: a Pesaḥ slaughtered during the year with a change of owners becomes like one that had no owners in its time, and it is invalid."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שינוי בעלים שלא בזמנו הופך את הפסח לכמי שאין לו בעלים?",
+        "question": "מחשבה על מי יכולה לפסול את הפסח, ובאיזו עבודה?",
+        "reading": "אף על גב דתרתי לאו דווקא, תרתי מיהא דווקא. מאי שנא שינוי בעלים דלא הוי פסולו בגופו, והרי פסולו מחשבה בעלמא, כשינוי קודש? ולרב פנחס בריה דרב אמי, האומר יש שינוי בעלים לאחר מיתה, מאי איכא למימר? תרתי מיהת דווקא נינהו. רבא מסיק: פסח ששחטו בשאר ימות השנה בשינוי בעלים נעשה כמי שאין לו בעלים בזמנו, ופסול."
+      },
+      "revision": "6c01a050b95929274a48d9a7be3fa9fddd036f501c5777d6d60b6160386819b3",
+      "sources": [
+        {
+          "en": "Pesachim 61a",
+          "he": "פסחים ס״א א",
+          "url": "https://www.sefaria.org/Pesachim_61a"
+        },
+        {
+          "en": "Pesachim 61b",
+          "he": "פסחים ס״א ב",
+          "url": "https://www.sefaria.org/Pesachim_61b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-62": {
+      "ben_yehoyada": {
+        "en": "When the book of genealogies was put away, the Gemara says that the sages lost strength and their eyesight dimmed. Ben Yehoyada distinguishes the two losses. The book contained interpretations and allusions in Divrei HaYamim, based on premises that also supplied tools for reading other passages. The sages lost those tools when the book was withdrawn. The dimming of their eyes refers to the loss of a text they could actually read. In his account, written works of esoteric aggadah circulated among particular sages, while this book had provided access in writing to aggadah of the revealed Torah. Its loss thus changed both what could be interpreted and what could be read from a book.",
+        "he": "משנגנז ספר יוחסין תשש כוחם של חכמים וכהה מאור עיניהם. בן יהוידע מחלק בין שני ההפסדים. הספר כלל ביאורים ורמזים בדברי הימים שנשענו על הקדמות ששימשו מפתח גם לפסוקים ולמעשים אחרים. כשנגנז הספר חסרו לחכמים אותן הקדמות. כהיית העיניים רומזת גם לאובדן היכולת לעיין בחיבור כתוב. לדבריו, ספרי אגדה שבסוד היו מצויים אצל חכמים יחידים, ואילו ספר זה העמיד חלק מאגדת הנגלה לעיון מתוך הכתב. בגניזתו נפגעו אפוא הן כוח הדרישה הן אפשרות הלימוד מתוך ספר.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 62b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ס״ב ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.62b.3"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why can the uncircumcised be considered capable of atonement?",
+        "question": "What makes a person or an intention capable of affecting the atonement of an offering?",
+        "reading": "Rav Ashi says they dispute the verse “it shall be accepted for him to atone for him,” for him and not for his fellow. Rabba holds the fellow must be like him, capable of atonement, excluding the uncircumcised. Rav Ḥisda holds the uncircumcised is also capable, since he is obligated and could correct himself. Does Rav Ḥisda say “since”? He rejected it for baking on a festival. Rabba’s views fit, since here an act is lacking and there not; for Rav Ḥisda, he rejects “since” for leniency but applies it for stringency."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ניתן לראות בערל בר כפרה?",
+        "question": "מה הופך אדם או מחשבה לבעלי השפעה על כפרת הקרבן?",
+        "reading": "רב אשי אומר שבפסוק \"ונרצה לו לכפר עליו\" נחלקו, עליו ולא על חברו. רבה סובר שחברו דומיא דידיה, מה הוא בר כפרה אף חברו בר כפרה, לאפוקי ערל. רב חסדא סובר שגם ערל, כיון דבר חיובא הוא, בר כפרה הוא, הואיל ואי בעי מתקן נפשיה. האם רב חסדא אומר הואיל? והרי באופה מיום טוב לחול דחה אותו. שיטות רבה מתיישבות, הכא מחוסר מעשה והתם לא; ורב חסדא, כי לית ליה הואיל לקולא, לחומרא אית ליה."
+      },
+      "revision": "562f1180a516e3fb139699609ca0ef406a41b9c1f4c0f6e41cd9ca73595a1aa8",
+      "sources": [
+        {
+          "en": "Pesachim 62a",
+          "he": "פסחים ס״ב א",
+          "url": "https://www.sefaria.org/Pesachim_62a"
+        },
+        {
+          "en": "Pesachim 62b",
+          "he": "פסחים ס״ב ב",
+          "url": "https://www.sefaria.org/Pesachim_62b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-63": {
+      "en": {
+        "discuss": "Why must mouth and heart agree for an intention to count?",
+        "question": "Whose ḥametz, and where, makes the slaughter of the Pesaḥ a transgression?",
+        "reading": "Shall we say Aḥerim hold that slaughter counts only at its end, as Rava said the question is still disputed? Then if one mentioned the circumcised first, they take effect and the uncircumcised do not, and the reverse. Rabba says they hold slaughter counts from beginning to end, and the case is one who resolved in his heart for both, said “for the uncircumcised,” and the slaughter ended before he said “for the circumcised”: Rabbi Meir does not require mouth and heart to agree, the Sages do. But Rabbi Meir elsewhere requires mouth and heart to agree regarding terumah and vows."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צריכים פיו ולבו להיות שווים כדי שמחשבה תיחשב?",
+        "question": "חמצו של מי, והיכן, הופך את שחיטת הפסח לעבירה?",
+        "reading": "לימא קסברי אחרים אינה לשחיטה אלא בסוף, וכדרבא, דאמר עדיין היא מחלוקת? הילכך הקדים מולים לערלים, מולים חיילי וערלים לא חיילי, ובהיפוך. רבה אומר: לעולם קסברי אחרים ישנה לשחיטה מתחילה ועד סוף, והכא במי שגמר בלבו לשניהם, והוציא בפיו \"לערלים\", ולא הספיק לומר \"למולים\" עד שנגמרה השחיטה; רבי מאיר סבר לא בעינן פיו ולבו שווים, ורבנן סברי בעינן. אבל רבי מאיר במקום אחר מצריך פיו ולבו שווים, במתכוון לומר תרומה ואמר מעשר ובנדרים."
+      },
+      "revision": "0ea0ce12f64bc98fe1c6f33d2c1d3953f875c872bde54c64616bf8c83f37ba5f",
+      "sources": [
+        {
+          "en": "Pesachim 63a",
+          "he": "פסחים ס״ג א",
+          "url": "https://www.sefaria.org/Pesachim_63a"
+        },
+        {
+          "en": "Pesachim 63b",
+          "he": "פסחים ס״ג ב",
+          "url": "https://www.sefaria.org/Pesachim_63b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-64": {
+      "ben_yehoyada": {
+        "en": "The Mishnah describes the three companies that offered the korban Pesach, the trumpet blasts, and the orderly rows of kohanim holding silver or gold bowls. Ben Yehoyada reads the three companies as corresponding to kohanim, Levi'im, and Yisraelim. The three blasts correspond to Avraham, Yitzchak, and Yaakov, and to chesed, gevurah, and tiferes. The silver rows are aligned with Moshe and netzach on the side of chesed. The gold rows are aligned with Aharon and hod on the side of gevurah. He takes the repeated mention of each metal as a cue that the material of the bowls identifies the spiritual attribute represented by each set of rows.",
+        "he": "המשנה מתארת את שלוש הכיתות שהקריבו את הפסח, את התקיעות ואת שורות הכהנים שבידיהם בזיכי כסף או זהב. בן יהוידע מקביל את שלוש הכיתות לכהנים, לויים וישראלים. שלושת הקולות מכוונים כנגד אברהם, יצחק ויעקב, שהם חסד, גבורה ותפארת. שורות הכסף כנגד משה ומידת נצח שבקו החסד, ושורות הזהב כנגד אהרן ומידת הוד שבקו הגבורה. כפל הלשון על הכסף והזהב מרמז אצלו שמתכת הבזיכים מורה על המידה ששורות אלו מכוונות כנגדה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 64a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ס״ד ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.64a.1"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why are three groups needed, and why can fifty suffice?",
+        "question": "How was the slaughter of a whole people’s Pesaḥ organized in one afternoon?",
+        "reading": "The contradictions between the baraitot are resolved: both follow Rabbi Shimon, pinching on the fourteenth differs from the intermediate days, and on burning there is a tannaitic dispute whether it is compared to slaughter. Rabbi Yehuda includes the daily offering from “My offering,” the offering unique to Me. Rabbi Shimon reads “zivḥi” twice, offering and My offerings: when the Pesaḥ is offered one is not liable for other offerings, and when not, one is. During the festival, why is an unspecified Pesaḥ exempt, if a Pesaḥ during the year is a peace offering? Rabbi Ḥiyya bar Gamda says it was taught of owners impure from a corpse deferred to the second Pesaḥ, whose offering stands as a Pesaḥ."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נצרכות שלוש כתות, ומדוע די בחמישים?",
+        "question": "כיצד אורגנה שחיטת הפסח של עם שלם באחר צהריים אחד?",
+        "reading": "הסתירות בין הברייתות מתיישבות: שתיהן כרבי שמעון; מליקה בארבעה עשר שונה מחולו של מועד; ובהקטרה תנאי היא, דאיכא דמקיש הקטרה לשחיטה ואיכא דלא. רבי יהודה מרבה את התמיד מ\"זבחי\", זבח המיוחד לי. רבי שמעון קורא \"זבחי\" פעמיים, זבח וזבחיי: בזמן דאיכא זבח לא מחייב אזבחיי, ובזמן דליכא זבח מחייב. במועד, מדוע פסח סתם פטור, והרי פסח בשאר ימות השנה שלמים הוא? רבי חייא בר גמדא אומר: נזרקה מפי חבורה, כגון שהיו בעלים טמאי מת ונדחים לפסח שני, דסתמיה לשום פסח קאי."
+      },
+      "revision": "31f9d6d355f3d531195cbd25350b06b7f2850cce334a84ce355efa298abd3891",
+      "sources": [
+        {
+          "en": "Pesachim 64a",
+          "he": "פסחים ס״ד א",
+          "url": "https://www.sefaria.org/Pesachim_64a"
+        },
+        {
+          "en": "Pesachim 64b",
+          "he": "פסחים ס״ד ב",
+          "url": "https://www.sefaria.org/Pesachim_64b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-65": {
+      "en": {
+        "discuss": "Why should the third group still have hurried?",
+        "question": "Which acts of the Pesaḥ service override Shabbat, and why do the Sages disagree?",
+        "reading": "The burnt offering itself needs the base from “to the base of the altar of the burnt offering.” A baraita: the third group is called the lazy group. But what could they do, since there must be a third? Still they should have hurried themselves, as Rebbe taught: the world cannot exist without perfumers and tanners, happy is the perfumer and woe to the tanner; and it cannot exist without males and females, and he states which lot seemed easier. Later commentators read such sayings as describing the burdens of that age, but the daf states Rebbe’s words briefly."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הייתה הכת השלישית צריכה בכל זאת להזדרז?",
+        "question": "אילו מעשים בעבודת הפסח דוחים את השבת, ומדוע נחלקו החכמים?",
+        "reading": "העולה עצמה טעונה יסוד מ\"אל יסוד מזבח העולה\". ברייתא: הכת השלישית נקראת כת עצלנית. והרי לא סגי דלאו הכי, מאי הוי להו למיעבד? אף על פי כן איבעי להו לזרוזי נפשייהו, כפי ששנה רבי: אי אפשר לעולם בלא בסם ובלא בורסי, אשרי מי שאומנותו בסם ואוי לו מי שאומנותו בורסי; ואי אפשר לעולם בלא זכרים ובלא נקבות, והוא מציין איזה גורל נראה קל יותר. מפרשים מאוחרים קוראים דברים כאלה כמתארים את עול זמנם, אך הדף מביא את דברי רבי בקצרה."
+      },
+      "revision": "46ccd81d75ac1242882784fde50c95337ee3bb97a05824fd7e552acf068a29a0",
+      "sources": [
+        {
+          "en": "Pesachim 65a",
+          "he": "פסחים ס״ה א",
+          "url": "https://www.sefaria.org/Pesachim_65a"
+        },
+        {
+          "en": "Pesachim 65b",
+          "he": "פסחים ס״ה ב",
+          "url": "https://www.sefaria.org/Pesachim_65b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-66": {
+      "ben_yehoyada": {
+        "en": "When Hillel cannot recall how a knife is brought for the korban Pesach on Shabbos, he says that Israel are children of prophets. Ben Yehoyada understands this as a capacity for prophecy that can sometimes let people arrive at a true course of action through ruach hakodesh. The people put the knife in a sheep's wool or between a kid's horns on their own. Hillel then sees what they do and remembers the specific instruction of Shemaya and Avtalyon, with a different place for each animal. The story thus gives distinct roles to the people's spontaneous conduct and the teacher's recollection of the law he received.",
+        "he": "כאשר הלל אינו זוכר כיצד מביאים את הסכין לקרבן פסח בשבת, הוא אומר שישראל בני נביאים. בן יהוידע מפרש שהם ראויים לנבואה ועשויים לכוון לאמת דרך מקרה ברוח הקודש. מעצמם נתנו את הסכין בצמר הכבש או בין קרני הגדי. כשראה הלל את מעשיהם נזכר בהוראה המסוימת שקיבל משמעיה ואבטליון, שיש מקום אחר לסכין בכל אחד משני המינים. נמצא שמעשה העם מעצמו וזיכרונו של החכם את ההלכה שקיבל ממלאים תפקידים שונים.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 66a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ס״ו ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.66a.7"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does Rabbi Akiva’s rule decide what overrides Shabbat?",
+        "question": "How did a forgotten law return, and what did it cost the one who restored it?",
+        "reading": "Rabbi Akiva reversed the argument: if sprinkling, a rabbinic rule, does not override Shabbat, slaughter, a forbidden labor, should not either. Rabbi Eliezer said: Akiva, you have uprooted what is written, “in its appointed time,” weekday or Shabbat. He answered: bring me an appointed time for these acts like that for slaughter. Rabbi Akiva gave the rule: any labor that can be done before Shabbat does not override Shabbat; slaughter, which cannot be done before Shabbat, overrides it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כללו של רבי עקיבא קובע מה דוחה את השבת?",
+        "question": "כיצד שבה הלכה שנשכחה, ומה עלה הדבר למי שהשיבה?",
+        "reading": "רבי עקיבא הפך את הטיעון: מה אם הזאה, שהיא משום שבות, אינה דוחה את השבת, שחיטה שהיא משום מלאכה אינו דין שלא תדחה? אמר לו רבי אליעזר: עקיבא, עקרת מה שכתוב בתורה, \"במועדו\", בין בחול בין בשבת. אמר לו: הבא לי מועד לאלו כמועד לשחיטה. כלל אמר רבי עקיבא: כל מלאכה שאפשר לעשותה מערב שבת אינה דוחה את השבת; שחיטה, שאי אפשר לעשותה מערב שבת, דוחה את השבת."
+      },
+      "revision": "804fef4b811d133513e9d861a9868b056ac844dd7a7731975a9dfdb7391134c2",
+      "sources": [
+        {
+          "en": "Pesachim 66a",
+          "he": "פסחים ס״ו א",
+          "url": "https://www.sefaria.org/Pesachim_66a"
+        },
+        {
+          "en": "Pesachim 66b",
+          "he": "פסחים ס״ו ב",
+          "url": "https://www.sefaria.org/Pesachim_66b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-67": {
+      "en": {
+        "discuss": "Why does Abaye reject Reish Lakish’s derivation?",
+        "question": "How are the impure distributed among the camps, and what changes when the Pesaḥ is brought in impurity?",
+        "reading": "Reish Lakish argues: the verse could have mentioned only those impure from a corpse, and zavim and lepers would follow a fortiori; it lists them to teach that there is a time when zavim and lepers are sent out and those impure from a corpse are not, the Pesaḥ brought in impurity. Abaye objects that by that logic lepers alone would be sent then, yet a mishnah says zavim, menstruants and women after birth may not eat from a Pesaḥ in impurity. Abaye returns to the first verse: why write “for a soul,” if not to teach that an individual is deferred and the community offers in impurity, and only with corpse impurity."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דוחה אביי את דרשת ריש לקיש?",
+        "question": "כיצד מתחלקים הטמאים בין המחנות, ומה משתנה כשהפסח בא בטומאה?",
+        "reading": "ריש לקיש טוען: יאמר טמאי מתים, ואל יאמר זבים ומצורעים, ואני אומר בקל וחומר; אלא יש לך שעה שזבים ומצורעים משתלחים ואין טמאי מתים משתלחים, ואיזה זה, פסח הבא בטומאה. אביי מקשה שלפי זה רק מצורעים ישתלחו אז, והרי משנה אומרת שפסח הבא בטומאה לא יאכלו ממנו זבים וזבות, נדות ויולדות. אביי חוזר למקרא הראשון: \"לנפש\" דכתב רחמנא למה לי, אלא ללמד איש נדחה לפסח שני ואין ציבור נדחה, אלא עושים בטומאה, ודווקא בטמא מת."
+      },
+      "revision": "31126cb7494aa97e99758737687277cb4a78e3cee88b5755dc12a28c13c05ff4",
+      "sources": [
+        {
+          "en": "Pesachim 67a",
+          "he": "פסחים ס״ז א",
+          "url": "https://www.sefaria.org/Pesachim_67a"
+        },
+        {
+          "en": "Pesachim 67b",
+          "he": "פסחים ס״ז ב",
+          "url": "https://www.sefaria.org/Pesachim_67b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-7": {
+      "ben_yehoyada": {
+        "en": "The discussion compares the light of a torch and a lamp, and also speaks of searching for wrongdoing as one searches by a lamp. Ben Yehoyada reads the difference in lights through the kabbalistic worlds. The torch corresponds to Yetzirah and Beriah, while the lamp corresponds to Asiyah. He connects the distinction between greater and lesser wrongs with the different accountability of people at different levels. The same kind of conduct can be judged more severely in those who know more. Intention, speech, and action are three arenas in which a fault can occur, corresponding to neshamah, ruach, and nefesh. This is his reason for reading the candle search as an image of moral scrutiny.",
+        "he": "בסוגיה נידונים אור האבוקה ואור הנר, וגם בדיקת עוונות מתוארת כבדיקה לאור הנר. בן יהוידע מעמיד את אור האבוקה כנגד עולמות היצירה והבריאה ואת אור הנר כנגד עולם העשייה. את ההבחנה בין עוון גדול לקטן הוא קושר לשינוי בדין לפי מדרגת האדם. מעשה מסוג אחד עשוי להיחשב חמור יותר אצל מי שידיעתו גדולה. העוון עשוי להיות בכוונה, בדיבור או במעשה, כנגד נשמה, רוח ונפש. כך מתבאר אצלו ציור בדיקת העוונות בדוגמת הבדיקה לאור הנר.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 7b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ז׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.7b.2"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why may a student nullify dough while sitting before his teacher?",
+        "question": "How do the timing of an act and the wording of a blessing express what the act is meant to do?",
+        "reading": "Nullifying in the sixth hour is too late, since a rabbinic prohibition is treated like a Torah one: Rav ruled that one who betroths with ḥametz from the sixth hour, even with fine wheat, need not be concerned for the betrothal. A baraita, however, says that one sitting in the study hall who remembers ḥametz at home nullifies it in his heart, even on a festival. Rav Aḥa bar Yaakov explains: a student before his teacher remembers a rolled dough and fears it will leaven, so he nullifies it before it becomes ḥametz. The wording “sitting in the study hall” confirms this."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע תלמיד רשאי לבטל עיסה בשעה שהוא יושב לפני רבו?",
+        "question": "כיצד מבטאים העיתוי של מעשה וניסוח ברכתו את מה שהמעשה נועד לעשות?",
+        "reading": "ביטול בשעה השישית מאוחר מדי, שהרי איסור דרבנן עליו כדאורייתא דמי: רב פסק שהמקדש משש שעות ולמעלה, אפילו בחיטי קורדניתא, אין חוששין לקידושין. אולם ברייתא אומרת שהיושב בבית המדרש ונזכר שיש חמץ בביתו מבטלו בלבו, אחד שבת ואחד יום טוב. רב אחא בר יעקב מסביר: בתלמיד היושב לפני רבו ונזכר שיש עיסה מגולגלת בביתו ומתיירא שמא תחמיץ, קדים ומבטל ליה מיקמי דתחמיץ. הלשון \"היה יושב בבית המדרש\" מדייקת זאת."
+      },
+      "revision": "f69b9d97c0f1681d7209397b77b9f0725f7a46c64050fbde1c111ddd7e420a1c",
+      "sources": [
+        {
+          "en": "Pesachim 7a",
+          "he": "פסחים ז׳ א",
+          "url": "https://www.sefaria.org/Pesachim_7a"
+        },
+        {
+          "en": "Pesachim 7b",
+          "he": "פסחים ז׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_7b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-8": {
+      "ben_yehoyada": {
+        "en": "The Gemara describes a person who gives tzedakah so that his son will live as a complete tzaddik in that act. Ben Yehoyada asks why the example is phrased about the son. A request for one's own continued life is a request for this world. Asking that the son live also has a possible bearing on the world to come, since the son can grow to perform mitzvos and thereby bring merit to his father. The description complete tzaddik thus marks a distinction in the kind of hope bound up with the giving. He infers that giving even with a this-worldly hope is still a mitzvah and can still be described as righteous.",
+        "he": "הגמרא אומרת שהנותן צדקה כדי שיחיה בנו הרי הוא צדיק גמור במעשה זה. בן יהוידע שואל מדוע הובאה דווקא בקשה על חיי הבן. המבקש על חיי עצמו מבקש צורך של העולם הזה. בבקשה על חיי הבן מצוי גם צד של העולם הבא, שהרי הבן עשוי לגדול ולקיים מצוות, ובכך לזכות את אביו. לשון ״צדיק גמור״ מציינת אפוא מעלה הנוגעת לטיבה של התקווה הכרוכה בנתינה. מכאן הוא מדייק שגם נתינה מתוך תקווה לצורך העולם הזה מצווה היא, ואף עליה שייך לשון צדיק.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 8a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ח׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://www.sefaria.org/Ben_Yehoyada_on_Pesachim.8a.2"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does each of the four reasons favor a candle over a torch?",
+        "question": "Where does the duty to search reach, and where does danger or practicality set its limit?",
+        "reading": "Sunlight is excluded where it is not needed anyway: Rava says a courtyard needs no search because ravens are found there, and an exedra is searched by its own light. The case is the sides of a room lit by a skylight. A torch is praised elsewhere: Rava says the righteous before the Shekhina are like a candle before a torch, and a torch is the choicest way for havdala. For searching, four reasons favor the candle: it can be brought into holes and cracks, its light is in front, it does not frighten the searcher, and its light is steady while a torch flickers."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כל אחד מארבעת הטעמים מעדיף נר על פני אבוקה?",
+        "question": "עד היכן מגיעה חובת הבדיקה, והיכן קובעים לה סכנה או מעשיות גבול?",
+        "reading": "אור החמה מוצא במקום שאין בו צורך ממילא: רבא אומר שחצר אינה צריכה בדיקה מפני שהעורבין מצויין שם, ואכסדרה לאורה נבדקת. המקרה הוא צדי החדר המואר מארובה. האבוקה משובחת במקום אחר: רבא אומר שהצדיקים בפני השכינה כנר בפני האבוקה, ואבוקה להבדלה מצווה מן המובחר. לבדיקה ארבעה טעמים מעדיפים את הנר: אפשר להכניסו לחורין ולסדקין, אורו לפניו, אינו מבעית, ואורו נמשך בעוד שהאבוקה מיקטף איקטופי."
+      },
+      "revision": "ba389748bf51af3022076d48bc39178baf9fe5099aa4bcbaa90e456c5270e4da",
+      "sources": [
+        {
+          "en": "Pesachim 8a",
+          "he": "פסחים ח׳ א",
+          "url": "https://www.sefaria.org/Pesachim_8a"
+        },
+        {
+          "en": "Pesachim 8b",
+          "he": "פסחים ח׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_8b"
+        }
+      ]
+    },
+    "cycle-15-pesachim-9": {
+      "en": {
+        "discuss": "Why would a duty to follow every weasel have “no end”?",
+        "question": "When does a doubt override something known for certain, and when does it not?",
+        "reading": "The mishnah rules that one need not fear that a weasel dragged ḥametz from house to house or place to place, for then it would be from courtyard to courtyard and city to city without end. The Gemara infers that if one saw it take ḥametz, a search is needed. Why not assume it ate it, as in the rule that a gentile’s dwelling needs a forty-day inspection for a buried fetus except where a weasel or pig can go? Rabbi Zeira distinguishes: a weasel leaves nothing of meat but leaves some of bread."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חובה לעקוב אחר כל חולדה הייתה \"אין לדבר סוף\"?",
+        "question": "מתי ספק מוציא מידי ודאי, ומתי אינו מוציא?",
+        "reading": "המשנה פוסקת שאין חוששין שמא גררה חולדה מבית לבית וממקום למקום, שאם כן מחצר לחצר ומעיר לעיר אין לדבר סוף. הגמרא מדייקת שאם ראה שנטלה, צריך בדיקה. מדוע לא נאמר שאכלתה, כמו בדין שמדור עכו\"ם צריך בדיקה ארבעים יום, וכל מקום שחולדה וחזיר יכולים להלך אינו צריך בדיקה? רבי זירא מבחין: בבשר אינה משיירת, בלחם משיירת."
+      },
+      "revision": "0ee4fb3ef83411d846aba0fdb99e39eb3286452dde3dafaa723b0dadcd657d39",
+      "sources": [
+        {
+          "en": "Pesachim 9a",
+          "he": "פסחים ט׳ א",
+          "url": "https://www.sefaria.org/Pesachim_9a"
+        },
+        {
+          "en": "Pesachim 9b",
+          "he": "פסחים ט׳ ב",
+          "url": "https://www.sefaria.org/Pesachim_9b"
         }
       ]
     },
