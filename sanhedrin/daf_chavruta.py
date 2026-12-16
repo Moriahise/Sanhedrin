@@ -27,6 +27,12 @@ TOPICS = {
 }
 
 
+# A Yerushalmi reference uses a different pagination from the Bavli cycle.
+YERUSHALMI_PREFIX = re.compile(
+    r"(?:\byerushalmi|\bjerusalem talmud|ירושלמי)\s*[,:(]?\s*(?:(?:tractate|מסכת)\s+)?$"
+)
+
+
 def norm(text):
     return MARKS.sub("", unicodedata.normalize("NFKC", text).lower()).replace("־", " ")
 
@@ -100,6 +106,8 @@ class DafMatches:
                 prefix = normalized[max(0,ref.start()-30):ref.start()]
                 suffix = normalized[ref.end():ref.end()+12]
                 if re.match(r"\s*[:.]\s*\d",suffix) or re.search(r"(?:hilchot|hilchos|hilkhot|משנה|הלכות)\s*$",prefix):
+                    continue
+                if YERUSHALMI_PREFIX.search(prefix):
                     continue
                 name,num = ref.groups()
                 value = num.rstrip("ab").translate(str.maketrans('', '', '״"׳\x27'))
