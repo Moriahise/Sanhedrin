@@ -39869,6 +39869,306 @@
         }
       ]
     },
+    "cycle-15-shekalim-11": {
+      "en": {
+        "discuss": "Was a new ramp pride?",
+        "question": "Was a new ramp pride or honor, and how is leftover incense renewed for the new year?",
+        "reading": "Rabbi Ila adds that even proper placement holds back. Rabbi Ḥanina: there is no dispute—the amora’im speak of rites inside the Sanctuary, where its vessels are essential; the Sages of the outer service, where only the basin and its base hold back."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם כבש חדש היה גסות רוח?",
+        "question": "האם כבש חדש היה גסות רוח או סלסול, וכיצד מחדשים את מותר הקטורת לשנה החדשה?",
+        "reading": "רבי אילא בשם רבי שמואל בר נחמן: אף סידור מעכב. רבי חנינא: לא פליגי; הא בעבודות שבפנים, הקטורת והמנורה והלחם והזאה על הפרוכת, שכליהן מעכבין; הא בעבודות שבחוץ, שאין מעכב אלא כיור וכנו."
+      },
+      "revision": "701a0d5539c96d972c3475da60619264946954879cb83f4323e34c83177d6600",
+      "sources": [
+        {
+          "en": "Shekalim 11a",
+          "he": "שקלים י״א א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.4.2.4-3.2"
+        },
+        {
+          "en": "Shekalim 11b",
+          "he": "שקלים י״א ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.4.3.2-4.1"
+        }
+      ]
+    },
+    "cycle-15-shekalim-12": {
+      "en": {
+        "discuss": "Can labor carry sanctity?",
+        "question": "When a person dedicates everything he owns, what goes to the altar and what to the Temple’s upkeep?",
+        "reading": "The Mishna: unspecified consecration goes to Temple upkeep; items fit for communal offerings are given to artisans as wages, says Rabbi Akiva; Ben Azzai: their value is first transferred onto the wage money—labor cannot receive sanctity. Rabbi Yoḥanan: the items are incense ingredients; Rabbi Hoshaya: an Avtinas artisan who received incense as wages."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם מלאכה מקבלת קדושה?",
+        "question": "כשאדם מקדיש את כל נכסיו, מה הולך למזבח ומה לבדק הבית?",
+        "reading": "המשנה: המקדיש נכסיו והיו בהן דברים ראויין לקרבנות ציבור, ינתנו לאומנין בשכרן, דברי רבי עקיבא; בן עזאי: אלא מפרישין מהן שכר האומנין ומחללין על מעות האומנין, שאין מחללין על המלאכה. רבי יוחנן: סממני קטורת; רבי הושעיה: באומן מבית אבטינס שנטל קטורת בשכרו."
+      },
+      "revision": "9070ae1478ea3ae93f7ee72b9029afcd3368a7c4d232efe1531ebc9918649dd5",
+      "sources": [
+        {
+          "en": "Shekalim 12a",
+          "he": "שקלים י״ב א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.4.4.1-5"
+        },
+        {
+          "en": "Shekalim 12b",
+          "he": "שקלים י״ב ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.4.4.5-9"
+        }
+      ]
+    },
+    "cycle-15-shekalim-13": {
+      "ben_yehoyada": {
+        "en": "Shekalim presents Petachyah as someone who opened matters and interpreted them. It illustrates the description with the silent gestures that pointed to a source of barley for the omer. Ben Yehoyada looks closely at the parallel in Menachos. A hand on a roof and a hand on a hut give Petachyah the two elements of the place-name. To account for the plural forms, Ben Yehoyada proposes that the gestures were repeated. In the case of Ein Socher, a single performance would point instead to the singular. He thus gives a separate role to each part of the praise. Petachyah opens the matter by recognizing the signs and interprets it by attending to how they were made.",
+        "he": "בשקלים מתואר פתחיה כמי שהיה פותח דברים ודורשם. הדבר מודגם ברמזים של האילם שהורה מניין להביא שעורים לעומר. בן יהוידע מדקדק במעשה המקביל במנחות. יד על הגג ויד על הצריף נותנות לפתחיה את שני חלקי שם המקום. כדי לבאר כיצד הכיר שהם בלשון רבים, מציע בן יהוידע שהאילם חזר על הרמז. ב״עין סוכר״ נעשה הרמז פעם אחת, ומכאן לשון היחיד. כך הוא מפרש כל חלק מן השבח לעצמו. פתחיה פותח את הדברים בהכרת הרמזים ודורשם מתוך דרך עשייתם.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Menachos, Daf 64b (parallel to Shekalim 13b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת מנחות, דף ס״ד ע״ב (מקבילה לשקלים י״ג ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Menachot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L557"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why should the Temple hold the upper hand?",
+        "question": "Who served the Temple, and what do the generations owe those who came before?",
+        "reading": "Rabbi Yosei: what can neither be offered nor redeemed is holy only in its value—so a consecrated bird is sold, as Rabbi Eliezer says. The group of students cite “any unclean animal of which they may not offer” for Rabbi Shimon; Rabbi Ze’eira reads “offering” to exclude what is fit nowhere, but the following verses on valuation leave the derivation difficult."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יד הקדש על העליונה?",
+        "question": "מי היו הממונים במקדש, ומה חייבים הדורות לראשונים?",
+        "reading": "רבי יוסי: כל דבר שאינו קרב לא הוא ולא דמיו, קדושת דמים הוא; ויפה אמרת, עוף אין לו פדיון. חבורתא בשם רבי יוחנן: ואם כל בהמה טמאה אשר לא יקריבו ממנה קרבן; רבי זעירא: כל שאינו קרב לא כאן ולא במקום אחר, אינו עושה תמורה; והעמיד את הבהמה, קשיא."
+      },
+      "revision": "0dc05db2e20a14d82df3cc532f94af99d2cde490daddc3457cc5e035e13b5d87",
+      "sources": [
+        {
+          "en": "Shekalim 13a",
+          "he": "שקלים י״ג א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.4.4.9-5.1.3"
+        },
+        {
+          "en": "Shekalim 13b",
+          "he": "שקלים י״ג ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.5.1.3-12"
+        }
+      ]
+    },
+    "cycle-15-shekalim-14": {
+      "ben_yehoyada": {
+        "en": "When the replacements for Beis Garmu could not match the quality of their showbread, the family returned for double wages. Ben Yehoyada asks in Yoma why the family delayed returning to sacred service and why the sages went straight to doubling the pay. He reads both decisions as ways of making the event widely known. An ordinary return could have passed unnoticed. The doubled wage would become a matter of conversation, bringing the distinctive result of the family's work and the sages' response into public view. In this reading the family and the sages both seek to publicize the recognition that the work was done for the honor of HaShem.",
+        "he": "לאחר שאומני אלכסנדריה לא הצליחו לעשות את לחם הפנים כבית גרמו, חזרו בני המשפחה לעבודתם בכפל שכר. בן יהוידע שואל ביומא למה עיכבו את חזרתם לעבודת הקודש, ולמה הכפילו חכמים את שכרם מיד. לדבריו, שני הצדדים ביקשו לפרסם את המעשה. חזרה כדרכה הייתה עשויה לעבור בלא שימת לב, ואילו כפל השכר נעשה שיחה בפי הבריות. כך נודעו לרבים תוצאת מלאכתם המיוחדת ודברי החכמים עליה. לפי קריאתו, הן בני המשפחה הן החכמים ביקשו לפרסם את ההכרה שהמלאכה נעשתה לכבוד השם.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 38a (parallel to Shekalim 14a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ל״ח ע״א (מקבילה לשקלים י״ד ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L397"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is God exacting with the righteous?",
+        "question": "Why did Garmu and Avtinas guard their secrets, and how were the Temple’s funds safeguarded?",
+        "reading": "Neḥunya knew which rock held water and how far its fissures ran—yet, Rabbi Eliezer says, his son died of thirst. Rabbi Ḥanina: whoever says God overlooks sin—He is patient but collects. Rabbi Aḥa: “around Him it storms”—God is exact with those near Him to a hair’s breadth. A pious well digger’s daughter was swept away; Rabbi Pineḥas ben Yair: can one who honors his Creator with water be struck by water? She returned safe."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מדקדק הקב״ה עם הצדיקים?",
+        "question": "מדוע שמרו בית גרמו ובית אבטינס את סודם, וכיצד נשמרו כספי המקדש?",
+        "reading": "נחוניה יודע איזה סלע מוציא מים וצינתו עד היכן; רבי אליעזר: ובנו מת בצמא. רבי חנינא: מאן דאמר רחמנא וותרן הוא, יתוותרון בני מעוי, אלא מאריך אפיה וגבי דיליה. רבי אחא: וסביביו נשערה מאד, מדקדק עם סביביו כחוט השערה. חסיד אחד שהיה חופר בורות, ובתו נשטפה בנהר; רבי פנחס בן יאיר: אפשר שהוא מכבד את בוראו במים ומכהו במים? מיד יצאה הבת."
+      },
+      "revision": "d5dd055fd6bbba188a418f3a15671de19f3b5ffe226ef2868a8e5c74d57d73d0",
+      "sources": [
+        {
+          "en": "Shekalim 14a",
+          "he": "שקלים י״ד א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.5.1.12-21"
+        },
+        {
+          "en": "Shekalim 14b",
+          "he": "שקלים י״ד ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.5.1.21-3.2"
+        }
+      ]
+    },
+    "cycle-15-shekalim-15": {
+      "ben_yehoyada": {
+        "en": "Shekalim gives several accounts of the Ark's fate and records a tradition about two arks, one containing the broken tablets. Ben Yehoyada explicitly cites this Yerushalmi in Yoma to explain how the accounts can fit together. He places the second tablets in the Ark that stayed hidden in the Holy of Holies. The other Ark, with the broken tablets, could go to Bavel and later be concealed in the wood chamber. The distinction also helps him explain how Chizkiyahu could show tablets to the Babylonian envoys without entering the Holy of Holies. In his account, the tablets he showed them were the fragments kept elsewhere.",
+        "he": "בשקלים הובאו מסורות שונות על מקום הארון, וגם מסורת על שני ארונות שבאחד מהם היו שברי הלוחות. בן יהוידע מביא במפורש את הירושלמי הזה ביומא כדי ליישב את המסורות. הלוחות השניים היו בארון שנשאר גנוז בקודש הקודשים. הארון האחר, ובו שברי הלוחות, יכול היה לגלות לבבל ולאחר מכן להיגנז בלשכת דיר העצים. ההבחנה מסייעת לו לבאר גם כיצד הראה חזקיהו לוחות לשליחי בבל בלי להיכנס לקודש הקודשים. לפי דרכו, הראה להם את השברים שהוחזקו במקום אחר.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 53b (parallel to Shekalim 15b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף נ״ג ע״ב (מקבילה לשקלים ט״ו ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L560"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why give in secret?",
+        "question": "How is charity given with dignity, and where was the Ark hidden?",
+        "reading": "“So shall be done for each bull, ram, lamb or kid”: no distinction between a calf’s libations and a bull’s, a two-year ram’s and a three-year’s, a ewe’s and a lamb’s, a kid’s and a goat’s. A cheat could match a lost seal a week or half a year later—so day, week, month and watch were all written, leaving no matching day."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לתת בסתר?",
+        "question": "כיצד נותנים צדקה בכבוד, והיכן נגנז הארון?",
+        "reading": "ככה יעשה לשור האחד או לאיל האחד או לשה בכבשים או בעזים: לא חילקה תורה בין נסכי עגל לנסכי פר, בין איל בן שתים לבן שלוש, בין רחל לכבשה, בין גדי לעז. ויזווג? שם משמר; ויזווג לחצי שנה? שם יום ושם שבוע ושם חדש, ואין לך יום שיזדווג לו."
+      },
+      "revision": "204e534bc40e16bffd452ef493590647d2cd6c73d3679d8b0eab6b710e2ddf9f",
+      "sources": [
+        {
+          "en": "Shekalim 15a",
+          "he": "שקלים ט״ו א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.5.3.2-4.10"
+        },
+        {
+          "en": "Shekalim 15b",
+          "he": "שקלים ט״ו ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.5.4.10-6.1.5"
+        }
+      ]
+    },
+    "cycle-15-shekalim-16": {
+      "ben_yehoyada": {
+        "en": "Shekalim establishes the practice of anointing kings at a spring from David's instruction to bring Shlomo down to Gichon. Ben Yehoyada explains the same teaching in Horayos through a numerical feature of the word mayim. The letters added when writing out the names of its letters have the same numerical value as mayim itself. The operation can be repeated, suggesting continuity across generations, as water continues to flow from the spring. He also hears in the particular name Gichon an echo of the goring horns associated with Ephraim. The place of Shlomo's anointing thus carries both the wish for continuity and a hint to the future division of his kingdom.",
+        "he": "בשקלים נלמדת משיחת המלכים על המעיין מציווי דוד להוריד את שלמה אל הגיחון. בן יהוידע מבאר את המאמר המקביל בהוריות על דרך הגימטרייה של ״מים״. אותיות המילוי שבשמות אותיות ״מים״ עולות כמניין ״מים״ עצמן, וגם במילוי הבא חוזר אותו החשבון. כדרך שמי המעיין נמשכים, כך מרמז הדבר על המשך המלכות מדור לדור. בשם ״גיחון״ הוא שומע גם לשון נגיחת הקרניים המיוחסות לאפרים. נמצא שבמקום משחת שלמה מצטרפים ברכת ההמשכיות ורמז לחלוקת מלכותו העתידה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Horayos, Daf 12a (parallel to Shekalim 16a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת הוריות, דף י״ב ע״א (מקבילה לשקלים ט״ז ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Horayot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L118"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why hide the Ark?",
+        "question": "What was hidden with the Ark, and how did the tablets and the Torah fit within it?",
+        "reading": "The Sages read the “booths” as a temporary dwelling before the Temple was built. With the Ark were hidden the jar of manna, the flask of anointing oil, Aaron’s staff with its blossoms, and the Philistines’ box of gold. Josiah hid it, reading “the Lord will bring you and your king to a nation you have not known,” and told the Levites: it shall no longer be a burden on your shoulders."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גנזו את הארון?",
+        "question": "מה נגנז עם הארון, וכיצד שכנו בו הלוחות והתורה?",
+        "reading": "ורבנן: סוכה, תקרה, שעדיין לא נבנה הבית. עם הארון נגנז צלוחית המן, וצלוחית שמן המשחה, ומקלו של אהרן ושקדיה ופרחיה, וארגז ששלחו פלשתים דורון. ומי גנזו? יאשיהו, ראה שכתוב יולך ה׳ אותך ואת מלכך, עמד וגנזו; תנו את ארון הקודש בבית, אין לכם משא בכתף."
+      },
+      "revision": "8b4c6304dbfb4899d7142a1d5981093be73bdbe03494360f2077554236239839",
+      "sources": [
+        {
+          "en": "Shekalim 16a",
+          "he": "שקלים ט״ז א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.6.1.5-11"
+        },
+        {
+          "en": "Shekalim 16b",
+          "he": "שקלים ט״ז ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.6.1.11-2.1"
+        }
+      ]
+    },
+    "cycle-15-shekalim-17": {
+      "ben_yehoyada": {
+        "en": "Shekalim describes the marble table at the entrance of the sanctuary where the incoming showbread was placed. Its discussion also raises silver and relates that the bread was still warm when removed a week later. Ben Yehoyada uses the corresponding account of the tables in Tamid while interpreting the miracle in Yoma. The marble table lets him distinguish the bread's ordinary staging after baking from its placement on the table within the sanctuary. He argues that the miraculous warmth began with the latter placement on Shabbos. The distinction gives the outer table an important role in his explanation. The warmth was an effect of the bread's arrangement inside, separate from the heat of baking.",
+        "he": "בשקלים מתואר שולחן השיש בפתח ההיכל שעליו הניחו את לחם הפנים בכניסתו. הגמרא דנה גם בשולחן של כסף ומזכירה את הנס שהלחם יצא חם לאחר שבוע. בן יהוידע מביא ביומא את תיאור השולחנות המקביל בתמיד, ומבחין בין הנחת הלחם לאחר האפייה בפתח ובין סידורו על השולחן שבהיכל. לדבריו, החום של נס התחיל בשעה שסידרוהו בפנים בשבת. כך לשולחן שבפתח תפקיד בביאורו, שהרי הוא מברר שהחום הניסי בא בסידור הלחם בהיכל, בפני עצמו מחום האפייה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 21a (parallel to Shekalim 17b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף כ״א ע״א (מקבילה לשקלים י״ז ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L212"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why seal the breaches with bowing?",
+        "question": "What will the waters from the Temple bring, and why not rely on a miracle?",
+        "reading": "Rabbi Eliezer ben Ya’akov: the Gate of Water, for water will trickle from it and flow out under the threshold. North: the Gate of Jeconiah, through which he went into exile, the Gate of the Offering, the Gate of Women for laying hands, the Gate of Song; east: the Gate of Nicanor with two wickets; two unnamed in the west. For the Sages’ seven gates, the prostrations faced thirteen breaches in the lattice the Greeks made and the Hasmoneans sealed."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע השתחוו כנגד הפרצות?",
+        "question": "מה יביאו המים היוצאים מן המקדש, ומדוע אין מזכירין מעשה נסים?",
+        "reading": "רבי אליעזר בן יעקב: שבו המים מפכים, ועתידין להיות יוצאין מתחת מפתן הבית. צפוניים: שער יכניה, שבו יצא יכניה בגלותו, שער הקרבן, שער הנשים, שער השיר; מזרחי: שער ניקנור, ושני פשפשין; ושנים במערב שלא היה להם שם. לרבנן, כנגד שלוש עשרה פרצות שפרצו מלכי יון בסורג, וגדרום בית חשמונאי וגזרו כנגדן שלוש עשרה השתחוויות."
+      },
+      "revision": "624423e0a2815f3a2a820a60bcf4fff0f7de1d7b1995dd0fdeceb1187bb2144f",
+      "sources": [
+        {
+          "en": "Shekalim 17a",
+          "he": "שקלים י״ז א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.6.2.1-7"
+        },
+        {
+          "en": "Shekalim 17b",
+          "he": "שקלים י״ז ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.6.2.7-3.3"
+        }
+      ]
+    },
+    "cycle-15-shekalim-18": {
+      "ben_yehoyada": {
+        "en": "Shekalim places the table on the north side of the sanctuary and the menorah opposite it on the south. Ben Yehoyada explains what the parallel in Menachos can learn from that arrangement. He compares it with a person who would keep a dining table near his place and set the lamp where its light is needed. He also pictures what would happen if the menorah stood on the north, aligned with the opening through which the Kohen Gadol enters. Its light could then pass within the curtain. The actual arrangement gives him a way to understand the Gemara's teaching that the bread and lamp supply neither food nor light to HaShem.",
+        "he": "בשקלים השולחן נתון בצפון ההיכל והמנורה כנגדו בדרום. בן יהוידע מבאר מה למדה הסוגיה המקבילה במנחות מסידור זה. הוא משווה אותו למנהג האדם המקרב את השולחן למקום הסבתו ומניח את הנר במקום הצריך לאורו. עוד הוא מצייר מה היה אילו עמדה המנורה בצפון כנגד פתח כניסת הכהן הגדול. אז היה האור נכנס דרך פתח הפרוכת לפנים. בסידור שבפועל הוא מבאר אפוא את דברי הגמרא שאין השולחן והמנורה באים לספק להקב״ה אכילה או אורה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Menachos, Daf 86b (parallel to Shekalim 18a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת מנחות, דף פ״ו ע״ב (מקבילה לשקלים י״ח ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Menachot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L733"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why light only Moses’ menorah?",
+        "question": "What was each collection horn for, and how is an unspecified pledge measured?",
+        "reading": "A baraita: the table stood two and a half cubits from the north wall, the menorah opposite in the south, the golden altar between them slightly outward. Solomon made ten menorahs, five on each side of Moses’; only Moses’ was lit—Rabbi Yosei son of Rabbi Yehuda: all of them. Solomon refined a thousand talents of gold until one remained; Moses’ menorah, a dinar over, was refined eighty times and lost nothing, being pure."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הדליקו רק במנורת משה?",
+        "question": "לשם מה היה כל שופר, וכיצד משערים נדר סתום?",
+        "reading": "ברייתא: שולחן נתון בצפון, משוך מן הכותל שתי אמות ומחצה, ומנורה כנגדו בדרום, ומזבח הזהב באמצע. עשר מנורות עשה שלמה, חמש מימין מנורתו של משה וחמש משמאל; ולא היה מדליק אלא בשל משה; רבי יוסי בר רבי יהודה: בכולן. אלף ככרי זהב הכניס שלמה לכור עד שהעמידן על ככר; מנורה של משה יתירה דינר, הכניסוה שמונים פעם ולא חסרה כלום."
+      },
+      "revision": "b86d8ade26c20643a5b4e890a8f5b4f2692a4b196423183897bf3dc34f44f18d",
+      "sources": [
+        {
+          "en": "Shekalim 18a",
+          "he": "שקלים י״ח א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.6.3.3-4.2"
+        },
+        {
+          "en": "Shekalim 18b",
+          "he": "שקלים י״ח ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.6.4.2-7"
+        }
+      ]
+    },
+    "cycle-15-shekalim-19": {
+      "en": {
+        "discuss": "Why put the horns in a circle?",
+        "question": "How is found money or meat classified, by nearness or by majority?",
+        "reading": "The school of Rabbi Yishmael: “they made one chest,” placed in the Sanctuary with a hole in its lid; Rav Ḥuna: it was later set outside the gate for those impure who could not enter. Rabbi Ḥanina: two—one whose funds repaired the House and made no vessels, and one from which vessels were made."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע השופרות כבוכליאר?",
+        "question": "כיצד קובעים את דין מעות ובשר שנמצאו, לפי קרוב או לפי רוב?",
+        "reading": "דבי רבי ישמעאל: ויעשו ארון אחד, ויקב חור בדלתו; והכתיב ויתנהו בשער בית ה׳ חוצה? רב הונא: מפני טמאי מתים. רבי חנינא: שתי נדבות היו, אך לא יעשה בית ה׳ ספות כסף, לבדק הבית; ויעשהו כלים לבית ה׳, לכלים."
+      },
+      "revision": "3db8360df73a636b3b9c776695bde9782be187cb13b9ac5da990e4b30df84247",
+      "sources": [
+        {
+          "en": "Shekalim 19a",
+          "he": "שקלים י״ט א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.6.4.7-7.2.1"
+        },
+        {
+          "en": "Shekalim 19b",
+          "he": "שקלים י״ט ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.2.1-7"
+        }
+      ]
+    },
     "cycle-15-shekalim-2": {
       "ben_yehoyada": {
         "en": "Shekalim opens with the announcement on the first of Adar. The parallel in Megillah reads the timing as a kind of precedence: Israel's shekalim came before Haman's offer of silver. Ben Yehoyada asks how that comparison can work when Israel's contribution amounts, in his reckoning, to a hundred talents and Haman offers ten thousand. He answers with the blessing in Vayikra that a hundred of Israel will pursue ten thousand. The ratio expresses what a contribution can count for, even when its weight is much less. On his reading, the money collected at the opening of Adar can stand against the larger sum without being its equal on the scales.",
@@ -39903,6 +40203,95 @@
           "en": "Shekalim 2b",
           "he": "שקלים ב׳ ב",
           "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.1.1.5-10"
+        }
+      ]
+    },
+    "cycle-15-shekalim-20": {
+      "en": {
+        "discuss": "When may a finder keep an object?",
+        "question": "What did the court institute so that offerings would not be lost, and who owns a found object?",
+        "reading": "Rav saw Babylonians lenient with lost meat and was strict: a man rinsing his hat dropped kosher meat and found a piece there later—the river may have swapped it; a kite snatched meat and dropped a piece—perhaps another. Wineskins swept away by the Gina’ei river were permitted if Jewish dealers knew their knots; a jug in the council synagogue, if Jewish markers knew their marks."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מתי המוצא זוכה?",
+        "question": "מה התקינו בית דין כדי שלא יאבדו קרבנות, ולמי שייכת מציאה?",
+        "reading": "רב נחת לתמן וחמא דקילין, ואחמר עליהון: ההוא גברא דבעי משזגא אסקופתיה, נפל בשר, וחזר ואשכח; אסור, שמא נהרא אייתיה אחרינא. דייתא נסבת בשר וטלקת; אסור. נהרא דגינאי שטף נודות, רבי יצחק בר אלעזר: יבואו תגרין ישראל ויכירו קשריהן; קנקנה בכנישתא דבולי, רבי ירמיה: יבואו רושמין ויכירו."
+      },
+      "revision": "ed3e0d14913c829471a329cab9bb72a0539aaddea49a6183d1ef1b35327ab499",
+      "sources": [
+        {
+          "en": "Shekalim 20a",
+          "he": "שקלים כ׳ א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.2.7-3.2"
+        },
+        {
+          "en": "Shekalim 20b",
+          "he": "שקלים כ׳ ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.3.2-7"
+        }
+      ]
+    },
+    "cycle-15-shekalim-21": {
+      "ben_yehoyada": {
+        "en": "Shekalim calls the immense figure associated with making the curtain an exaggeration and compares it to the number of measures said to accumulate on the altar. Ben Yehoyada explains the parallel principle in Chullin. A phrase can be deliberately expansive on the surface, where it works like a mashal, and still be precise in what it conveys on the level of sod. His wordplay divides havai into havei yod, bring the letter yod. Because that letter represents sod in his account of the four levels of interpretation, the name given to the exaggeration also invites the reader to ask why those particular words or numbers were chosen.",
+        "he": "בשקלים נקרא המספר המופלג שנאמר בעשיית הפרוכת גוזמה, והגמרא משווה אותו למספר שנאמר על מה שהצטבר במזבח. בן יהוידע מבאר את הכלל המקביל בחולין. לשון עשויה להיות מופלגת בפשוטה, שבו היא כמשל, ובה בעת מדויקת בכוונתה על דרך הסוד. הוא מחלק את ״הבאי״ ל״הבא יו״ד״. לפי סדר ארבע דרכי הפירוש שהוא מביא, היו״ד רומזת לסוד. נמצא שלשון ״הבאי״ עצמה מזמינה לעיין מדוע בחרו לומר דווקא אותן מילים או לנקוט אותו מספר.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Chullin, Daf 90b (parallel to Shekalim 21b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת חולין, דף צ׳ ע״ב (מקבילה לשקלים כ״א ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Chullin%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L767"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why restore a lapsed decree?",
+        "question": "How is the purity of found things in Jerusalem judged, and what was the curtain like?",
+        "reading": "Rabbi Yoḥanan: by Torah law the griddle-cakes come from the public when the High Priest dies; the Sages so ordained lest one think of his heirs. A whole tenth is brought morning and again evening—“perpetually.” Must the three log of oil and the frankincense be doubled too? Proofs from the general meal-offering and the daily offering are rejected; the doubt remains."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע החזירו לדבר תורה?",
+        "question": "כיצד דנים בטהרת דברים שנמצאו בירושלים, ומה היה טיבה של הפרוכת?",
+        "reading": "רבי יעקב בר אחא בשם רבי יוחנן: דבר תורה משל ציבור, חק עולם; ושלא תאמר משל יורשין, התקינו. שלימה בבוקר ושלימה בערב, מנחה תמיד. שלושת לוגין של שמן, ושני קמצים של לבונה, כפולין? רבי יוסי ורבי חזקיה מביאים ראיות, ונדחו, דתמן הוא צריך ליה."
+      },
+      "revision": "46fe6a9e5a0a9304846ef2836a1aa7f73c161af72cb88ada95f048cc1ab294d4",
+      "sources": [
+        {
+          "en": "Shekalim 21a",
+          "he": "שקלים כ״א א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.3.7-8.1.1"
+        },
+        {
+          "en": "Shekalim 21b",
+          "he": "שקלים כ״א ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.8.1.1-3.1"
+        }
+      ]
+    },
+    "cycle-15-shekalim-22": {
+      "en": {
+        "discuss": "Why does the place of impurity matter?",
+        "question": "Where is impure holy meat burned, and which mitzvot apply without the Temple?",
+        "reading": "Beit Shammai: impure most-holy meat is burned inside, except primary impurity contracted outside; Beit Hillel: outside, except secondary impurity inside. Rabbi Elazar: primary impurity outside, secondary inside, wherever it occurred; Rabbi Akiva: where it became impure, there it is burned."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מקום הטומאה קובע?",
+        "question": "היכן שורפים בשר קדשים שנטמא, ואילו מצוות נוהגות שלא בפני הבית?",
+        "reading": "בית שמאי: הכל נשרף בפנים, חוץ משנטמא באב הטומאה בחוץ; בית הלל: הכל נשרף בחוץ, חוץ משנטמא בולד הטומאה בפנים. רבי אלעזר: את שנטמא באב הטומאה, בין בפנים בין בחוץ, ישרף בחוץ; בולד הטומאה, ישרף בפנים. רבי עקיבא: מקום טומאתו שם שריפתו."
+      },
+      "revision": "baa1fdbca588f2a5f6fc24de448d4703633e1e448bc6dad3ba3a3c4988a16ee7",
+      "sources": [
+        {
+          "en": "Shekalim 22a",
+          "he": "שקלים כ״ב א",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.8.3.1-4.4"
+        },
+        {
+          "en": "Shekalim 22b",
+          "he": "שקלים כ״ב ב",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.8.4.4"
         }
       ]
     },
@@ -41329,6 +41718,1743 @@
           "en": "Shevuot 9b",
           "he": "שבועות ט׳ ב",
           "url": "https://www.sefaria.org/Shevuot_9b"
+        }
+      ]
+    },
+    "cycle-15-yoma-10": {
+      "ben_yehoyada": {
+        "en": "The Gemara says that the Shechinah dwells in the tents of Shem. Following Rashi's identification with the First Temple built by Shlomo, Ben Yehoyada asks why tents is plural. He identifies two places within that sanctuary where the Divine Presence was manifest. One was over the Aron in the Holy of Holies. The other was at the altar, where fire descended from heaven. The single sanctuary could thus be called tents because it contained both manifestations. He adds that these two signs were absent in the Second Temple. The plural lets the verse describe the character of the First Temple as well as identifying whose descendant built it.",
+        "he": "הגמרא אומרת שהשכינה שורה באוהלי שם. בעקבות רש״י, המעמיד את הדברים בבית ראשון שבנה שלמה, שואל בן יהוידע למה נאמר ״אוהלי״ בלשון רבים. לדבריו, היו בבית ראשון שני מקומות שבהם ניכרה השראת השכינה. האחד על הארון בקודש הקודשים, והשני על המזבח שירדה עליו אש מן השמים. שני גילויים אלו היו בתוך מקדש אחד, ועל שמם באה לשון רבים. עוד הוא מציין ששניהם חסרו בבית שני. כך מתארת לשון ״אוהלי״ את מעלת הבית הראשון, מלבד הרמז לייחוסו של מי שבנה אותו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 10a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף י׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L99"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the Divine Presence rest only in the tents of Shem?",
+        "question": "What makes a dwelling a home, and why did the chamber of the councillors alone have a mezuzah?",
+        "reading": "Though God enlarged Japheth, the Divine Presence rests only in the tents of Shem; and the Persians, who built the Second Temple, come from Japheth. Rav Yosef teaches the identifications of the sons of Japheth, among them Tiras as Persia, and of the cities of Nimrod and of Ashur, where Nineveh is the great city, as in Jonah. The giants Aḥiman, Sheshai and Talmai are explained by their names and the cities they built."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין השכינה שורה אלא באהלי שם?",
+        "question": "מה הופך מגורים לבית, ומדוע רק לשכת פרהדרין הייתה בה מזוזה?",
+        "reading": "אף על גב ד\"יפת אלהים ליפת\", אין השכינה שורה אלא באהלי שם; ופרסאים, שבנו את המקדש השני, מיפת קאתו. רב יוסף שונה את זיהוי בני יפת, ובהם תירס זו פרס, ואת ערי נמרוד ואשור, ונינוה היא העיר הגדולה, כביונה. הענקים אחימן, ששי ותלמי מתבארים בשמותיהם ובערים שבנו."
+      },
+      "revision": "52933a01347ffd62d4aad9c87ff968ae08282290cb278374137513073bb5ab80",
+      "sources": [
+        {
+          "en": "Yoma 10a",
+          "he": "יומא י׳ א",
+          "url": "https://www.sefaria.org/Yoma_10a"
+        },
+        {
+          "en": "Yoma 10b",
+          "he": "יומא י׳ ב",
+          "url": "https://www.sefaria.org/Yoma_10b"
+        }
+      ]
+    },
+    "cycle-15-yoma-11": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada notices that the two lists on the daf reverse the order of a jointly owned house and a woman's house. For mezuzah, joint ownership is the more surprising case. The partners put one mezuzah on the doorway, and the question is how a shared act fulfills the obligation for the people who share it. A sole owner performs a complete act by putting up one mezuzah. For house afflictions, Ben Yehoyada locates the greater novelty elsewhere. He explains why an owner might have a plausible reason for limiting whom she lends her things to, and why that still leaves room to lend. The two lists change order according to the particular question each law raises.",
+        "he": "בן יהוידע מבחין שסדר בית האישה ובית השותפים מתחלף בין שתי הרשימות שבדף. במזוזה החידוש גדול יותר בבית השותפים. הם קובעים מזוזה אחת בפתח, ויש לשאול כיצד מעשה משותף זה מקיים את חובת כולם. בעלת בית יחידה מקיימת מעשה מצווה שלם במזוזה אחת. בנגעי בתים החידוש הגדול יותר הוא בבית האישה. בן יהוידע מבאר מדוע יכולה בעלת הבית לטעון טעם לצמצום מעגל השואלים את כליה, וכיצד עדיין יש בידה להשאיל. נמצא שסדר הרשימות משתנה לפי החידוש המיוחד שבכל דין.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 11b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף י״א ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L116"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did danger outweigh the obligation of the mezuzah in Meḥoza?",
+        "question": "Which doorways require a mezuzah, and what defines a house for it?",
+        "reading": "A baraita: no gate there had a mezuzah except the Nikanor gate, inside which was the chamber of the councillors. Is it the Rabbis, since for Rabbi Yehuda it would be a decree on a decree? Even Rabbi Yehuda may hold it is all one decree. “Your gates” includes gates of houses, courtyards, provinces and cities. Abaye asked why the gates of Meḥoza had none; they strengthen the prison fort, which itself has a guard’s dwelling. Abaye answers: because of danger."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הסכנה גברה על חובת המזוזה במחוזא?",
+        "question": "אילו פתחים חייבים במזוזה, ומה מגדיר בית לעניין זה?",
+        "reading": "ברייתא: כל השערים שהיו שם לא היה להם מזוזה חוץ משער ניקנור, שלפנים ממנו לשכת פרהדרין. לימא רבנן היא, שלרבי יהודה הייתה גזירה לגזירה? אפילו תימא רבי יהודה, כולה חדא גזירה היא. \"בשעריך\" כולל שערי בתים, חצרות, מדינות ועיירות. אביי שאל מדוע לשערי מחוזא אין מזוזה; הם חיזוק לאקרא דכובי, שגם בה דירה לשומר. אביי משיב: משום סכנה."
+      },
+      "revision": "3b6472a03ae45bd93bc805f711c8658f1df465da5fe1a84c84bbc05b69833b66",
+      "sources": [
+        {
+          "en": "Yoma 11a",
+          "he": "יומא י״א א",
+          "url": "https://www.sefaria.org/Yoma_11a"
+        },
+        {
+          "en": "Yoma 11b",
+          "he": "יומא י״א ב",
+          "url": "https://www.sefaria.org/Yoma_11b"
+        }
+      ]
+    },
+    "cycle-15-yoma-12": {
+      "ben_yehoyada": {
+        "en": "Binyamin yearned for the strip associated with the altar and was rewarded by becoming host to the Divine Presence. Ben Yehoyada asks what that reward added, if the Holy of Holies and the Aron were already destined to stand in his portion. He reads the reward as continuity across the Temples. After the desecration of the First Temple one might have expected the site of its innermost chambers to change. In his account, Binyamin's longing earned him the continued presence of the Holy of Holies in his portion, in the Second Temple as well as in the future Temple. The reward concerns the endurance of the privilege granted to him.",
+        "he": "בנימין הצדיק הצטער על הרצועה הנוגעת למקום המזבח וזכה להיעשות אושפיזכן לשכינה. בן יהוידע שואל מה נוסף בשכר זה, והרי קודש הקודשים והארון כבר היו מיועדים לחלקו. הוא מפרש שהשכר הוא ההמשכיות מבית לבית. אחרי חילול ההיכל בבית ראשון היה מקום לצפות שישתנה מקום החלקים הפנימיים של המקדש. בזכות צערו של בנימין נשאר קודש הקודשים בחלקו גם בבית שני וגם בבית העתיד. שכרו נוגע אפוא לקיומה המתמיד של הזכות שכבר ניתנה לו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 12a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף י״ב ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L122"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did Binyamin merit to host the Divine Presence?",
+        "question": "How is a substitute high priest inaugurated, and what becomes of him when the first returns?",
+        "reading": "A baraita: “your holding” becomes impure with plague-marks, but Jerusalem does not; Rabbi Yehuda says he heard only of the place of the Temple. They dispute whether Jerusalem was divided among the tribes, as tannaim dispute: in Judah’s portion were the Temple Mount, chambers and courtyards, in Binyamin’s the hall, sanctuary and Holy of Holies, and a strip from Judah’s portion entered Binyamin’s with the altar built on it. Binyamin the righteous longed to absorb it every day, and so merited to host the Divine Presence."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע זכה בנימין להיות אושפיזכן לגבורה?",
+        "question": "כיצד מחנכים כהן גדול מחליף, ומה דינו כשהראשון חוזר?",
+        "reading": "ברייתא: \"אחוזתכם\" מיטמאה בנגעים, ואין ירושלים מיטמאה בנגעים; רבי יהודה אומר אני לא שמעתי אלא מקום המקדש בלבד. נחלקו אם ירושלים נתחלקה לשבטים, כמחלוקת תנאים: בחלקו של יהודה הר הבית, הלשכות והעזרות, ובחלקו של בנימין אולם, היכל ובית קודשי הקודשים, ורצועה יצאה מחלקו של יהודה ונכנסה לחלקו של בנימין ובה מזבח בנוי. בנימין הצדיק היה מצטער עליה לבלעה בכל יום, ולפיכך זכה ונעשה אושפיזכן לגבורה."
+      },
+      "revision": "411832845bffcf8fc5ee3fa6bdbdeba7470fb16c706be4c96785f01d64f5f25e",
+      "sources": [
+        {
+          "en": "Yoma 12a",
+          "he": "יומא י״ב א",
+          "url": "https://www.sefaria.org/Yoma_12a"
+        },
+        {
+          "en": "Yoma 12b",
+          "he": "יומא י״ב ב",
+          "url": "https://www.sefaria.org/Yoma_12b"
+        }
+      ]
+    },
+    "cycle-15-yoma-13": {
+      "en": {
+        "discuss": "Why are the Rabbis concerned for impurity but not for death?",
+        "question": "How can the high priest be prepared with a second wife without having two houses?",
+        "reading": "Rabbi Yoḥanan rules as Rabbi Yosei, and Rabbi Yosei agrees that if the second served, his service is valid. Rav Yehuda in Rav’s name adds that if the first died, the second returns to his service; one might have thought he had been a rival during the first’s life, so it was needed. Why do the Rabbis, who worry about disqualification, not worry about death? Impurity is common, death is not."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבנן חוששים לטומאה ולא למיתה?",
+        "question": "כיצד אפשר להתקין לכהן הגדול אישה שנייה מבלי שיהיו לו שני בתים?",
+        "reading": "רבי יוחנן פוסק כרבי יוסי, ומודה רבי יוסי שאם עבר ועבד עבודתו כשרה. רב יהודה אמר רב מוסיף שאם מת ראשון השני חוזר לעבודתו; מהו דתימא הוויא ליה צרה מחיים, קמשמע לן. ולמה רבנן, החוששים לפסול, אינם חוששים למיתה? טומאה שכיחא, מיתה לא שכיחא."
+      },
+      "revision": "0e919eb1eb530cf872fbab20c025c3d917a0d6e05a53d570ec2fe79482c7c25d",
+      "sources": [
+        {
+          "en": "Yoma 13a",
+          "he": "יומא י״ג א",
+          "url": "https://www.sefaria.org/Yoma_13a"
+        },
+        {
+          "en": "Yoma 13b",
+          "he": "יומא י״ג ב",
+          "url": "https://www.sefaria.org/Yoma_13b"
+        }
+      ]
+    },
+    "cycle-15-yoma-14": {
+      "en": {
+        "discuss": "Why does Rava distinguish between Yom Kippur and other days regarding eating?",
+        "question": "How can the high priest serve during the seven days while being sprinkled, and which comes first, incense or lamps?",
+        "reading": "Rava explains “all day” that he does not serve all day, a decree lest he eat. Rav Adda bar Ahava objects: Rabbi Yehuda prepares another wife lest his wife die, and then he would serve without a decree. Rava answers: on Yom Kippur no one eats, so he too will not come to eat, but here everyone eats. And would mourning even apply to him, since she was divorced? Though mourning does not apply, is he not distracted?"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבא מבחין בין יום הכיפורים לשאר ימים לעניין אכילה?",
+        "question": "כיצד יכול הכהן הגדול לעבוד בשבעת הימים בעודו מוזה, ומה קודם, הקטורת או הנרות?",
+        "reading": "רבא מפרש \"כל היום\" שאינו עובד כל היום, גזירה שמא יאכל. רב אדא בר אהבה מקשה: רבי יהודה מתקין אישה אחרת שמא תמות אשתו, ואז היה עובד בלא גזירה. רבא משיב: ביום הכיפורים כולי עלמא לא אכלי, והוא נמי לא אתי למיכל, אבל הכא כולי עלמא אכלי. וכי חלה עליו אנינות, והרי מגורשת היא? נהי דאנינות לא חייל עליה, אטרודי מי לא מיטריד?"
+      },
+      "revision": "00fa93922dce8419c253aaa23be86718b53f3cbbd1a9d2cd5fc04dad551a6949",
+      "sources": [
+        {
+          "en": "Yoma 14a",
+          "he": "יומא י״ד א",
+          "url": "https://www.sefaria.org/Yoma_14a"
+        },
+        {
+          "en": "Yoma 14b",
+          "he": "יומא י״ד ב",
+          "url": "https://www.sefaria.org/Yoma_14b"
+        }
+      ]
+    },
+    "cycle-15-yoma-15": {
+      "ben_yehoyada": {
+        "en": "In establishing the order of the incense and the lamps, Yoma cites the teaching that the Menorah's service is valid from evening to morning. Ben Yehoyada explains the teaching in Menachos by reading the Menorah as a sign of Torah. Night is a time when a person can be free of ordinary business and give an undivided mind to study. He finds that idea in the words from evening to morning. The numerical value of boker exceeds that of erev by thirty, the value of lamed, whose name points to learning. The duration of the lamps' service thus becomes a hint to what a person can do with those hours.",
+        "he": "בקביעת סדר הקטורת והנרות מביאה יומא את המאמר שעבודת המנורה כשרה מערב עד בוקר. בן יהוידע מבאר את המאמר במנחות על פי היות המנורה רמז לתורה. בלילה אדם פנוי יותר מעסקיו ויכול לתת דעתו ללימוד. לכך הוא מוצא רמז בלשון ״מערב עד בקר״. ההפרש בין ״ערב״ ל״בקר״ בגימטרייה הוא שלושים, כמניין למ״ד הרומזת ללימוד. נמצא שמשך עבודת הנרות מורה גם על מה שיכול אדם לעשות באותן שעות.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Menachos, Daf 89a (parallel to Yoma 15a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת מנחות, דף פ״ט ע״א (מקבילה ליומא ט״ו ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Menachot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L754"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why may incense be burned while the lamps are being prepared?",
+        "question": "How are the mishnayot of the order of the day aligned, and why are the goat’s blood placements turned to the right?",
+        "reading": "The Rabbis read: at the time of preparing, burn incense, for otherwise in the afternoon, “when Aaron lights the lamps at dusk he shall burn it,” one would light first and then burn; yet “from evening to morning” teaches the lamp needs a measure to burn all night, and no other service is valid from evening to morning. So at the time of lighting, burn incense, and so too at preparing. Abba Shaul answers that there it is different, since “it” is written."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אפשר להקטיר קטורת בעידן הטבת הנרות?",
+        "question": "כיצד מתיישבות משניות סדר היום, ומדוע מתנות הדם פונות לימין?",
+        "reading": "רבנן דורשים: בעידן הטבה תהא מקטר קטורת, שאם לא כן גם בין הערביים, \"ובהעלות אהרן את הנרות בין הערביים יקטירנה\", היה מדליק ברישא והדר מקטיר; והרי \"מערב עד בוקר\" מלמד תן לה מדתה שתהא דולקת כל הלילה, ואין עבודה כשרה מערב עד בוקר אלא זו. אלא בעידן הדלקה תהא מקטר, והכא נמי בעידן הטבה. ואבא שאול משיב שאני התם דכתיב \"אותו\"."
+      },
+      "revision": "66b4af58808a6421d54454670f4eadbdbc7b3e1188469aa865e7e18c3fc80cf5",
+      "sources": [
+        {
+          "en": "Yoma 15a",
+          "he": "יומא ט״ו א",
+          "url": "https://www.sefaria.org/Yoma_15a"
+        },
+        {
+          "en": "Yoma 15b",
+          "he": "יומא ט״ו ב",
+          "url": "https://www.sefaria.org/Yoma_15b"
+        }
+      ]
+    },
+    "cycle-15-yoma-16": {
+      "en": {
+        "discuss": "Why were the defiled altar stones hidden rather than destroyed?",
+        "question": "Whose view does the tractate of measurements follow, and where did the altar stand?",
+        "reading": "The baraita continues: the southwest chamber held the lambs, the southeast was where they made the showbread, in the northeast the Hasmoneans hid the altar stones that the idolatrous kings had defiled, and from the northwest one descended to the place of immersion. Later authorities discuss burying holy objects from this hiding, but the daf speaks of the chambers."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נגנזו אבני המזבח המשוקצות ולא הושמדו?",
+        "question": "כשיטת מי הולכת מסכת מידות, והיכן עמד המזבח?",
+        "reading": "הברייתא ממשיכה: מערבית דרומית לשכת טלי קרבן, דרומית מזרחית היא לשכה שהיו עושים בה לחם הפנים, מזרחית צפונית בה גנזו בית חשמונאי אבני מזבח ששקצום מלכי עובדי כוכבים, וצפונית מערבית בה יורדים לבית הטבילה. פוסקים מאוחרים דנים בגניזת חפצי קדושה מתוך גניזה זו, אך הדף מדבר על הלשכות."
+      },
+      "revision": "f0a2e1a03edb522ae59de91fdadc81ca8aad0bc0aac4cbc531213ac34be19dff",
+      "sources": [
+        {
+          "en": "Yoma 16a",
+          "he": "יומא ט״ז א",
+          "url": "https://www.sefaria.org/Yoma_16a"
+        },
+        {
+          "en": "Yoma 16b",
+          "he": "יומא ט״ז ב",
+          "url": "https://www.sefaria.org/Yoma_16b"
+        }
+      ]
+    },
+    "cycle-15-yoma-17": {
+      "en": {
+        "discuss": "Why does the measurement of the altar decide the author of Middot?",
+        "question": "Where was the chamber of lambs, and how does the high priest take a portion first?",
+        "reading": "Since most of the altar stands in the south, the altar cannot be in the middle, and the Gemara concludes that Middot is Rabbi Eliezer ben Yaakov. The view of Rabbi Yehuda therefore cannot underlie the description of the courtyard, and the contradiction on the chambers must be resolved another way."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מידת המזבח מכריעה את בעל מידות?",
+        "question": "היכן הייתה לשכת הטלאים, וכיצד נוטל הכהן הגדול חלק בראש?",
+        "reading": "מאחר שרובא דמזבח בדרום קאי, אין המזבח באמצע, והגמרא מסיקה שמידות רבי אליעזר בן יעקב היא, שמע מינה. לכן שיטת רבי יהודה אינה עומדת ביסוד תיאור העזרה, והסתירה בלשכות צריכה יישוב אחר."
+      },
+      "revision": "9d8c1e1cb66590e723a2590f4180b9af5ed6f40057d805b0357e02844a24ac14",
+      "sources": [
+        {
+          "en": "Yoma 17a",
+          "he": "יומא י״ז א",
+          "url": "https://www.sefaria.org/Yoma_17a"
+        },
+        {
+          "en": "Yoma 17b",
+          "he": "יומא י״ז ב",
+          "url": "https://www.sefaria.org/Yoma_17b"
+        }
+      ]
+    },
+    "cycle-15-yoma-18": {
+      "ben_yehoyada": {
+        "en": "Why does the list of the Kohen Gadol's qualifications name appearance and strength before wealth and wisdom? Ben Yehoyada starts by distinguishing qualities received at birth from things others can help a person acquire. People can provide money, and study with teachers can develop wisdom. Placing wealth before wisdom then suggests one possible condition for learning. He recalls the account of Rabbeinu Tam using the sight of coins at his study table to open his mind to an argument. For a Kohen Gadol, wealth can serve a public duty as well. A person with independent means has less reason to flatter those whom he ought to correct.",
+        "he": "מדוע במעלות הכהן הגדול הקדימה הגמרא נוי וכוח לעושר ולחכמה? בן יהוידע מחלק בין מעלות הבאות משמים מלידה ובין מה שאחרים יכולים לסייע בקניינו. אפשר להעשיר אדם, ואפשר ללמדו עד שיחכים. הקדמת העושר לחכמה רומזת גם לסיוע שהוא עשוי לתת ללימוד. הוא מזכיר את המעשה ברבנו תם שהיה מביא זהובים לשולחנו בשעת הלימוד כדי לפתוח את לבו לסברה. אצל הכהן הגדול יש לעושר גם תפקיד ציבורי. מי שיש לו משלו נצרך פחות להחניף למי שמוטל עליו להוכיחם.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 18a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף י״ח ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L171"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why do the portions change when a watch lingers?",
+        "question": "How was the high priest prepared in knowledge, in habit and in body for the day?",
+        "reading": "For the Rabbis, the incoming and outgoing watches each take six, and the incoming gets an extra share for closing the doors, so from twelve the high priest takes one less than half, five. For Rabbi Yehuda, the incoming takes seven and the outgoing five, so from ten he takes four. Rava says it is all Rabbi, following Rabbi Yehuda, depending on whether a lingering watch is present; but then “Rabbi says always five” remains difficult."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע משתנים החלקים כשיש משמר המתעכב?",
+        "question": "כיצד הוכן הכהן הגדול בידיעה, בהרגל ובגופו ליום?",
+        "reading": "לרבנן, משמר נכנס ומשמר יוצא נוטלים שש שש, ושכר הגפת דלתות לנכנס, כך שמשתים עשרה הכהן הגדול נוטל בציר חדא מפלגא, חמש. לרבי יהודה, נכנס נוטל שבע ויוצא נוטל חמש, כך שמעשר נוטל ארבע. רבא אומר כולה רבי היא, וסבר לה כרבי יהודה, ותלוי אם איכא משמר המתעכב; אבל אם כן \"רבי אומר לעולם חמש\" קשיא."
+      },
+      "revision": "83a67b7dc5ad7d3a3596e4f425aec826527e8c1876341f58825da6fca559e6d3",
+      "sources": [
+        {
+          "en": "Yoma 18a",
+          "he": "יומא י״ח א",
+          "url": "https://www.sefaria.org/Yoma_18a"
+        },
+        {
+          "en": "Yoma 18b",
+          "he": "יומא י״ח ב",
+          "url": "https://www.sefaria.org/Yoma_18b"
+        }
+      ]
+    },
+    "cycle-15-yoma-19": {
+      "ben_yehoyada": {
+        "en": "The young kohanim kept the Kohen Gadol awake by snapping the finger called tzeradah. Ben Yehoyada asks how Rav Yehudah's description of one finger as the other's rival fits the Rambam's account of snapping the thumb against the middle finger. One possibility is that the rivalry describes the considerable difference in their size. The middle finger extends the farthest, while the thumb is much lower. Another is that the epithet names the force with which the thumb strikes that particular finger. Either reading makes the expression describe the pairing used in the Temple and shows how the Rambam's identification can fit the Gemara's unusual name.",
+        "he": "פרחי הכהונה היו מעוררים את הכהן הגדול על ידי הכאה באצבע צרדה. בן יהוידע שואל כיצד לשון רב יהודה, שהאצבע היא צרתה של חברתה, מתיישבת עם פירוש הרמב״ם שמכים בגודל ובאצבע האמצעית. אפשר שלשון צרה מתארת את ההפרש הניכר ביניהן, שהאמצעית ארוכה מכולן ואילו הגודל נמוך ממנה הרבה. ואפשר שהשם מתייחס לכוח שבו הגודל מכה דווקא באצבע זו. בשתי הדרכים מתבאר שהשם החריג שבגמרא יכול להתפרש על צירוף האצבעות המתואר ברמב״ם.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 19b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף י״ט ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L187"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why was the high priest given more effort only to test him?",
+        "question": "Why was the high priest adjured, and how was he kept awake through the night?",
+        "reading": "A tanna teaches they brought him up to teach him scooping. Rav Pappa says the high priest had two chambers, the councillors’ and that of the house of Avtinas, one north and one south. The baraitot list the six chambers of the courtyard, among them the hewn-stone chamber where the Sanhedrin judged the priests, sending away in black those found unfit and in white those found fit, and the seven gates. It is reasonable the councillors’ chamber was in the south, so as not to trouble him needlessly; and why trouble him at all? Lest he be a Sadducee, or lest he grow proud."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הטריחו את הכהן הגדול רק כדי לבדוק אותו?",
+        "question": "מדוע השביעו את הכהן הגדול, וכיצד שמרוהו ער כל הלילה?",
+        "reading": "תנא ללמדו חפינה. רב פפא אומר שתי לשכות היו לו לכהן גדול, לשכת פרהדרין ולשכת בית אבטינס, אחת בצפון ואחת בדרום. הברייתות מונות שש לשכות שבעזרה, ובהן לשכת הגזית ששם ישבה סנהדרין ודנה את הכהנים, ומי שנמצא בו פסול לובש שחורים ויוצא, ומי שלא נמצא בו פסול לובש לבנים ונכנס, ואת שבעת השערים. ומסתברא דלשכת פרהדרין בדרום, כדי שלא יטרחוהו יותר מדי; ולמה מטריחים אותו כלל? שאם צדוקי הוא ליפרוש, או שלא תזוח דעתו עליו."
+      },
+      "revision": "6be6f17fa69a5a7a478c555a5a275edb94e626a40a7bbfc24842ef9db72dd87a",
+      "sources": [
+        {
+          "en": "Yoma 19a",
+          "he": "יומא י״ט א",
+          "url": "https://www.sefaria.org/Yoma_19a"
+        },
+        {
+          "en": "Yoma 19b",
+          "he": "יומא י״ט ב",
+          "url": "https://www.sefaria.org/Yoma_19b"
+        }
+      ]
+    },
+    "cycle-15-yoma-2": {
+      "ben_yehoyada": {
+        "en": "Reish Lakish takes birah to mean the entire Mikdash and cites David's use of the name for what he prepared. Ben Yehoyada hears yud-beis har, twelve and mountain, in the letters of birah. The mountain recalls Avraham, who called the place a mountain, and the twelve mark the presence of all the tribes in the time of the First Temple. He also explains why Rabbi Yochanan might still prefer a narrower reading in the Mishnah. Even with David's verse available, a tanna referring to the whole sanctuary could have used a more familiar name. The dispute turns in part on what the Mishnah's unusual choice of word can carry.",
+        "he": "ריש לקיש מפרש ש״בירה״ היא כל המקדש, ומביא ראיה מן השם שנתן דוד למקום שהכין. בן יהוידע דורש באותיות ״בירה״ את הצירוף ״י״ב הר״. ההר מזכיר את אברהם שקרא למקום הר, וי״ב מציין שכל השבטים היו בארץ בימי הבית הראשון. עוד הוא מבאר מדוע רבי יוחנן מעדיף לפרש את לשון המשנה בצמצום. אף שיש מקרא בדברי דוד, אילו רצה התנא לדבר על המקדש כולו היה יכול לנקוט שם שגור יותר. נמצא שהמחלוקת תלויה גם במה שניתן ללמוד מבחירת התנא בלשון שאינה רגילה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 2a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ב׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L20"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did the Sages reject preparing another wife for the high priest?",
+        "question": "Why must the high priest be separated before Yom Kippur, and from where is this learned?",
+        "reading": "The mishnah: seven days before Yom Kippur the high priest is separated from his house to the chamber of the councillors, and another priest is prepared in his place, lest a disqualification befall him. Rabbi Yehuda says another wife is also prepared for him, lest his wife die, since it says “he shall atone for himself and for his house,” his house being his wife. They answered him: if so, there is no end to the matter."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דחו חכמים את התקנת אישה אחרת לכהן הגדול?",
+        "question": "מדוע מפרישים את הכהן הגדול לפני יום הכיפורים, ומניין נלמד הדבר?",
+        "reading": "המשנה: שבעת ימים קודם יום הכיפורים מפרישים כהן גדול מביתו ללשכת פרהדרין, ומתקינים לו כהן אחר תחתיו, שמא יארע בו פסול. רבי יהודה אומר אף אישה אחרת מתקינים לו, שמא תמות אשתו, שנאמר \"וכפר בעדו ובעד ביתו\", ביתו זו אשתו. אמרו לו: אם כן, אין לדבר סוף."
+      },
+      "revision": "3f40e532a91a82eb63e19ee44ab2bb901e708dbec76358187df3c1314fa363e2",
+      "sources": [
+        {
+          "en": "Yoma 2a",
+          "he": "יומא ב׳ א",
+          "url": "https://www.sefaria.org/Yoma_2a"
+        },
+        {
+          "en": "Yoma 2b",
+          "he": "יומא ב׳ ב",
+          "url": "https://www.sefaria.org/Yoma_2b"
+        }
+      ]
+    },
+    "cycle-15-yoma-20": {
+      "ben_yehoyada": {
+        "en": "The Gemara finds in the value 364 of hasatan a hint that the accuser lacks permission to accuse on Yom Kippur. Ben Yehoyada asks why the calculation uses a solar count for a day fixed by the lunar calendar. The length of the lunar year varies, so it would give no single number from which to subtract a day. The solar count supplies a fixed comparison. Once one day has been set apart in the numerical allusion, Ben Yehoyada identifies it with Yom Kippur because Israel turns to teshuvah and the day itself brings atonement. The count points to the exception, and the character of the day identifies it.",
+        "he": "הגמרא מוצאת במניין ״השטן״, שס״ד, רמז לכך שאין לו רשות לקטרג ביום הכיפורים. בן יהוידע שואל מדוע נבנה החשבון על שנת החמה אף שקביעת היום תלויה בלבנה. מניין ימי שנת הלבנה משתנה, ואין בו מספר קבוע שממנו יחסר יום אחד. מניין שנת החמה מעמיד יסוד קבוע לרמז. לאחר שנרמז שיום אחד יוצא מכלל שליטתו, מייחד אותו בן יהוידע ליום הכיפורים, שבו ישראל עומדים בתשובה ועיצומו של יום מכפר. החשבון מורה על היוצא מן הכלל, ומעלת היום מבארת באיזה יום מדובר.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 20a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף כ׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L191"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the Satan have no power on Yom Kippur?",
+        "question": "When is the altar cleared of ashes on Yom Kippur, and what is the “call of the gever”?",
+        "reading": "The account of Elijah’s rebuke over wrongdoing in Nehardea on Yom Kippur is summarized briefly; “sin crouches at the door.” Elijah reported that the Satan has no power to accuse on Yom Kippur. Rami bar Ḥama says “HaSatan” in numerical value is three hundred sixty-four: on that many days he has power to accuse, but on Yom Kippur he has none. Later authorities discuss what follows from the Satan’s day off, but the daf speaks of the accuser."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין לשטן רשות ביום הכיפורים?",
+        "question": "מתי תורמים את המזבח ביום הכיפורים, ומהי \"קריאת הגבר\"?",
+        "reading": "מעשה תוכחת אליהו על חטא בנהרדעא ביום הכיפורים מובא בקצרה; \"לפתח חטאת רובץ\". אליהו אמר ששטן ביומא דכיפורי לית ליה רשותא לאסטוני. רמי בר חמא אומר \"השטן\" בגימטריה שלוש מאות שישים וארבע: שלוש מאות שישים וארבעה יומי אית ליה רשותא לאסטוני, וביומא דכיפורי לית ליה רשותא. פוסקים מאוחרים דנים במה שנובע מיום חופשת השטן, אך הדף מדבר על המקטרג."
+      },
+      "revision": "09d1df8201ba7788243d7085d78c5b647b51a391f3df4e1683a8a4ab195f63cf",
+      "sources": [
+        {
+          "en": "Yoma 20a",
+          "he": "יומא כ׳ א",
+          "url": "https://www.sefaria.org/Yoma_20a"
+        },
+        {
+          "en": "Yoma 20b",
+          "he": "יומא כ׳ ב",
+          "url": "https://www.sefaria.org/Yoma_20b"
+        }
+      ]
+    },
+    "cycle-15-yoma-21": {
+      "ben_yehoyada": {
+        "en": "The Gemara says that the Aron took up none of the measured space of the Holy of Holies. Ben Yehoyada reads the miracle through what the Aron contained. The tablets represent Torah, and the space that they do not consume hints to a person's spending on Torah study. In his reading, what goes to that purpose does not diminish the sustenance apportioned to the person on Rosh Hashanah. He also reads the keruvim, which likewise stood without taking up their measured space, as an image of Israel receiving sustenance from additional blessing. The physical descriptions of the two objects give expression to two kinds of provision.",
+        "he": "הגמרא אומרת שמקום הארון אינו מן המידה בקודש הקודשים. בן יהוידע מבאר את הנס על פי מה שהיה בארון. הלוחות מורים על התורה, והמקום שאינם מחסרים רומז להוצאה שאדם מוציא על תלמוד תורה. לפי דרכו, הוצאה זו אינה גורעת מן המזונות הקצובים לו בראש השנה. את הכרובים, שגם הם עומדים בנס ואינם תופסים את שיעור מקומם, הוא דורש כדוגמה לישראל הניזונים מתוספת ברכה. התיאור של שני הכלים נותן אפוא ביטוי לשתי דרכי השפעה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 21a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף כ״א ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L213"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "What does standing crowded yet bowing with space suggest?",
+        "question": "Which miracles were seen in the Temple, and what do they reveal about God’s love for Israel?",
+        "reading": "The Rabbis prayed concerning the voice of the soul leaving the body, and it was stopped. A baraita supports Rabbi Shila: one who sets out before the rooster’s call bears responsibility for himself; Rabbi Yoshiya says until it calls twice, some say three times, and an average rooster is meant. Rav Yehuda in Rav’s name says when Israel came up for the festivals they stood crowded yet bowed with space, though they extended eleven cubits behind the ark cover, one of the ten miracles of the Temple."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מרמז עומדים צפופים ומשתחווים רווחים?",
+        "question": "אילו נסים נראו במקדש, ומה הם מגלים על חיבת המקום לישראל?",
+        "reading": "ובעו רבנן רחמי אנשמה בשעה שיוצאה מן הגוף, ובטלוה. ברייתא כרבי שילא: היוצא לדרך קודם קריאת הגבר דמו בראשו; רבי יאשיה אומר עד שישנה, ויש אומרים עד שישלש, ובתרנגול בינוני. רב יהודה אמר רב אומר בשעה שישראל עולים לרגל עומדים צפופים ומשתחווים רווחים, אף על פי שנמשכים אחת עשרה אמה אחורי בית הכפורת, וזה אחד מעשרה נסים שנעשו במקדש."
+      },
+      "revision": "384ece6112ddd063f6147fa38a4c4479d213cad9e3c8752efe1bf43c37b46497",
+      "sources": [
+        {
+          "en": "Yoma 21a",
+          "he": "יומא כ״א א",
+          "url": "https://www.sefaria.org/Yoma_21a"
+        },
+        {
+          "en": "Yoma 21b",
+          "he": "יומא כ״א ב",
+          "url": "https://www.sefaria.org/Yoma_21b"
+        }
+      ]
+    },
+    "cycle-15-yoma-22": {
+      "ben_yehoyada": {
+        "en": "The Gemara compares two counts taken by Shaul and uses the later counting by lambs to infer that a leader becomes wealthy on appointment. Ben Yehoyada asks why Shaul would have chosen a more laborious method when the second group was smaller. Making everyone collect a lamb, and then counting the lambs, would itself have drawn attention to how much the royal flock had grown. Ben Yehoyada suggests that this display was meant to build confidence in Shaul's leadership. He also gives wealth a more general reason in a leader. People entrusted with rebuke can speak more freely when their livelihood gives them no reason to flatter the public.",
+        "he": "הגמרא משווה בין שני מפקדי שאול ולומדת מן המניין בטלאים שפרנס מתעשר משנתמנה. בן יהוידע שואל למה בחר שאול בדרך קשה יותר בשעה שהמניין השני היה קטן יותר. עצם הטרחה שכל אדם ייקח טלה ואחר כך ימנו את הטלאים מפרסמת כמה גדל צאן המלך. לדעתו, שאול ביקש בכך לחזק את ביטחון העם בהצלחת הנהגתו. עוד הוא נותן טעם כללי לעושר הפרנס. מי שמופקד על התוכחה יכול לדבר בחופש גדול יותר כשפרנסתו אינה נותנת לו טעם להחניף לציבור.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 22b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף כ״ב ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L230"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did a race lead to a lottery?",
+        "question": "Why did the Sages institute a lottery, and why may Israel not be counted directly?",
+        "reading": "The mishnah: at first whoever wished cleared the altar; when many wished, they ran up the ramp, and whoever came first within four cubits won; if equal, the appointee said, raise fingers. Once, when both were equal, one pushed the other, who fell and was injured, and when the court saw danger they instituted that the altar be cleared only by lottery; there were four lotteries, and this was the first."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הובילה המרוצה לפייס?",
+        "question": "מדוע תיקנו חכמים פייס, ומדוע אסור למנות את ישראל במישרין?",
+        "reading": "המשנה: בראשונה כל מי שרוצה לתרום את המזבח תורם; ובזמן שהם מרובים רצים ועולים בכבש, וכל הקודם את חברו בארבע אמות זכה; ואם היו שניהם שווים, הממונה אומר להם הצביעו. מעשה שהיו שניהם שווים, ודחף אחד מהם את חברו ונפל ונשברה רגלו, וכיון שראו בית דין שבאים לידי סכנה התקינו שלא יהו תורמים את המזבח אלא בפייס; ארבע פייסות היו שם, וזה הפייס הראשון."
+      },
+      "revision": "916c48cca4321fc24fb5da56e5a95590833ee000787da2eee17d8ba70e50bbcd",
+      "sources": [
+        {
+          "en": "Yoma 22a",
+          "he": "יומא כ״ב א",
+          "url": "https://www.sefaria.org/Yoma_22a"
+        },
+        {
+          "en": "Yoma 22b",
+          "he": "יומא כ״ב ב",
+          "url": "https://www.sefaria.org/Yoma_22b"
+        }
+      ]
+    },
+    "cycle-15-yoma-23": {
+      "ben_yehoyada": {
+        "en": "The Gemara compares people who hear an insult without answering it, act out of love, and rejoice in suffering to the sun going out in its strength. Ben Yehoyada looks for each trait in the sun. It bears the moon's complaint without reproaching the moon in return. It continues to give light to the moon, which he reads as an act of love. Its course, though difficult in the image he develops, is described by the Psalm as a runner rejoicing in the path. The verse thus gathers several distinct responses under one image, and Ben Yehoyada shows how the sun can illustrate each of them.",
+        "he": "הגמרא מדמה ליוצאת השמש בגבורתה את השומעים חרפתם ואינם משיבים, עושים מאהבה ושמחים בייסורים. בן יהוידע מוצא דוגמה לכל מידה בשמש. היא שומעת את טענת הלבנה ואינה משיבה לה עלבון. היא ממשיכה להאיר ללבנה, והוא קורא בכך מעשה של אהבה. ואף שמהלכה קשה לה לפי ציורו, המזמור מתאר אותה כגיבור השש לרוץ את אורחו. נמצא שהמקרא כולל כמה תגובות שונות בדמות אחת, ובכל אחת מהן מוצא בן יהוידע דוגמה בהנהגת השמש.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 23a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף כ״ג ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L242"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "How can a scholar keep a grievance yet forgive?",
+        "question": "How does a scholar respond to personal offense, and why did a further tragedy shape the lottery?",
+        "reading": "Rabbi Yoḥanan says a scholar who does not avenge and hold a grudge like a serpent is no scholar. But “do not take vengeance nor bear a grudge”! That concerns money: vengeance is refusing to lend because he refused you, a grudge is lending while saying I am not like you. What of personal pain? Those insulted who do not insult, who hear their disgrace and do not answer, who act from love and rejoice in suffering, are like the sun in its might. He keeps it in his heart; and Rava says whoever forgoes his due is forgiven all his sins, meaning when he is appeased he accepts. Later authorities discuss forgiving personal offense, but the daf speaks of the scholar."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד יכול תלמיד חכם לשמור טינה ובכל זאת למחול?",
+        "question": "כיצד מגיב תלמיד חכם לפגיעה אישית, ומדוע עיצבה טרגדיה נוספת את הפייס?",
+        "reading": "רבי יוחנן אומר כל תלמיד חכם שאינו נוקם ונוטר כנחש אינו תלמיד חכם. והכתיב \"לא תקום ולא תטור\"! ההוא בממון: נקימה, שאינו משאילו כדרך שלא השאילו; נטירה, שמשאילו ואומר איני כמותך. וצערא דגופא לא? הנעלבים ואינם עולבים, שומעים חרפתם ואינם משיבים, עושים מאהבה ושמחים ביסורים, עליהם הכתוב אומר \"ואוהביו כצאת השמש בגבורתו\". לעולם דנקיט ליה בליביה; ורבא אומר כל המעביר על מידותיו מעבירים לו על כל פשעיו, דמפייסו ליה ומפייס. פוסקים מאוחרים דנים במחילה על פגיעה אישית, אך הדף מדבר על תלמיד החכם."
+      },
+      "revision": "7757359c3b1c21c75a74e09a997ce1695ec0a79439e58a5ef171239954c92b36",
+      "sources": [
+        {
+          "en": "Yoma 23a",
+          "he": "יומא כ״ג א",
+          "url": "https://www.sefaria.org/Yoma_23a"
+        },
+        {
+          "en": "Yoma 23b",
+          "he": "יומא כ״ג ב",
+          "url": "https://www.sefaria.org/Yoma_23b"
+        }
+      ]
+    },
+    "cycle-15-yoma-24": {
+      "ben_yehoyada": {
+        "en": "Yoma asks why the lots for Temple service were conducted in separate rounds. The answer is that the repeated gatherings made the courtyard stir. Ben Yehoyada cites this daf later in Yoma when asking why someone seeking forgiveness comes with three successive groups instead of bringing everyone together. A single gathering can contain the same number of participants, but coming in successive groups lets the appeal be heard and felt repeatedly. Through this comparison he brings out what the Temple lotteries achieve. The effect comes from the renewed gathering itself, so the rounds can matter even when the work could have been allocated in one sitting.",
+        "he": "ביומא נשאלה השאלה למה מפייסים וחוזרים ומפייסים לעבודות המקדש. התשובה היא שעל ידי כך מורגשת העזרה כמה פעמים. בן יהוידע מזכיר דף זה בהמשך יומא כששואל למה מבקש המחילה בא בשלוש שורות בזו אחר זו, והרי יכול להביא את כולם יחד. אפשר לכנס אותו מספר אנשים בפעם אחת, אבל כשבאים פעם אחר פעם נשמעת ומורגשת הבקשה מחדש. מן ההשוואה מתבאר פועל הפייסות במקדש. ההתכנסות החוזרת עצמה עושה את הרושם, אף כשאפשר לחלק את העבודות בישיבה אחת.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 87a (parallel to Yoma 24b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף פ״ז ע״א (מקבילה ליומא כ״ד ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L916"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does Rav exclude removal from capital liability?",
+        "question": "Which services make a non-priest liable, and why did they cast lots again and again?",
+        "reading": "“He shall wear” includes worn garments. “He shall leave them there” teaches they must be stored away; Rabbi Dosa says they are fit for an ordinary priest, and the verse teaches they not be used for another Yom Kippur. Is the dispute whether clearing is a service? No, all agree it is; one holds a verse is needed to include worn garments, the other not. Rabbi Avin asks the measure of clearing the ash; Rabbi Ḥiyya teaches from “he shall lift” and “he shall lift”: a handful."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רב מוציא את עבודת הסילוק מחיוב מיתה?",
+        "question": "על אילו עבודות זר חייב, ומדוע היו מפיסים וחוזרים ומפיסים?",
+        "reading": "\"ילבש\" לרבות את השחקים. \"והניחם שם\" מלמד שטעונים גניזה; רבי דוסא אומר ראויים הם לכהן הדיוט, ו\"והניחם שם\" שלא ישתמש בהם יום הכיפורים אחר. מאי לאו במחלוקת אם הרמה עבודה? לא, כולי עלמא עבודה היא; מר סבר צריכא קרא לרבויי שחקים, ומר סבר לא צריכא. רבי אבין שואל תרומת הדשן בכמה; רבי חייא שונה \"והרים\" \"והרים\": מה להלן בקומצו אף כאן בקומצו."
+      },
+      "revision": "48f7917e6d4edaddd6931492f13c9b8efab851439090d15997c7d96911931a4d",
+      "sources": [
+        {
+          "en": "Yoma 24a",
+          "he": "יומא כ״ד א",
+          "url": "https://www.sefaria.org/Yoma_24a"
+        },
+        {
+          "en": "Yoma 24b",
+          "he": "יומא כ״ד ב",
+          "url": "https://www.sefaria.org/Yoma_24b"
+        }
+      ]
+    },
+    "cycle-15-yoma-25": {
+      "en": {
+        "discuss": "Why may nothing precede the trousers?",
+        "question": "How was the second lottery conducted, and in what order were the limbs offered?",
+        "reading": "Rav Sheshet answers that those stripped were the ones who did not win. It is reasonable, for nothing may precede the trousers. Rav Naḥman explains that while still in ordinary garments they put on holy trousers and then removed the ordinary ones. Rav Sheshet brings a baraita: the hall of hewn stone was like a basilica, the lottery in the east and an elder in the west, and the appointee took the turban off one to start; would there be a turban with ordinary garments? Yes, as a priest whose mother made him a tunic may serve in it privately. Later authorities discuss modesty while dressing, but the daf speaks of the priests."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין דבר קודם למכנסים?",
+        "question": "כיצד נערך הפייס השני, ובאיזה סדר הוקרבו האברים?",
+        "reading": "רב ששת משיב: באותם שלא זכו לפייס. הכי נמי מסתברא, שאין דבר קודם למכנסים. רב נחמן מפרש: עד שעודן עליהן בגדי חול מלבישים אותם מכנסי קודש, ואחר כך מפשיטים אותם בגדי חול. רב ששת מביא ברייתא: לשכת הגזית כמין בסילקי גדולה הייתה, פייס במזרחה וזקן יושב במערבה, והממונה נוטל מצנפת מראשו של אחד מהם להתחיל; ומצנפת בבגדי חול מי איכא? אין, ככהן שעשתה לו אמו כתונת, עובד בה עבודת יחיד. פוסקים מאוחרים דנים בצניעות בשעת לבישה, אך הדף מדבר על הכהנים."
+      },
+      "revision": "b70d64a7114f79d05f0111ca6e5868414818d5efbe3bf12e0238411a8480a497",
+      "sources": [
+        {
+          "en": "Yoma 25a",
+          "he": "יומא כ״ה א",
+          "url": "https://www.sefaria.org/Yoma_25a"
+        },
+        {
+          "en": "Yoma 25b",
+          "he": "יומא כ״ה ב",
+          "url": "https://www.sefaria.org/Yoma_25b"
+        }
+      ]
+    },
+    "cycle-15-yoma-26": {
+      "ben_yehoyada": {
+        "en": "Why does the Gemara use the Psalm's Yehudah mechokeki when it could quote Yaakov's blessing about a lawgiver from Yehudah? Ben Yehoyada distinguishes a blessing that may be fulfilled through a particular descendant from a title applied to the tribe as a whole. The singular in Yaakov's blessing leaves room for the former. He also asks why Moshe's words about Levi can serve as evidence, although they too appear in a passage of blessings. In his reading, teaching the laws and offering incense describe duties the tribe already carried out. The actual blessing follows those duties. The argument thus depends on what each verse says about the scope of a tribal role.",
+        "he": "מדוע מביאה הגמרא את ״יהודה מחוקקי״ מתהלים, והרי בברכת יעקב נאמר ״ומחוקק מבין רגליו״? בן יהוידע מחלק בין ברכה היכולה להתקיים באחד מבני השבט ובין תואר הנאמר על השבט כולו. לשון היחיד בברכת יעקב מתיישבת גם עם האפשרות הראשונה. עוד הוא שואל למה הביאה הגמרא את דברי משה ללוי, שאף הם נאמרו בפרשת הברכות. לפי דרכו, ההוראה והקטרת הקטורת הן תיאור המלאכה שכבר הייתה בידם, והברכה באה אחריה. הראיה מכל פסוק תלויה אפוא במה שהוא מלמד על היקף תפקידו של השבט.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 26a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף כ״ו ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L267"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why should incense bring wealth, and why not twice?",
+        "question": "Why was the incense lottery only for those who never offered it, and how many priests brought each offering?",
+        "reading": "The fat is placed on the place of slaughter, the way of honor above. The mishnah: the third lottery, new ones for incense, come and cast lots; the fourth, new and old, who brings the limbs from the ramp to the altar. No one ever repeated the incense, Rabbi Ḥanina says, because it brings wealth. Rav Pappa asked Abaye: from “they shall place incense” followed by “bless, O Lord, his substance”? Then the burnt offering too; Abaye answers this is common and that is not."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הקטורת מעשרת, ומדוע לא פעמיים?",
+        "question": "מדוע היה פייס הקטורת רק למי שלא הקטיר מעולם, וכמה כהנים הביאו כל קרבן?",
+        "reading": "נותן את הפדר על בית השחיטה ומעלהו, וזהו דרך כבוד של מעלה. המשנה: הפייס השלישי, חדשים לקטורת באו והפיסו; והרביעי, חדשים עם ישנים, מי מעלה אברים מן הכבש למזבח. מעולם לא שנה אדם בה; רבי חנינא אומר מפני שמעשרת. רב פפא שאל את אביי: משום \"ישימו קטורה באפך\" ואחריו \"ברך ה' חילו\"? אם כן גם עולה, \"וכליל על מזבחך\"; אביי משיב הא שכיחא והא לא שכיחא."
+      },
+      "revision": "0d7b44c230314fcf2f4811e2d970f4e8352b56ecf0d83f5e89f53e3e5d2b33cf",
+      "sources": [
+        {
+          "en": "Yoma 26a",
+          "he": "יומא כ״ו א",
+          "url": "https://www.sefaria.org/Yoma_26a"
+        },
+        {
+          "en": "Yoma 26b",
+          "he": "יומא כ״ו ב",
+          "url": "https://www.sefaria.org/Yoma_26b"
+        }
+      ]
+    },
+    "cycle-15-yoma-27": {
+      "en": {
+        "discuss": "Why may a non-priest slaughter but not receive the blood?",
+        "question": "Which acts of the offering require a priest, and which may a non-priest perform?",
+        "reading": "But “Aaron’s sons shall put fire” is needed for itself. Rav Shimi bar Ashi found Abaye explaining to his son: slaughter by a non-priest is valid, for one might think from “keep your priesthood” that even slaughter needs a priest; but “he shall slaughter… and Aaron’s sons shall offer the blood” shows from receiving onward is the priests’ mitzvah, and “he shall lean and slaughter” teaches slaughter is valid by a non-priest."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע זר רשאי לשחוט אך לא לקבל את הדם?",
+        "question": "אילו פעולות בקרבן צריכות כהן, ואילו יכול זר לעשות?",
+        "reading": "והרי \"ונתנו בני אהרן\" מיבעי ליה לגופיה. רב שימי בר אשי מצא את אביי מסביר לבנו: \"ושחט\", שחיטה בזר כשרה, שמכלל \"תשמרו את כהונתכם\" שומע אני אפילו שחיטה; תלמוד לומר \"ושחט... והקריבו בני אהרן הכהנים את הדם\", מקבלה ואילך מצות כהונה, ו\"וסמך ידו ושחט\" לימד על השחיטה שכשרה בזר."
+      },
+      "revision": "c40e0444a5dd452f8966c346e514961a27bf79df759448c83d490b79d169ea5e",
+      "sources": [
+        {
+          "en": "Yoma 27a",
+          "he": "יומא כ״ז א",
+          "url": "https://www.sefaria.org/Yoma_27a"
+        },
+        {
+          "en": "Yoma 27b",
+          "he": "יומא כ״ז ב",
+          "url": "https://www.sefaria.org/Yoma_27b"
+        }
+      ]
+    },
+    "cycle-15-yoma-28": {
+      "ben_yehoyada": {
+        "en": "The Gemara says that Avraham kept even eruvei tavshilin. Ben Yehoyada offers a playful reading of those words through Avraham's meal for his visitors. He reads the butter, milk, and calf on the table as an iruv in the literal sense of unlike dishes brought together. Even when the guests intend to eat them in the appropriate sequence, their presence at one table creates a concern in his account. The verse adds that Avraham stood over them. Ben Yehoyada takes this as supervision arranged by Avraham himself. The ingenuity of the reading lies in deriving a precaution from that otherwise easily overlooked detail in the account of his hospitality.",
+        "he": "הגמרא אומרת שאברהם אבינו קיים אפילו עירובי תבשילין. בן יהוידע מציע בדרך הלצה לקרוא את הלשון על סעודת האורחים. החמאה, החלב ובן הבקר שעל השולחן הם ״עירוב״ במובן של תבשילים מנוגדים המצויים יחד. גם כשהאורחים מתכוונים לאוכלם בסדר הראוי, הימצאותם על שולחן אחד מעוררת חשש לפי ביאורו. הכתוב מוסיף שאברהם עמד עליהם, ובן יהוידע מפרש שעמד שם לשומרם. כך הוא מוצא רמז לזהירותו של אברהם בפרט קטן שבתיאור הכנסת האורחים.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 28b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף כ״ח ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L290"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why was a complete service given its own lottery?",
+        "question": "How did they know the time for slaughter had come, and what do the patriarchs teach about zeal and study?",
+        "reading": "Since Rabbi Zeira’s objection stands, it was stated: a non-priest who arranged two logs is liable, since it is a complete service. Rava objects it should need a lottery; the baraita means let them cast lots for it separately. A complete service with capital liability needs a lottery, but slaughter is the start of the day’s service; and clearing the ash because of the incident. The first chapter closes with its hadran."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ניתן לעבודה תמה פייס בפני עצמו?",
+        "question": "כיצד ידעו שהגיע זמן השחיטה, ומה מלמדים האבות על זריזות ועל לימוד?",
+        "reading": "מאחר שקושיית רבי זירא קיימת, איתמר: זר שסידר שני גזירי עצים חייב, הואיל ועבודה תמה היא. רבא מקשה תיבעי פייס; הכי קאמר: יפייסו לה בפני עצמה. עבודה תמה שזר חייב עליה מיתה בעיא פייס, אבל שחיטה תחילת עבודה דיממא היא; ותרומת הדשן משום מעשה שהיה. הפרק הראשון נחתם בהדרן עלך בראשונה."
+      },
+      "revision": "fdfec247be5db4000835aef17882bcfea835aa5a6ad454517e84056d4cd49949",
+      "sources": [
+        {
+          "en": "Yoma 28a",
+          "he": "יומא כ״ח א",
+          "url": "https://www.sefaria.org/Yoma_28a"
+        },
+        {
+          "en": "Yoma 28b",
+          "he": "יומא כ״ח ב",
+          "url": "https://www.sefaria.org/Yoma_28b"
+        }
+      ]
+    },
+    "cycle-15-yoma-29": {
+      "ben_yehoyada": {
+        "en": "The Gemara calls Esther the last of the miracles that were given to be written, even though Chanukah came later. Ben Yehoyada takes up the question of what gave Esther that standing. In his account, the generation of Esther had recipients of ruach hakodesh close to the level of prophecy, who received the wording of the Megillah itself. That origin made its words open to several levels of derash, like the other books of Kesuvim. The author of a record of Chanukah would have had to choose his own words. The distinction therefore concerns the character of the written text and the authority of its wording.",
+        "he": "הגמרא אומרת שאסתר היא סוף הנסים שניתנו להיכתב, אף שחנוכה היה מאוחר ממנה. בן יהוידע שואל מה נתן למגילת אסתר מעלה זו. לדבריו, בדור אסתר היו בעלי רוח הקודש הקרובים למדרגת הנבואה, וקיבלו את נוסח המגילה עצמו. מכוח זה ניתנו דבריה להידרש בכמה פנים כשאר הכתובים. בדור חנוכה היה כותב תיאור הנס צריך לסדר את לשונו מדעתו. ההבחנה נוגעת אפוא לטיב הכתב ולמעמד הלשון שבה נכתב.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 29a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף כ״ט ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L303"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why are thoughts of sin harsher than sin itself?",
+        "question": "What does the dawn teach about Esther and about prayer, and when do service vessels sanctify?",
+        "reading": "Rav Naḥman lists things harsher than their source: the sun’s glare, thoughts of sin more than sin, as the smell of meat, the end of summer more than summer, winter fever more than summer’s, and reviewing old learning more than learning anew. Later authorities discuss guarding one’s thoughts, but the daf gives sayings and signs."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הרהורי עבירה קשים מעבירה?",
+        "question": "מה מלמד השחר על אסתר ועל התפילה, ומתי מקדשים כלי שרת?",
+        "reading": "רב נחמן מונה דברים קשים ממקורם: ברירי דשימשא, הרהורי עבירה קשו מעבירה, וסימניך ריחא דבישרא; שילהי דקייטא קשיא מקייטא; אישתא דסיתוא קשיא מדקייטא; ומיגמר בעתיקתא קשיא מחדתא. פוסקים מאוחרים דנים בשמירת המחשבה, אך הדף מביא אמרות וסימנים."
+      },
+      "revision": "43704ce58d8202ae514e005d077249e2b882d6a7d0d136b19d7356a9ba70f019",
+      "sources": [
+        {
+          "en": "Yoma 29a",
+          "he": "יומא כ״ט א",
+          "url": "https://www.sefaria.org/Yoma_29a"
+        },
+        {
+          "en": "Yoma 29b",
+          "he": "יומא כ״ט ב",
+          "url": "https://www.sefaria.org/Yoma_29b"
+        }
+      ]
+    },
+    "cycle-15-yoma-3": {
+      "ben_yehoyada": {
+        "en": "In the discussion of offerings designated for Moshe, the Gemara voices the preference for what comes from him with the qualification kivyachol. Ben Yehoyada explains that qualification through a comparison with the Zohar's reading of the incense. In that account the incense adorns Malchus, pictured as a queen, and Moshe stands in the role of her husband. What comes from Moshe is especially fitting for that work, as adornment received from a husband is fitting in the human analogy. Kivyachol signals the kind of language being used. The analogy describes a relation in the realm of holiness through a familiar human relationship.",
+        "he": "בסוגיה על הקרבנות המיוחדים למשה מביעה הגמרא העדפה לדבר הבא משלו, ונוקטת לשון ״כביכול״. בן יהוידע מבאר את הלשון על פי דברי הזוהר בעניין הקטורת. שם הקטורת מתקנת את המלכות, הנמשלת למטרוניתא, ומשה עומד במשל כבעלה. לפיכך ראוי שהתיקון יבוא דווקא משלו, כדרך שקישוט שמקבלת האישה מבעלה ראוי לה במשל. לשון ״כביכול״ מודיעה באיזו דרך הדברים נאמרים, שמתארים יחס שבקדושה על ידי יחס המוכר מחיי בני אדם.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 3b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ג׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L32"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does Shemini Atzeret count with Sukkot for make-up days?",
+        "question": "Which day is truly like Yom Kippur, and is the separation learned from the inauguration or from Sinai?",
+        "reading": "Even one who holds Shemini Atzeret is a festival of its own means it regarding the six features of a festival, but regarding make-up days it belongs to the first, since one who did not celebrate the first day celebrates all the festival and the last day. Why not Shavuot, one day with seven of preparation? Rabbi Abba says one learns one bull and one ram from one bull and one ram, excluding Shavuot with two rams. Even for Rabbi Elazar son of Rabbi Shimon, who counts two rams on Yom Kippur, one is for the day and one for the additional offerings, while on Shavuot both are for the day. Later authorities discuss one who mentioned Sukkot instead of Shemini Atzeret in prayer, but the daf speaks of make-up days."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שמיני עצרת נמנה עם סוכות לעניין תשלומים?",
+        "question": "איזה יום דומה באמת ליום הכיפורים, והאם הפרישה נלמדת מן המילואים או מסיני?",
+        "reading": "אפילו למאן דאמר שמיני רגל בפני עצמו הוא, הני מילי לעניין פז\"ר קש\"ב, אבל לעניין תשלומים תשלומים דראשון הוא, שהרי מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון. ולמה לא עצרת, שפרישת שבעה ליום אחד הוא? רבי אבא אומר דנים פר אחד ואיל אחד מפר אחד ואיל אחד, לאפוקי עצרת דשני אילים. אפילו לרבי אלעזר ברבי שמעון, המונה שני אילים ביום הכיפורים, חד לחובת היום וחד למוספים, ואילו בעצרת שניהם חובת היום. פוסקים מאוחרים דנים במי שהזכיר סוכות במקום שמיני עצרת בתפילה, אך הדף מדבר על תשלומים."
+      },
+      "revision": "8ab57dffe33641ef72a327c51affd951d2932eb111612cf51965967a7d188e27",
+      "sources": [
+        {
+          "en": "Yoma 3a",
+          "he": "יומא ג׳ א",
+          "url": "https://www.sefaria.org/Yoma_3a"
+        },
+        {
+          "en": "Yoma 3b",
+          "he": "יומא ג׳ ב",
+          "url": "https://www.sefaria.org/Yoma_3b"
+        }
+      ]
+    },
+    "cycle-15-yoma-30": {
+      "ben_yehoyada": {
+        "en": "This daf moves from bodily cleanliness for the Shema to washing and immersion before sacred service. In Berachos, Ben Yehoyada explains a teaching that draws those two settings together. A person attends to bodily needs and washes before putting on tefillin, saying Shema, and praying. The Gemara likens that sequence to building an altar and bringing an offering. Following the Ari, Ben Yehoyada reads bodily preparation and the order of offerings as work in the same realm, Asiyah. The Psalm's image of washing one's hands and going around the altar gives him a textual link. Read with Yoma, the parallel explains why preparation of the body has its own place before prayer and before avodah.",
+        "he": "הדף עובר מן הצורך בנקיות הגוף לקריאת שמע אל הנטילה והטבילה הקודמות לעבודת הקודש. בברכות מבאר בן יהוידע מאמר המצמיד את שני העניינים. הנפנה ונוטל ידיו לפני הנחת תפילין, קריאת שמע ותפילה, מעלה עליו הכתוב כאילו בנה מזבח והקריב קרבן. על פי האר״י הוא מפרש שתיקון הגוף וסדר הקרבנות שייכים לתיקון עולם העשייה. לכך הוא מביא את הצירוף בתהלים בין רחיצת הכפיים להקפת המזבח. הסוגיה המקבילה מבארת אפוא למה יש להכנת הגוף מקום בפני עצמו לפני תפילה ולפני עבודה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Berachos, Daf 15a (parallel to Yoma 30a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ברכות, דף ט״ו ע״א (מקבילה ליומא ל׳ ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Berakhot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L372"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is uncleanliness in its place more severe for the Shema?",
+        "question": "Why must even a pure person immerse before entering the courtyard for service?",
+        "reading": "Rabbi Abba infers a mitzvah to clean oneself, supporting Rabbi Ami that one should not go out with droplets on his feet, lest it give rise to false rumor, summarized briefly. Rav Pappa says one may not recite the Shema where there is uncleanliness in its place even when not visible while standing; why differ from uncleanliness on the body, where Rav Huna permits and Rav Ḥasda forbids? In its place it is more offensive. Later authorities discuss reciting blessings and the Shema in a clean place, but the daf speaks of the Temple rule."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צואה במקומה חמורה יותר לעניין קריאת שמע?",
+        "question": "מדוע אף טהור טובל לפני כניסה לעזרה לעבודה?",
+        "reading": "רבי אבא מדייק מצוה לשפשף, ומסייע לרבי אמי שאסור לאדם לצאת בניצוצות שעל גבי רגליו, שמא יוציא לעז, בקצרה. רב פפא אומר צואה במקומה אסור לקרות קריאת שמע, אף כשאינה נראית בעמידה; ומאי שנא מצואה על בשרו, שרב הונא מתיר ורב חסדא אוסר? במקומה נפיש זוהמא. פוסקים מאוחרים דנים באמירת ברכות וקריאת שמע במקום נקי, אך הדף מדבר על כלל המקדש."
+      },
+      "revision": "918a0abd4de9e943367c00343e6ae6255aec941be40c4ea0c2378fc060580945",
+      "sources": [
+        {
+          "en": "Yoma 30a",
+          "he": "יומא ל׳ א",
+          "url": "https://www.sefaria.org/Yoma_30a"
+        },
+        {
+          "en": "Yoma 30b",
+          "he": "יומא ל׳ ב",
+          "url": "https://www.sefaria.org/Yoma_30b"
+        }
+      ]
+    },
+    "cycle-15-yoma-31": {
+      "en": {
+        "discuss": "Why did the Sages institute their laws like the Torah’s?",
+        "question": "How strict is a rabbinic immersion, and how was the high priest’s first immersion arranged?",
+        "reading": "Abaye asked Rav Yosef: for Rabbi Yehuda, who calls it an extension of immersion, does an interposition invalidate? He answered: whatever the Sages instituted, they instituted like the Torah law. Later authorities discuss interposition in immersion, but the daf speaks of the Temple immersion."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע תיקנו חכמים כעין דאורייתא?",
+        "question": "עד כמה חמורה טבילה מדרבנן, וכיצד נערכה טבילתו הראשונה של הכהן הגדול?",
+        "reading": "אביי שאל את רב יוסף: לרבי יהודה, האומר סרך טבילה היא זו, חוצץ או אינו חוצץ? אמר לו: כל דתקון רבנן כעין דאורייתא תקון. פוסקים מאוחרים דנים בחציצה בטבילה, אך הדף מדבר על טבילת המקדש."
+      },
+      "revision": "e1fc75084daf14f4c07cc0455cea363b401e285fb9ba8229c4288702251b583d",
+      "sources": [
+        {
+          "en": "Yoma 31a",
+          "he": "יומא ל״א א",
+          "url": "https://www.sefaria.org/Yoma_31a"
+        },
+        {
+          "en": "Yoma 31b",
+          "he": "יומא ל״א ב",
+          "url": "https://www.sefaria.org/Yoma_31b"
+        }
+      ]
+    },
+    "cycle-15-yoma-32": {
+      "en": {
+        "discuss": "Why is one verse in the passage out of order?",
+        "question": "Where do the five immersions and ten washings come from, and what does “he cut it” mean?",
+        "reading": "For Rabbi Meir there are ten washings, but for the Rabbis nine? The Rabbis say the last washing is done when he removes the holy garments and puts on ordinary ones. A baraita: “Aaron shall come to the Tent of Meeting”; why does he come? Only to remove the spoon and pan, for the whole passage is in order except this verse. Rav Ḥasda says it is a tradition of five immersions and ten washings; in order, there would be only three and six."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פסוק אחד בפרשה אינו על הסדר?",
+        "question": "מניין חמש טבילות ועשרה קידושין, ומה פירוש \"קרצו\"?",
+        "reading": "לרבי מאיר עשרה קידושים, אבל לרבנן תשעה? אמרי לך רבנן קידושא בתרא, כי פשיט בגדי קודש ולביש בגדי חול, עביד ליה התם. ברייתא: \"ובא אהרן אל אוהל מועד\", למה הוא בא? אינו בא אלא להוציא את הכף ואת המחתה, שכל הפרשה נאמרה על הסדר חוץ מפסוק זה. רב חסדא אומר גמירי חמש טבילות ועשרה קידושין, ואי כסדרן לא משכחת אלא שלוש טבילות וששה קידושין."
+      },
+      "revision": "c084d47a58ebd0c70ce4bd654b9e4689de65367bf2308505e6a8d6c9757ade74",
+      "sources": [
+        {
+          "en": "Yoma 32a",
+          "he": "יומא ל״ב א",
+          "url": "https://www.sefaria.org/Yoma_32a"
+        },
+        {
+          "en": "Yoma 32b",
+          "he": "יומא ל״ב ב",
+          "url": "https://www.sefaria.org/Yoma_32b"
+        }
+      ]
+    },
+    "cycle-15-yoma-33": {
+      "ben_yehoyada": {
+        "en": "The afternoon tamid closes the regular order of offerings. Ben Yehoyada reads the closing position in terms of what the day's service has accomplished. Through the offerings, holy sparks rise from the several levels of creation and blessing descends in response. He associates that movement with the middle line of the sefirot and with the angels going up and down on Yaakov's ladder. The initials of da'as, tiferes, yesod, and malchus, rearranged, form tamid. The name of the final offering thus gathers the work of the preceding offerings into one word. It recalls the line through which the ascent and descent of the whole day's service take place.",
+        "he": "תמיד של בין הערביים חותם את סדר הקרבנות הרגיל. בן יהוידע מבאר את מקומו על פי מה שפועלת עבודת היום. על ידי הקרבנות עולים בירורי ניצוצות ממדרגות הבריאה, וכנגדם יורד שפע. תנועה זו שייכת לקו האמצעי של הספירות, ונרמזת במלאכים העולים ויורדים בסולם יעקב. ראשי התיבות של דעת, תפארת, יסוד ומלכות מצטרפים ל״תמיד״. נמצא ששמו של הקרבן האחרון כולל רמז לעבודת הקרבנות שקדמו לו ולקו שבו נעשית העלייה והירידה של עבודת היום כולו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 33a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ל״ג ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L335"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is completing the slaughter a mitzvah if not required?",
+        "question": "What is the order of the daily service, and how is each step derived?",
+        "reading": "Therefore we learned the majority of one for a bird and two for an animal. Since there is not even a rabbinic disqualification, why complete it? It is a mitzvah to complete. Abaye arranged the order of the service from tradition following Abba Shaul: the great pyre precedes the second pyre for incense, which precedes the two logs, which precede clearing the inner altar, which precedes preparing five lamps, then the daily blood, two lamps, incense, limbs, meal offering, griddle cakes, libations, additional offerings, frankincense bowls and the afternoon offering, “upon it complete all the offerings.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המירוק מצוה אם אינו מעכב?",
+        "question": "מהו סדר העבודה היומית, וכיצד נלמד כל שלב?",
+        "reading": "לכך שנינו רוב אחד בעוף ורוב שנים בבהמה. ומאחר דאפילו פסולא מדרבנן ליכא, למה לי למרק? מצוה למרק. אביי מסדר מערכה משמיה דגמרא ואליבא דאבא שאול: מערכה גדולה קודמת למערכה שנייה של קטורת, וזו לסידור שני גזירי עצים, וזה לדישון מזבח הפנימי, וזה להטבת חמש נרות, ואחר כך דם התמיד, הטבת שתי נרות, קטורת, אברים, מנחה, חביתין, נסכים, מוספים, בזיכים ותמיד של בין הערביים, \"עליה השלם כל הקרבנות כולם\"."
+      },
+      "revision": "c48e87be0f91a6a71a29a3f8fb874797bb9b5dac2a8d50ba8e1ffc7069a69f4a",
+      "sources": [
+        {
+          "en": "Yoma 33a",
+          "he": "יומא ל״ג א",
+          "url": "https://www.sefaria.org/Yoma_33a"
+        },
+        {
+          "en": "Yoma 33b",
+          "he": "יומא ל״ג ב",
+          "url": "https://www.sefaria.org/Yoma_33b"
+        }
+      ]
+    },
+    "cycle-15-yoma-34": {
+      "en": {
+        "discuss": "Why does “day by day” delay while “morning by morning” advances?",
+        "question": "How is the order of the remaining services derived, and how was the elderly high priest’s water warmed?",
+        "reading": "Limbs precede the meal offering, from “he shall arrange on it the burnt offering,” the first burnt offering, as Rava says; meal offering precedes griddle cakes, from “burnt offering and meal offering”; griddle cakes precede libations, being called meal offering; libations precede additional offerings, “offering and libations.” A baraita says frankincense bowls precede additional offerings; it is a tannaitic dispute. Abaye says additional offerings first, since “day by day” delays as “morning by morning” advances; the other view learns “statute” from the griddle cakes."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע \"ביום ביום\" מאחר ו\"בבוקר בבוקר\" מקדים?",
+        "question": "כיצד נלמד סדר שאר העבודות, וכיצד חיממו את המים לכהן גדול זקן?",
+        "reading": "אברים קודמים למנחה, מ\"וערך עליה העולה\", ואמר רבא העולה היא עולה ראשונה; מנחה לחביתין, \"עולה ומנחה\"; חביתין לנסכים, שום מנחה; נסכים למוספים, \"זבח ונסכים\". ברייתא אומרת בזיכים קודמים למוספים; תנאי היא. אביי אומר מסתברא מוספים קודמים, שכשם ש\"בבוקר בבוקר\" להקדים, \"ביום ביום\" לאחר; והשיטה האחרת לומדת \"חוקה\" \"חוקה\" מחביתין."
+      },
+      "revision": "8523b38d52b47e0b1e934ed490f592303031dcfa7ed19a13341c287686f96a9a",
+      "sources": [
+        {
+          "en": "Yoma 34a",
+          "he": "יומא ל״ד א",
+          "url": "https://www.sefaria.org/Yoma_34a"
+        },
+        {
+          "en": "Yoma 34b",
+          "he": "יומא ל״ד ב",
+          "url": "https://www.sefaria.org/Yoma_34b"
+        }
+      ]
+    },
+    "cycle-15-yoma-35": {
+      "ben_yehoyada": {
+        "en": "After Hillel was found beneath the snow and warmed, the sages said that he warranted overriding Shabbos. Ben Yehoyada asks why they made that declaration after tending to him. He proposes that the fire they used was already burning from before Shabbos. The rescue could proceed with that fire, while the statement identified what the danger would have warranted if other action had been needed. It also made public what Hillel had endured out of love for Torah. The words are thus worth reporting even after the rescue. They tell the reader how the sages assessed Hillel's condition, beyond the details of what they actually did.",
+        "he": "לאחר שמצאו את הלל מכוסה בשלג וחיממוהו, אמרו חכמים שראוי לחלל עליו את השבת. בן יהוידע שואל למה אמרו זאת לאחר שטיפלו בו. הוא מציע שהמדורה הייתה דולקת מערב שבת, ועל כן היה אפשר להצילו על ידה. דבריהם מלמדים מה הייתה הסכנה מחייבת אילו היה צורך במעשה נוסף, וגם מפרסמים מה קיבל הלל על עצמו מחיבת התורה. משום כך יש טעם להביא את האמירה אף לאחר ההצלה. היא מבארת כיצד העריכו חכמים את מצבו, נוסף על מה שעשו בפועל.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 35b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ל״ה ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L359"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why should the morning garments be finer than the afternoon?",
+        "question": "Which excuses for not studying Torah are rejected, and how did the high priest confess over his bull?",
+        "reading": "What is Parva? Rav Yosef says Parva was a magus. Why linen? As Rav Kahana said, so he would recognize the day’s service is in linen. Why give the amounts? To teach that less should not be used, while if less here and more there it does not matter. That the morning garments are finer is learned by Rav Huna son of Rav Ilai from “linen, linen, linen, linen,” the choicest of linen."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בגדי השחר מובחרים מבגדי בין הערביים?",
+        "question": "אילו תירוצים לביטול תורה נדחים, וכיצד התוודה הכהן הגדול על פרו?",
+        "reading": "מאי פרווה? רב יוסף אומר פרווה אמגושא. מאי שנא של בוץ? כדאמר רב כהנא, כדי שיכיר שעבודת היום בבגדי בוץ. ותנא מניינא למה? להשמיענו דבציר מהני לא נעביד, הא אי בציר מהני וטפי מהני לית לן בה. ודשחר עדיפי מנא לן? רב הונא בריה דרב עילאי אומר \"בד\" \"בד\" \"בד\" \"בד\", מובחר שבבד."
+      },
+      "revision": "7202b55aea055f5f6f558c748c764a52fd94e53d2b1d487c5e0fc690a7a49caf",
+      "sources": [
+        {
+          "en": "Yoma 35a",
+          "he": "יומא ל״ה א",
+          "url": "https://www.sefaria.org/Yoma_35a"
+        },
+        {
+          "en": "Yoma 35b",
+          "he": "יומא ל״ה ב",
+          "url": "https://www.sefaria.org/Yoma_35b"
+        }
+      ]
+    },
+    "cycle-15-yoma-36": {
+      "ben_yehoyada": {
+        "en": "The sages ask why Rabbi Meir puts confession of inadvertent wrongdoing after confession of deliberate sins. Ben Yehoyada uses a thought of the Alshich to explain how Rabbi Meir can defend the sequence. A conscious transgression may lead to a subsequent failing committed without awareness, because one wrong makes another easier. Confession can therefore mention the source of the failing before its consequence. Ben Yehoyada then explains the need for two verses. The one about the Kohen Gadol gives the order within the command to confess. The second gives Rabbi Meir a biblical instance in the form of a plea, where deliberate wrongdoing is likewise named first.",
+        "he": "חכמים שואלים למה לדעת רבי מאיר מתוודים על השגגות לאחר הזדונות. בן יהוידע מבאר את טעמו על פי דברי מהר״ם אלשיך. עבירה שנעשתה מדעת עשויה להביא אחריה שגגה, לפי שעבירה גוררת עבירה. סדר הווידוי יכול אפוא להקדים את הגורם למה שנולד ממנו. עוד הוא מבאר למה נצרכו שני מקראות. פסוק הכהן הגדול מלמד את הסדר בתוך הציווי להתוודות. הפסוק השני נותן לרבי מאיר דוגמה ללשון בקשה שבה הוזכר העוון תחילה אף היא.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 36b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ל״ו ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L372"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did the high priest’s weakness determine where the bull stood?",
+        "question": "Where did the bull stand, and in what order should one confess?",
+        "reading": "Who holds that between the hall and the altar is north? Rabbi Elazar son of Rabbi Shimon: Rabbi Yosei son of Rabbi Yehuda says north runs from the altar’s northern wall to the courtyard wall; Rabbi Elazar adds between the hall and the altar; Rabbi adds the places of the priests and of Israel. Why not Rabbi, placing it anywhere? Because of the high priest’s weakness. Its head south and face west: Rav says it turned its head; Abaye says it was not set straight lest it soil the place."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חולשת הכהן הגדול קבעה היכן עמד הפר?",
+        "question": "היכן עמד הפר, ובאיזה סדר יש להתוודות?",
+        "reading": "מאן שמעת ליה דאמר בין האולם ולמזבח צפון? רבי אלעזר ברבי שמעון: רבי יוסי ברבי יהודה אומר צפון מקיר המזבח הצפוני ועד כותל העזרה; רבי אלעזר מוסיף אף בין האולם ולמזבח; רבי מוסיף אף מקום דריסת רגלי הכהנים וישראל. ולמה לא רבי, ונוקמיה בכולה עזרה? משום חולשא דכהן גדול. ראשו לדרום ופניו למערב: רב אומר בעוקם את ראשו; אביי אומר לא נוקמיה להדיא, גזירה שמא ירביץ גללים."
+      },
+      "revision": "0a27462a0093e5d4824639388915e9426cdd5138e92b1934ba55d73a4cfbef1e",
+      "sources": [
+        {
+          "en": "Yoma 36a",
+          "he": "יומא ל״ו א",
+          "url": "https://www.sefaria.org/Yoma_36a"
+        },
+        {
+          "en": "Yoma 36b",
+          "he": "יומא ל״ו ב",
+          "url": "https://www.sefaria.org/Yoma_36b"
+        }
+      ]
+    },
+    "cycle-15-yoma-37": {
+      "ben_yehoyada": {
+        "en": "The Gemara derives the response to the Divine Name from the call to ascribe greatness to HaShem. Ben Yehoyada asks where the verse points to Baruch shem kevod malchuso, whose central word is kingship. He recalls a discussion about the first blessing of the Amidah. Calling HaShem great can itself count as speaking of sovereignty. The verse's call to give greatness can therefore call forth the Temple response that speaks of malchus. He also distinguishes a second teaching about praising HaShem when hearing the ordinary pronunciation of the Name. The two responses belong to different settings, and each has a different textual cue.",
+        "he": "הגמרא לומדת את הענייה אחר השם מן הקריאה ״הבו גדל לאלקינו״. בן יהוידע שואל היכן רמוזה בה עניית ״ברוך שם כבוד מלכותו״, שעיקרה הזכרת המלכות. הוא מביא את הדיון בברכה הראשונה של העמידה, שתואר ״גדול״ עצמו עולה להזכרת מלכות. נמצא שהקריאה לתת גדולה מביאה לעניית המקדש הנוקטת לשון מלכות. ועוד הוא מבחין בדרשה אחרת המלמדת לשבח את השם כששומעים את הגייתו הרגילה. כל אחת משתי העניות שייכת למעמד אחר, ולכל אחת מקרא שעליו היא נסמכת.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 37a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ל״ז ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L381"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why answer “Blessed be the Name” when the Name is spoken?",
+        "question": "Who stood beside the high priest at the lottery, and whose gifts to the Temple are remembered for praise?",
+        "reading": "“Please” is learned from atonement at Ḥorev, where “Please” was said; the Name from atonement of the heifer, where the Name was used. Abaye asks: Ḥorev need not learn from the heifer, what was was; but why not learn the heifer from Ḥorev? The priests say “atone for Your people Israel” without “Please”; it remains difficult. Rabbi derives the response from “when I call the Name of the Lord, ascribe greatness to our God,” and Ḥananya says “the memory of the righteous is for a blessing.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עונים \"ברוך שם\" כשהשם נאמר?",
+        "question": "מי עמד לצד הכהן הגדול בהגרלה, ומתנות מי למקדש מוזכרות לשבח?",
+        "reading": "\"אנא\" נלמד מכפרה שבחורב, שבה נאמר \"אנא\"; והשם מכפרה שבעגלה ערופה, שבה נאמר השם. אביי שואל: בשלמא חורב מעגלה ערופה לא יליף, מאי דהוה הוה; אלא עגלה ערופה תיליף מחורב? והרי הכהנים אומרים \"כפר לעמך ישראל\" ולא \"אנא\"; קשיא. רבי לומד את המענה מ\"כי שם ה' אקרא הבו גודל לאלהינו\", וחנניה בן אחי רבי יהושע מ\"זכר צדיק לברכה\"."
+      },
+      "revision": "d1508d8d77de413813375b354aaece8a56d0bc2e8f0d25b72e5c5d899594d994",
+      "sources": [
+        {
+          "en": "Yoma 37a",
+          "he": "יומא ל״ז א",
+          "url": "https://www.sefaria.org/Yoma_37a"
+        },
+        {
+          "en": "Yoma 37b",
+          "he": "יומא ל״ז ב",
+          "url": "https://www.sefaria.org/Yoma_37b"
+        }
+      ]
+    },
+    "cycle-15-yoma-38": {
+      "ben_yehoyada": {
+        "en": "The artisans from Alexandria could compound the incense, but its smoke spread instead of rising like the smoke made by Beis Avtinas. Ben Yehoyada asks how the substitutes could have made the incense without the required ingredient called ma'aleh ashan. His answer distinguishes two kinds of that ingredient. The new artisans knew one form, and Beis Avtinas knew the form that gave the rising smoke its straight shape. He reads the family's original wage of twelve maneh as a reminder of the eleven spices and ma'aleh ashan. The explanation distinguishes knowing the list of ingredients from knowing the particular preparation that gave the incense its characteristic appearance.",
+        "he": "אומני אלכסנדריה ידעו לפטם את הקטורת, אלא שעשנה היה מתפזר ולא מתמר כקטורת של בית אבטינס. בן יהוידע שואל כיצד עשו קטורת בלא מעלה עשן, שהוא מן הדברים הנצרכים לה. הוא מחלק בין שני מינים של מעלה עשן. האומנים החדשים ידעו מין אחד, ובית אבטינס הכירו את המין שעושה את העשן מתמר בקו ישר. בשכרם הראשון של שנים עשר מנה הוא מוצא רמז לאחד עשר הסממנים ולמעלה עשן. נמצא שיש הבדל בין ידיעת מניין המרכיבים ובין ידיעת המין הנותן לקטורת את צורתה המיוחדת.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 38a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ל״ח ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L401"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did the Sages finally honor the families who refused to teach?",
+        "question": "Why were some families remembered for disgrace, and what does a name preserve?",
+        "reading": "When Nikanor brought doors from Alexandria, a storm arose; they cast one into the sea, and when they sought to cast the other, he embraced it and said, cast me with it, and the sea calmed. At the port of Akko the first emerged from under the ship, or a sea creature returned it. Therefore all the gates were changed to gold except Nikanor’s, because of the miracles, or because their bronze shone like gold."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כיבדו לבסוף חכמים את המשפחות שסירבו ללמד?",
+        "question": "מדוע הוזכרו משפחות אחדות לגנאי, ומה שומר השם?",
+        "reading": "כשהלך ניקנור להביא דלתות מאלכסנדריא, עמד עליו נחשול שבים; הטילו אחת לים, וכשביקשו להטיל את חברתה כרכה ואמר הטילוני עמה, ומיד נח הים מזעפו. כשהגיע לנמל עכו הייתה מבצבצת ויוצאת מתחת דופני הספינה, ויש אומרים בריה שבים הקיאתה. לפיכך כל השערים נשתנו להיות של זהב חוץ משערי ניקנור, מפני שנעשו בו נסים, או מפני שנחושתם מוצהבת הייתה."
+      },
+      "revision": "a1059ff1fb551fee6a41c2a17ff1aeffec276da32996dc3099f31d875b2b4087",
+      "sources": [
+        {
+          "en": "Yoma 38a",
+          "he": "יומא ל״ח א",
+          "url": "https://www.sefaria.org/Yoma_38a"
+        },
+        {
+          "en": "Yoma 38b",
+          "he": "יומא ל״ח ב",
+          "url": "https://www.sefaria.org/Yoma_38b"
+        }
+      ]
+    },
+    "cycle-15-yoma-39": {
+      "ben_yehoyada": {
+        "en": "Shimon HaTzaddik usually saw a figure in white accompany him in and out on Yom Kippur. In his final year the figure wore black and did not come out with him. Ben Yehoyada reads the vision through the Ari's distinction between the soul within a person and its higher, encompassing aspect. That encompassing soul supplies life to the one within and becomes visible here in the form of the elder. The white clothing corresponds to the Kohen Gadol's own garments. The change of color and the figure's failure to return together foreshadow the separation to come. Both signs thus speak to the destiny of the person who saw them.",
+        "he": "שמעון הצדיק היה רואה ביום הכיפורים זקן לבוש לבנים שנכנס עמו ויוצא עמו. בשנתו האחרונה היה הזקן לבוש שחורים ולא יצא עמו. בן יהוידע מבאר את המראה על פי חילוק האר״י בין הנשמה שבתוך האדם ובין בחינתה העליונה המקיפה אותו. הנשמה המקיפה משפיעה חיים לנשמה שבפנים, וכאן נראתה בדמות הזקן. בגדי הלבן מתאימים לבגדי הכהן הגדול עצמו. שינוי צבע הבגדים והעדר היציאה יחד רומזים לפרידה העתידה. שני השינויים מדברים אפוא על גורל הרואה עצמו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 39b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ל״ט ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L431"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is one who seeks purity helped from above?",
+        "question": "How were the lots drawn, and what signs of blessing ended after Shimon the Righteous?",
+        "reading": "Reish Lakish: one who comes to defile himself is given an opening; one who comes to purify himself is helped, like a seller of naphtha and balsam who says of balsam, wait, let us both be perfumed. Sin dulls a person’s heart. One who defiles himself a little is defiled much, from below and from above, in this world and the next; one who sanctifies himself a little is sanctified much, from below and above, in this world and the next. Later authorities discuss sanctifying oneself a little, but the daf speaks of help from above. The third chapter closes with its hadran."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מי שבא לטהר מסייעים אותו מלמעלה?",
+        "question": "כיצד הועלו הגורלות, ואילו סימני ברכה פסקו אחרי שמעון הצדיק?",
+        "reading": "ריש לקיש: בא לטמא פותחים לו, בא לטהר מסייעים אותו, כמוכר נפט ואפרסמון שאומר באפרסמון המתן לי שנתבסם אני ואתה. עבירה מטמטמת לבו של אדם. אדם מטמא עצמו מעט מטמאים אותו הרבה, מלמטה מטמאים אותו מלמעלה, בעולם הזה לעולם הבא; אדם מקדש עצמו מעט מקדשים אותו הרבה, מלמטה מלמעלה, בעולם הזה לעולם הבא. פוסקים מאוחרים דנים באדם המקדש עצמו מעט, אך הדף מדבר על הסיוע מלמעלה. הפרק השלישי נחתם בהדרן עלך אמר להם הממונה."
+      },
+      "revision": "a8b45de69cee0e39505c680816d032a32ffdf45b1452e93c3b1adcb26eff85e1",
+      "sources": [
+        {
+          "en": "Yoma 39a",
+          "he": "יומא ל״ט א",
+          "url": "https://www.sefaria.org/Yoma_39a"
+        },
+        {
+          "en": "Yoma 39b",
+          "he": "יומא ל״ט ב",
+          "url": "https://www.sefaria.org/Yoma_39b"
+        }
+      ]
+    },
+    "cycle-15-yoma-4": {
+      "ben_yehoyada": {
+        "en": "The Gemara asks why HaShem called to Moshe before speaking to him. Ben Yehoyada gives the question a sharper form by attending to the difference between calling and dibbur. Dibbur here is an audible, raised voice. Moshe would already have attended to the words of prophecy as soon as he heard them, so the call was unnecessary as a means of getting his attention. The answer can therefore read the call as a lesson in derech eretz. A person should address the listener before beginning what he wants to say, even when the words themselves would be loud enough to be heard.",
+        "he": "הגמרא שואלת למה הקדים הקב״ה קריאה למשה קודם הדיבור. בן יהוידע מחדד את השאלה מתוך ההבחנה בין קריאה לדיבור. לשון דיבור כאן היא בהרמת קול, וממילא היה משה נותן דעתו לדברי הנבואה מששמע אותם. הקריאה לא נצרכה אפוא כדי שישים לב. בכך מתבארת תשובת הגמרא שהקריאה באה ללמד דרך ארץ. ראוי לאדם לפנות אל חברו תחילה, ורק אחר כך לומר לו את דבריו, גם בשעה שעצם הדברים נאמרים בקול הנשמע לו היטב.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 4b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ד׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L43"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does water replacing blood fit Rabbi Yoḥanan’s source?",
+        "question": "What do the inauguration and the giving of the Torah each teach about preparing to enter holiness?",
+        "reading": "Rabbi Yoḥanan told Reish Lakish: for me, learning from the inauguration, the baraita fits that both priests are sprinkled all seven days from all sin-offering waters, since there was sprinkling at the inauguration; but was there sprinkling at Sinai? Reish Lakish replied: at the inauguration it was blood, here water; Rabbi Ḥiyya taught that water replaced blood. Reish Lakish answered that for him it is a mere added stringency."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע \"נכנסו מים תחת דם\" מתאים למקורו של רבי יוחנן?",
+        "question": "מה מלמדים המילואים ומתן תורה כל אחד על ההכנה לכניסה לקדושה?",
+        "reading": "רבי יוחנן אמר לריש לקיש: לדידי, שלומד מן המילואים, מתיישבת הברייתא שזה וזה מזים עליו כל שבעה מכל חטאות שהיו שם, דהוויא הזאה במילואים; אבל לדידך, הזאה בסיני מי הוויא? ריש לקיש השיב: במילואים דם, הכא מים; רבי חייא שנה נכנסו מים תחת דם. ריש לקיש השיב שלדידו מעלה בעלמא היא."
+      },
+      "revision": "f6d494054a598e5e7fde8d699048461cdd84fdf7898489a5a86fe02e4c87dbfc",
+      "sources": [
+        {
+          "en": "Yoma 4a",
+          "he": "יומא ד׳ א",
+          "url": "https://www.sefaria.org/Yoma_4a"
+        },
+        {
+          "en": "Yoma 4b",
+          "he": "יומא ד׳ ב",
+          "url": "https://www.sefaria.org/Yoma_4b"
+        }
+      ]
+    },
+    "cycle-15-yoma-40": {
+      "en": {
+        "discuss": "How does Rabbi Shimon dispute the Rabbis in one or two matters?",
+        "question": "Is the lottery essential to the Yom Kippur service, and what does the lot accomplish?",
+        "reading": "For the view that the drawing is essential, the baraita “it is a mitzvah to cast lots” means placing. Another baraita: a mitzvah to cast lots and confess, and if not, it is valid; Rabbi Shimon says without lots valid, without confession invalid. If “lots” meant placing, Rabbi Shimon would hold the drawing essential, yet he says if one goat died its pair is brought without a lottery. Rather Rabbi Shimon said: if you mean the real lottery, I dispute you in one thing; if you mean placing, in two."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבי שמעון חולק על רבנן בדבר אחד או בשניים?",
+        "question": "האם ההגרלה מעכבת בעבודת יום הכיפורים, ומה פועל הגורל?",
+        "reading": "למאן דאמר עלייה מעכבת, \"מצוה להגריל\" פירושו מצוה להניח. ברייתא אחרת: מצוה להגריל ולהתוודות, לא הגריל ולא התוודה כשר; רבי שמעון אומר לא הגריל כשר, לא התוודה פסול. אם \"הגריל\" פירושו הניח, מכלל שרבי שמעון סבר הגרלה מעכבת, והרי הוא אומר מת אחד מהם מביא חברו שלא בהגרלה. אלא רבי שמעון לא ידע מאי קאמרי רבנן, והכי קאמר: אם הגרלה ממש, פליגנא עלייכו בחדא; אם הנחה, פליגנא בתרתי."
+      },
+      "revision": "e80026f3e16d0f375205a35a8634b0eeb08cfa6544922f8b00c198008eba6cb8",
+      "sources": [
+        {
+          "en": "Yoma 40a",
+          "he": "יומא מ׳ א",
+          "url": "https://www.sefaria.org/Yoma_40a"
+        },
+        {
+          "en": "Yoma 40b",
+          "he": "יומא מ׳ ב",
+          "url": "https://www.sefaria.org/Yoma_40b"
+        }
+      ]
+    },
+    "cycle-15-yoma-41": {
+      "ben_yehoyada": {
+        "en": "The Mishnah describes the crimson strip tied to the head of the scapegoat. Ben Yehoyada examines the source for that act in the parallel Mishnah in Shabbos. Isaiah uses the plural kashanim, which he takes as a hint to two strips. One was at the entrance of the sanctuary, where the people could see it turn white and rejoice. The strip on the scapegoat went with its escort, so this second placement needed its own biblical basis. The distinction brings out what is particular about the act described on this daf. Its place belongs to the goat's service even though the public sign could be seen at the sanctuary.",
+        "he": "המשנה מתארת את קשירת לשון הזהורית בראש השעיר המשתלח. בן יהוידע מעיין במקורה של קשירה זו במשנה המקבילה בשבת. את ״כשנים״ שבישעיהו הוא דורש כלשון רבים הרומזת לשתי לשונות. אחת בפתח ההיכל, שהעם יכולים לראות בה את ההלבנה ולשמוח. לשון השעיר הולכת עם מוליכו, ולמקומה זה נצרך מקור בתורה. ההבחנה מבהירה מה מיוחד במעשה שלפנינו. מקומה של לשון זו שייך לעבודת השעיר, אף שהאות הגלוי לעם ניתן בפתח ההיכל.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Shabbos, Daf 86a (parallel to Yoma 41b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת שבת, דף פ״ו ע״א (מקבילה ליומא מ״א ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Shabbat%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L922"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the lot make a sin offering when the name does not?",
+        "question": "When are bird offerings designated, and why was a crimson thread tied to the scapegoat?",
+        "reading": "The anonymous Sifra is Rabbi Yehuda, and it teaches the lot makes a sin offering, not the name; so the lottery is essential, a refutation of the view that it is not. Rav Ḥasda says bird pairs are designated only when the owner takes them or the priest offers them, as Rav Shimi bar Ashi learns from “she shall take” and “he shall make.” But the lot designates at neither time! Rava explains: where the lot does not sanctify, the name sanctifies at taking or making; where the lot does, even not at those times, all the more the name; so the verse excludes it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הגורל עושה חטאת והשם לא?",
+        "question": "מתי נקבעות הקינים, ומדוע קשרו לשון של זהורית לשעיר המשתלח?",
+        "reading": "סתם ספרא רבי יהודה, ותני הגורל עושה חטאת ואין השם עושה חטאת; אלמא הגרלה מעכבא, תיובתא דמאן דאמר לא מעכבא. רב חסדא אומר אין הקינים מתפרשות אלא או בלקיחת בעלים או בעשיית כהן, כפי שרב שימי בר אשי לומד מ\"ולקחה\" ו\"ועשה\". והרי הגורל קובע שלא בשעת לקיחה ועשייה! רבא מפרש: מה במקום שלא קידש הגורל קידש השם בשעת לקיחה ועשייה, מקום שקידש הגורל שלא בשעתן אינו דין שיקדש השם? תלמוד לומר שאין השם עושה."
+      },
+      "revision": "66e43741ae882b00587efe92ee0c6d846da94041c78743846790174926539cce",
+      "sources": [
+        {
+          "en": "Yoma 41a",
+          "he": "יומא מ״א א",
+          "url": "https://www.sefaria.org/Yoma_41a"
+        },
+        {
+          "en": "Yoma 41b",
+          "he": "יומא מ״א ב",
+          "url": "https://www.sefaria.org/Yoma_41b"
+        }
+      ]
+    },
+    "cycle-15-yoma-42": {
+      "en": {
+        "discuss": "How does a memory sign help preserve a dispute?",
+        "question": "May a non-priest slaughter the red heifer or the high priest’s bull?",
+        "reading": "Ravin explained: the heifer’s weighs ten zuz, the scapegoat’s two sela’im, the metzora’s a shekel. Rabbi Yoḥanan says Rabbi Shimon ben Ḥalafta and the Rabbis dispute the heifer, ten or a shekel, with the sign “one who gives more and one who gives less.” Rabbi Yirmiya of Difti told Ravina they dispute the scapegoat; that day Rabbi bar Kisi died, and they set the sign: Rabbi bar Kisi atones like the scapegoat. Later authorities discuss memory devices in learning, but the daf speaks of the threads."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד סימן עוזר לשמר מחלוקת?",
+        "question": "האם זר רשאי לשחוט את הפרה האדומה או את פר הכהן הגדול?",
+        "reading": "רבין פירש: של פרה משקל עשרה זוז, של שעיר המשתלח משקל שני סלעים, ושל מצורע משקל שקל. רבי יוחנן אומר פליגי בה רבי שמעון בן חלפתא ורבנן בפרה, עשרה או שקל, וסימניך אחד המרבה ואחד הממעיט. רבי ירמיה מדיפתי אמר לרבינא בשעיר המשתלח פליגי; וההוא יומא נח נפשיה דרביא בר קיסי, ואנחו בה סימנא: רביא קיסי מכפר כשעיר המשתלח. פוסקים מאוחרים דנים בסימנים לזכירת הלימוד, אך הדף מדבר על הלשונות."
+      },
+      "revision": "85533640220eac27a3810846e38c042ad62f8cee618e54d78d0f48d0ca56e6e6",
+      "sources": [
+        {
+          "en": "Yoma 42a",
+          "he": "יומא מ״ב א",
+          "url": "https://www.sefaria.org/Yoma_42a"
+        },
+        {
+          "en": "Yoma 42b",
+          "he": "יומא מ״ב ב",
+          "url": "https://www.sefaria.org/Yoma_42b"
+        }
+      ]
+    },
+    "cycle-15-yoma-43": {
+      "en": {
+        "discuss": "Why does a limitation after a limitation include?",
+        "question": "Who may perform each act of the heifer, and how did the Yom Kippur incense pan differ from every day?",
+        "reading": "“He shall slaughter her,” no other with her; “before him,” for Rav that he not divert his attention, for Shmuel a non-priest slaughters and Elazar watches. “Elazar the priest shall take of her blood,” for Shmuel returning to Elazar, for Rav a limitation after a limitation, which includes an ordinary priest. “The priest shall take cedar,” for Rav needed lest one think it is not the heifer itself; “the priest shall wash his garments,” in his priesthood for generations, written though it follows a fortiori."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מיעוט אחר מיעוט בא לרבות?",
+        "question": "מי כשר לכל מעשה בפרה, וכיצד שונה מחתת יום הכיפורים מבכל יום?",
+        "reading": "\"ושחט אותה\", שלא ישחוט אחרת עמה; \"לפניו\", לרב שלא יסיח דעתו, לשמואל שיהא זר שוחט ואלעזר רואה. \"ולקח אלעזר הכהן מדמה\", לשמואל לאהדוריה לאלעזר, לרב מיעוט אחר מיעוט, ואין מיעוט אחר מיעוט אלא לרבות אפילו כהן הדיוט. \"ולקח הכהן עץ ארז\", לרב איצטריך, שסלקא דעתך כיון דלאו גופה דפרה לא ליבעי כהן; \"וכבס בגדיו הכהן\", בכיהונו לדורות, ומילתא דאתיא בקל וחומר טרח וכתב לה קרא."
+      },
+      "revision": "311402dd61c32617b2fc503835765f0f02bc78559bfe76e0c958d71e6177c80d",
+      "sources": [
+        {
+          "en": "Yoma 43a",
+          "he": "יומא מ״ג א",
+          "url": "https://www.sefaria.org/Yoma_43a"
+        },
+        {
+          "en": "Yoma 43b",
+          "he": "יומא מ״ג ב",
+          "url": "https://www.sefaria.org/Yoma_43b"
+        }
+      ]
+    },
+    "cycle-15-yoma-44": {
+      "ben_yehoyada": {
+        "en": "The Gemara counts seven kinds of gold. Ben Yehoyada reads the count through the association of gold with gevurah. In his kabbalistic explanation the five strengths extend through five attributes and are gathered in two further stages, first in yesod and then in malchus. He finds that pattern in the letters of zahav. Zayin suggests seven, heh five, and beis two. The letters name the full number and also its division between extension and gathering. The list of kinds of gold can therefore hint to how the same quality is present across the sefirot, sometimes spread out and sometimes brought together.",
+        "he": "הגמרא מונה שבעה מיני זהב. בן יהוידע מבאר את המניין על פי שייכות הזהב לגבורות. לפי ביאורו על דרך הסוד, חמש הגבורות מתפשטות בחמש מידות, ואחר כך הן נכללות בשתי מדרגות נוספות, ביסוד ובמלכות. באותיות ״זהב״ הוא מוצא רמז לסדר זה. הזי״ן מורה על שבע, הה״א על חמש והבי״ת על שתיים. נמצא שבשם נרמזו גם המניין הכולל וגם חלוקתו להתפשטות ולהתכללות. מניין מיני הזהב נעשה אפוא רמז לדרכים שבהן הגבורות מצויות בספירות, בהתפשטות ובקיבוץ.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 44b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף מ״ד ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L475"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the high priest atone for himself before others?",
+        "question": "Why must all leave during the incense, and why did the Yom Kippur pan differ?",
+        "reading": "One might think even in the courtyard; “in the Tent of Meeting.” Shilo and the eternal Temple are included by “in the holy”; the time of placing the blood by “when he comes to atone”; and his exit by “until he goes out.” “He shall atone for himself, his house and all the congregation”: his atonement comes before his house’s, his house’s before his brother priests’, and theirs before all Israel’s."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הכהן הגדול מכפר על עצמו לפני אחרים?",
+        "question": "מדוע כולם פורשים בשעת הקטורת, ומדוע שונה המחתה ביום הכיפורים?",
+        "reading": "יכול אפילו בעזרה? תלמוד לומר \"באוהל מועד\". שילה ובית עולמים מניין? \"בקודש\"; שעת מתן דמים מניין? \"בבואו לכפר\"; ביציאתו מניין? \"עד צאתו\". \"וכפר בעדו ובעד ביתו ובעד כל קהל ישראל\": כפרתו קודמת לכפרת ביתו, כפרת ביתו לכפרת אחיו הכהנים, וכפרת אחיו הכהנים לכפרת כל קהל ישראל."
+      },
+      "revision": "fa08dc5f6723768ba63a323c0b1f161ad15987d86c9d3bcc606e05676f95b717",
+      "sources": [
+        {
+          "en": "Yoma 44a",
+          "he": "יומא מ״ד א",
+          "url": "https://www.sefaria.org/Yoma_44a"
+        },
+        {
+          "en": "Yoma 44b",
+          "he": "יומא מ״ד ב",
+          "url": "https://www.sefaria.org/Yoma_44b"
+        }
+      ]
+    },
+    "cycle-15-yoma-45": {
+      "ben_yehoyada": {
+        "en": "On Yom Kippur the gold of the coal pan had a reddish appearance, associated in the Gemara with the blood of bulls, parim. Ben Yehoyada asks why the color mattered when a more precious kind of gold was known. He finds the letters of parim inside kippurim once kaf and vav are removed. Parim hints to judgments, while the removed letters have the value twenty-six, the value of the Divine Name. The red vessel thus points to the day's work of joining what is under judgment to service directed toward HaShem. In that joining, Ben Yehoyada reads the very letters of the name of the day.",
+        "he": "ביום הכיפורים הייתה המחתה מזהב אדמדם, שהגמרא מקשרת לדם הפרים. בן יהוידע שואל מה מעלת המראה הזה, והרי היה מין זהב יקר ממנו. כשהוא מסיר כ״ו מן ״כפורים״, נותרות אותיות ״פרים״. ״פרים״ רומז לדינים, וכ״ו עולה כמניין שם הוי״ה. הכלי האדמדם מורה אפוא על עבודת היום, שבה מתחברים הדינים לעבודה הנעשית בכוונה לשם השם. בצירוף זה חוזרות אותיות ״פרים״ וכ״ו ונעשה מהן שמו של היום, ״כפורים״.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 45a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף מ״ה ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L479"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why was the incense of Yom Kippur the finest of the fine?",
+        "question": "How many pyres were on the altar, and from which altar were the coals for the pan taken?",
+        "reading": "Refined gold resembles a gem; drawn gold is spun like thread; closed gold, when it is opened all shops close; parvayim gold resembles bulls’ blood. Rav Ashi says there are five, each with gold and good gold; a baraita supports that the red gold of Yom Kippur is parvayim. “Fine” though “you shall grind it fine” is written teaches the finest of the fine."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הייתה קטורת יום הכיפורים דקה מן הדקה?",
+        "question": "כמה מערכות היו על המזבח, ומאיזה מזבח נלקחו הגחלים למחתה?",
+        "reading": "זהב מופז שדומה לפז; זהב שחוט שנטווה כחוט; זהב סגור, בשעה שנפתח כל החנויות נסגרות; זהב פרווים שדומה לדם הפרים. רב אשי אומר חמישה הם, וכל אחד יש בו זהב וזהב טוב; ברייתא מסייעת שהזהב האדום של יום הכיפורים הוא זהב פרווים. \"דקה\", והלא כבר נאמר \"ושחקת ממנה הדק\"? להביא דקה מן הדקה."
+      },
+      "revision": "71ec57a7b157ec87c2404fe7cf43d1ce56cb39c746f94586fa943e0fef149a15",
+      "sources": [
+        {
+          "en": "Yoma 45a",
+          "he": "יומא מ״ה א",
+          "url": "https://www.sefaria.org/Yoma_45a"
+        },
+        {
+          "en": "Yoma 45b",
+          "he": "יומא מ״ה ב",
+          "url": "https://www.sefaria.org/Yoma_45b"
+        }
+      ]
+    },
+    "cycle-15-yoma-46": {
+      "en": {
+        "discuss": "Why does a disqualified limb need the fire to have taken hold?",
+        "question": "Does the daily offering override Shabbat and impurity to its very end, and when is extinguishing altar fire forbidden?",
+        "reading": "Both phrases are needed, lest one think the coals could come from either side. Rabbi Elazar in Bar Kappara’s name says Rabbi Meir would make a separate pyre for leftover limbs of a burnt offering, even on Shabbat. What does this add, since we learned four pyres daily? Rabbi Avin says it was needed for disqualified limbs, where the fire has taken hold; others say both fit and disqualified, if the fire has taken hold."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אבר פסול צריך שתמשול בו האור?",
+        "question": "האם התמיד דוחה שבת וטומאה עד סופו, ומתי אסור לכבות את אש המזבח?",
+        "reading": "שני הביטויים נצרכים, שלא נאמר מהאי גיסא ומהאי גיסא. רבי אלעזר משום בר קפרא אומר היה רבי מאיר אומר איברי עולה שנותרו עושה להם מערכה בפני עצמה וסודרם, ואפילו בשבת. מאי קמשמע לן, הרי תנינא בכל יום ארבע מערכות? רבי אבין אומר לא נצרכה אלא לפסולים, ודווקא שמשלה בהם האור; איכא דאמרי אחד כשרים ואחד פסולים, אי משלה בהם האור."
+      },
+      "revision": "1e4d2ab0178cef27761e273a622edeb678aef8e3cc8a1964512cac0c36ea78f7",
+      "sources": [
+        {
+          "en": "Yoma 46a",
+          "he": "יומא מ״ו א",
+          "url": "https://www.sefaria.org/Yoma_46a"
+        },
+        {
+          "en": "Yoma 46b",
+          "he": "יומא מ״ו ב",
+          "url": "https://www.sefaria.org/Yoma_46b"
+        }
+      ]
+    },
+    "cycle-15-yoma-47": {
+      "ben_yehoyada": {
+        "en": "Kimchis attributes the distinction of her sons to conduct she kept private. The sages answer that others did likewise without obtaining the same result. Ben Yehoyada reads the difference through the Yerushalmi's image of Kimchis's flour as fine flour. Ordinary flour may still carry bran. Similarly, a person can imitate another's practice while mixing into it an interest in the reward it might bring. In his reading, the fine flour represents a practice with no such interest mixed in. The sages' reply can thus recognize that the outward act was repeated while asking what inward purpose gave Kimchis's conduct its particular quality.",
+        "he": "קמחית תולה את מעלת בניה בצניעות שנהגה בסתר, וחכמים משיבים שהרבה עשו כן ולא הועילו. בן יהוידע מבאר את ההבדל על פי הירושלמי, הקורא לקמחה של קמחית סולת. בקמח רגיל מעורבים סובין, וכך אפשר לחקות מעשה של אחר ולערב בו פנייה להשגת השכר. הסולת מציינת לדעתו מעשה שאין מעורבת בו פנייה כזו. תשובת החכמים מכירה אפוא בכך שהמעשה החיצוני נעשה גם אצל אחרות, ומביאה לעיין בכוונה הפנימית שנתנה להנהגתה של קמחית את מעלתה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 47a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף מ״ז ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L500"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why would carrying incense in the teeth be disrespectful?",
+        "question": "How did the high priest scoop the incense, and why did Kimḥit merit seven sons as high priests?",
+        "reading": "The mishnah: they brought him the spoon and the pan; he took full handfuls into the spoon, large by his size and small by his, and so was its measure; he took the pan in his right and the spoon in his left. This pan held incense, from the house of Avtinas. Why a spoon, when the verse says “full handfuls and bring”? He cannot enter twice, nor carry it in his hands and then hold it in his teeth, which one would not do before a king of flesh and blood; so we follow the princes’ offering."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נשיאת הקטורת בשיניים היא חוסר כבוד?",
+        "question": "כיצד חפן הכהן הגדול את הקטורת, ומדוע זכתה קמחית לשבעה בנים כהנים גדולים?",
+        "reading": "המשנה: הוציאו לו את הכף ואת המחתה; חפן מלוא חפניו ונתן לתוך הכף, הגדול לפי גודלו והקטן לפי קוטנו, וכך הייתה מידתה; נטל את המחתה בימינו ואת הכף בשמאלו. מחתה זו של קטורת, מלשכת בית אבטינס. ולמה כף, הרי \"מלא חפניו והביא\" אמר רחמנא? לא אפשר: לא ייכנס פעמיים, ולא ישאנה בחופניו ואחר כך בשיניו, שלפני מלך בשר ודם אין עושים כן, קל וחומר לפני מלך מלכי המלכים; לכן עבדינן כדאשכחן בנשיאים."
+      },
+      "revision": "4d68df64a5d580c2a017efd691cab3a2ce7142f6704a77fb3a6d640e26877eca",
+      "sources": [
+        {
+          "en": "Yoma 47a",
+          "he": "יומא מ״ז א",
+          "url": "https://www.sefaria.org/Yoma_47a"
+        },
+        {
+          "en": "Yoma 47b",
+          "he": "יומא מ״ז ב",
+          "url": "https://www.sefaria.org/Yoma_47b"
+        }
+      ]
+    },
+    "cycle-15-yoma-48": {
+      "ben_yehoyada": {
+        "en": "Rav Sheshet cites the Kohen Gadol's carrying the spoon in his left hand when asked about bringing something to the place of service with that hand. Ben Yehoyada interprets the cited Mishnah on the preceding daf. He gives the left hand in this act a specific Yom Kippur significance. The side associated with accusation can on that day take part in securing merit, so the incense spoon is carried in the hand he connects to that change. This gives a reason for the precise allocation of hands in the example used in the debate. In the Gemara the example is then pressed to determine what other acts of carrying can be inferred from it.",
+        "he": "רב ששת מביא ראיה מכף הקטורת שבשמאל הכהן הגדול כשנשאל על הולכה בשמאל. בן יהוידע מבאר את המשנה המצוטטת בדף הקודם. לשיטתו, השימוש בשמאל במעשה זה נוגע למעלת יום הכיפורים, שבו יכול הצד המזוהה עם הקטרוג להיעשות סנגור. משום כך ניטלת כף הקטורת ביד הרומזת לשינוי הזה. בכך מתבארת חלוקת הידיים במקרה שהובא לראיה. מכאן ממשיכה הגמרא לברר מה אפשר ללמוד ממקרה זה להולכות אחרות.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 47a (parallel to Yoma 48b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף מ״ז ע״א (מקבילה ליומא מ״ח ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L496"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might a handful on the wall be within yet not proper?",
+        "question": "What counts as placing within a vessel, and which acts of the incense are like the essential service?",
+        "reading": "Rav Pappa asked: if the handful stuck to the vessel’s wall, do we need it within the vessel, which it is, or placing within it properly, which it is not? It remains unresolved. Mar bar Rav Ashi asked: if he overturned the vessel and stuck it to its base underneath? Placing within, or placing properly? It remains unresolved. Later authorities discuss when an altered utensil becomes new, but the daf speaks of the vessel."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קומץ על הדופן עשוי להיות בתוך הכלי ובכל זאת לא כתיקונו?",
+        "question": "מה נחשב הנחה בתוך כלי, ואילו פעולות בקטורת הן כעבודה העיקרית?",
+        "reading": "רב פפא שאל: דבקיה לקומץ בדופניה דמנא, מאי? תוך כלי בעינן והא איכא, או דילמא הנחה בתוכו כתיקונו בעינן והא ליכא? תיקו. מר בר רב אשי שאל: אפכיה למנא ודבקיה לקומץ בארעיתיה דמנא, מהו? הנחה בתוכו בעינן והא איכא, או הנחה כתיקונו בעינן וליכא? תיקו. פוסקים מאוחרים דנים מתי כלי ששונה נעשה חדש, אך הדף מדבר על הכלי."
+      },
+      "revision": "1cd58915cdb60121215d335656686f462526f55c72cec584a3f46757b13387ad",
+      "sources": [
+        {
+          "en": "Yoma 48a",
+          "he": "יומא מ״ח א",
+          "url": "https://www.sefaria.org/Yoma_48a"
+        },
+        {
+          "en": "Yoma 48b",
+          "he": "יומא מ״ח ב",
+          "url": "https://www.sefaria.org/Yoma_48b"
+        }
+      ]
+    },
+    "cycle-15-yoma-49": {
+      "en": {
+        "discuss": "Why are the left hand and a seated priest invalid?",
+        "question": "If the high priest dies after scooping or slaughtering, may another continue his act?",
+        "reading": "A baraita: a non-priest, a mourner, a drunk and a blemished priest are invalid in receiving, carrying and sprinkling, as is one seated or using the left; this refutes. Yet Rav Sheshet himself had challenged Rav Ḥasda with it, who validated carrying by a non-priest from “the priests sprinkled from their hand and the Levites flayed”; Rav Ḥasda’s verse means they served as stands. Rav Pappa asked: if another scooped and put it in his hands, do we need full handfuls, or taking and bringing? It remains unresolved."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יד שמאל וכהן יושב פסולים?",
+        "question": "אם הכהן הגדול מת אחרי החפינה או השחיטה, האם אחר יכול להמשיך את מעשהו?",
+        "reading": "ברייתא: זר, אונן, שיכור ובעל מום בקבלה, בהולכה ובזריקה פסול, וכן יושב וכן שמאל; תיובתא. והרי רב ששת עצמו הקשה בה לרב חסדא, שהכשיר הולכה בזר מ\"וישחטו הפסח ויזרקו הכהנים מידם והלוים מפשיטים\"; ופסוקו של רב חסדא פירושו דעבוד מעשה איצטבא. רב פפא שאל: חפן חברו ונתן לתוך חפניו, מהו? \"מלא חפניו\" בעינן והא איכא, או \"ולקח והביא\" בעינן והא ליכא? תיקו."
+      },
+      "revision": "1372dc0aebd4fde090119c2e41dc464c6df8cf6361b1f763e1ebd20d777ddf7b",
+      "sources": [
+        {
+          "en": "Yoma 49a",
+          "he": "יומא מ״ט א",
+          "url": "https://www.sefaria.org/Yoma_49a"
+        },
+        {
+          "en": "Yoma 49b",
+          "he": "יומא מ״ט ב",
+          "url": "https://www.sefaria.org/Yoma_49b"
+        }
+      ]
+    },
+    "cycle-15-yoma-5": {
+      "ben_yehoyada": {
+        "en": "The Gemara asks how Moshe will dress Aharon and his sons, then explains that the purpose is to understand the verses. Ben Yehoyada takes the future tense seriously. The verse giving the command seems to group the belts together, while the account of the original dressing can be read as completing each person's garments separately. The questioner considers whether the command hints to a different sequence in the future, as some commands about Aharon are read as anticipating the resurrection. That resolution would need a received tradition about the future sequence. Accordingly, the question concerns what will happen and whether it can account for the difference between the verses.",
+        "he": "הגמרא שואלת כיצד משה מלביש את אהרן ובניו, ומבארת שהשאלה נצרכת להבנת המקראות. בן יהוידע מדקדק בלשון העתיד. פסוק הציווי משמעו שחגירת האבנטים נעשית יחד, ואילו את תיאור המעשה הראשון ניתן לקרוא כהשלמת בגדי כל אחד בפני עצמו. השואל שוקל אם הציווי רומז לסדר אחר לעתיד לבוא, כדרך שנדרש ציווי אחר הנוגע לאהרן על תחיית המתים. כדי ליישב את המקראות בדרך זו צריך שתהא בידם קבלה על סדר ההלבשה לעתיד. לכך נשאלה השאלה על העתיד, כדי לברר אם הוא מבאר את ההבדל בין המקראות.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 5b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ה׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L51"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does leaning not atone, yet matter?",
+        "question": "What was essential at the inauguration of the Tabernacle, and how is this known?",
+        "reading": "Rav Yosef says the difference is leaning: for the one who holds all is essential, leaning was essential at the inauguration; for the other, not, since for generations it is not essential, as a baraita reads “he shall lean and it shall be accepted”: does leaning atone? Only blood atones; rather if he treated leaning as a remnant of the mitzvah, Scripture considers it as if he did not atone, yet he atoned. Rav Naḥman bar Yitzḥak says the difference is waving, which likewise does not prevent atonement for generations."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הסמיכה אינה מכפרת, ובכל זאת חשובה?",
+        "question": "מה היה מעכב במילואים, ומניין יודעים זאת?",
+        "reading": "רב יוסף אומר סמיכה איכא בינייהו: למאן דאמר כל הכתוב בהם מעכב, סמיכה מעכבת במילואים; ולאידך לא, שלדורות אינה מעכבת, כפי שברייתא דורשת \"וסמך ונרצה\": וכי סמיכה מכפרת? והלא אין כפרה אלא בדם; אלא שאם עשאה לסמיכה שיירי מצווה, מעלה עליו הכתוב כאילו לא כיפר, וכיפר. רב נחמן בר יצחק אומר תנופה איכא בינייהו, שגם היא אינה מעכבת כפרה לדורות."
+      },
+      "revision": "964207e9b4ed9fd92fc719758798d4514b449895b0fffd7fb48176512b28ab00",
+      "sources": [
+        {
+          "en": "Yoma 5a",
+          "he": "יומא ה׳ א",
+          "url": "https://www.sefaria.org/Yoma_5a"
+        },
+        {
+          "en": "Yoma 5b",
+          "he": "יומא ה׳ ב",
+          "url": "https://www.sefaria.org/Yoma_5b"
+        }
+      ]
+    },
+    "cycle-15-yoma-50": {
+      "en": {
+        "discuss": "How does “with a young bull” show that blood is called bull?",
+        "question": "Is the blood of the bull called “bull,” and is the Yom Kippur bull a private or communal offering?",
+        "reading": "Rabbi Yitzḥak challenged Rabbi Ami from “he shall take out the whole bull.” Rav Pappa says all agree about skin, flesh and dung; they dispute whether blood is called bull. Rav Ashi says it is reasonable that it is, from “with this shall Aaron come into the sanctuary, with a young bull”: does he bring it by its horns? With its blood, and calls it bull. The other reads it as what qualifies Aaron to enter."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד \"בפר בן בקר\" מראה שדם איקרי פר?",
+        "question": "האם דם הפר נקרא \"פר\", והאם פר יום הכיפורים קרבן יחיד או ציבור?",
+        "reading": "רבי יצחק הקשה לרבי אמי מ\"והוציא את כל הפר\", שיוציא את כולו. רב פפא אומר בעור, בשר ופרש כולי עלמא לא פליגי; כי פליגי בדם, אם דם איקרי פר. רב אשי אומר מסתברא שאיקרי, מ\"בזאת יבוא אהרן אל הקודש בפר בן בקר\": אטו בקרניה מעייל ליה? אלא בדמו, וקרי ליה פר. והאידך דורש במה הוכשר אהרן לבוא אל הקודש."
+      },
+      "revision": "ea4617e8d410425bcb0f8cf54a4342d5d6d988b1665346f0626445ff30ca2cad",
+      "sources": [
+        {
+          "en": "Yoma 50a",
+          "he": "יומא נ׳ א",
+          "url": "https://www.sefaria.org/Yoma_50a"
+        },
+        {
+          "en": "Yoma 50b",
+          "he": "יומא נ׳ ב",
+          "url": "https://www.sefaria.org/Yoma_50b"
+        }
+      ]
+    },
+    "cycle-15-yoma-51": {
+      "ben_yehoyada": {
+        "en": "Rabbi Yosei cites the Torah's singular curtain while the Mishnah describes two curtains at the boundary of the Holy of Holies. In Pesachim, Ben Yehoyada cites the same verse when asking why that separation is absent from the distinctions recited in Havdalah. One of his answers attends to the active subject of the verse. Scripture says that the curtain divides. This is a distinction marked by a physical object made by people. In his other answer its place is specifically in the standing Temple. The two observations bring out what is at stake in Yoma's dispute. Both readings of the Mishnah must account for the material boundary which the Torah assigns to the paroches.",
+        "he": "רבי יוסי מביא את לשון היחיד של הפרוכת בתורה, והמשנה מתארת שתי פרוכות בגבול קודש הקודשים. בן יהוידע מביא את אותו מקרא בפסחים בשאלתו למה לא נמנתה הבדלה זו בסדר ההבדלה. בתשובה אחת הוא מדקדק בנושא שבפסוק. הפרוכת היא המבדילה, ונמצא שגבול זה מסומן בכלי העשוי בידי אדם. בתשובה אחרת הוא מדגיש שהבדלה זו מקומה בזמן שהמקדש עומד. הדברים מבהירים את הנדון ביומא, שבשתי הדעות יש לפרש כיצד נקבע בפועל הגבול שהתורה ייחסה לפרוכת.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 104a (parallel to Yoma 51b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ק״ד ע״א (מקבילה ליומא נ״א ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Pesachim%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L953"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does exchange form one category but offering several?",
+        "question": "Why is the Pesaḥ called a private offering, and how did the high priest walk to the Holy of Holies?",
+        "reading": "Firstborn and tithe apply to a permanently blemished animal and do not go out to be shorn or worked, so the baraita does not mean the general category of offering. Why does exchange have a general category? Exchange is one category, while offering includes firstborn and tithe."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע תמורה היא שם אחד וזבח כמה שמות?",
+        "question": "מדוע הפסח נקרא קרבן יחיד, וכיצד הלך הכהן הגדול לקודש הקודשים?",
+        "reading": "בכור ומעשר חלים על בעל מום קבוע ואינם יוצאים לחולין ליגזז וליעבד, לכן שם זבח לא קתני. ומאי שנא תמורה? שם תמורה אחת היא, וזבח איכא בכור ואיכא מעשר."
+      },
+      "revision": "a61c11045df7e1163fcd21a51af220e92357ff28034f65adbc04ce6c68d9506a",
+      "sources": [
+        {
+          "en": "Yoma 51a",
+          "he": "יומא נ״א א",
+          "url": "https://www.sefaria.org/Yoma_51a"
+        },
+        {
+          "en": "Yoma 51b",
+          "he": "יומא נ״א ב",
+          "url": "https://www.sefaria.org/Yoma_51b"
+        }
+      ]
+    },
+    "cycle-15-yoma-52": {
+      "ben_yehoyada": {
+        "en": "The Gemara connects Israel's beloved standing with the fact that Scripture did not require an intermediary. Ben Yehoyada asks how this answers the discussion about the Kohen Gadol passing into the Holy of Holies with a view ahead. He reads the teaching as recalling the revelation at Sinai. Moshe ordinarily conveyed Torah, yet at Sinai the people experienced the sight of Divine glory and heard the address face to face. HaShem could have entrusted the whole encounter to Moshe. The people's direct encounter helps Ben Yehoyada explain why the Kohen Gadol's view, in the course of his service, need not itself be treated as an objection.",
+        "he": "הגמרא תולה את חיבת ישראל בכך שלא הצריכם הכתוב לשליח. בן יהוידע שואל כיצד הדבר שייך לדיון על כניסת הכהן הגדול לקודש הקודשים כשהפתח לפניו. הוא מפרש שהמאמר מזכיר את מעמד סיני. משה היה מוסר תורה לישראל, אולם במעמד סיני ראו ישראל את מראה כבוד השם ושמעו את הדיבור פנים בפנים. היה אפשר למסור את כל המעמד על ידי משה לבדו. מתוך הגילוי הישיר לישראל הוא מבאר למה אין עצם המראה שנגלה לכהן הגדול בדרכו לעבודתו מעורר קפידה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 52a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף נ״ב ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L540"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why are Israel beloved for needing no messenger?",
+        "question": "What was the holiness of the partition cubit, and how did the high priest reach the place of the ark in the Second Temple?",
+        "reading": "Why not go straight? Rabbi Yosei says Israel are beloved, since Scripture did not require a messenger for them. And Rabbi Yehuda, why not between the menora and the wall? His garments would be blackened. Rabbi Natan says the Sages did not decide whether the partition cubit is inside or outside. Ravina asks why: from the measurements of Shlomo’s house, forty and twenty? Perhaps the cavity is counted, not the walls, as the mishnah of the sanctuary’s measurements counts the partition cubit separately; rather the doubt is its holiness."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ישראל חביבים בכך שלא הוצרכו לשליח?",
+        "question": "מה הייתה קדושת אמה טרקסין, וכיצד הגיע הכהן הגדול למקום הארון במקדש שני?",
+        "reading": "ולמה לא למיעל להדיא? רבי יוסי אומר חביבים ישראל שלא הצריכן הכתוב לשליח. ורבי יהודה, ניעול בין מנורה לכותל? משחרי מאניה. רבי נתן אומר אמה טרקסין לא הכריעו בה חכמים אם כלפנים אם כלחוץ. רבינא שואל מאי טעמא: מן המידות של בית שלמה, ארבעים ועשרים? ודילמא חללא קא חשיב, כותלים לא קא חשיב, כפי שמשנת ההיכל מונה את אמה טרקסין בנפרד; אלא קדושתה אם כלפנים אם כלחוץ."
+      },
+      "revision": "5e72a0fd7b97e914fbe667c32d7e235fce3e05412a2d488eac92d12fc618dbce",
+      "sources": [
+        {
+          "en": "Yoma 52a",
+          "he": "יומא נ״ב א",
+          "url": "https://www.sefaria.org/Yoma_52a"
+        },
+        {
+          "en": "Yoma 52b",
+          "he": "יומא נ״ב ב",
+          "url": "https://www.sefaria.org/Yoma_52b"
+        }
+      ]
+    },
+    "cycle-15-yoma-53": {
+      "ben_yehoyada": {
+        "en": "The Mishnah calls the stone in the Holy of Holies a stone from the time of the early prophets and says it stood three fingerbreadths above the ground. Ben Yehoyada distinguishes the age of the stone from the time when people came to know what it was. In his reading, the stone was there from creation. The early prophets in the time of David and Shmuel identified it by ruach hakodesh. He takes its height to recall the three things on which the world stands, Torah, avodah, and gemilus chasadim. Thus the period named in the Mishnah and the unusual small measurement explain different aspects of the stone.",
+        "he": "המשנה אומרת שאבן הייתה בקודש הקודשים מימות הנביאים הראשונים, גבוהה מן הארץ שלוש אצבעות. בן יהוידע מחלק בין זמן מציאות האבן ובין הזמן שנודעה מהותה. לדבריו, האבן הייתה שם מששת ימי בראשית, ובימי דוד ושמואל הודיעו הנביאים ברוח הקודש שזו אבן השתייה. את גובהה הוא דורש כנגד שלושת הדברים שעליהם העולם עומד, התורה, העבודה וגמילות חסדים. נמצא שזמן הנביאים והשיעור הקטן הנזכר במשנה מבארים שני עניינים שונים באבן.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 53b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף נ״ג ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L559"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the dispute with the Sadducees matter for the incense?",
+        "question": "How did the high priest prepare and leave the incense, and how should one take leave of the holy?",
+        "reading": "He is warned to be careful not to begin in front of him lest he be burned. A baraita: “he shall put the incense on the fire before the Lord,” not prepare it outside and bring it in, against the Sadducees who expound “in the cloud I will appear.” The Sages said that verse teaches he adds a smoke-raising herb; one who omits it or any spice is liable to death. Why not for an empty entry? Rav Sheshet says he erred in entering and was deliberate in burning; Rav Ashi says he brought two, one complete and one lacking."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המחלוקת עם הצדוקים חשובה לקטורת?",
+        "question": "כיצד הכין הכהן הגדול את הקטורת ויצא, וכיצד נפרדים מן הקודש?",
+        "reading": "מלמדים אותו הזהר שלא תתחיל מפניך שמא תיכווה. ברייתא: \"ונתן את הקטורת על האש לפני ה'\", שלא יתקן מבחוץ ויכניס, להוציא מלבם של צדוקים הדורשים \"כי בענן אראה\". אמרו חכמים מלמד שנותן בה מעלה עשן; לא נתן בה מעלה עשן, או שחיסר אחת מכל סממניה, חייב מיתה. ותיפוק ליה דקא מעייל ביאה ריקנית? רב ששת אומר ששגג בביאה והזיד בהקטרה; רב אשי אומר דעייל שתי הקטרות, אחת שלמה ואחת חסרה."
+      },
+      "revision": "c21587b8530a60c64911e97d8f2c5359b00cb54b867e6ecf9f8482987eb74850",
+      "sources": [
+        {
+          "en": "Yoma 53a",
+          "he": "יומא נ״ג א",
+          "url": "https://www.sefaria.org/Yoma_53a"
+        },
+        {
+          "en": "Yoma 53b",
+          "he": "יומא נ״ג ב",
+          "url": "https://www.sefaria.org/Yoma_53b"
+        }
+      ]
+    },
+    "cycle-15-yoma-6": {
+      "en": {
+        "discuss": "Why does the order of girding show the order of dressing?",
+        "question": "Why is the high priest separated from his house, and how does the community relate to impurity of the dead?",
+        "reading": "The one who says Aaron and his sons at once explains “he girded him with a belt” as teaching that the high priest’s belt is like the ordinary priest’s belt. The one who says Aaron first explains “you shall gird them with a belt” the same way. Why then “he girded him” and “he girded them” separately? Conclude Aaron first and then his sons; and at once is possible where Aaron was dressed first and both were girded together."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סדר החגירה מראה את סדר ההלבשה?",
+        "question": "מדוע מפרישים את הכהן הגדול מביתו, וכיצד מתייחס הציבור לטומאת המת?",
+        "reading": "המאן דאמר אהרן ובניו בבת אחת מפרש \"ויחגור אותו אבנט\" שאבנטו של כהן גדול הוא אבנטו של כהן הדיוט. והמאן דאמר אהרן ואחר כך בניו מפרש \"וחגרת אותם אבנט\" באותו אופן. ולמה \"ויחגור אותו\" ו\"ויחגור אותם\" בנפרד? שמע מינה אהרן ואחר כך בניו; ובבת אחת משכחת לה, דאקדים."
+      },
+      "revision": "79fc072bfa3fbe27dd0f333a6d4a2087c10c8a015fdfcf0e6d11cf45e8a85dc2",
+      "sources": [
+        {
+          "en": "Yoma 6a",
+          "he": "יומא ו׳ א",
+          "url": "https://www.sefaria.org/Yoma_6a"
+        },
+        {
+          "en": "Yoma 6b",
+          "he": "יומא ו׳ ב",
+          "url": "https://www.sefaria.org/Yoma_6b"
+        }
+      ]
+    },
+    "cycle-15-yoma-7": {
+      "en": {
+        "discuss": "Why does “be wise and be silent” apply only when there is no other omer?",
+        "question": "What do the frontplate and the omer reveal about impurity in communal offerings?",
+        "reading": "Rav Naḥman holds that the Torah permitted all impurity of the dead in the community. Rav Sheshet brings a baraita: if one was offering the omer and it became impure in his hand, he says so and they bring another in its place; and if there is only that one, they tell him: be wise and be silent. It says they bring another! Rav Naḥman answers he agrees where there are remnants to be eaten."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע \"הוי פקח ושתוק\" חל רק כשאין עומר אחר?",
+        "question": "מה מגלים הציץ והעומר על הטומאה בקרבנות ציבור?",
+        "reading": "רב נחמן סובר שכל טומאת מת בציבור רחמנא שרייה. רב ששת מביא ברייתא: היה עומד ומקריב מנחת העומר ונטמאת בידו, אומר ומביאים אחרת תחתיה; ואם אין שם אלא היא, אומרים לו הוי פקח ושתוק. קתני מיהת מביאים אחרת! רב נחמן משיב מודינא היכא דאיכא שיריים לאכילה."
+      },
+      "revision": "7c4dae2ee36e7bc0f862c17833be289aff29c46987d7e062622ff8cc9848a831",
+      "sources": [
+        {
+          "en": "Yoma 7a",
+          "he": "יומא ז׳ א",
+          "url": "https://www.sefaria.org/Yoma_7a"
+        },
+        {
+          "en": "Yoma 7b",
+          "he": "יומא ז׳ ב",
+          "url": "https://www.sefaria.org/Yoma_7b"
+        }
+      ]
+    },
+    "cycle-15-yoma-8": {
+      "ben_yehoyada": {
+        "en": "The Gemara explains the change from the Chamber of the Officials to the Chamber of the Parhedrin by comparing the rapid turnover of Kohanim Gedolim to royal appointees replaced at short intervals. Ben Yehoyada hears a second criticism in the name itself. He divides it into sounds that suggest perutah, a small coin, and the pursuit of money. He also hears in the latter part of the name hiddur, taking exceptional care over something. The wordplay asks what received that care. Those who observed every detail when it came to money could give far less attention to fitness for sacred office and yiras Shamayim.",
+        "he": "הגמרא מבארת את שינוי שם הלשכה ללשכת פרהדרין על פי חילופיהם התכופים של הכהנים הגדולים, בדוגמת ממוני המלך המתחלפים לזמן קצר. בן יהוידע שומע בשם עצמו תוכחה נוספת. הוא מחלקו ללשון ״פרוטה״ וללשון חיזור אחר הממון. עוד הוא שומע בחלקו השני לשון הידור, קפידה מרובה בדבר. לפי זה השם מעורר לשאול במה היו מהדרים. מי שמקפידים על כל פרט שבממון עשויים לתת הרבה פחות את דעתם לכשרות הנדרשת בעבודת הקודש וליראת שמים.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 8b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ח׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L75"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is the a fortiori argument from the frontplate to the tefillin strong?",
+        "question": "Why sprinkle on the high priest all seven days, and when is sprinkling compared to immersion?",
+        "reading": "If the frontplate, with only one mention of God’s name, requires that he not divert his attention, all the more so the tefillin with many mentions. For Rabbi Shimon, “on his forehead and he shall bear” fixes its place; Rabbi Yehuda learns its place from “on his forehead,” and Rabbi Shimon reads “and he shall bear” as fit for the forehead, excluding a broken frontplate, which Rabbi Yehuda learns from “forehead” and “his forehead.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הקל וחומר מן הציץ לתפילין חזק?",
+        "question": "מדוע מזים על הכהן הגדול כל שבעה, ומתי משווים הזאה לטבילה?",
+        "reading": "ומה ציץ, שאין בו אלא אזכרה אחת, אמרה תורה על מצחו תמיד שלא יסיח דעתו ממנו, תפילין שיש בהן אזכרות הרבה על אחת כמה וכמה. לרבי שמעון, \"על מצחו ונשא\" לקבוע לו מקום הוא דאתא; רבי יהודה לומד מקומו מ\"על מצחו\", ורבי שמעון דורש \"ונשא\" ראוי למצח מרצה, לאפוקי נשבר הציץ, שרבי יהודה לומד ממצח מצחו."
+      },
+      "revision": "20bba392c9ead9b84f90328eb4a4b81e2e6607f175f2bab2cd94d29356bf345c",
+      "sources": [
+        {
+          "en": "Yoma 8a",
+          "he": "יומא ח׳ א",
+          "url": "https://www.sefaria.org/Yoma_8a"
+        },
+        {
+          "en": "Yoma 8b",
+          "he": "יומא ח׳ ב",
+          "url": "https://www.sefaria.org/Yoma_8b"
+        }
+      ]
+    },
+    "cycle-15-yoma-9": {
+      "ben_yehoyada": {
+        "en": "Yoma distinguishes the first exile, whose end was disclosed, from the later exile, whose end remains hidden. Ben Yehoyada asks why the Gemara emphasizes disclosure. He takes the disclosure as a consequence of how people reckon with wrongdoing. The severe sins associated with the First Temple were recognizable as grave offenses and could provoke deep regret. The length of that exile could then be disclosed and give people a horizon for hope. Baseless hatred may seem slight to its bearer, so the regret it arouses can be weaker. On this reading, the grave danger of a seemingly slight wrong lies in how easily one goes without seriously repenting of it.",
+        "he": "יומא מבחינה בין גלות ראשונה שנתגלה קצה ובין גלות אחרונה שקצה נעלם. בן יהוידע שואל מה טעם נקטה הגמרא לשון גילוי. לדבריו, גילוי הקץ תלוי באופן שבו האדם מכיר בחטאו. העבירות החמורות של בית ראשון ניכרו בחומרתן ויכלו להביא לחרטה עמוקה. משנתקצר העונש על ידי תשובה, גילוי זמנו נתן מקום לתקווה. שנאת חינם עשויה להיראות קלה בעיני השונא, ואף החרטה עליה עלולה להישאר חלשה. לפי דרכו, דווקא קלות החטא בעיני האדם מקשה עליו לשוב ממנו בלב שלם.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Yoma, Daf 9b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת יומא, דף ט׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Yoma%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L89"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "What does the short tenure of the Second Temple’s high priests teach?",
+        "question": "What brought destruction to Shilo and to both Temples, and what does it teach later generations?",
+        "reading": "The great teruma was not required, since Yoḥanan the High Priest saw all separated it; first tithe and the poor’s tithe, the burden of proof is on the claimant; but why not second tithe? Ulla says since the councillors pressed the bakers all year, “sell cheaply,” the Sages did not burden them. Rabba bar bar Ḥana in Rabbi Yoḥanan’s name expounds “fear of the Lord adds days”: the First Temple stood four hundred ten years with eighteen high priests, while the Second stood four hundred twenty with over three hundred, most not completing their year."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמדת כהונתם הקצרה של הכהנים הגדולים במקדש שני?",
+        "question": "מה הביא חורבן על שילה ועל שני המקדשות, ומה זה מלמד את הדורות שאחריהם?",
+        "reading": "תרומה גדולה לא חייבו, שיוחנן כהן גדול ראה שהכל מפרישים אותה; מעשר ראשון ומעשר עני, המוציא מחברו עליו הראיה; אבל מעשר שני למה לא? עולא אומר מתוך שפרהדרין הללו חובטים אותם כל שנים עשר חודש, מכרו בזול, לא הטריחום רבנן. רבה בר בר חנה בשם רבי יוחנן דורש \"יראת ה' תוסיף ימים\": מקדש ראשון עמד ארבע מאות ועשר שנים ושמשו בו שמונה עשר כהנים גדולים, ומקדש שני עמד ארבע מאות ועשרים ושמשו בו יותר משלוש מאות, ורובם לא הוציאו שנתם."
+      },
+      "revision": "9532c58f470477de35cfad22c7821234e494f6f8b8b82eee7419450a393bbd5b",
+      "sources": [
+        {
+          "en": "Yoma 9a",
+          "he": "יומא ט׳ א",
+          "url": "https://www.sefaria.org/Yoma_9a"
+        },
+        {
+          "en": "Yoma 9b",
+          "he": "יומא ט׳ ב",
+          "url": "https://www.sefaria.org/Yoma_9b"
         }
       ]
     }
