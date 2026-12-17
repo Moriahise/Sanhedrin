@@ -22,7 +22,6 @@
     "cycle-14-keritot-4": "2026-12-12",
     "cycle-14-keritot-5": "2026-12-12",
     "cycle-14-keritot-6": "2026-12-12",
-    "cycle-14-temurah-11": "2026-12-12",
     "cycle-14-temurah-12": "2026-12-12",
     "cycle-14-temurah-13": "2026-12-12",
     "cycle-14-temurah-14": "2026-12-12",
@@ -6581,6 +6580,32 @@
           "en": "Temurah 10b",
           "he": "תמורה י׳ ב",
           "url": "https://www.sefaria.org/Temurah_10b"
+        }
+      ]
+    },
+    "cycle-14-temurah-11": {
+      "en": {
+        "discuss": "Why might sanctity spread from part to whole?",
+        "question": "Does sanctity extend from a limb to the whole animal, and how do the tanna’im differ about fetuses of consecrated animals?",
+        "reading": "The baraita means one may consecrate limbs and exchange with them, but fetuses consecrated in the womb cannot exchange; it follows Rabbi Yehuda that offspring make an exchange. A limb here is one that makes the animal a tereifa."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הקדושה עשויה להתפשט מחלק לשלם?",
+        "question": "האם הקדושה מתפשטת מאבר לכל הבהמה, וכיצד נחלקים התנאים בעוברי קדשים?",
+        "reading": "הברייתא אומרת: מקדישין אברים וממירין בהם, אבל עוברים שקדשו במעי אמן אין ממירין בהם; והיא כרבי יהודה שהוולד עושה תמורה. האבר כאן הוא דבר העושה אותה טריפה."
+      },
+      "revision": "376cadab5a698ebba94eaf2bb2e5ec6b2bdbf2a66ef2a2225d1cdbc84d63e085",
+      "sources": [
+        {
+          "en": "Temurah 11a",
+          "he": "תמורה י״א א",
+          "url": "https://www.sefaria.org/Temurah_11a"
+        },
+        {
+          "en": "Temurah 11b",
+          "he": "תמורה י״א ב",
+          "url": "https://www.sefaria.org/Temurah_11b"
         }
       ]
     },
@@ -17920,6 +17945,1254 @@
           "en": "Bava Metzia 99b",
           "he": "בבא מציעא צ״ט ב",
           "url": "https://www.sefaria.org/Bava_Metzia_99b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-10": {
+      "ben_yehoyada": {
+        "en": "The discussion draws on two views about whether the dispute over maaser sheni money concerns one purse or two. The Gemara gives the names Rabbi Yochanan and Rabbi Elazar, then presents the positions as one said and the other said. In Eruvin 53a, Ben Yehoyada cites this very example while discussing the Radbaz’s argument that placement may identify the first view as Rabbi Yochanan’s. He compares a case in Moed Katan where the Rambam rules like the second view even though Rabbi Yochanan’s position normally takes precedence. The comparison shows why the order is evidence to be weighed alongside the ruling and other reasons for it.",
+        "he": "הסוגיה מביאה שתי דעות אם המחלוקת במעות מעשר שני נאמרה בכיס אחד או בשני כיסים. הגמרא נוקבת בשמות רבי יוחנן ורבי אלעזר, ומוסרת את הדעות בלשון ״חד אמר וחד אמר״. בעירובין נג ע״א הבן יהוידע מביא סוגיה זו בדיונו בסברת הרדב״ז, שלפיה הקדמת הדעה הראשונה עשויה לזהותה כדעת רבי יוחנן. הוא משווה מקרה במועד קטן שבו הרמב״ם פוסק כדעה השנייה, אף שבדרך כלל הלכה כרבי יוחנן. מן ההשוואה עולה שסדר הדעות הוא ראיה שיש לשקול בצד הפסק והטעמים האחרים האפשריים לו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Eruvin, Daf 53a (parallel to Beitzah 10b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת עירובין, דף נ״ג ע״א (מקבילה לביצה י׳ ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Eruvin%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L477"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might designating not suffice in the first nest?",
+        "question": "How must doves be designated before the festival, and what if one finds others than those designated?",
+        "reading": "Beit Hillel may rely on designating since doves are muktze, not there. Beit Shammai forbid taking the pestle to chop meat and Beit Hillel permit; Beit Shammai forbid placing a hide before those who tread it unless it has an olive’s meat; Beit Shammai forbid removing shutters, Beit Hillel permit even replacing; each time it seems festival joy is reversed, and each is answered, until Beit Hillel on shutters, since there is no building with vessels, and Rabbi Yoḥanan says the view is reversed."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אמירה אינה מספיקה בבריכה ראשונה?",
+        "question": "כיצד יש לזמן גוזלות לפני יום טוב, ומה הדין כשמוצאים אחרים מן המזומנים?",
+        "reading": "בית הלל, כיון דמוקצה הוא, בעומד ואומר זה וזה אני נוטל סגי, אבל התם לא. בית שמאי אומרים אין נוטלים את העלי לקצב עליו בשר ובית הלל מתירים; אין נותנים את העור לפני הדורסן אלא אם כן יש עליו כזית בשר; אין מסלקים את התריסים, ובית הלל מתירים אף להחזיר; ובכל פעם נראה שמוחלפת השיטה, ומתורצת, עד שבית הלל בתריסים, דאין בניין בכלים, ואמר רבי יוחנן מוחלפת השיטה."
+      },
+      "revision": "75dd8b5e540c647aa5442b771752c1ebb955a3abed1a8993b77575c3cf4248d4",
+      "sources": [
+        {
+          "en": "Beitzah 10a",
+          "he": "ביצה י׳ א",
+          "url": "https://www.sefaria.org/Beitzah_10a"
+        },
+        {
+          "en": "Beitzah 10b",
+          "he": "ביצה י׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_10b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-11": {
+      "ben_yehoyada": {
+        "en": "Beis Shammai take into account that someone who prepares to slaughter an animal might change plans partway through. Ben Yehoyada asks why the Gemara did not use this consideration in the case of the dovecote ladder. A person might see a fatter animal and choose it in place of the first one. A similar change is possible when choosing a dish that takes no spices. The doves, however, require designation before Yom Tov. A person who gives up the designated birds has no others available and would have to abandon the plan to use poultry. The concern about switching applies most naturally where a comparable option remains open.",
+        "he": "בית שמאי חוששים שאדם המתכונן לשחוט בהמה יימלך באמצע ההכנה. הבן יהוידע שואל מדוע לא נתנה הגמרא טעם זה בדין סולם השובך. אדם עשוי לראות בהמה שמנה יותר ולהעדיפה על הראשונה, וכיוצא בזה אפשר שיבחר בקדרה שאינה צריכה תבלין. אולם יונים זקוקות להזמנה מערב יום טוב. אם יוותר על היונים שהזמין, לא יהיו לו יונים אחרות מזומנות ויצטרך לוותר על אכילת העוף שתכנן. החשש שיימלך שייך בעיקר במקום שבו נותרת בידו חלופה דומה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 11a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף י״א ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L105"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does a hopper stay where it sees its nest?",
+        "question": "May a pestle or a hide be used on the festival, and what did the Sages permit at the end because of the beginning?",
+        "reading": "Rebbe answers purses sometimes come loose. In the nest and found before it, forbidden: Abaye says on a board; Rava, two nests one above the other, both when designated below and found above and the reverse, these left and others slid or climbed. If only these are there: hopping, if a nest is within fifty cubits they hopped from it, as no hopper goes beyond fifty; it means the nest stands in a corner, for a hopper goes only where it can see its nest."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המדדה נשאר במקום שרואה את קינו?",
+        "question": "האם מותר להשתמש בעלי ובעור ביום טוב, ומה התירו חכמים בסופו משום תחילתו?",
+        "reading": "ורבי אמר לך כיסים נמי זמנין דמתעכל קטרייהו. בתוך הקן ומצא לפני הקן אסורים: אביי בדף; רבא, בשני קינים זו למעלה מזו, בין זימן בתחתונה ומצא בעליונה ובין להפך, הנך אזלו והנך אשתרבובי או סרוכי סליקו. ואם אין שם אלא הם: במדדים, ואי איכא קן בתוך חמישים אמה אדדויי אדדו, דכל המדדה אין מדדה יותר מחמישים אמה; וכגון דקיימא בקרן זווית, כל היכא דמדדה והדר חזי לקניה מדדה."
+      },
+      "revision": "abdb400273f8494684e00e4d6eec43957faf6424d321ec5e087575f0befbed7b",
+      "sources": [
+        {
+          "en": "Beitzah 11a",
+          "he": "ביצה י״א א",
+          "url": "https://www.sefaria.org/Beitzah_11a"
+        },
+        {
+          "en": "Beitzah 11b",
+          "he": "ביצה י״א ב",
+          "url": "https://www.sefaria.org/Beitzah_11b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-12": {
+      "en": {
+        "discuss": "What does “since it was permitted for a need” teach?",
+        "question": "Does permission to carry for a need extend to carrying without need, and may gifts be brought to a priest on the festival?",
+        "reading": "The mishnah: Beit Shammai say one may not carry out a child, a lulav or a Torah scroll to the public domain, and Beit Hillel permit. A tanna taught before Rabbi Yitzḥak bar Avdimi that one who slaughters a voluntary burnt offering on the festival is lashed; he said that is Beit Shammai, who do not say since carrying was permitted for a need it is permitted without need; for Beit Hillel slaughter too would be permitted. Later authorities discuss carrying on the festival, but the daf speaks of the principle."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמד \"מתוך שהותרה לצורך\"?",
+        "question": "האם היתר הוצאה לצורך מתרחב להוצאה שלא לצורך, והאם מוליכים מתנות לכהן ביום טוב?",
+        "reading": "המשנה: בית שמאי אומרים אין מוציאים לא את הקטן ולא את הלולב ולא את ספר התורה לרשות הרבים, ובית הלל מתירים. תני תנא קמיה דרבי יצחק בר אבדימי: השוחט עולת נדבה ביום טוב לוקה; אמר ליה: בית שמאי היא, דלא אמרי מתוך שהותרה הוצאה לצורך הותרה נמי שלא לצורך; דאי בית הלל, מתוך שהותרה שחיטה לצורך הותרה נמי שלא לצורך. פוסקים מאוחרים דנים בהוצאה ביום טוב, אך הדף מדבר על הכלל."
+      },
+      "revision": "f6c3d1da49f3625166d05a439a9b1bf9ca7a973702276242b488d5ac25b5c367",
+      "sources": [
+        {
+          "en": "Beitzah 12a",
+          "he": "ביצה י״ב א",
+          "url": "https://www.sefaria.org/Beitzah_12a"
+        },
+        {
+          "en": "Beitzah 12b",
+          "he": "ביצה י״ב ב",
+          "url": "https://www.sefaria.org/Beitzah_12b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-13": {
+      "en": {
+        "discuss": "When do stalks become tevel?",
+        "question": "When does produce become obligated in tithes, and how does completing work for tithes compare to Shabbat?",
+        "reading": "It is Rebbe versus Rabbi Yosei son of Rabbi Yehuda: one who brought in stalks to make dough eats casually and is exempt; to rub them, Rebbe obligates and Rabbi Yosei exempts; even for him it occurs if he decided on the festival to rub them, becoming tevel that day. Then what is teruma? Most teruma. Abaye: they dispute stalks, but legume pods all agree are tevel."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מתי שבלים נטבלות?",
+        "question": "מתי נעשים הפירות חייבים במעשר, וכיצד גמר מלאכה למעשר מושווה לשבת?",
+        "reading": "הא רבי, הא רבי יוסי ברבי יהודה, דתניא: הכניס שבלים לעשות מהן עיסה, אוכל מהן עראי ופטור; למוללן, רבי מחייב ורבי יוסי ברבי יהודה פוטר; ולרבי יוסי משכחת לה כגון שנמלך עליהן למוללן ביום טוב, דטבלא ביומיה. אלא מאי תרומה? רוב תרומה. אביי: מחלוקת בשבלים, אבל בקטניות דברי הכל אסורייתא טבלא."
+      },
+      "revision": "3986966b0e3b9ea3977b24fea9a12a6df935eeaa15597a58120c25a456ba8473",
+      "sources": [
+        {
+          "en": "Beitzah 13a",
+          "he": "ביצה י״ג א",
+          "url": "https://www.sefaria.org/Beitzah_13a"
+        },
+        {
+          "en": "Beitzah 13b",
+          "he": "ביצה י״ג ב",
+          "url": "https://www.sefaria.org/Beitzah_13b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-14": {
+      "en": {
+        "discuss": "Why does salt need a change and spices not?",
+        "question": "Why must salt be crushed with a change on the festival, and what may be sent as gifts?",
+        "reading": "He blows from the finger joints up; in the West they laughed, with a change even the whole hand; Rabbi Elazar: with one hand and all his strength. The mishnah: Beit Shammai say spices are crushed with a wooden pestle and salt with a jug or a ladle, Beit Hillel say spices in their way with a stone pestle and salt with a wooden one. Why does salt need a change? Rav Huna and Rav Ḥasda: every pot needs salt but not spices, or spices lose flavor and salt does not. Later authorities discuss grating food on the festival, but the daf speaks of spices and salt."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מלח צריך שינוי ותבלין לא?",
+        "question": "מדוע מלח צריך שינוי בדיכה ביום טוב, ומה מותר לשלוח כמתנה?",
+        "reading": "מנפח מקשרי אצבעותיו ולמעלה; מחכו עלה במערבא, כיון דמשני אפילו בכולה ידא; רבי אלעזר: מנפח בידו אחת ובכל כוחו. המשנה: בית שמאי אומרים תבלין נדוכים במדוך של עץ והמלח בפך ובעץ הפרור, ובית הלל אומרים תבלין נדוכים כדרכן במדוך של אבן והמלח במדוך של עץ. מלח בעיא שינוי, מאי טעמא? רב הונא ורב חסדא: כל הקדרות צריכות מלח ואין כולן צריכות תבלין, או התבלין מפיגים טעמם ומלח אינה מפיגה. פוסקים מאוחרים דנים בריסוק מאכלים ביום טוב, אך הדף מדבר על התבלין והמלח."
+      },
+      "revision": "d23f03287e68ee06ee136e3ffb83f268208ee41b093f8f0c0a42abd0aa48e16a",
+      "sources": [
+        {
+          "en": "Beitzah 14a",
+          "he": "ביצה י״ד א",
+          "url": "https://www.sefaria.org/Beitzah_14a"
+        },
+        {
+          "en": "Beitzah 14b",
+          "he": "ביצה י״ד ב",
+          "url": "https://www.sefaria.org/Beitzah_14b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-15": {
+      "ben_yehoyada": {
+        "en": "Rabbi Eliezer dismisses his students after the Yom Tov derashah with Nechemiah’s words about eating, drinking, and sending portions. Rashi takes care to mark where the quotation ends. Ben Yehoyada notices that the final command to put away sadness fits the original scene readily. The people in Nechemiah had been weeping. Rabbi Eliezer’s students have given no similar sign of distress in this scene. The full ending makes sense, he suggests, when Rabbi Eliezer is heard as quoting a pasuk, with the care some authorities require about leaving a verse incomplete even in Kesuvim. Rashi’s precise boundary lets us see where the earlier setting is still audible.",
+        "he": "רבי אליעזר נפרד מתלמידיו לאחר הדרשה ביום טוב בדברי נחמיה על אכילה, שתייה ושליחת מנות. רש״י מדייק לציין היכן מסתיימת המובאה. הבן יהוידע מעיר שסיום הפסוק, המצווה שלא להצטער, מתאים למעמד הראשון, שכן בימי נחמיה העם בכה. בסיפור של רבי אליעזר אין רמז שתלמידיו היו עצובים. הוא מציע שרבי אליעזר סיים את הפסוק מפני שציטט מקרא והקפיד על השיטה שאין לומר חצי פסוק אף בכתובים. ציון גבול המובאה ברש״י מאפשר לשמוע בתוך הדרשה את לשונו של המעמד הראשון.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 15b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ט״ו ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L148"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why may a nailed sandal be moved but not worn?",
+        "question": "Why may one not cook from the festival for Shabbat without an eruv, and how should the festival be divided?",
+        "reading": "With hard felt, as Rav Huna son of Rav Yehoshua permits the stiff felt of Naresh; Rav Pappa says boots have no mixed-fiber concern, Rava plain bundles but not seed bags, Rav Ashi neither, as they give no warmth. A nailed sandal may not be worn because of an incident but may be moved, as the mishnah only forbids sending it. Rabbi Yehuda forbids a white shoe for its whitening, Rabbi Yosei a black for its polishing, each by his place’s custom."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סנדל המסומר מותר בטלטול ואסור בנעילה?",
+        "question": "מדוע אין מבשלים מיום טוב לשבת בלא עירוב, וכיצד יש לחלק את יום טוב?",
+        "reading": "אלא בקשים, כדרב הונא בריה דרב יהושע, האי נמטא גמדא דנרש שריא; רב פפא: ערדלים אין בהם משום כלאים; רבא: צררי דפשיטי אין בהם, דבזרני יש בהם; רב אשי: אחד זה ואחד זה אין בהם, שאין דרך חימום בכך. סנדל המסומר אסור לנעלו משום מעשה שהיה, ומותר לטלטלו, דקתני אין משלחים. רבי יהודה מתיר בשחור ואוסר בלבן מפני שצריך ביצת הגיר, ורבי יוסי אוסר בשחור מפני שצריך לצחצחו, מר כי אתריה ומר כי אתריה."
+      },
+      "revision": "e759e263c9310f2a6d7f81ad593eb6df74870e6501b31baf80593a100ff8ad6f",
+      "sources": [
+        {
+          "en": "Beitzah 15a",
+          "he": "ביצה ט״ו א",
+          "url": "https://www.sefaria.org/Beitzah_15a"
+        },
+        {
+          "en": "Beitzah 15b",
+          "he": "ביצה ט״ו ב",
+          "url": "https://www.sefaria.org/Beitzah_15b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-16": {
+      "ben_yehoyada": {
+        "en": "Shmuel sees that the scholar who recited mishnayos before him is distressed after forgetting his eruv tavshilin. Ben Yehoyada asks why a man who knows that Shmuel makes an eruv for the city has reason to be upset, especially after having relied on it once. In one reading, he is ashamed that a talmid chacham should have forgotten and needed the provision made for the public. The description of his work in Shmuel’s presence explains why the lapse matters to him. Shmuel first takes the distress as concern about being unable to prepare food. When the omission recurs, he says his arrangement was intended for someone prevented from making an eruv.",
+        "he": "שמואל רואה שמסדר המשניות שלפניו עצוב משום ששכח להניח עירוב תבשילין. הבן יהוידע שואל מדוע אדם היודע ששמואל מערב על בני העיר מצטער, בייחוד לאחר שכבר סמך על עירובו פעם אחת. לפירוש אחד הוא מתבייש שתלמיד חכם שכח ונזקק לסידור שנעשה לציבור. תיאור תפקידו לפני שמואל מגלה מדוע השכחה משמעותית בעיניו. תחילה שמואל מבין שהצער נובע מן החשש שלא יוכל להכין את האוכל. כשהשכחה חוזרת הוא אומר שעירובו נועד למי שנאנס ולא הניח עירוב.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 16b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ט״ז ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L165"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why are Shabbat expenses outside the yearly allotment?",
+        "question": "What is spent on Shabbat beyond one’s allotment, and what serves as an eruv tavshilin?",
+        "reading": "A person’s sustenance is allotted from Rosh Hashana to Yom Kippur, except Shabbat and festival expenses and his children’s Torah study, where if he spends less he receives less and more, more. Rabbi Abbahu: “blow the shofar at the new moon, at the concealed day of our festival,” the festival when the moon is covered is Rosh Hashana, and “it is a statute,” meaning sustenance. Later authorities discuss whether Rosh Hashana counts as a festival, but the daf speaks of the allotment."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הוצאות שבת אינן בקצבה?",
+        "question": "מה מוציא אדם על שבת מעבר לקצבתו, ובמה מערבים עירובי תבשילין?",
+        "reading": "כל מזונותיו של אדם קצובים לו מראש השנה ועד יום הכיפורים, חוץ מהוצאת שבתות, והוצאת ימים טובים, והוצאת בניו לתלמוד תורה, שאם פיחת פוחתים לו ואם הוסיף מוסיפים לו. רבי אבהו: \"תקעו בחדש שופר בכסה ליום חגנו\", איזהו חג שהחודש מתכסה בו, זה ראש השנה, \"כי חק לישראל הוא\", ו\"חק\" לשון מזונות. פוסקים מאוחרים דנים אם ראש השנה נחשב חג, אך הדף מדבר על הקצבה."
+      },
+      "revision": "db2282a17147978b92a931fb4ddac0adc529769f497df231271067cef41a4c83",
+      "sources": [
+        {
+          "en": "Beitzah 16a",
+          "he": "ביצה ט״ז א",
+          "url": "https://www.sefaria.org/Beitzah_16a"
+        },
+        {
+          "en": "Beitzah 16b",
+          "he": "ביצה ט״ז ב",
+          "url": "https://www.sefaria.org/Beitzah_16b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-17": {
+      "ben_yehoyada": {
+        "en": "Rabbi Shimon ben Elazar permits filling the oven on Yom Tov because the bread bakes better when the oven is full. Ben Yehoyada addresses a further question raised by the Tzelach. Once the loaves are baked, taking them all out seems to exceed the person’s needs for the day. In his explanation, any one of the baked loaves can be the one the baker prefers. Baking can bring out differences between loaves that were equivalent as dough. That possibility can account for removing a particular loaf. Filling the oven at the earlier stage needs the separate reason the Gemara gives, the improvement in how the bread bakes.",
+        "he": "רבי שמעון בן אלעזר מתיר למלא את התנור ביום טוב מפני שהפת נאפית יפה כשהתנור מלא. הבן יהוידע משיב על קושיה נוספת של הצל״ח. לאחר האפייה נראה שרדיית כל הכיכרות מרובה מצורך היום. לפירושו, לאחר האפייה כל כיכר בפני עצמה עשויה להיות הכיכר שהאופה מעדיפה. האפייה יכולה ליצור הבדלים בין כיכרות שהיו שוות בעודן בצק. אפשרות זו מבארת את רדייתה של כל כיכר. מילוי התנור בתחילת המעשה מצריך את הטעם הנפרד שנתנה הגמרא, שהפת נאפית יפה יותר כשהתנור מלא.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 17a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף י״ז ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L170"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did Rav call it the scholar’s first error?",
+        "question": "What may be prepared on the festival for the next day, and what happens to one who set no eruv tavshilin?",
+        "reading": "On a festival before Shabbat, the first tanna forbids eruv of boundaries and courtyards, Rebbe permits courtyards; Rav follows the first, Shmuel Rebbe. Lenient or strict? Rabbi Elazar sent that in Babylonia they taught it reversed; Rav Taḥlifa bar Avdimi acted like Shmuel and Rav called it the scholar’s first error, since it misled many; Rav Huna: the law follows Rebbe, to forbid."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קרא רב לכך קלקול התחלת הוראה?",
+        "question": "מה מותר להכין ביום טוב ליום שאחריו, ומה דינו של מי שלא הניח עירובי תבשילין?",
+        "reading": "יום טוב שחל להיות בערב שבת, תנא קמא אומר אין מערבים לא עירובי תחומים ולא עירובי חצרות, ורבי אומר מערבים עירובי חצרות; רב אמר הלכה כתנא קמא, ושמואל אמר הלכה כרבי. לקולא או לחומרא? רבי אלעזר שלח לגולה, רבי אוסר וחכמים מתירים; רב תחליפא בר אבדימי עבד כשמואל, ואמר רב תחילת הוראה דהאי צורבא מרבנן לקלקולא, כיון דמקלקלי בה רבים; רב הונא: הלכה כרבי ולאסור."
+      },
+      "revision": "5ae060bd143c516d23ba4ee55cea884278608171f83bf686937c9fb89e6223ed",
+      "sources": [
+        {
+          "en": "Beitzah 17a",
+          "he": "ביצה י״ז א",
+          "url": "https://www.sefaria.org/Beitzah_17a"
+        },
+        {
+          "en": "Beitzah 17b",
+          "he": "ביצה י״ז ב",
+          "url": "https://www.sefaria.org/Beitzah_17b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-18": {
+      "ben_yehoyada": {
+        "en": "The Gemara says a person will remember a restriction when he is permitted to purify a bucket by drawing water with it. Ben Yehoyada compares this to a different case, in which impure water can be brought into contact with mikveh water in a stone vessel. A person acting under that restriction may remember it, yet someone watching may think the stone vessel was simply the one available. The bucket case looks different to an observer. As Rashi explains, a bystander sees ordinary water drawing, without reason to infer that a vessel is being purified. The same reminder can therefore suffice in one case while leaving a concern about imitation in the other.",
+        "he": "הגמרא אומרת שהאדם יזכור את ההגבלה כשהתירו לו לטהר את הדלי בדרך של שאיבת מים בו. הבן יהוידע משווה זאת להשקת מים טמאים למי המקווה בכלי אבן. העושה עצמו עשוי לזכור את ההגבלה, אך מי שרואה אותו עלול לחשוב שכלי האבן פשוט הזדמן לידו. השאיבה בדלי נראית אחרת לצופה. כמו שפירש רש״י, הרואה סבור שזו שאיבת מים רגילה ואין לו סיבה להבין שהכלי מיטהר. לפיכך היכר המספיק במקרה אחד מניח במקרה האחר מקום לחשוש שמא יחַקו את המעשה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 18a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף י״ח ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L178"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why decree immersion of vessels because of carrying?",
+        "question": "Why may a vessel not be immersed on Shabbat, while a person may?",
+        "reading": "Rabba: lest he take it in hand and carry it four cubits in the public domain; with a pit in his yard, decreed for a pit in public; on the festival, decreed because of Shabbat. Abaye: they agree one touches water in a stone vessel to purify it; one without good water is careful. Drawing with an impure bucket; there, permitted only through the bucket, he remembers. Impurity on the festival is rare, and priests are diligent."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גזרו על טבילת כלים משום הוצאה?",
+        "question": "מדוע אין מטבילים כלי בשבת, ואילו אדם טובל?",
+        "reading": "רבה: גזירה שמא יטלנו בידו ויעבירנו ארבע אמות ברשות הרבים; יש לו בור בחצרו, גזירה אטו בור ברשות הרבים; ביום טוב, גזרו יום טוב אטו שבת. אביי: ושוים שמשיקים את המים בכלי אבן; דלית ליה מים יפים, מזהר זהיר. מדלים בדלי טמא והוא טהור; שאני התם, מתוך שלא הותרה לו אלא על ידי דליו זכור הוא. טומאה ביום טוב לא שכיחא, וכהנים זריזים הם."
+      },
+      "revision": "926773a12437dc2a5f60cf5f6f305dcdc0f824941e8da7057e8d1b30b2c88fe7",
+      "sources": [
+        {
+          "en": "Beitzah 18a",
+          "he": "ביצה י״ח א",
+          "url": "https://www.sefaria.org/Beitzah_18a"
+        },
+        {
+          "en": "Beitzah 18b",
+          "he": "ביצה י״ח ב",
+          "url": "https://www.sefaria.org/Beitzah_18b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-19": {
+      "en": {
+        "discuss": "Why might immersion at twilight be forbidden?",
+        "question": "Which offerings may be brought on the festival, and must hands be laid on them?",
+        "reading": "Or the Sages, the whole mishnah on Shabbat. A baraita: a vessel impure on the festival eve is not immersed at twilight; Rabbi Shimon Shezuri, not even on weekdays, since it needs sunset. Rava found the scholars saying they dispute intent recognized by action, one running with a vessel at twilight; he said all agree on that, they dispute one who asked about impurity under a lentil, whether not knowing that means not knowing sunset."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע טבילה בין השמשות עשויה להיות אסורה?",
+        "question": "אילו קרבנות מביאים ביום טוב, והאם סומכים עליהם?",
+        "reading": "ואיבעית אימא רבנן, וכולה מתניתין בשבת. תנו רבנן: כלי שנטמא מערב יום טוב אין מטבילים אותו בין השמשות; רבי שמעון שזורי אומר אף בחול, מפני שצריך הערב שמש. רבא אשכחינהו לרבנן דבי רב דאמרי במחשבתו נכרת מתוך מעשיו קמיפלגי, כגון דרהיט ואזיל בין השמשות לאטבוליה; ואמר להם: בזה כולי עלמא לא פליגי, כי פליגי דאיטמי בפחות מכעדשה ואתא לשיולי, מדהא לא גמיר הערב שמש נמי לא גמיר."
+      },
+      "revision": "9f08c48f46b0d330c006ef6ebb34ba84b98b0acd411097b88534613f5ca09916",
+      "sources": [
+        {
+          "en": "Beitzah 19a",
+          "he": "ביצה י״ט א",
+          "url": "https://www.sefaria.org/Beitzah_19a"
+        },
+        {
+          "en": "Beitzah 19b",
+          "he": "ביצה י״ט ב",
+          "url": "https://www.sefaria.org/Beitzah_19b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-2": {
+      "ben_yehoyada": {
+        "en": "The opening Mishnah speaks of an egg laid on Yom Tov. Ben Yehoyada asks why the case is framed that way, since the same calendar problem can arise on a Shabbos immediately after Yom Tov. If the Mishnah had chosen Shabbos, its dispute could have been read as one about the hen. Beis Shammai could regard the hen as food despite the temporary bar on shechitah, while Beis Hillel could make the permissibility of the egg depend on whether the hen can be slaughtered that day. On Yom Tov that reading loses its force for a hen kept for eating. The wording thus brings Rava’s explanation, hachanah from one sacred day to the next, into view.",
+        "he": "המשנה פותחת בביצה שנולדה ביום טוב. הבן יהוידע שואל מדוע נקטה יום טוב, והרי שאלת ההכנה יכולה להתעורר גם בשבת שאחרי יום טוב. אילו נקטה שבת, היה אפשר לפרש שהמחלוקת תלויה בתרנגולת. לבית שמאי התרנגולת נחשבת אוכל אף שאיסור השחיטה רובץ עליה באותו יום, ולבית הלל היתר הביצה יכול להיות תלוי באפשרות לשחוט את התרנגולת בו ביום. ביום טוב, בתרנגולת העומדת לאכילה, אין בהבדל זה כדי לבאר את המחלוקת. הלשון שנבחרה מכוונת אפוא לפירושו של רבא, הכנה מיום קדוש אחד לחברו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 2a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ב׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L20"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might Beit Hillel forbid an egg from a hen kept for eating?",
+        "question": "Why does Beit Hillel forbid an egg laid on the festival, and which hen does the mishnah mean?",
+        "reading": "The tractate opens: an egg laid on the festival, Beit Shammai say it may be eaten, Beit Hillel say not; Beit Shammai set sourdough at an olive and leaven at a date, Beit Hillel both at an olive; one who slaughters a wild animal or bird on the festival, Beit Shammai say he digs with a pick and covers, Beit Hillel say he slaughters only if he prepared earth beforehand, and they agree that if he slaughtered he digs and covers, for stove ash is prepared."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בית הלל אוסרים ביצה של תרנגולת העומדת לאכילה?",
+        "question": "מדוע בית הלל אוסרים ביצה שנולדה ביום טוב, ובאיזו תרנגולת מדברת המשנה?",
+        "reading": "המסכת פותחת: ביצה שנולדה ביום טוב, בית שמאי אומרים תאכל ובית הלל אומרים לא תאכל; בית שמאי אומרים שאור בכזית וחמץ בככותבת, ובית הלל אומרים זה וזה בכזית; השוחט חיה ועוף ביום טוב, בית שמאי אומרים יחפור בדקר ויכסה, ובית הלל אומרים לא ישחוט אלא אם כן היה לו עפר מוכן מבעוד יום, ומודים שאם שחט שיחפור בדקר ויכסה, שאפר כירה מוכן הוא."
+      },
+      "revision": "3ef37edbd423c840c58359fe9faadf5d979aa3e1b33add33540f59539bd449ef",
+      "sources": [
+        {
+          "en": "Beitzah 2a",
+          "he": "ביצה ב׳ א",
+          "url": "https://www.sefaria.org/Beitzah_2a"
+        },
+        {
+          "en": "Beitzah 2b",
+          "he": "ביצה ב׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_2b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-20": {
+      "ben_yehoyada": {
+        "en": "In discussing what food preparation is permitted on Yom Tov, Beitzah 20b sets the words lachem and laHaShem next to one another and examines who may benefit. Ben Yehoyada uses the exclusion derived from lachem to explain Rabbi Yehudah ben Bava’s hesitation in the next daf. The townspeople had slaughtered a calf for a raiding party. He suggests that feeding the raiders might have been intended to prevent fighting and danger to life. He also records his son Rabbi Yaakov’s explanation, which refers to the Tannaitic dispute on this daf over the exclusion of dogs. The two readings show why the facts of a case and the scope of the derashah both matter.",
+        "he": "בדיון על הכנת אוכל ביום טוב סוגיית ביצה כ ע״ב מעמידה זו לצד זו את לשונות ״לכם״ ו״לה׳״ ובוחנת מי רשאי ליהנות מן המלאכה. הבן יהוידע נעזר במיעוט הנלמד מ״לכם״ כדי להסביר את הסתייגותו של רבי יהודה בן בבא בדף הבא. בני העיר שחטו עגל לחיל שבא לשלול אותם, והוא מציע שאולי ביקשו למנוע מלחמה וסכנת נפשות. הוא מביא גם את פירוש בנו רבי יעקב, המפנה למחלוקת התנאים שבדף זה על מיעוט כלבים. שני הפירושים מראים כיצד פרטי המעשה והיקף הדרשה משפיעים על ההכרעה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 21a (parallel to Beitzah 20b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף כ״א ע״א (מקבילה לביצה כ׳ ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L203"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the order of conditions matter?",
+        "question": "Must one lay hands on obligatory offerings, and how did Beit Hillel’s view prevail in the Temple court?",
+        "reading": "One vowing to be a nazirite and shave with second-tithe money: his vow holds but he may not shave so. A man said, give four hundred zuz to so-and-so and let him marry my daughter; Rav Pappa: he takes the money and may or may not marry; had he said let him marry and give, it depends on marrying. Mar Ameimar taught it as his own; Ravina said we teach it as Reish Lakish asked Rabbi Yoḥanan."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סדר התנאים חשוב?",
+        "question": "האם סומכים על קרבנות חובה, וכיצד גברה ידם של בית הלל בעזרה?",
+        "reading": "הריני נזיר ואגלח ממעות מעשר שני: נדור, ואינו מגלח ממעות מעשר. ההוא גברא דאמר הבו ליה ארבע מאה זוזי לפלוני ולנסיב ברתי: רב פפא, ארבע מאה שקיל, וברתיה אי בעי נסיב אי בעי לא; אבל אמר לנסיב והבו ליה, אי נסיב שקיל ואי לא לא. מרימר אמרה משמיה דנפשיה, ורבינא אמר אנן כדבעא ריש לקיש מרבי יוחנן מתנינן לה."
+      },
+      "revision": "a5f5bacab7f8ef2ea212a279f4b87cf0763e06cca760bc2d709640bfef7f1d96",
+      "sources": [
+        {
+          "en": "Beitzah 20a",
+          "he": "ביצה כ׳ א",
+          "url": "https://www.sefaria.org/Beitzah_20a"
+        },
+        {
+          "en": "Beitzah 20b",
+          "he": "ביצה כ׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_20b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-21": {
+      "ben_yehoyada": {
+        "en": "After teaching publicly on Yom Tov, Rav Huna explains his weariness by quoting the plea for support and apples from Shir HaShirim. Ben Yehoyada asks what the verse adds to a straightforward account of his exhaustion. He hears two kinds of fire in ashishos. The fire above is the Torah that demanded sustained effort, while the fire below is the heat of the day. Apples, which offer taste, fragrance, and appearance, suggest a derashah rich in three kinds of material. He offers peshat, derash, and remez as one way of hearing that image. The verse lets the Rav describe his exertion with language that honors the Torah he has taught.",
+        "he": "לאחר דרשה לרבים ביום טוב רב הונא מבאר את עייפותו בלשון הבקשה לסמיכה ולתפוחים שבשיר השירים. הבן יהוידע שואל מה מוסיף הפסוק על תיאור פשוט של העייפות. ב״אשישות״ הוא שומע שתי אִשות. האש של מעלה היא התורה, שהדרשה בה הצריכה יגיעה, והאש של מטה היא חום היום. בתפוחים, שיש בהם טעם, ריח ומראה, הוא רואה רמז לדרשה שיש בה שלושה סוגי תוכן. אחת האפשרויות שהוא מציע היא פשט, דרש ורמז. הפסוק מאפשר לרב לתאר את יגיעתו בלשון המכבדת את התורה שלימד.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 21a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף כ״א ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L202"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why may an animal half owned by a non-Jew be slaughtered?",
+        "question": "For whom may one cook on the festival, and when does Rabban Gamliel follow Beit Shammai?",
+        "reading": "If he sprinkled the Shavuot lambs’ blood it is accepted only for burning, after the fact, difficult for Rabba bar Rav Huna, or Shabbat’s rest differs. Rav Avya the Elder asked Rav Huna about an animal half a non-Jew’s; permitted; he asked how it differs from vows, and Rav Huna deflected; Rabba his son reproached him, and he said, today I was weary; the reason: no olive of meat without slaughter, while priests receive from the Most High’s table."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מותר לשחוט בהמה שחציה של נכרי?",
+        "question": "בשביל מי מותר לבשל ביום טוב, ומתי רבן גמליאל מחמיר כבית שמאי?",
+        "reading": "ואם זרק הורצה להקטיר אימורים לערב, דיעבד, קשיא לרבה בר רב הונא, או שבות שבת שאני. בעא מיניה רב אויא סבא מרב הונא: בהמה חציה של נכרי וחציה של ישראל מהו לשחטה ביום טוב? אמר ליה מותר; ומה בין זה לנדרים ונדבות? אמר ליה עורבא פרח. אמר ליה רבה בריה: לאו היינו רב אויא סבא דמשתבח ביה מר? אמר ליה: אני היום \"סמכוני באשישות\"; וטעמא, דאי אפשר לכזית בשר בלא שחיטה, אבל כהנים משולחן גבוה קא זכו."
+      },
+      "revision": "d4e15e1aef47849dc9b0e7a4f2db50a69912e0d9211282cd51f16826346f1e7a",
+      "sources": [
+        {
+          "en": "Beitzah 21a",
+          "he": "ביצה כ״א א",
+          "url": "https://www.sefaria.org/Beitzah_21a"
+        },
+        {
+          "en": "Beitzah 21b",
+          "he": "ביצה כ״א ב",
+          "url": "https://www.sefaria.org/Beitzah_21b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-22": {
+      "en": {
+        "discuss": "Why is insulating clearly for Shabbat?",
+        "question": "When may one extinguish or treat the eyes on the festival, and what counts as thick bread?",
+        "reading": "One without an eruv is baked one loaf, cooked one pot, lit a lamp and heated one kettle, and some add roasting a small fish. Rava: he did set one, and insulating differs, being clearly for Shabbat; Abaye objects from Ḥananya, and says he set for one and not the other, following Ḥananya per Beit Shammai."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הטמנה מוכחת שהיא לשבת?",
+        "question": "מתי מותר לכבות או לכחול עין ביום טוב, ומהי פת עבה?",
+        "reading": "מי שלא הניח עירובי תבשילין, אופים לו פת אחת, וטומנים לו קדרה אחת, ומדליקים לו את הנר, ומחמים לו קיתון אחד, ויש אומרים אף צולים לו דג קטן. רבא: לעולם שהניח, ושאני הטמנה דמוכחא מילתא דאדעתא דשבתא קעביד; אביי מקשה מחנניה, ואומר כגון שעירב לזה ולא עירב לזה, וחנניה היא אליבא דבית שמאי."
+      },
+      "revision": "ba130286da21d83d3dcad860116d2c7c76ce20494abcb4d53da8f41d885437dd",
+      "sources": [
+        {
+          "en": "Beitzah 22a",
+          "he": "ביצה כ״ב א",
+          "url": "https://www.sefaria.org/Beitzah_22a"
+        },
+        {
+          "en": "Beitzah 22b",
+          "he": "ביצה כ״ב ב",
+          "url": "https://www.sefaria.org/Beitzah_22b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-23": {
+      "ben_yehoyada": {
+        "en": "The Mishnah counts three utensils in a pepper mill for purposes of tumah. Ben Yehoyada takes up the question raised by the Shoshanim LeDavid about their order. The Mishnah groups the bottom and top together and then names the middle, although in the assembled mill it comes between them. The top and bottom have to work together in order to grind. The middle part sifts, a task that can be performed on the ground pepper after the other two pieces have done their work. It also can be left out during grinding. The order follows the way the utensils function and brings out why the middle part is treated on its own.",
+        "he": "המשנה מונה שלושה כלים בריחיים של פלפלין לעניין טומאה. הבן יהוידע נזקק לקושיית השושנים לדוד על סדרם. המשנה מצרפת את התחתונה והעליונה ומזכירה את האמצעית לאחריהן, אף שבריחיים המורכבות האמצעית נתונה ביניהן. העליונה והתחתונה צריכות זו לזו כדי לטחון. האמצעית משמשת לכבירה, ואפשר לכבור את הפלפל הטחון אחרי ששני החלקים האחרים כבר עשו את מלאכתם. אף אפשר לטחון תחילה בלעדיה. סדר המשנה הולך אפוא אחר דרך פעולת הכלים ומבליט מדוע האמצעית נמנית בפני עצמה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 23b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף כ״ג ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L223"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might smoking extinguish?",
+        "question": "Is creating a scent forbidden on the festival, and when is an unintended act permitted?",
+        "reading": "Rav forbids smoking, Shmuel permits; Rav Huna, it extinguishes, beginning by extinguishing and ending by kindling. Rav Yehuda: on a coal forbidden, on a sherd permitted; Rabba forbids even on a sherd since it creates a scent, and Rabba and Rav Yosef forbid inverting a cup over silk, unlike rubbing a spice that only adds scent; Rava permits even on a coal, like meat on coals."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עישון עשוי להיות מכבה?",
+        "question": "האם הולדת ריח אסורה ביום טוב, ומתי דבר שאינו מתכוון מותר?",
+        "reading": "מהו לעשן? רב אמר אסור, ושמואל אמר מותר; רב הונא: אסור מפני שמכבה, תחילתו מכבה וסופו מבעיר. רב יהודה: על גבי גחלת אסור, על גבי חרס מותר; רבה: על גבי חרס נמי אסור, משום דמוליד ריחא; ורבה ורב יוסף: סחופי כסא אשיראי ביומא טבא אסור, ושאני ממוללו ומריח בו דאוסופי מוסיף; רבא: על גבי גחלת נמי מותר, כבשרא אגומרי."
+      },
+      "revision": "ad894cd5ef1cfb54ceb96ae8f2c3ec6ccbe5fb76463b09d06b5938f30c88bd96",
+      "sources": [
+        {
+          "en": "Beitzah 23a",
+          "he": "ביצה כ״ג א",
+          "url": "https://www.sefaria.org/Beitzah_23a"
+        },
+        {
+          "en": "Beitzah 23b",
+          "he": "ביצה כ״ג ב",
+          "url": "https://www.sefaria.org/Beitzah_23b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-24": {
+      "ben_yehoyada": {
+        "en": "Abaye asks whether stating that the halachah follows Rabban Shimon ben Gamliel implies that someone disagrees with him. When asked what practical difference that would make, he responds with the phrase gemara gemor, zemorta tehei. Ben Yehoyada hears a second sense in zemorta, the cutting away of harmful forces, which he calls kelipos. He distinguishes two things that learning can accomplish. It can teach someone what to do in practice, and it can do spiritual work in its own right. A question about a teaching whose practical outcome is already settled can still serve the latter purpose. The reply gives a reason to take the work of understanding the tradition seriously.",
+        "he": "אביי שואל אם הפסיקה כרבן שמעון בן גמליאל מלמדת שיש מי שחולק עליו. כששואלים אותו מה הנפקא מינה, הוא משיב בלשון ״גמרא גמור, זמורתא תהא״. הבן יהוידע שומע ב״זמורתא״ גם רמז לזימור הכוחות המזיקים, הם הקליפות. הוא מחלק בין שתי תועלות של לימוד תורה. הלימוד מורה לאדם כיצד לנהוג למעשה, והוא גם פועל פעולה רוחנית מצד עצמו. עיון בשמועה שתוצאתה המעשית כבר מוכרעת יכול עדיין להועיל לתכלית השנייה. תשובתו של אביי נותנת טעם לעמל הדרוש להבנת השמועה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 24a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף כ״ד ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L227"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does a free bird count as uncaught?",
+        "question": "Which animals in an enclosure count as already captured, and what may one take from traps set before the festival?",
+        "reading": "The third chapter opens: one may not catch fish from ponds on the festival nor feed them, but animals and birds from enclosures may be caught and fed; Rabban Shimon ben Gamliel says not all enclosures are equal, whatever lacks capture is forbidden. A baraita forbids animals and birds from enclosures: animals is Rabbi Yehuda versus the Rabbis; for birds, Rabba bar Rav Huna, a free bird that accepts no authority, living in a house as in a field."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צפור דרור נחשבת אינה ניצודה?",
+        "question": "אילו בעלי חיים בביבר נחשבים ניצודים, ומה מותר ליטול ממצודות שנפרסו מערב יום טוב?",
+        "reading": "הפרק השלישי פותח: אין צדים דגים מן הביברים ביום טוב, ואין נותנים לפניהם מזונות, אבל צדים חיה ועוף מן הביברים ונותנים לפניהם מזונות; רבן שמעון בן גמליאל אומר לא כל הביברים שוים, זה הכלל, כל המחוסר צידה אסור. ורמינהו: ביברים של חיה ושל עופות אין צדים מהם; חיה אחיה, רבי יהודה ורבנן; עופות אעופות, רבה בר רב הונא, בצפור דרור שאינה מקבלת מרות, דדרה בבית כבשדה."
+      },
+      "revision": "d92f37384288d8bb00a1315d8453b5076c4d76f0afadb64e9bbd2fbbbd6d8b76",
+      "sources": [
+        {
+          "en": "Beitzah 24a",
+          "he": "ביצה כ״ד א",
+          "url": "https://www.sefaria.org/Beitzah_24a"
+        },
+        {
+          "en": "Beitzah 24b",
+          "he": "ביצה כ״ד ב",
+          "url": "https://www.sefaria.org/Beitzah_24b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-25": {
+      "ben_yehoyada": {
+        "en": "The Gemara asks why Torah was given to Israel and answers that they are forceful. Ben Yehoyada reads the statement through a parable. When a town needs to buy off a raiding party, its leaders first seek a contribution from a man known for never giving to collections. His willingness convinces others that the danger and the need are real. In this reading, Israel’s difficulty in taking on a heavy obligation makes its acceptance of Torah especially telling. Giving it to the Avos would have left onlookers able to ascribe acceptance to their exceptional disposition. Israel’s acceptance bears witness that the Torah is indispensable.",
+        "he": "הגמרא שואלת מפני מה ניתנה תורה לישראל ומשיבה מפני שהם עזים. הבן יהוידע מפרש את הדבר במשל. כשעיר צריכה לפייס גדוד הבא לשלול אותה, ראשיה פונים תחילה לאדם הידוע בכך שאינו נותן לגביות. נכונותו לתת משכנעת את האחרים שהסכנה ממשית והגבייה הכרחית. לפי זה, הקושי של ישראל לקבל עליהם עול כבד נותן לקבלת התורה שלהם משמעות מיוחדת. אילו ניתנה לאבות, הרואים היו יכולים לייחס את קבלתה למזגם המיוחד. קבלתה בידי ישראל מעידה שהתורה נחוצה עד שאי אפשר בלעדיה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 25b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף כ״ה ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L242"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does damming a channel not count as catching?",
+        "question": "Must an animal in an orchard be designated, and when may a dangerously ill animal be slaughtered on the festival?",
+        "reading": "From outside the boundary forbidden, and what was brought for one Jew is permitted to another. Rav: one who dammed a water channel on the festival eve and found fish in the morning, they are permitted; Rav Ḥisda inferred an animal nesting in an orchard needs no designation, and Rav Naḥman said a great man fell into deep water, for there he did no act."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סכירת אמת המים אינה נחשבת צידה?",
+        "question": "האם חיה שקיננה בפרדס צריכה זימון, ומתי שוחטים בהמה מסוכנת ביום טוב?",
+        "reading": "חוץ לתחום אסור, והבא בשביל ישראל זה מותר לישראל אחר. רבה בר רב הונא אמר רב: הסוכר אמת המים מערב יום טוב, ולמחר השכים ומצא בה דגים, מותרים; רב חסדא: מדברי רבינו נלמד חיה שקיננה בפרדס אינה צריכה זימון; רב נחמן: נפל חברין ברברבתא, התם לא קעביד מעשה, הכא קעביד מעשה."
+      },
+      "revision": "a625fa88afc3e4c30bf8a60ce4a7285a478bbf86e78c770fa56d8a785fe58378",
+      "sources": [
+        {
+          "en": "Beitzah 25a",
+          "he": "ביצה כ״ה א",
+          "url": "https://www.sefaria.org/Beitzah_25a"
+        },
+        {
+          "en": "Beitzah 25b",
+          "he": "ביצה כ״ה ב",
+          "url": "https://www.sefaria.org/Beitzah_25b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-26": {
+      "ben_yehoyada": {
+        "en": "The Mishnah places the dispute about examining a firstborn animal for a blemish on Yom Tov in a case where the animal fell into a pit. Ben Yehoyada explains why it takes a premise about the dispute to ask why the pit is there. If the underlying subject were muktzeh, the case could show how far Rabbi Yehudah’s permission extends. The examiner might climb down only to find that the blemish is temporary. Allowing the effort even in that setting teaches something extra. Once the Gemara identifies examination itself as the point of disagreement, the question becomes sharper. The issue could seemingly have been taught with the animal on level ground.",
+        "he": "המשנה מעמידה את המחלוקת על ראיית מום בבכור ביום טוב בבכור שנפל לבור. הבן יהוידע מסביר מדוע כדי להקשות על הזכרת הבור יש להקדים באיזה דין נחלקו. אילו נחלקו במוקצה, היה אפשר לומר שמקרה הבור מראה את כוחו של היתר רבי יהודה. החכם עלול לטרוח לרדת לבור ולגלות שהמום עובר. ההיתר גם בנסיבות אלה משמיע חידוש. משעה שהגמרא מעמידה את המחלוקת בעצם ראיית המום, הקושיה מתחדדת. לכאורה אפשר היה לשנות את הדין גם כשהבכור עומד על פני הקרקע.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 26a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף כ״ו ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L248"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why may a firstborn not be raised by guile?",
+        "question": "May blemishes be examined on the festival, and is there muktze for half a day?",
+        "reading": "The mishnah: a firstborn fallen into a pit, Rabbi Yehuda says an expert goes down and looks, if blemished he raises and slaughters it, otherwise not; Rabbi Shimon says whatever blemish was not recognized before the festival is not prepared. Do they dispute examining blemishes on the festival? Then dispute generally; the pit is needed lest one think, for the animal’s distress, raise it by guile like Rabbi Yehoshua. Later authorities discuss rendering decisions on the festival, but the daf speaks of the blemish."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין מערימים ומעלים את הבכור?",
+        "question": "האם רואים מומים ביום טוב, והאם יש מוקצה לחצי שבת?",
+        "reading": "המשנה: בכור שנפל לבור, רבי יהודה אומר ירד מומחה ויראה, אם יש בו מום יעלה וישחוט, ואם לאו לא ישחוט; רבי שמעון אומר כל שאין מומו ניכר מבעוד יום אין זה מן המוכן. ברואים מומים ביום טוב פליגי? ליפלגו ברואים מומים דעלמא; בכור שנפל לבור איצטריך, סלקא דעתך משום צער בעלי חיים לערים ולסקיה כרבי יהושע. פוסקים מאוחרים דנים בהוראה ביום טוב, אך הדף מדבר על המום."
+      },
+      "revision": "f047949ee4f68f9bccf1ed629bfa1d39fd8ac3fdc4924882e120f505edabd76a",
+      "sources": [
+        {
+          "en": "Beitzah 26a",
+          "he": "ביצה כ״ו א",
+          "url": "https://www.sefaria.org/Beitzah_26a"
+        },
+        {
+          "en": "Beitzah 26b",
+          "he": "ביצה כ״ו ב",
+          "url": "https://www.sefaria.org/Beitzah_26b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-27": {
+      "en": {
+        "discuss": "Why does completion by Heaven matter?",
+        "question": "Does the law follow Rabbi Yehuda or Rabbi Shimon on examining a firstborn, and may one cause a blemish indirectly?",
+        "reading": "Abaye: then ordinary pots, boiling at twilight and eaten at night, would be difficult; we do not ask where people completed them, only where Heaven did. Rabbi Yehuda the Prince sent a firstborn to Rabbi Ami, who thought not to examine it; Rabbi Zeira said the law follows Rabbi Yehuda; to Rabbi Yitzḥak Nappaḥa, the same; Rabbi Abba asked why, and said Rabbi Zeira rules like Rabbi Shimon."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גמר בידי שמים חשוב?",
+        "question": "האם הלכה כרבי יהודה או כרבי שמעון בראיית בכור, והאם מותר לגרום מום?",
+        "reading": "אמר ליה אביי: ולטעמיך, תיקשי לך קדרות דעלמא, דבין השמשות רותחות הן ולאורתא אכלינן; אלא גמרו בידי אדם לא מיבעיא לן, כי מיבעיא לן גמרו בידי שמים. רבי יהודה נשיאה הוה ליה בוכרא, שדריה לקמיה דרבי אמי, סבר דלא למחזייה; אמר ליה רבי זריקא: הלכה כרבי יהודה; שדריה לרבי יצחק נפחא, וכן; אמר רבי אבא: מאי טעמא לא שבקתינהו? הכי אמר רבי זירא, הלכה כרבי שמעון."
+      },
+      "revision": "0a99cdf1ba41c74d10c8503ae8a4996fb91d5b1cc6388ed3797a9f32ed34ad77",
+      "sources": [
+        {
+          "en": "Beitzah 27a",
+          "he": "ביצה כ״ז א",
+          "url": "https://www.sefaria.org/Beitzah_27a"
+        },
+        {
+          "en": "Beitzah 27b",
+          "he": "ביצה כ״ז ב",
+          "url": "https://www.sefaria.org/Beitzah_27b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-28": {
+      "en": {
+        "discuss": "Why may one not use scales on the festival?",
+        "question": "May meat be weighed or a knife sharpened on the festival, and are preparations for food permitted?",
+        "reading": "The mishnah: Rabbi Yehuda says one weighs meat against a vessel or a cleaver; the Sages say one pays no attention to scales at all. Shmuel: even to guard from mice, Rav Idi bar Avin, if it hangs on the beam. Shmuel: an expert butcher may not weigh meat by hand or in water; Rav Ḥiyya bar Ashi forbids making a handle in meat, Ravina permits by hand; Rav Huna permits a mark, as Rabba bar Rav Huna cut it triangular."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין משגיחים בכף מאזנים ביום טוב?",
+        "question": "האם שוקלים בשר או משחיזים סכין ביום טוב, והאם מכשירי אוכל נפש מותרים?",
+        "reading": "המשנה: רבי יהודה אומר שוקל אדם בשר כנגד הכלי או כנגד הקופיץ, וחכמים אומרים אין משגיחים בכף מאזנים כל עיקר. שמואל: כל עיקר, אפילו לשומרו מן העכברים; רב אידי בר אבין: והוא דתליא בתריטא. שמואל: טבח אומן אסור לשקול בשר ביד, ואסור לשקול במים; רב חייא בר אשי: אסור לעשות בית יד בבשר, ורבינא, בידא שרי; רב הונא: מותר לעשות סימן בבשר, כרבה בר רב הונא דמחתך לה אתלת קרנתא."
+      },
+      "revision": "c5f2c14764ee291f834a323e81c4729dac95f886c9176af909229f3edfde3b5c",
+      "sources": [
+        {
+          "en": "Beitzah 28a",
+          "he": "ביצה כ״ח א",
+          "url": "https://www.sefaria.org/Beitzah_28a"
+        },
+        {
+          "en": "Beitzah 28b",
+          "he": "ביצה כ״ח ב",
+          "url": "https://www.sefaria.org/Beitzah_28b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-29": {
+      "ben_yehoyada": {
+        "en": "Abba Shaul ben Botnis collects a great quantity of wine left over in the course of measuring for customers. Ben Yehoyada asks why the baraisa uses a verb of deliberate gathering. He reconstructs the merchant’s practice. The stock in a large container was measured in advance. When the sales from it reached the stated amount and some liquid remained, Abba Shaul set that remainder aside. At the end he brought together the surplus from the various containers. Ben Yehoyada also reads the reported total of three hundred as the numerical value of HaShem tzaddik yivchan, the verse about God testing the righteous. The excess provided an occasion for a test.",
+        "he": "אבא שאול בן בטנית כונס כמות גדולה של יין שנותרה במהלך המדידה ללקוחות. הבן יהוידע שואל מדוע הברייתא משתמשת בלשון כינוס מכוּון. הוא משחזר את דרך הסוחר. הכמות בכלי הגדול הייתה ידועה מראש. כשמכר ממנו את מלוא הכמות שנמדדה ועדיין נותר יין, הניח את השארית בצד. לבסוף כינס את השאריות מכל הכלים. הבן יהוידע מוצא גם במספר שלוש מאות את גימטריית ״ה׳ צדיק יבחן״. העודף זימן לאבא שאול ניסיון.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 29a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף כ״ט ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L272"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why may one not name a measure?",
+        "question": "May one fill a measuring vessel on the festival, and what may be asked of a regular shopkeeper?",
+        "reading": "How does one do it? In Sura they say a portion and half a portion, in Naresh a share and half a share, in Pumbedita a part and half, in Nehar Pekod and Mata Meḥasya a quarter and half a quarter. The mishnah: one may say fill this vessel for me, but not with a measure; Rabbi Yehuda, a measuring vessel he may not fill; Abba Shaul ben Botnit filled his measures before the festival and gave them to buyers on the festival."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לא יזכיר שם מידה?",
+        "question": "האם ממלאים כלי מידה ביום טוב, ומה מותר לבקש מחנווני הרגיל?",
+        "reading": "היכי עביד? בסורא אמרי תרטא ופלגו תרטא, בנרש חלקא ופלגו חלקא, בפומבדיתא אוזיא ופלגו אוזיא, בנהר פקוד ובמתא מחסיא רבעא ופלגו רבעא. המשנה: אומר אדם לחבירו מלא לי כלי זה, אבל לא במידה; רבי יהודה אומר אם היה כלי של מידה לא ימלאנו; מעשה באבא שאול בן בטנית שהיה ממלא מידותיו מערב יום טוב ונותנן ללקוחות ביום טוב."
+      },
+      "revision": "4ea78ef8e1717c22050c21ba7725ef9b7b2a9f8402821087ee71f241798c66f3",
+      "sources": [
+        {
+          "en": "Beitzah 29a",
+          "he": "ביצה כ״ט א",
+          "url": "https://www.sefaria.org/Beitzah_29a"
+        },
+        {
+          "en": "Beitzah 29b",
+          "he": "ביצה כ״ט ב",
+          "url": "https://www.sefaria.org/Beitzah_29b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-3": {
+      "ben_yehoyada": {
+        "en": "Abaye hears two explanations for the decree about an egg laid on Yom Tov. One connects the egg to fruit that dropped, while Rabbi Yitzchak connects it to juice that flowed from fruit. Ben Yehoyada explains why Abaye raises the question again after having already heard that the cases belong to one decree. In the first explanation the comparison stays within solid foods. The second seems harder to sustain because it brings a solid food within a decree about liquids. Rabbi Yitzchak answers by looking at how each emerges. The egg and the juice can both be described as having been pressed out. The mode of emergence supplies the legal analogy.",
+        "he": "אביי שומע שני טעמים לגזרת ביצה שנולדה ביום טוב. טעם אחד קושר את הביצה לפירות שנשרו, ורבי יצחק קושר אותה למשקין שזבו מן הפרי. הבן יהוידע מסביר מדוע אביי מקשה שוב אחרי שכבר שמע ששני המקרים בכלל גזרה אחת. בטעם הראשון ההשוואה היא בין שני מאכלים מוצקים. הטעם השני קשה יותר, שכן הוא מכניס אוכל לגזרה הנוגעת למשקין. רבי יצחק משיב מתוך התבוננות בדרך יציאתם. הן על הביצה הן על המשקין אפשר לומר שנסחטו ממקורם. דרך היציאה היא המעמידה את ההשוואה ההלכתית.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 3a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ג׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L36"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is the egg compared to fruit or to liquids?",
+        "question": "Is the egg decreed because of fruit or liquids, and why is a doubtful egg not nullified even in a thousand?",
+        "reading": "It is all one decree. Rabbi Yitzḥak: a decree because of liquids that oozed, lest one squeeze; Abaye makes the same objection, and it is one decree. Rav Yosef does not say liquids, since an egg is food and fruit is food, unlike liquids; Rabbi Yitzḥak does not say fruit, since an egg is absorbed and liquids are absorbed, unlike fruit that stands exposed. Later authorities discuss whether eggs count as food or liquid, but the daf speaks of the decree."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הביצה מושווית לפירות או למשקים?",
+        "question": "האם הביצה נגזרה משום פירות או משום משקים, ומדוע ביצה בספק אינה בטלה אפילו באלף?",
+        "reading": "כולה חדא גזירה היא. רבי יצחק: גזירה משום משקים שזבו, שמא יסחוט; ואביי מקשה כן, וכולה חדא גזירה. רב יוסף לא אמר כרבי יצחק: ביצה אוכלא ופירות אוכלא, לאפוקי משקים דלאו אוכלא; ורבי יצחק לא אמר כרב יוסף: ביצה בלועה ומשקים בלועים, לאפוקי פירות דמגלו וקיימי. פוסקים מאוחרים דנים אם ביצה כאוכל או כמשקה, אך הדף מדבר על הגזירה."
+      },
+      "revision": "7a25a37c7e6a6c8d139a98c60b0de9a77069f0c81db41fde15b7d4381c1cb882",
+      "sources": [
+        {
+          "en": "Beitzah 3a",
+          "he": "ביצה ג׳ א",
+          "url": "https://www.sefaria.org/Beitzah_3a"
+        },
+        {
+          "en": "Beitzah 3b",
+          "he": "ביצה ג׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_3b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-30": {
+      "ben_yehoyada": {
+        "en": "Beitzah compares the sukkah with a chagigah to explain why its wood acquires a special status during the festival. In his comment on the same derashah in Sukkah 9a, Ben Yehoyada asks what is added by choosing a festival offering as the comparison. A korban is a familiar case in which the intention of the person performing the service can change the standing of the act. He reads the likeness as drawing attention to intention in the mitzvah of sukkah as well. The comparison thus places the person who performs the mitzvah within the discussion of an object that has been set apart for sacred use.",
+        "he": "ביצה משווה את הסוכה לחגיגה כדי לבאר מדוע עצי הסוכה מקבלים מעמד מיוחד בימי החג. בפירושו לאותה דרשה בסוכה ט ע״א הבן יהוידע שואל מה מוסיפה הבחירה בקרבן חגיגה להשוואה. קרבן הוא מקרה מובהק שבו מחשבת העושה את העבודה יכולה לשנות את מעמד המעשה. את הדמיון הוא דורש כדי להבליט את מקום הכוונה גם במצוות סוכה. ההשוואה מכניסה אפוא את מעשה האדם המקיים את המצווה אל תוך הדיון בחפץ שהוקצה לשימוש של קדושה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 9a (parallel to Beitzah 30b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף ט׳ ע״א (מקבילה לביצה ל׳ ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L77"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did Rava enact a change in carrying?",
+        "question": "Why must carrying on the festival be done with a change, and why do the Sages sometimes not protest?",
+        "reading": "The mishnah: one bringing wine jugs may not carry them in a basket but on his shoulder or before him, nor straw on his back, but in his hand; one may begin a straw pile but not wood set aside. If no change is possible, it is permitted. Rava enacted in Meḥoza: those who carry on a pole should carry on a shoulder strap, those on a shoulder strap in their arms, those in their arms with a cloth over it, and if impossible, permitted."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע התקין רבא שינוי בהוצאה?",
+        "question": "מדוע יש לשנות בהוצאה ביום טוב, ומדוע לעיתים אין החכמים מוחים?",
+        "reading": "המשנה: המביא כדי יין ממקום למקום לא יביאם בסל ובקופה, אבל מביא הוא על כתפו או לפניו; וכן המוליך את התבן לא יפשיל את הקופה לאחוריו, אבל מביאה בידו; ומתחילים בערמת התבן, אבל לא בעצים שבמוקצה. תנא: אם אי אפשר לשנות מותר. אתקין רבא במחוזא: דדרו בדוחקא לדרו ברגלא, דדרו ברגלא לדרו באגרא, דדרו באגרא לדרו באכפא, דדרו באכפא נפרוס סודרא עלויה, ואם לא אפשר שרי."
+      },
+      "revision": "c01e804de33e0a60145aa9dd0e4d5943dfe90e8b5ca7e059907ce6c095350cd9",
+      "sources": [
+        {
+          "en": "Beitzah 30a",
+          "he": "ביצה ל׳ א",
+          "url": "https://www.sefaria.org/Beitzah_30a"
+        },
+        {
+          "en": "Beitzah 30b",
+          "he": "ביצה ל׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_30b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-31": {
+      "en": {
+        "discuss": "Why are gathered and scattered wood different?",
+        "question": "From where may wood be brought on the festival, and may a breached storehouse be opened further?",
+        "reading": "The mishnah: one brings wood from the field if gathered, and from an enclosure even if scattered; an enclosure is near the city, says Rabbi Yehuda, Rabbi Yosei, any one entered with a key, even within the Shabbat boundary. Shmuel: only gathered wood in an enclosure; the mishnah is a single view, for Rabbi Shimon ben Elazar says they agree on scattered in fields forbidden and gathered in an enclosure permitted, disputing the other two."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עצים מכונסים ומפוזרים שונים?",
+        "question": "מהיכן מביאים עצים ביום טוב, והאם מותר להרחיב פרצה במחסן?",
+        "reading": "המשנה: מביאים עצים מן השדה מן המכונס, ומן הקרפף אפילו מן המפוזר; איזהו קרפף? כל שסמוך לעיר, דברי רבי יהודה; רבי יוסי אומר כל שנכנסים לו בפותחת, ואפילו בתוך תחום שבת. רב יהודה אמר שמואל: אין מביאים עצים אלא מן המכונסים שבקרפף; מתניתין יחידאה היא, דתניא: רבי שמעון בן אלעזר, לא נחלקו על המפוזרים שבשדות שאין מביאים ועל המכונסים שבקרפף שמביאים, על מה נחלקו? על המפוזרים שבקרפף ועל המכונסים שבשדות."
+      },
+      "revision": "d61e92953519d7ba75607d4e05be1bcebb8431cdf6d6f3350595631790781852",
+      "sources": [
+        {
+          "en": "Beitzah 31a",
+          "he": "ביצה ל״א א",
+          "url": "https://www.sefaria.org/Beitzah_31a"
+        },
+        {
+          "en": "Beitzah 31b",
+          "he": "ביצה ל״א ב",
+          "url": "https://www.sefaria.org/Beitzah_31b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-32": {
+      "ben_yehoyada": {
+        "en": "The Gemara takes mercy toward others as a sign of belonging to the family of Avraham. Ben Yehoyada links the wording to Avraham’s practice of feeding strangers and to the value shared by Avraham and rachem, two hundred and forty-eight. He then rearranges rachamim into mi machar, an allusion to the uncertainty of who will have a tomorrow. A person who keeps that question in mind has reason to use money now to sustain someone who needs it. Ben Yehoyada thus gives the word mercy both a link to Avraham’s example and a practical force for a person deciding what to do with wealth.",
+        "he": "הגמרא רואה ברחמים על הבריות סימן לזרעו של אברהם. הבן יהוידע קושר את הלשון לדרכו של אברהם לפרנס עוברי דרכים ולגימטרייה המשותפת ל״אברהם״ ול״רחם״, מאתיים ארבעים ושמונה. עוד הוא מצרף את אותיות ״רחמים״ ל״מי מחר״, רמז לכך שאין אדם יודע מי יזכה למחר. מי שנותן שאלה זו על לבו מוצא טעם להשתמש בממונו כעת כדי לפרנס את מי שנזקק לו. לפיכך יש בלשון רחמים הן רמז למעשה אברהם הן קריאה מעשית לאדם השוקל מה לעשות בממונו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 32b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ל״ב ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L303"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might breaking a lamp make a vessel?",
+        "question": "Which acts count as making a vessel on the festival, and why is waiting on another’s table a darkened life?",
+        "reading": "Shmuel follows a tanna who treats ground seals alike, and on vessels Shabbat only unties, the festival tears and cuts; the end is Rabbi Neḥemya, who allows vessels only for their use. Then why only Shabbat? Do Shabbat and festival rest differ for him? Three baraitot on burning vessels and fragments are Rabbi Yehuda, Rabbi Shimon and Rabbi Neḥemya, two tanna’im on his view."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פחיתת הנר עושה כלי?",
+        "question": "אילו מעשים נחשבים עשיית כלי ביום טוב, ומדוע המצפה לשולחן אחרים עולמו חשך בעדו?",
+        "reading": "הוא דאמר כהאי תנא: חותמות שבקרקע אחד שבת ואחד יום טוב, ושבכלי בשבת מתיר, ביום טוב מתיר ומפקיע וחותך; סיפא רבי נחמיה, דאמר כל הכלים אין ניטלים אלא דרך תשמישן. אי רבי נחמיה, אפילו יום טוב נמי? ומי שניא ליה בין שבות שבת לשבות יום טוב? מסיקים בכלים ואין מסיקים בשברי כלים, ושתי ברייתות אחרות, רבי יהודה, רבי שמעון ורבי נחמיה; תרי תנאי ואליבא דרבי נחמיה."
+      },
+      "revision": "0f09283cf04da47a5af4e2c6aa5c50324383e7d09508f6558b977a4532ed500b",
+      "sources": [
+        {
+          "en": "Beitzah 32a",
+          "he": "ביצה ל״ב א",
+          "url": "https://www.sefaria.org/Beitzah_32a"
+        },
+        {
+          "en": "Beitzah 32b",
+          "he": "ביצה ל״ב ב",
+          "url": "https://www.sefaria.org/Beitzah_32b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-33": {
+      "ben_yehoyada": {
+        "en": "Rava tells his attendant to roast a young goose and throw its innards to the cat. The Gemara in Beitzah uses the case to probe his view of muktzeh and explains that since the innards spoil quickly, he had already intended them for the cat before Yom Tov. Ben Yehoyada cites the same episode in Pesachim when he asks why the attendant at the Seder is allowed to dip innards. He takes Rava’s disposal of them as evidence of their low standing as food for people. He reasons that a small taste of them would leave the attendant’s appetite for the korban Pesach intact. The same act becomes evidence about what the innards are worth as food.",
+        "he": "רבא אומר לשמשו לצלות אווז צעיר ולהשליך את בני מעיו לחתול. הגמרא בביצה בוחנת מן המעשה את שיטתו במוקצה ומבארת שכיוון שבני המעיים מתקלקלים במהרה, דעתו הייתה מאתמול לתת אותם לחתול. הבן יהוידע מביא אותו מעשה בפסחים כשהוא שואל מדוע התירו לשמש לטבל בבני מעיים בליל הסדר. הוא לומד מהשלכתם אצל רבא שאין הם חשובים כל כך למאכל אדם. לפיכך טעימה מועטת מהם משאירה לשמש את תאבונו לקרבן הפסח. אותו מעשה משמש אפוא גם ראיה למידת חשיבותם של בני המעיים כמאכל.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Pesachim, Daf 107b (parallel to Beitzah 33a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת פסחים, דף ק״ז ע״ב (מקבילה לביצה ל״ג ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Pesachim%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L981"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does driving an animal with a stick look like going to market?",
+        "question": "May one shape a toothpick on the festival, and why may fire not be produced anew?",
+        "reading": "So too an egg, a pot, a bed and a barrel, top-down. One may not support a pot with a log, and so a door, for wood was given only for burning, and Rabbi Shimon permits. Driving an animal with a stick, Rabbi Elazar son of Rabbi Shimon permits, not following his father on muktze, for even Rabbi Shimon concedes as it looks like going to market."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הנהגת בהמה במקל נראית כהולך לחינגא?",
+        "question": "האם מותר להתקין קיסם ביום טוב, ומדוע אין מוציאים את האור?",
+        "reading": "וכן ביעתא, וכן קדרה, וכן פוריא, וכן חביתא. אין סומכים את הקדרה בבקעת, וכן הדלת, לפי שלא ניתנו עצים אלא להסקה, ורבי שמעון מתיר. ואין מנהיגים את הבהמה במקל, ורבי אלעזר ברבי שמעון מתיר; לימא כאבוה דלית ליה מוקצה? לא, בהא אפילו רבי שמעון מודה, משום דמיחזי כמאן דאזיל לחינגא."
+      },
+      "revision": "c44014b049eb10ecb69d8fc3ac3f3c0cd681fdc81236367acef1ece74f44345d",
+      "sources": [
+        {
+          "en": "Beitzah 33a",
+          "he": "ביצה ל״ג א",
+          "url": "https://www.sefaria.org/Beitzah_33a"
+        },
+        {
+          "en": "Beitzah 33b",
+          "he": "ביצה ל״ג ב",
+          "url": "https://www.sefaria.org/Beitzah_33b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-34": {
+      "en": {
+        "discuss": "Why might new tiles need testing?",
+        "question": "Why may new tiles not be heated, and does Shabbat fix produce for tithes even before its work is finished?",
+        "reading": "New tiles, because they need testing, or need hardening. A mishnah: an animal mauled, struck against a wall or trampled, if it survived a day and was slaughtered, is valid; Rabbi Elazar ben Antigonos requires checking. Rabbi Yirmiya asked Rabbi Zeira about slaughtering it on the festival, do we presume a flaw? He cited the tiles needing testing; Rabbi Yirmiya said we teach for hardening."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רעפים חדשים צריכים בדיקה?",
+        "question": "מדוע אין מלבנים רעפים חדשים, והאם שבת קובעת למעשר אף בדבר שלא נגמרה מלאכתו?",
+        "reading": "ברעפים חדשים, מפני שצריך לבדקן, ואמרי לה מפני שצריך לחסמן. תנן התם: דרסה, או שטרפה בכותל, או שריצצתה בהמה, ומפרכסת, ושהתה מעת לעת ושחטה, כשרה; רבי אלעזר בן אנטיגנוס: צריכה בדיקה. בעא מיניה רבי ירמיה מרבי זירא: מהו לשחטה ביום טוב, מי מחזקינן ריעותא? אמר ליה תנינא, רעפים מפני שצריך לבדקן; אמר ליה: אנן מפני שצריך לחסמן מתנינן לה."
+      },
+      "revision": "cdf6e5a41900ef486d03b3264553f794aaf3e3367e8128ca6f5dc48ec54b8382",
+      "sources": [
+        {
+          "en": "Beitzah 34a",
+          "he": "ביצה ל״ד א",
+          "url": "https://www.sefaria.org/Beitzah_34a"
+        },
+        {
+          "en": "Beitzah 34b",
+          "he": "ביצה ל״ד ב",
+          "url": "https://www.sefaria.org/Beitzah_34b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-35": {
+      "ben_yehoyada": {
+        "en": "How far does the permission to lower fruit through a skylight to save it from rain extend? The Gemara considers transferring a rule from Shabbos, then asks whether the relative lightness of Yom Tov changes the risk of treating its restrictions casually. Ben Yehoyada cites this very discussion in his comment on 8b. The fact that the owner is trying to prevent a loss gives the question about a safeguard particular force. By comparison, the person taking earth for kisui hadam is already acting out of a concern to fulfill a mitzvah. The cross-reference identifies a practical difference between the motives in the two cases.",
+        "he": "עד היכן מגיע ההיתר לשלשל פירות דרך ארובה כדי להצילם מן הגשם? הגמרא מבקשת ללמוד מדין שבת, ואחר כך שואלת אם קלותו היחסית של יום טוב מעוררת חשש שיבואו לזלזל בהגבלותיו. הבן יהוידע מביא סוגיה זו בפירושו לביצה ח ע״ב. העובדה שבעל הפירות פועל למניעת הפסדו נותנת משקל מיוחד לשאלה אם צריך לגזור. לעומתו, הנוטל עפר לכיסוי הדם כבר פועל מתוך רצון לקיים מצווה. ההפניה מבליטה אפוא הבדל מעשי במניעיהם של העושים בשני המקרים.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 8b (parallel to Beitzah 35b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ח׳ ע״ב (מקבילה לביצה ל״ה ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L84"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does returning leftovers matter for tithes?",
+        "question": "What fixes produce for tithes, and may fruit be lowered through a skylight on the festival?",
+        "reading": "But leftovers return, and Rabbi Eliezer says where leftovers return nothing is fixed, as with olives from the vat, ten in front of him; Rabbi Abbahu, a pure vat and impure person cannot return; then our fruit? Rav Shimi bar Ashi: Rabbi Eliezer holds teruma fixes, all the more Shabbat. The Sages’ marking likewise, since his statement fixed it, teaching tevel is prepared for Shabbat."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המחזיר את המותר חשוב למעשר?",
+        "question": "מה קובע פירות למעשר, והאם משילים פירות דרך ארובה ביום טוב?",
+        "reading": "והלא מותרו חוזר, ושמעינן לרבי אליעזר כל היכא דמותרו חוזר לא קבע, דתנן הנוטל זיתים מן המעטן, מן המעטן טהור חייב, מן המעטן טמא פטור; רבי אבהו: מעטן טהור וגברא טמא דלא מצי מהדר; ומתניתין? רב שימי בר אשי: רבי אליעזר לטעמיה, תרומה קובעת, וכל שכן שבת. ומסיפא, מכאן ועד כאן, כיון דאמר קבע ליה, וקמשמע לן דטבל מוכן הוא אצל שבת."
+      },
+      "revision": "8f75ad05c6a62d8b0df7205e6324dc491d24a3c695829300dd59a3f7f3aba04f",
+      "sources": [
+        {
+          "en": "Beitzah 35a",
+          "he": "ביצה ל״ה א",
+          "url": "https://www.sefaria.org/Beitzah_35a"
+        },
+        {
+          "en": "Beitzah 35b",
+          "he": "ביצה ל״ה ב",
+          "url": "https://www.sefaria.org/Beitzah_35b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-36": {
+      "ben_yehoyada": {
+        "en": "The Gemara asks whether the Mishnah permits covering fruit to protect it and thereby excludes the space over bricks. Ben Yehoyada defends his grandfather’s reading of the question. The unqualified word fruit ordinarily suggests produce fit to eat. If the questioner had assumed that it meant figs and grapes set out to dry, the comparison to bricks would have looked different from the start. Later the Gemara is willing to assign a special case to the barrels of wine and oil. That later answer has its own pressure and does not have to reflect the questioner’s first assumption. Tracing who reads which words explains the movement between the two passages.",
+        "he": "הגמרא שואלת אם היתר המשנה לכסות פירות מפני הגשם מלמד שאין מכסים את האוויר שמעל הלבנים. הבן יהוידע מגן על פירוש זקנו לקושיה. ״פירות״ סתם משמע פירות הראויים לאכילה. אילו הבין המקשה שמדובר בגרוגרות ובצימוקים, ההשוואה ללבנים הייתה נראית אחרת מתחילה. בהמשך הגמרא מעמידה את כדי היין והשמן במקרה מיוחד. התירוץ המאוחר נאמר מתוך קושי משלו ואינו מלמד בהכרח כיצד הבין המקשה את לשון המשנה בראשונה. ההבחנה בין קריאת המקשה לקריאת המתרץ מבארת את המעבר בין שני שלבי הסוגיה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 36a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ל״ו ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L335"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might a vessel be moved only for what is movable?",
+        "question": "When may vessels be used to protect what is not movable on Shabbat, and which rabbinic restrictions apply to the festival?",
+        "reading": "There, not the storehouse, Shmuel says not to finish it lest one level holes; does it apply on the festival, lighter, or not, lacking study-hall loss? Here, fruit through a skylight, Rav Naḥman only on one roof, not from roof to roof; on Shabbat? And not lowering by rope or ladder, on Shabbat with study-hall loss? All unresolved."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כלי ניטל רק לדבר הניטל?",
+        "question": "מתי משתמשים בכלי לשמירת דבר שאינו ניטל בשבת, ואילו שבותים חלים ביום טוב?",
+        "reading": "התם תנן אבל לא את האוצר, ושמואל: אבל לא יגמור את האוצר כולו, דלמא אתי לאשווי גומות; הכא מאי, יום טוב דקיל שפיר דמי, או דליכא ביטול בית המדרש כל שכן? משילים פירות דרך ארובה, רב נחמן: באותו הגג אבל לא מגג לגג; התם מאי? לא ישלשלם בחבל ולא יורידם דרך סולמות; בשבת דאיכא ביטול בית המדרש? תיקו."
+      },
+      "revision": "ca641cd92c4702e7de1bab575c3ad6bc96fd12f96a503579820086cd25a43da1",
+      "sources": [
+        {
+          "en": "Beitzah 36a",
+          "he": "ביצה ל״ו א",
+          "url": "https://www.sefaria.org/Beitzah_36a"
+        },
+        {
+          "en": "Beitzah 36b",
+          "he": "ביצה ל״ו ב",
+          "url": "https://www.sefaria.org/Beitzah_36b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-37": {
+      "en": {
+        "discuss": "Why are betrothal and ḥalitza restricted?",
+        "question": "Why are mitzvot like betrothal restricted on the festival, and how far may one’s animal and vessels be taken?",
+        "reading": "Betrothing though a mitzvah, where he has a wife and children; ḥalitza and levirate marriage, where an elder brother exists, as the mitzvah is for the eldest; all lest one write. Consecrating, valuations and devoting, lest one buy and sell. Later authorities discuss redeeming a firstborn son on the festival, but the daf speaks of consecration. Separating teruma, to give it that day, from produce that was tevel before, but dough’s ḥalla is separated and given."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קידושין וחליצה מוגבלים?",
+        "question": "מדוע מצוות כקידושין מוגבלות ביום טוב, ועד היכן מוליכים את בהמתו וכליו של אדם?",
+        "reading": "ולא מקדשים, והא מצוה? דאית ליה אשה ובנים. לא חולצים ולא מייבמים, דאיכא גדול, ומצוה בגדול לייבם; וכולהו גזירה שמא יכתוב. לא מקדישים, ולא מעריכים, ולא מחרימים, גזירה משום מקח וממכר. פוסקים מאוחרים דנים בפדיון הבן ביום טוב, אך הדף מדבר על ההקדש. ולא מגביהים תרומות ומעשרות, תני רב יוסף, ליתנה לכהן בו ביום, ובפירי דטבילי מאתמול, אבל עיסה, מפרישים חלה ויהבינן לכהן."
+      },
+      "revision": "061f22439e9082e33e46bbb41644e767e623b7dd258efd3983cf589497ea6dc4",
+      "sources": [
+        {
+          "en": "Beitzah 37a",
+          "he": "ביצה ל״ז א",
+          "url": "https://www.sefaria.org/Beitzah_37a"
+        },
+        {
+          "en": "Beitzah 37b",
+          "he": "ביצה ל״ז ב",
+          "url": "https://www.sefaria.org/Beitzah_37b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-38": {
+      "en": {
+        "discuss": "Does Rabbi Oshaya accept retroactive clarification?",
+        "question": "Why are water and salt not nullified in the dough of the borrowing woman?",
+        "reading": "Why not both directions? Since there is no clarification; then east or west too, and Rabbi Yoḥanan says the sage had already come, so he rejects clarification. Rather do not reverse: Rabbi Oshaya rejects it biblically but accepts it rabbinically, and Mar Zutra rules like him. Shmuel: a fattener’s ox goes by everyone’s boundary, a herder’s by that town’s."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם רבי אושעיא סובר יש ברירה?",
+        "question": "מדוע מים ומלח אינם בטלים בעיסת האשה ששאלה?",
+        "reading": "מאי שנא לכאן ולכאן דלא? דאין ברירה; מזרח ומערב נמי אין ברירה, ואמר רבי יוחנן וכבר בא חכם, אלמא לית ליה לרבי יוחנן ברירה. אלא לעולם לא תיפוך, ורבי אושעיא לית ליה ברירה בדאורייתא, אבל בדרבנן אית ליה; ודרש מר זוטרא: הלכה כרבי אושעיא. שמואל: שור של פטם הרי הוא כרגלי כל אדם, שור של רועה כרגלי אותה העיר."
+      },
+      "revision": "790359abaada283f0e1cd86d9798c4d855934ca2f3d045e08e49d8f090507f8f",
+      "sources": [
+        {
+          "en": "Beitzah 38a",
+          "he": "ביצה ל״ח א",
+          "url": "https://www.sefaria.org/Beitzah_38a"
+        },
+        {
+          "en": "Beitzah 38b",
+          "he": "ביצה ל״ח ב",
+          "url": "https://www.sefaria.org/Beitzah_38b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-4": {
+      "ben_yehoyada": {
+        "en": "Rav Pappa asks a man with a question about eggs to return the next day, explaining that he has drunk wine. Ben Yehoyada asks what changes if the man was Rav Pappa’s host or someone who came in from outside. A host was already present and could have asked again that evening. If Rav Pappa nonetheless put him off until morning, the delay can indicate special caution about issuing a ruling after drinking. With a visitor, the instruction could simply follow the ordinary hours when a person would come to ask. The two versions affect what one can infer from the same words about the interval Rav Pappa intended.",
+        "he": "רב פפא אומר לשואל על הביצים לבוא למחרת, שכן שתה יין. הבן יהוידע שואל מה משתנה אם השואל היה בעל האכסניה או אדם שבא מבחוץ. בעל האכסניה כבר נמצא בבית ויכול היה לשאול שוב בלילה. אם בכל זאת דחה אותו רב פפא עד הבוקר, הדחייה יכולה ללמד על הרחקה מיוחדת מהוראה לאחר שתייה. בשואל מבחוץ אפשר שההזמנה למחר נבעה משעות הביקור הרגילות של מי שבא לשאול. שתי הלשונות משנות אפוא את מה שאפשר ללמוד מאותן מילים על משך ההמתנה שאליו התכוון רב פפא.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 4a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ד׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L46"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is a doubt between festival and weekday not nullified?",
+        "question": "Is an egg laid on Shabbat permitted on an adjoining festival, and why do we keep two festival days?",
+        "reading": "Rabbi Eliezer views the upper ones as separate and the lower raise the upper; Rabbi Yehoshua, if there are a hundred openings they are raised, otherwise the openings are forbidden and bottoms permitted. Rav Pappa: if he does not know where on the round it was pressed, all agree it is raised. Rav Ashi: doubt between festival and weekday is something that will become permitted, not nullified even rabbinically."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ספק יום טוב ספק חול אינו בטל?",
+        "question": "האם ביצה שנולדה בשבת מותרת ביום טוב הסמוך, ומדוע עושים שני ימים טובים?",
+        "reading": "רבי אליעזר אומר רואים את העליונות כאילו הן פרודות והתחתונות מעלות את העליונות; רבי יהושע אומר אם יש שם מאה פומים יעלו, ואם לאו הפומים אסורים והשולים מותרים. רב פפא: דרסה בעיגול ואינו יודע באיזה מקום, דברי הכל יעלו. רב אשי: ספק יום טוב ספק חול הוי דבר שיש לו מתירים, וכל דבר שיש לו מתירים אפילו בדרבנן לא בטיל."
+      },
+      "revision": "3c0ba080ee1b083a612700c2afdada66705177e1b59229c5e013947e0b861254",
+      "sources": [
+        {
+          "en": "Beitzah 4a",
+          "he": "ביצה ד׳ א",
+          "url": "https://www.sefaria.org/Beitzah_4a"
+        },
+        {
+          "en": "Beitzah 4b",
+          "he": "ביצה ד׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_4b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-5": {
+      "ben_yehoyada": {
+        "en": "Why does the Gemara bring the episode of Rabbi Eliezer’s vineyard to establish that a rule adopted by a counted court needs another count to release it? Rabban Yochanan ben Zakkai had already instituted all-day acceptance of the new-moon witnesses after the destruction. Ben Yehoyada brings his grandfather’s distinction. The disappearance of the Temple-based reason might have left acceptance optional, and the later enactment could have made it obligatory. He adds another distinction of his own. The word hiskin can describe a sage’s public instruction, as in the enactment about the day of waving the omer. The vineyard baraisa expressly says the colleagues took a count, making it the stronger evidence.",
+        "he": "מדוע מביאה הגמרא את מעשה כרמו של רבי אליעזר כדי להוכיח שדבר שבמניין צריך מניין אחר להתירו? לאחר החורבן כבר התקין רבן יוחנן בן זכאי לקבל את עדי החודש כל היום. הבן יהוידע מביא את חילוק זקנו. אפשר שמשבטל הטעם התלוי במקדש נעשתה קבלת העדים רשות, והתקנה המאוחרת עשתה אותה חובה. הוא מוסיף חילוק משלו. לשון ״התקין״ יכולה להיאמר על הוראה שחכם דורש לרבים, כדרך שנאמר ביום הנף. בברייתא על הכרם נאמר במפורש שחבריו של רבי אליעזר נמנו, ומכאן ראיה ברורה יותר.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 5a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ה׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L54"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did the Levites err in the song?",
+        "question": "Did Rabban Yoḥanan ben Zakkai’s enactment permit the egg on Rosh Hashana, and does a counted decree need a new count?",
+        "reading": "Once the witnesses were late and the Levites erred in the song, so they enacted to accept witnesses only until the afternoon, and if witnesses came after, that day is kept holy and the next day holy. Rabba: from Rabban Yoḥanan ben Zakkai’s enactment that testimony is accepted all day, the egg is permitted; Abaye cites Rav and Shmuel, and Rabba answers, I tell you Rabban Yoḥanan ben Zakkai and you tell me Rav and Shmuel? One for us and one for them."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נתקלקלו הלוים בשיר?",
+        "question": "האם תקנת רבן יוחנן בן זכאי התירה את הביצה בראש השנה, והאם דבר שבמניין צריך מניין אחר להתירו?",
+        "reading": "פעם אחת נשתהו העדים לבוא ונתקלקלו הלוים בשיר, התקינו שלא יהו מקבלים את העדים אלא עד המנחה, ואם באו עדים מן המנחה ולמעלה נוהגים אותו היום קודש ולמחר קודש. רבה: מתקנת רבן יוחנן בן זכאי ואילך, שמקבלים עדות החודש כל היום, ביצה מותרת. אביי מביא רב ושמואל, ורבה משיב: אמינא לך אנא רבן יוחנן בן זכאי ואת אמרת לי רב ושמואל? הא לן והא להו."
+      },
+      "revision": "2ae31ce0821a189b25d360423d539f6f08ba1de266e7258608ec41b9e1ef2cf9",
+      "sources": [
+        {
+          "en": "Beitzah 5a",
+          "he": "ביצה ה׳ א",
+          "url": "https://www.sefaria.org/Beitzah_5a"
+        },
+        {
+          "en": "Beitzah 5b",
+          "he": "ביצה ה׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_5b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-6": {
+      "ben_yehoyada": {
+        "en": "One view permits a chick that hatched on Yom Tov because its hatching makes shechitah possible. In his comment on 2a, Ben Yehoyada cites this daf and asks why the same move does not permit a newly laid egg. His answer distinguishes what he takes birth to change in each case. The chick is the same creature before and after leaving the shell. Its new availability for shechitah can therefore change its muktzeh status as well. In his account, an egg still in the hen has the character of meat. Laying gives it a new capacity to produce a chick, so the analogy to the chick’s continued identity breaks down.",
+        "he": "לדעה אחת אפרוח שבקע ביום טוב מותר, מפני שבקיעתו מתירה אותו בשחיטה. בפירושו לביצה ב ע״א הבן יהוידע מביא את סוגייתנו ושואל מדוע אין מתירים כך ביצה שנולדה. תשובתו מבחינה בין השינויים שהלידה מחוללת בכל אחד מן המקרים. האפרוח הוא אותה ברייה לפני בקיעתו ואחריה, ולכן האפשרות החדשה לשחטו יכולה להשפיע גם על מעמדו לעניין מוקצה. לעומת זאת, לפי ביאורו ביצה במעי התרנגולת נחשבת כבשר, ובלידתה מתחדשת בה היכולת לגדל אפרוח. משום כך אין ללמוד מזהותו הרצופה של האפרוח על דין הביצה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 2a (parallel to Beitzah 6a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ב׳ ע״א (מקבילה לביצה ו׳ ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L22"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why may Jews attend the dead on the second day?",
+        "question": "How is the second festival day treated for burial, and why may a calf born on the festival be eaten but perhaps not a chick?",
+        "reading": "Rava: one who died on the first festival day is attended by non-Jews, on the second by Jews, even on the two days of Rosh Hashana, unlike the egg; Nehardea says the egg too, for since Ezra Elul was not found extended. Mar Zutra: only if the burial was delayed; Rav Ashi: even if not, for the Sages treated the second day as a weekday for the dead, even to cut a shroud or myrtle; Ravina: now that there are hostile officials, we are concerned. Later authorities discuss burial on the festival, but the daf speaks of these two days."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ישראל מתעסקים במת ביום טוב שני?",
+        "question": "כיצד נוהגים ביום טוב שני לעניין מת, ומדוע עגל שנולד ביום טוב מותר ואפרוח אולי לא?",
+        "reading": "רבא: מת ביום טוב ראשון יתעסקו בו עממים, מת ביום טוב שני יתעסקו בו ישראל, ואפילו בשני ימים טובים של ראש השנה, מה שאין כן בביצה; נהרדעי אמרי אף בביצה, דמימות עזרא ואילך לא מצינו אלול מעובר. מר זוטרא: דאשתהי, אבל לא אשתהי משהינן ליה; רב אשי: אף על גב דלא אשתהי, יום טוב שני לגבי מת כחול שוויוהו רבנן, אפילו למיגז ליה גלימא ואסא; רבינא: והאידנא דאיכא חברי חיישינן. פוסקים מאוחרים דנים בקבורה ביום טוב, אך הדף מדבר על שני הימים הללו."
+      },
+      "revision": "10fe9feff67314df56907d2250bc63b9dd341bac8a5fbde94fcf4bdbdb3e5cb6",
+      "sources": [
+        {
+          "en": "Beitzah 6a",
+          "he": "ביצה ו׳ א",
+          "url": "https://www.sefaria.org/Beitzah_6a"
+        },
+        {
+          "en": "Beitzah 6b",
+          "he": "ביצה ו׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_6b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-7": {
+      "ben_yehoyada": {
+        "en": "The Gemara takes seriously the fear that a person will give up part of simchas Yom Tov if covering the blood becomes too difficult. Ben Yehoyada sets this next to the concern elsewhere that someone might change plans after beginning a preparation. In his explanation of Rashi, going between an animal and the slaughterer, or between the spices and the mortar, takes time, leaving room for someone to reconsider. The digging with a spade for the earth used to cover the blood is ordinarily done right as the person is about to slaughter. The shorter interval helps explain why the same fear of a change of mind has less weight here.",
+        "he": "הגמרא חוששת שאדם יימנע משמחת יום טוב אם יתקשה להשיג עפר לכיסוי הדם. הבן יהוידע מעמיד חשש זה לצד החשש בסוגיה אחרת שאדם יימלך לאחר תחילת ההכנה. לפי תירוצו בשיטת רש״י, ההליכה בין הבהמה לטבח או בין התבלין למדוכה אורכת זמן ובינתיים אדם עשוי לשנות את דעתו. לעומת זאת, החפירה בדקר לשם השגת עפר לכיסוי הדם נעשית בדרך כלל ממש בשעה שהוא בא לשחוט. קוצר הזמן מסביר מדוע החשש שיימלך אינו מקבל כאן אותו המשקל.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 7b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ז׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L76"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why was the egg sale mistaken?",
+        "question": "When is a sale of eggs mistaken, and why do Beit Shammai and Beit Hillel differ on sourdough and leaven?",
+        "reading": "Rabbi Ami ruled such a sale mistaken and returned; it is needed lest one say he wanted them for eating and only asked for those of a live hen as more fragrant, mattering for paying the difference. A similar case of a buyer who received another kind than he asked is summarized briefly. Later authorities discuss a mistaken sale, but the daf speaks of these eggs."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מכירת הביצים היתה מקח טעות?",
+        "question": "מתי מכירת ביצים היא מקח טעות, ומדוע נחלקו בית שמאי ובית הלל בשאור ובחמץ?",
+        "reading": "אתא לקמיה דרבי אמי, אמר להו מקח טעות הוא והדר; ואיצטריך, מהו דתימא לאכילה קא בעי להו, והאי דקאמר דפחיא משום דצריבן, ונפקא מינה למיתבה ליה ביני ביני. מקרה דומה של קונה שקיבל מין אחר ממה שביקש מובא כאן בקצרה. פוסקים מאוחרים דנים במקח טעות, אך הדף מדבר על הביצים הללו."
+      },
+      "revision": "85ed4b51781cb5ccc98c43c4dca6861f31e59d0d6e554375789196aca66ab3fc",
+      "sources": [
+        {
+          "en": "Beitzah 7a",
+          "he": "ביצה ז׳ א",
+          "url": "https://www.sefaria.org/Beitzah_7a"
+        },
+        {
+          "en": "Beitzah 7b",
+          "he": "ביצה ז׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_7b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-8": {
+      "ben_yehoyada": {
+        "en": "The Gemara distinguishes between a case that requires picking up earth with one thrust of the spade and one that takes two. Ben Yehoyada asks why the permission for one thrust can stand without a safeguard, given that elsewhere the Gemara worries about people being less scrupulous on Yom Tov than on Shabbos. His distinction is the purpose of the action. Someone trying to save produce from the rain acts to prevent a private loss. Here the earth is needed for kisui hadam, a mitzvah. The person acting to keep that mitzvah has a reason to take the sanctity of Yom Tov itself seriously as well.",
+        "he": "הגמרא מבדילה בין מקרה שבו די בדקירה אחת כדי ליטול עפר לבין מקרה המצריך שתי דקירות. הבן יהוידע שואל מדוע מתירים כאן דקירה אחת בלא גזרה, והרי במקום אחר הגמרא חוששת שיבואו לזלזל ביום טוב מפני שהוא קל משבת. החילוק תלוי בתכלית המעשה. אדם המציל פירות מפני הגשם פועל למניעת הפסדו. כאן העפר נצרך למצוות כיסוי הדם. מי שפועל לקיים מצווה זו צפוי להקפיד גם על קדושת יום טוב, שגם שמירתה מצווה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 8b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ח׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L84"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is ash heated on the festival forbidden?",
+        "question": "When is earth or ash prepared for covering blood on the festival, and why not for a koy?",
+        "reading": "A pick fixed in loose earth; and he makes a pit? As Rabbi Abba says, one who digs a pit on Shabbat needing only its earth is exempt. “For stove ash is prepared,” Rabba reads “and stove ash is prepared.” Rav Yehuda in Rav’s name: only if heated before the festival, but if heated on it, forbidden, unless fit to roast an egg. Earth brought into his garden may be used; Rav Yehuda: one brings a basketful of earth and uses it for all needs, Mar Zutra adds if he set aside a corner for it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אפר שהוסק ביום טוב אסור?",
+        "question": "מתי עפר או אפר מוכנים לכיסוי הדם ביום טוב, ומדוע לא לכוי?",
+        "reading": "בעפר תיחוח; והא קעביד גומא? כדרבי אבא, החופר גומא בשבת ואינו צריך אלא לעפרה פטור עליה. \"שאפר כירה מוכן הוא\", רבה: ואפר כירה מוכן הוא. רב יהודה אמר רב: לא שנו אלא שהוסק מערב יום טוב, אבל הוסק ביום טוב אסור, ואם ראוי לצלות בו ביצה מותר. הכניס עפר לגינתו ולחורבתו מותר לכסות בו; רב יהודה: מכניס אדם מלוא קופתו עפר ועושה בה כל צרכו, ומר זוטרא: והוא שייחד לו קרן זווית."
+      },
+      "revision": "8f66ff8385a907e93bd95ce65b2d5febd951e194c34daada26381b6983126fca",
+      "sources": [
+        {
+          "en": "Beitzah 8a",
+          "he": "ביצה ח׳ א",
+          "url": "https://www.sefaria.org/Beitzah_8a"
+        },
+        {
+          "en": "Beitzah 8b",
+          "he": "ביצה ח׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_8b"
+        }
+      ]
+    },
+    "cycle-15-beitzah-9": {
+      "ben_yehoyada": {
+        "en": "Beis Shammai prohibit moving a ladder from one dovecote to another and permit tilting it from one opening to another. Ben Yehoyada asks how the two halves of the Mishnah can be read together. By mentioning two dovecotes first, the text excludes the argument that carrying must be allowed where tilting cannot reach the destination and simchas Yom Tov is at stake. The second half then names the precise action allowed between openings of one dovecote. It permits tilting the ladder in place. The two clauses each do work. One establishes the limit even when there is no workable tilt, and the other specifies the limited movement that is permitted.",
+        "he": "בית שמאי אוסרים להוליך סולם משובך לשובך ומתירים להטותו מחלון לחלון. הבן יהוידע שואל כיצד יש לקרוא את שני חלקי המשנה יחד. כשהמשנה מזכירה תחילה שני שובכים, היא מלמדת שההולכה אסורה אף במקום שבו הטיה אינה מגיעה אל היעד ושמחת יום טוב תלויה בדבר. הסיפא מציינת את הפעולה המותרת בין הפתחים של אותו שובך, הטיית הסולם במקומו. כל אחת משתי הלשונות נצרכת. הראשונה קובעת את הגבול אף כשהטיה אינה אפשרית, והשנייה מפרשת איזו תנועה מצומצמת הותרה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Beitzah, Daf 9a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ביצה, דף ט׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Beitzah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L88"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might Shmuel allow eating before separating ḥalla?",
+        "question": "May a ladder be carried between dovecotes on the festival, and what does appearance forbid?",
+        "reading": "Does Shmuel differ from his father, since he says ḥalla outside the Land may be eaten first and separated later? Rava: Shmuel concedes that once it was named it is forbidden to non-priests."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שמואל מתיר לאכול ואחר כך להפריש חלה?",
+        "question": "האם מוליכים סולם משובך לשובך ביום טוב, ומה אוסר מראית העין?",
+        "reading": "לימא פליגא דשמואל אדאבוה, דאמר שמואל חלת חוצה לארץ אוכל והולך ואחר כך מפריש? אמר רבא: מי לא מודה שמואל שאם קרא עליה שם שאסורה לזרים?"
+      },
+      "revision": "ab387fc4a1d487df887308bec8380a3302cd0d83b3f648b9a9babae730046211",
+      "sources": [
+        {
+          "en": "Beitzah 9a",
+          "he": "ביצה ט׳ א",
+          "url": "https://www.sefaria.org/Beitzah_9a"
+        },
+        {
+          "en": "Beitzah 9b",
+          "he": "ביצה ט׳ ב",
+          "url": "https://www.sefaria.org/Beitzah_9b"
         }
       ]
     },
@@ -42418,6 +43691,306 @@
         }
       ]
     },
+    "cycle-15-sukkah-31": {
+      "en": {
+        "discuss": "Why is land not stolen?",
+        "question": "Is a stolen sukkah valid, and must the lulav and etrog be beautiful according to Rabbi Yehuda?",
+        "reading": "The hoshana was always called so. A baraita: a stolen sukkah, or roofing in the public domain, Rabbi Eliezer invalidates and the Sages validate. Rav Naḥman: where one forced another out of his sukkah, for Rabbi Eliezer it is stolen or borrowed, for the Sages land is not stolen and it is borrowed; but one who stole wood and roofed owes only its value, as in the public domain."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קרקע אינה נגזלת?",
+        "question": "האם סוכה גזולה כשרה, והאם לולב ואתרוג צריכים הדר לרבי יהודה?",
+        "reading": "מעיקרא נמי לאסא הושענא קרו ליה. תנו רבנן: סוכה גזולה, והמסכך ברשות הרבים, רבי אליעזר פוסל וחכמים מכשירים. רב נחמן: מחלוקת בשתוקף את חבירו והוציאו מסוכתו, לרבי אליעזר גזולה או שאולה, ולרבנן קרקע אינה נגזלת וסוכה שאולה היא; אבל גזל עצים וסיכך בהן, דברי הכל אין לו אלא דמי עצים, דומיא דרשות הרבים."
+      },
+      "revision": "c5d3ac256ec49b37af4e5e67b2e6b6a0ecffc003c4f7b0dc68328ecee60e2625",
+      "sources": [
+        {
+          "en": "Sukkah 31a",
+          "he": "סוכה ל״א א",
+          "url": "https://www.sefaria.org/Sukkah_31a"
+        },
+        {
+          "en": "Sukkah 31b",
+          "he": "סוכה ל״א ב",
+          "url": "https://www.sefaria.org/Sukkah_31b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-32": {
+      "ben_yehoyada": {
+        "en": "In the discussion of where the named palms grow, the Gemara describes the site as an entrance to Gehinnom. Ben Yehoyada reads the entrance through an analogy between the body and the earth. The body has channels that pass from one limb to another, and he cites the Ari for a corresponding image of channels passing through the earth. On this reading, a site can be called an entrance because a channel begins there and runs to a distant place. The statement associates the visible site with what lies beyond it. The comparison lets the local detail belong to the Gemara's account of several points of access.",
+        "he": "בדיון על מקום הדקלים הנזכרים בגמרא נקרא המקום פתח גיהנם. בן יהוידע מפרש את הפתח על ידי השוואת הארץ לגוף האדם. בגוף יש גידים ועורקים העוברים מאיבר לאיבר, והוא מביא מדברי האר״י דוגמה למעברים הנמשכים גם בתוך הארץ. לפי דרכו, מקום נקרא פתח מפני שראש מעבר נמצא בו והמעבר מגיע למקום מרוחק. כך נקשר המקום הנראה למה שמעבר לו, ופרט זה מתיישב עם תיאור הגמרא על כמה מקומות הנקראים פתחים.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 32b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף ל״ב ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L285"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is a lulav bent backward still valid?",
+        "question": "Which defects invalidate the lulav, and how long must the lulav, myrtle and willow be?",
+        "reading": "A baraita: a lulav thorny, split, bent like a sickle is invalid, hardened invalid, resembling hardened valid. Rava: bent forward, not backward, which is natural; Rav Naḥman on the sides; a lulav that grew with a single leaf-rib is blemished. Rav Pappa: split leaves like a broom, separated leaves spread apart."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לולב עקום לאחריו כשר?",
+        "question": "אילו מומים פוסלים את הלולב, וכמה צריך להיות אורך הלולב, ההדס והערבה?",
+        "reading": "ברייתא: קווץ, סדוק, עקום דומה למגל, פסול; חרות פסול, דומה לחרות כשר. רבא: עקום לפניו, אבל לאחריו ברייתיה הוא; רב נחמן: לצדדים כלפניו או כלאחריו; לולבא דסליק בחד הוצא בעל מום הוא ופסול. רב פפא: נפרצו דעביד כי חופיא, נפרדו דאיפרוד אפרודי."
+      },
+      "revision": "9b359b7133d377ddbbe40fa1807ecb4b82977099339e569039eb0f7605783ee6",
+      "sources": [
+        {
+          "en": "Sukkah 32a",
+          "he": "סוכה ל״ב א",
+          "url": "https://www.sefaria.org/Sukkah_32a"
+        },
+        {
+          "en": "Sukkah 32b",
+          "he": "סוכה ל״ב ב",
+          "url": "https://www.sefaria.org/Sukkah_32b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-33": {
+      "en": {
+        "discuss": "What makes a myrtle thick?",
+        "question": "When does a myrtle count as thick, and does something rejected for a mitzvah become fit again?",
+        "reading": "A braided myrtle like a chain; Rabbi Eliezer ben Yaakov: a tree whose wood and fruit taste alike. Thick means three leaves in each row, Rav Kahana even two and one, called a wild myrtle. If most leaves fell but its thickness remains, valid; Abaye: an Egyptian myrtle with seven per row, so it is fit for the hoshana though it has a qualifier. If most leaves dried and three fresh twigs remain, valid, Rav Ḥasda adds at the top of each."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה הופך הדס לעבות?",
+        "question": "מתי הדס נחשב עבות, והאם דבר שנדחה ממצוה חוזר ונראה?",
+        "reading": "קלוע כמין קליעה ודומה לשלשלת זהו הדס; רבי אליעזר בן יעקב: עץ שטעם עצו ופריו שווה. עבות, דקיימי תלתא תלתא טרפי בקינא, ורב כהנא אפילו תרי וחד, והוא הדס שוטה. נשרו רוב עליו ועבותו קיימת כשר; אביי: באסא מצראה דקיימי שבעה בחד קינא, ושמע מינה כשר להושענא אף שיש לו שם לוואי. יבשו רוב עליו ונשארו שלושה בדי עלים לחים כשר, ורב חסדא: ובראש כל אחד."
+      },
+      "revision": "ec4e0c8802dd9a9e6ca5eddcd23b2c18f63a7977d39715b9bf3ae1298268e98e",
+      "sources": [
+        {
+          "en": "Sukkah 33a",
+          "he": "סוכה ל״ג א",
+          "url": "https://www.sefaria.org/Sukkah_33a"
+        },
+        {
+          "en": "Sukkah 33b",
+          "he": "סוכה ל״ג ב",
+          "url": "https://www.sefaria.org/Sukkah_33b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-34": {
+      "ben_yehoyada": {
+        "en": "The Gemara turns the comparison between aravah and tzaf tzafah into a rebuke addressed to Israel. Ben Yehoyada focuses on the difference in the edges of the leaves. One is smooth, while the other can resemble the notched edge of a sickle. He reads the mouth of the leaf as a hint to human speech. Israel was meant to resemble the smooth aravah, and the notches picture damage people do through their words. He also reads the image of growth by abundant waters as pointing to the merit of Torah. A botanical distinction necessary to the mitzvah thus gives him a vocabulary for the moral turn in the Gemara.",
+        "he": "הגמרא הופכת את ההבחנה בין ערבה לצפצפה לתוכחה לישראל. בן יהוידע מדקדק בהבדל שבשפת העלים. שפת הערבה חלקה, ואילו שפת הצפצפה עשויה כמגל שיש בו פגימות. את פי העלה הוא קורא כרמז לפי האדם. ישראל נועדו להידמות לערבה החלקה, והפגימות מציירות את מה שאדם פוגם בלשונו ובדיבורו. עוד הוא קורא את גידול הערבה על מים רבים כרמז לזכות התורה. נמצא שההבחנה שבמין העלה נותנת לשון לתוכחה שהגמרא מוציאה ממנה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 34a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף ל״ד ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L297"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is the Temple willow a halakha from Sinai?",
+        "question": "How is the willow told apart from the tzaftzafa, and how many of each species are required?",
+        "reading": "Abba Shaul: “willows,” two, one for the lulav and one for the Temple; the Rabbis learn the Temple’s from tradition, as Rabbi Asi in Rabbi Yoḥanan’s name: ten saplings, the willow and the water libation are a halakha to Moshe from Sinai. “Willows of the brook” excludes the tzaftzafa growing in the mountains; Rabbi Zeira cites “he placed it by many waters, tzaftzafa he set it”; Abaye objects, and Rabbi Abbahu reads it as God’s rebuke, I wished Israel to be like a willow by many waters, and they made themselves like the mountain tzaftzafa."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ערבת המקדש היא הלכה למשה מסיני?",
+        "question": "כיצד מבחינים בין ערבה לצפצפה, וכמה מכל מין צריך?",
+        "reading": "אבא שאול אומר: \"ערבי\", שתיים, אחת ללולב ואחת למקדש; ורבנן, למקדש הלכתא גמירי לה, דאמר רבי אסי אמר רבי יוחנן: עשר נטיעות, ערבה וניסוך המים הלכה למשה מסיני. \"ערבי נחל\", פרט לצפצפה הגדלה בין ההרים; רבי זירא מביא \"קח על מים רבים צפצפה שמו\"; אביי מקשה, ורבי אבהו מבאר: אמר הקב\"ה אני אמרתי שיהו ישראל לפני כקח על מים רבים, ומאי ניהו ערבה, והם שמו עצמם כצפצפה שבהרים."
+      },
+      "revision": "3a487c89e6e644daa19e8d116ad486f7c00d67aecdecd403ce46767b92dd53bc",
+      "sources": [
+        {
+          "en": "Sukkah 34a",
+          "he": "סוכה ל״ד א",
+          "url": "https://www.sefaria.org/Sukkah_34a"
+        },
+        {
+          "en": "Sukkah 34b",
+          "he": "סוכה ל״ד ב",
+          "url": "https://www.sefaria.org/Sukkah_34b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-35": {
+      "ben_yehoyada": {
+        "en": "Sukkah 35a reads peri etz hadar as a fruit whose tree tastes like the fruit itself. The Gemara tests that reading against pepper, which has the same feature. Ben Yehoyada takes up pepper in Berachos 36b, where the derashah appears in the discussion of orlah. He asks why pepper has a quality originally intended for all fruit trees. He reads the midrash about the earth in light of the change brought by human sin and the tikkun still to come. Pepper preserves a trace of that first design in the present world, so the future restoration has a visible precedent.",
+        "he": "סוכה לה ע״א דורשת את ״פרי עץ הדר״ על פרי שטעם עצו כטעם פריו. הגמרא בוחנת את הדרשה באמצעות הפלפלין, שגם בהם מצויה תכונה זו. הבן יהוידע דן בפלפלין בברכות לו ע״ב, שם מופיעה הדרשה בסוגיית ערלה. הוא שואל מדוע יש בפלפלין תכונה שיועדה מתחילה לכל עצי הפרי. את המדרש על הארץ הוא קורא לאור השינוי שנגרם בחטא האדם ולאור התיקון העתיד לבוא. הפלפלין משמרים בעולם הזה זכר לצורת הבריאה הראשונה, וכך יש דוגמה נראית לעין למה שעתיד לשוב בתיקון.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Berachos, Daf 36b (parallel to Sukkah 35a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ברכות, דף ל״ו ע״ב (מקבילה לסוכה ל״ה ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Berakhot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L704"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is pepper not the fruit of a beautiful tree?",
+        "question": "How do we know the etrog is the fruit of a beautiful tree, and why are certain etrogim invalid?",
+        "reading": "A baraita: “fruit of a beautiful tree,” a tree whose wood and fruit taste alike, the etrog. Why not pepper, which Rabbi Meir learns is subject to orla? Because one pepper is not noticeable and several are not one fruit. Rebbe reads “dwelling,” large and small together; Rabbi Abbahu, dwelling on its tree from year to year; Ben Azzai, the Greek word for water, growing by all waters."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פלפל אינו פרי עץ הדר?",
+        "question": "כיצד יודעים שהאתרוג הוא פרי עץ הדר, ומדוע אתרוגים מסוימים פסולים?",
+        "reading": "תנו רבנן: \"פרי עץ הדר\", עץ שטעם עצו ופריו שווה, הוי אומר זה אתרוג. ואימא פלפלים, שרבי מאיר לומד שחייבים בערלה? לא אפשר: חדא לא מינכרא לקיחתה, ושניים ושלושה לא פרי אחד. רבי: אל תקרי הדר אלא הדיר, שבאים קטנים ועדיין גדולים קיימים; רבי אבהו: דבר שדר באילנו משנה לשנה; בן עזאי: הידור, שבלשון יווני קורים למים הידור, שגדל על כל מים."
+      },
+      "revision": "115fef0063d8e290dde714f5404446617568d53438e727aa28607a909a109ab6",
+      "sources": [
+        {
+          "en": "Sukkah 35a",
+          "he": "סוכה ל״ה א",
+          "url": "https://www.sefaria.org/Sukkah_35a"
+        },
+        {
+          "en": "Sukkah 35b",
+          "he": "סוכה ל״ה ב",
+          "url": "https://www.sefaria.org/Sukkah_35b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-36": {
+      "en": {
+        "discuss": "Why might signs of tereifa matter for an etrog?",
+        "question": "Do signs that invalidate an animal invalidate the etrog, and with what may the lulav be bound?",
+        "reading": "Peeled entirely is invalid, partly valid. Ulla bar Ḥanina: a puncture through any size, not through the size of an issar. Rava asked about signs of tereifa in an etrog, following Ulla on a lung spilled like a pitcher, valid if its tubes remain: there air does not rule and it heals, but here air rules and it decays?"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סימני טרפה עשויים להיות חשובים באתרוג?",
+        "question": "האם סימני טרפה פוסלים באתרוג, ובמה אוגדים את הלולב?",
+        "reading": "הא בכולה, הא במקצתה. תני עולא בר חנינא: ניקב נקב מפולש במשהו, ושאינו מפולש בכאיסר. בעי רבא: נולדו באתרוג סימני טרפה מהו? כדעולא אמר רבי יוחנן, ריאה שנשפכה כקיתון כשרה, והוא דקיימי סימפונהא; התם לא שליט בה אוירא והדר בריא, אבל הכא שליט בה אוירא וסרוחי מסרחת?"
+      },
+      "revision": "dbebf09a3e44f37b11a9677602781eb61a3874ccaee6d050b658dca5e782f2b3",
+      "sources": [
+        {
+          "en": "Sukkah 36a",
+          "he": "סוכה ל״ו א",
+          "url": "https://www.sefaria.org/Sukkah_36a"
+        },
+        {
+          "en": "Sukkah 36b",
+          "he": "סוכה ל״ו ב",
+          "url": "https://www.sefaria.org/Sukkah_36b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-37": {
+      "ben_yehoyada": {
+        "en": "Rabbi Yochanan describes the movements of the lulav as an acknowledgment of the One to whom the four directions and heaven and earth belong. Ben Yehoyada differentiates the two sets of movements through the Divine names he associates with them. The four horizontal directions correspond to the four letters of the Name Havayah. The movements upward and downward point to the Name Ehyeh, associated with Binah, from which the two levels he calls heaven and earth emerge. The change in direction also changes what the gesture is meant to recall. He thus finds a reason for the distinction between the two descriptions in Rabbi Yochanan's teaching.",
+        "he": "רבי יוחנן מבאר שהולכת הלולב והבאתו הן למי שארבע הרוחות שלו, והעלאתו והורדתו למי שהשמים והארץ שלו. בן יהוידע מחלק בין שתי קבוצות התנועות על פי שמות הקודש. ארבע הרוחות מכוונות כנגד ארבע אותיות שם הוי״ה. מעלה ומטה רומזים לשם אהי״ה שבבינה, שממנה יוצאות שתי הבחינות שהוא מכנה שמים וארץ. עם שינוי כיוון התנועה משתנה גם מה שהיא באה להזכיר. בכך ניתן טעם להבחנה בין שתי הלשונות שאמר רבי יוחנן.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 37b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף ל״ז ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L327"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might Ezra’s verse show a sukkah of anything?",
+        "question": "Does holding the lulav through a cloth count as taking, and when and why is the lulav waved?",
+        "reading": "If one did not find the four species he would sit idle, yet the Torah says dwell in sukkot seven days, a sukkah of anything, and Ezra said bring olive and oil-tree leaves; Rabbi Yehuda says those are for walls, the others for roofing, and since he permits boards, bark and palm root are of the lulav’s kind. And cedar boards? Rabba bar Rav Huna: cedar is myrtle, as ten kinds of cedar are listed."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פסוק עזרא מראה סוכה של כל דבר?",
+        "question": "האם אחיזת הלולב בסודר נחשבת לקיחה, ומתי ומדוע מנענעים את הלולב?",
+        "reading": "לא מצא ארבעה מינים יהא יושב ובטל? והתורה אמרה \"בסוכות תשבו שבעת ימים\", סוכה של כל דבר, וכן בעזרא \"צאו ההר והביאו עלי זית ועלי עץ שמן\"; רבי יהודה סבר הני לדפנות, ועלי הדס, תמרים ועץ עבות לסכך, ומדמכשיר בנסרים, סיב ועיקרא דדיקלא מינא דלולבא הוא. ונסרים של ארז? רבה בר רב הונא: ארז הדס, שעשרה מיני ארזים הם."
+      },
+      "revision": "8a9203eb3444b243dccbff96a242cae56c63147013e7e92dfc6826ffb7c6bcba",
+      "sources": [
+        {
+          "en": "Sukkah 37a",
+          "he": "סוכה ל״ז א",
+          "url": "https://www.sefaria.org/Sukkah_37a"
+        },
+        {
+          "en": "Sukkah 37b",
+          "he": "סוכה ל״ז ב",
+          "url": "https://www.sefaria.org/Sukkah_37b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-38": {
+      "ben_yehoyada": {
+        "en": "The Gemara says that the secondary parts of a mitzvah hold back misfortune. Ben Yehoyada attends to the verb me'akvin, which speaks of delaying. The same wind that damages a crop at one point in its growth can arrive at another time without doing that harm. The same reasoning applies to dew. When the Gemara says that waving holds back damaging winds and dew, he therefore reads the protection as a change in timing. This makes the precise word important. The secondary act protects the crop by delaying the arrival of the wind or dew until a point in its growth when it can withstand them.",
+        "he": "הגמרא אומרת ששיירי מצווה מעכבים את הפורענות. בן יהוידע מדקדק בלשון ״מעכבים״, שמשמעה דחייה בזמן. רוח המזיקה לזרעים בשעה אחת של גידולם עשויה לבוא בשעה אחרת בלי להזיק, וכן הטל. כשהגמרא אומרת שהתנופה עוצרת רוחות וטללים רעים, הוא מפרש את ההגנה כשינוי בזמן בואם. בכך מובן דיוק הלשון. המצווה יכולה להגן על הזרעים על ידי עיכוב הרוח או הטל עד לשעה שבה אינם מזיקים להם.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 38a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף ל״ח ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L331"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "How does waving hold back calamity?",
+        "question": "When may one take the lulav during a meal, and how does the congregation respond in Hallel?",
+        "reading": "Rabbi Yosei bar Avin: remnants of a mitzvah hold back calamity, as waving holds back harmful winds and dews; Rava adds so with the lulav. Rav Aḥa bar Yaakov waved it saying, this is an arrow in Satan’s eye, but that is not proper, as it provokes him. Later authorities discuss how to shake the lulav, but the daf speaks of its meaning."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד התנופה מעכבת את הפורענות?",
+        "question": "מתי נוטלים לולב בשעת סעודה, וכיצד הציבור עונה בהלל?",
+        "reading": "רבי יוסי בר אבין: שירי מצוה מעכבים את הפורענות, שהרי תנופה שירי מצוה היא ועוצרת רוחות וטללים רעים; ואמר רבא וכן בלולב. רב אחא בר יעקב ממטי ליה ומייתי ליה, אמר דין גירא בעיניה דסטנא, ולאו מילתא היא, משום דאתי לאיגרויי ביה. פוסקים מאוחרים דנים באופן נענוע הלולב, אך הדף מדבר על משמעותו."
+      },
+      "revision": "88bc55b25cf36dc06f243532e20d2062460d7417c1e5ebb800056dbd9614f717",
+      "sources": [
+        {
+          "en": "Sukkah 38a",
+          "he": "סוכה ל״ח א",
+          "url": "https://www.sefaria.org/Sukkah_38a"
+        },
+        {
+          "en": "Sukkah 38b",
+          "he": "סוכה ל״ח ב",
+          "url": "https://www.sefaria.org/Sukkah_38b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-39": {
+      "ben_yehoyada": {
+        "en": "The Gemara asks how over la'asiyasan came to mean that one blesses before performing a mitzvah. Abaye adduces the verse about Yaakov passing before his family, while Rav Nachman bar Yitzchak adduces a runner overtaking another runner. Ben Yehoyada asks why Rav Nachman did not first use the verse from the Torah. He points out that before them can also describe what Yaakov's family saw: he went on in their sight instead of remaining behind out of view. In the race, the narrative itself establishes that one runner passes the other. The difference explains why Rav Nachman would prefer that verse as evidence for priority.",
+        "he": "הגמרא שואלת מניין ש״עובר לעשייתן״ משמעו קודם מעשה המצווה. אביי מביא את המקרא על יעקב שעבר לפני משפחתו, ורב נחמן בר יצחק מביא את מעשה הרץ שעבר את חברו. בן יהוידע שואל מדוע לא העדיף רב נחמן להביא תחילה את המקרא שבתורה. הוא מפרש שאפשר שלשון ״לפניהם״ מתארת את מה שראו, שיעקב הלך לנגד עיניהם ולא נשאר מאחור במקום שאינם רואים אותו. במעשה הרצים ידוע מגוף הסיפור שאחד הקדים את חברו. משום כך יש טעם להעדיף אותו כראיה ללשון הקדמה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 39a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף ל״ט ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L345"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is joining phrases not a concern?",
+        "question": "When is the blessing said, and how does one buy a lulav and etrog in the Sabbatical year?",
+        "reading": "Rav Safra said to Rava, Moshe, you speak well, but here and in “may His great name be blessed” it is completing the matter and we have no concern. Rava had also said not to say “may His great name” and then “be blessed” separately."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חיבור התיבות אינו מעורר חשש?",
+        "question": "מתי מברכים, וכיצד קונים לולב ואתרוג בשנת השמיטה?",
+        "reading": "אמר ליה רב ספרא לרבא: משה, שפיר קאמרת, אלא התם והכא אסוקי מילתא היא ולית לן בה. ואמר רבא: לא לימא איניש יהא שמיה רבא והדר מברך, אלא יהא שמיה רבא מברך בהדדי, ורב ספרא השיב כמו כן."
+      },
+      "revision": "12e51a2111f2f1eb0c9b0a93d3b2c7465085ad461b8817e5555873074d48047d",
+      "sources": [
+        {
+          "en": "Sukkah 39a",
+          "he": "סוכה ל״ט א",
+          "url": "https://www.sefaria.org/Sukkah_39a"
+        },
+        {
+          "en": "Sukkah 39b",
+          "he": "סוכה ל״ט ב",
+          "url": "https://www.sefaria.org/Sukkah_39b"
+        }
+      ]
+    },
     "cycle-15-sukkah-4": {
       "en": {
         "discuss": "Why are pillows not counted as lowering the sukkah?",
@@ -42441,6 +44014,376 @@
           "en": "Sukkah 4b",
           "he": "סוכה ד׳ ב",
           "url": "https://www.sefaria.org/Sukkah_4b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-40": {
+      "ben_yehoyada": {
+        "en": "The Gemara reads the juxtaposition of the law of Yovel and the verse about selling property as a warning about trading in produce of the seventh year. In Kiddushin 20a, Ben Yehoyada pauses over the phrase avakah shel shevi’is, the dust of the seventh year. The image of dust suggests something that scatters and reaches one part of a person’s property after another. The baraisa follows the effect from movable goods to land and a home and ultimately to the person himself. Ben Yehoyada also gives weight to the opening invitation to come and see. The succession of sales calls for attention as a connected process.",
+        "he": "הגמרא קוראת את סמיכות דין היובל לפסוק העוסק במכירה כאזהרה על מסחר בפירות שביעית. בקידושין כ ע״א הבן יהוידע מתעכב על הביטוי ״אבקה של שביעית״. דימוי האבק מצייר דבר שמתפזר ומגיע בהדרגה לחלקים שונים של רכושו של האדם. הברייתא מתארת את התפשטות התוצאה ממיטלטלין אל שדות ובית, ולבסוף אל האדם עצמו. הבן יהוידע מייחס משמעות גם לפתיחה ״בוא וראה״. רצף המכירות מזמין את הלומד להתבונן בקשר שבין שלב לשלב.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Kiddushin, Daf 20a (parallel to Sukkah 40b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת קידושין, דף כ׳ ע״א (מקבילה לסוכה מ׳ ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Kiddushin%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L169"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did the vote at Usha follow picking?",
+        "question": "Does wood have Sabbatical sanctity, and is Sabbatical sanctity transferred by sale or by redemption?",
+        "reading": "Like a vegetable in one way, tithed at picking, says Rabban Gamliel; Rabbi Eliezer says like a tree in all ways. Rabbi Yosei: Avtolemos testified in the name of five elders that the etrog follows picking for tithes and budding for the Sabbatical, and our teachers voted at Usha that picking governs both."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נמנו באושא בתר לקיטה?",
+        "question": "האם יש בעצים קדושת שביעית, והאם קדושת שביעית נתפסת דרך מקח או דרך חילול?",
+        "reading": "ולירק בדרך אחד, שבשעת לקיטתו עישורו, דברי רבן גמליאל; רבי אליעזר אומר אתרוג שווה לאילן לכל דבר. אמר רבי יוסי: אבטולמוס העיד משום חמשה זקנים, אתרוג אחר לקיטה למעשר ואחר חנטה לשביעית; ורבותינו נמנו באושא ואמרו אתרוג בתר לקיטה בין למעשר בין לשביעית."
+      },
+      "revision": "fc7382324a6168c451582d4fc8ae0ea3c8ff87be0b13102db2fd2a73ed326e65",
+      "sources": [
+        {
+          "en": "Sukkah 40a",
+          "he": "סוכה מ׳ א",
+          "url": "https://www.sefaria.org/Sukkah_40a"
+        },
+        {
+          "en": "Sukkah 40b",
+          "he": "סוכה מ׳ ב",
+          "url": "https://www.sefaria.org/Sukkah_40b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-41": {
+      "ben_yehoyada": {
+        "en": "The Gemara says that the thousand zuz Rabban Gamliel paid for a lulav shows how dear mitzvos were to the sages on the ship. Ben Yehoyada asks why the Gemara speaks of all of them when Rabban Gamliel alone paid for it. In his reading, the price tells two things. The buyer's willingness to pay reveals his devotion, and the extraordinary cost tells us the lulav was likely the only one available. His companions could therefore have wanted to buy one just as much. The price explains why they fulfilled the mitzvah through the president's single lulav, and why the Gemara can speak of their affection together.",
+        "he": "הגמרא אומרת שאלף הזוז ששילם רבן גמליאל על הלולב מלמדים כמה היו המצוות חביבות על החכמים שבספינה. בן יהוידע שואל למה נאמר ״עליהן״ בלשון רבים, והרי רק רבן גמליאל שילם. לדעתו, המחיר מלמד שני דברים. נכונותו לשלם מורה על חיבתו, והסכום המופלג מורה שלא היה מצוי אלא לולב אחד. אף חבריו יכלו לרצות לקנות לולב כמותו. המחיר מבאר אפוא למה יצאו כולם בלולבו היחיד של הנשיא, ולמה תלתה הגמרא את החיבה בכולם יחד.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 41b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף מ״א ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L365"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why redeem only slaughtered animals?",
+        "question": "Why is the lulav taken seven days everywhere, and may one fulfill the mitzvah with another’s lulav?",
+        "reading": "Rava: the dispute is on males, but females all permit only slaughtered, lest herds be raised. Rav Ashi: the dispute is on the second exchange, the first all hold by sale; Ravina objected from one with a Sabbatical coin who wants a shirt, who goes to his grocer, takes produce and then gives each a gift; so Rav Ashi reversed it, and “Sabbatical” means its money, as “second tithe” means its money, “bind the money in your hand.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מחללים רק על שחוטים?",
+        "question": "מדוע נוטלים לולב שבעה ימים בכל מקום, והאם יוצאים בלולבו של חבירו?",
+        "reading": "רבא: מחלוקת בזכרים, אבל בנקבות דברי הכל על שחוטים מתחללים, על חיים אין מתחללים, גזירה שמא יגדל מהם עדרים. רב אשי: מחלוקת בפרי ראשון, אבל בפרי שני דברי הכל בין דרך מקח בין דרך חילול; איתיביה רבינא: מי שיש לו סלע של שביעית וביקש ליקח בו חלוק, ילך אצל חנווני הרגיל אצלו, ויתן לו פירות ומחזירם במתנה, והלה נותן לו סלע במתנה; אלא אמר רב אשי מחלוקת בפרי שני, ו\"שביעית\" דמי שביעית, כ\"וצרת הכסף בידך\"."
+      },
+      "revision": "52bbd92d98e7d329e955d3ae9944d7dbf457183af80a62f0a723d0371b2c3c4b",
+      "sources": [
+        {
+          "en": "Sukkah 41a",
+          "he": "סוכה מ״א א",
+          "url": "https://www.sefaria.org/Sukkah_41a"
+        },
+        {
+          "en": "Sukkah 41b",
+          "he": "סוכה מ״א ב",
+          "url": "https://www.sefaria.org/Sukkah_41b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-42": {
+      "ben_yehoyada": {
+        "en": "Rav Hamnuna identifies the Torah first taught to a child as the verse declaring the Torah the inheritance of the congregation of Yaakov. Ben Yehoyada asks why the choice falls on that verse when the opening of Bereishis likewise has seven words. The chosen verse names Moshe, through whom the Torah was received, and it calls the inheritance that of a kahal. Ben Yehoyada reads that word as including men, women, and children. Its numerical value is three times the value of adam, corresponding to those three groups. What the child first learns thus describes both the transmission of Torah and the child's own place among those who inherit it.",
+        "he": "רב המנונא אומר שהתורה הראשונה שמלמדים קטן היא הפסוק ״תורה צוה לנו משה מורשה קהלת יעקב״. בן יהוידע שואל למה נבחר פסוק זה, שגם בפסוק הראשון של בראשית יש שבע תיבות. בפסוק הנבחר נזכר משה שמסר לנו את התורה, והמורשה מיוחסת ל״קהלת יעקב״. בן יהוידע דורש ״קהל״ על אנשים, נשים וקטנים. מניינו שלוש פעמים ״אדם״, כנגד שלוש הקבוצות האלו. נמצא שהדבר הראשון ששונה התינוק מורה הן על מסירת התורה הן על מקומו שלו בקהל היורש אותה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 42a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף מ״ב ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L371"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is one who erred in a mitzvah exempt?",
+        "question": "Why is one who carried the lulav exempt, and when does a child become obligated in each mitzvah?",
+        "reading": "Abaye: only if he had not fulfilled it, but if he had, he is liable; yet lifting it fulfilled it? Abaye: he held it upside down; Rava: he carried it in a vessel, and taking through something else counts only respectfully. Rav Huna: Rabbi Yosei also exempts one who ate a bird burnt offering thinking it a sin offering, teaching an error in a mitzvah is exempt even without doing the mitzvah; the case of the unexamined daily offering is explained as brought from the chamber."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הטועה בדבר מצוה פטור?",
+        "question": "מדוע המוציא לולב פטור, ומתי קטן נעשה חייב בכל מצוה?",
+        "reading": "אמר אביי: לא שנו אלא שלא יצא בו, אבל יצא בו חייב; והא מדאגבהיה נפק ביה? אביי: כשהפכו; רבא: שהוציאו בכלי, ולקיחה על ידי דבר אחר דרך כבוד, אבל דרך בזיון לא. רב הונא: אומר היה רבי יוסי, עולת העוף שנמצאת בין אגפיים וכסבור חטאת העוף היא ואכלה פטור, טעה בדבר מצוה ולא עבד מצוה; ושוחט תמיד שאינו מבוקר, כגון שהביאו מלשכה שאינם מבוקרים."
+      },
+      "revision": "0b9d07bc24f1cd1d26107caa17c45805bc59d3b9015b3f02271adc13b86f13c1",
+      "sources": [
+        {
+          "en": "Sukkah 42a",
+          "he": "סוכה מ״ב א",
+          "url": "https://www.sefaria.org/Sukkah_42a"
+        },
+        {
+          "en": "Sukkah 42b",
+          "he": "סוכה מ״ב ב",
+          "url": "https://www.sefaria.org/Sukkah_42b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-43": {
+      "ben_yehoyada": {
+        "en": "Rava introduces as especially fine a teaching that the altar was circled seven times with the lulav. Ben Yehoyada asks why this brief ruling receives such praise. He counts each of the four species in each circuit and arrives at twenty-eight. That count corresponds to a numerical reading of the seventh day of Sukkos which he brings from the traditional cumulative reckoning. He understands the report's single word balulav as an invitation to look for the clue in the object being carried. If the willow alone is carried, the fourfold count is absent. Thus the proposed remez attaches to one side of the dispute over what accompanied the circuits.",
+        "he": "רבא קורא ״מלתא מעליתא״ לשמועה שהקיפו את המזבח שבע פעמים בלולב. בן יהוידע שואל מה טעם שבח זה להוראה קצרה כל כך. כשהוא מונה את ארבעת המינים בכל הקפה, נמצאו לו כ״ח פרטים. מניין זה מכוון לחשבון הקדמי שהוא מביא ליום השביעי של סוכות. לדעתו הלשון הקצרה ״בלולב״ מזמינה לעיין בחפץ הניטל, שבו נמצא הרמז. בהקפה בערבה בלבד אין ארבעה מינים במניין. הרמז שייך אפוא לדעה מסוימת במחלוקת על מה שניטלו בהקפות.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 43b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף מ״ג ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L383"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why did the Rabbis decree on the lulav on Shabbat?",
+        "question": "Why does the lulav override Shabbat only on the first day, and why does the willow override it on the seventh?",
+        "reading": "Lest he carry it four cubits in the public domain, as with shofar and megilla. Then the first day too? The first, biblical even outside the Temple, the Rabbis did not decree; the others, not biblical outside, they did. Now that we do not know the fixing of the month, those who know should override; indeed two baraitot, the Temple Mount and the synagogue, speak of with and without the Temple. Later authorities discuss the scope of the rabbinic decree, but the daf speaks of its reason."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גזרו רבנן על לולב בשבת?",
+        "question": "מדוע לולב דוחה שבת רק ביום ראשון, ומדוע ערבה דוחה אותה בשביעי?",
+        "reading": "ויעבירנו ארבע אמות ברשות הרבים, והיינו טעמא דשופר ודמגילה. אי הכי יום ראשון נמי? ראשון דאיתיה מן התורה בגבולין לא גזרו בו רבנן, הנך דליתנהו מן התורה בגבולין גזרו. אי הכי האידנא, אינהו דידעי בקביעא דירחא לידחו? אין הכי נמי, דתני חדא להר הבית ואידך לבית הכנסת, כאן בזמן שבית המקדש קיים כאן בזמן שאינו קיים. פוסקים מאוחרים דנים בגדרי גזרת רבנן, אך הדף מדבר על טעמה."
+      },
+      "revision": "a96d2270b00aeb6b1cd25176dec8978fbc0d790d93e8aa0bd2eb15336143c070",
+      "sources": [
+        {
+          "en": "Sukkah 43a",
+          "he": "סוכה מ״ג א",
+          "url": "https://www.sefaria.org/Sukkah_43a"
+        },
+        {
+          "en": "Sukkah 43b",
+          "he": "סוכה מ״ג ב",
+          "url": "https://www.sefaria.org/Sukkah_43b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-44": {
+      "ben_yehoyada": {
+        "en": "A landowner asks about workers tending his vineyards and eating his olives in the Sabbatical year. He hears that the arrangement gives a bad appearance, leaves, and returns to ask what he should do. Ben Yehoyada explains why the question was delayed. In his reading, the owner had already decided to forgo the work rather than risk being seen as paying with Sabbatical produce. He then heard Rabbi Elazar praise him to the people present. Returning to ask for a workable arrangement could keep them from guessing the extra restraint he intended. The second question can therefore show how carefully he guarded his humility along with his public conduct.",
+        "he": "בעל קרקע שואל על פועלים העודרים בכרמיו ואוכלים מזיתיו בשביעית. מששמע שאין הדבר הגון לעיני הרואים, פנה לצאת וחזר לשאול מה יעשה. בן יהוידע מבאר מדוע נתעכבה שאלתו. לדבריו, כבר החליט לבטל את העידור כדי שלא ייראה כפורע את שכר הפועלים מפירות שביעית. לאחר ששמע את רבי אלעזר משבחו בפני היושבים שם, חזר לשאול על דרך שיוכל לקיים בה את המלאכה, כדי שלא יכירו בחסידות שהתכוון לנהוג. נמצא שבשאלתו השנייה שמר הן על ענוותו הן על נקיות מעשיו לעיני הבריות.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 44b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף מ״ד ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L392"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is the willow not done seven days in remembrance?",
+        "question": "Why is the willow not taken seven days in remembrance of the Temple, and is it a law or a custom of the prophets?",
+        "reading": "The two baraitot can both be in Temple times, one for the Temple, one for the provinces. Abaye asked Rava why the lulav is seven days in remembrance and not the willow; since one fulfills it with the lulav’s willow? But that is for the lulav. Rav Zevid in Rava’s name: the lulav, biblical outside the Temple, is done seven days in remembrance, the willow, without a biblical basis there, is not."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין עושים ערבה שבעה זכר למקדש?",
+        "question": "מדוע הערבה אינה ניטלת שבעה זכר למקדש, והאם היא יסוד נביאים או מנהג נביאים?",
+        "reading": "הני תרתי, אידי ואידי בזמן שבית המקדש קיים, כאן במקדש כאן בגבולין. אמר ליה אביי לרבא: מאי שנא לולב דעבדינן ליה שבעה זכר למקדש, ומאי שנא ערבה? אמר ליה: הואיל ואדם יוצא ידי חובתו בערבה שבלולב; ההוא משום לולב קא עביד ליה. רב זביד משמיה דרבא: לולב דאית ליה עיקר מן התורה בגבולין עבדינן ליה שבעה זכר למקדש, ערבה דלית לה עיקר מן התורה בגבולין לא."
+      },
+      "revision": "fdad839585d71ecbe01a19869aa03bd2e945462430d6247d70c3d9df2626a542",
+      "sources": [
+        {
+          "en": "Sukkah 44a",
+          "he": "סוכה מ״ד א",
+          "url": "https://www.sefaria.org/Sukkah_44a"
+        },
+        {
+          "en": "Sukkah 44b",
+          "he": "סוכה מ״ד ב",
+          "url": "https://www.sefaria.org/Sukkah_44b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-45": {
+      "ben_yehoyada": {
+        "en": "The Gemara says that mitzvah objects are taken in the direction in which they grow. Ben Yehoyada hears in that order an allusion to the order in which a mitzvah becomes complete. In the word mitzvah, the first two letters correspond through atbash to the first two letters of the Divine Name. He associates them with thought and intention. The remaining letters correspond to utterance and action. The thought and intention come first, followed by the berachah and then the act. Taking the species in their growing orientation thus points, in his reading, to a sequence that begins within the person and culminates in what the person does.",
+        "he": "הגמרא אומרת שמצוות אלו נעשות דרך גדילתן. בן יהוידע שומע בסדר זה רמז לסדר שלמות המצווה. שתי האותיות הראשונות של ״מצווה״ מתחלפות בא״ת ב״ש לשתי האותיות הראשונות של שם הוי״ה, והוא מקבילן למחשבה ולכוונה. שתי האותיות האחרונות מקבילות לדיבור ולמעשה. המחשבה והכוונה קודמות, אחריהן הברכה, ולבסוף בא המעשה. לפי דרכו, נטילת המינים דרך גדילתם מורה על סדר המתחיל בפנימיות האדם ונשלם בפעולתו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 45b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף מ״ה ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L402"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why were the willows placed on the altar’s base?",
+        "question": "How was the willow placed around the altar, and how many days is the blessing on lulav and sukkah said?",
+        "reading": "The mishnah: below Jerusalem was a place called Motza; they gathered willow branches there and stood them at the sides of the altar with tops bent over it; they blew, sounded and blew; each day they circled the altar once saying “please, Lord, save us; please, Lord, grant success,” and on that day seven times; on leaving they said, beauty to you, altar. A baraita calls it Kolonia, exempt from royal tax, hence “Motza.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הוצבו הערבות על היסוד?",
+        "question": "כיצד הוצבה הערבה סביב המזבח, וכמה ימים מברכים על הלולב והסוכה?",
+        "reading": "המשנה: מקום היה למטה מירושלים ונקרא מוצא, יורדים לשם ומלקטים משם מורביות של ערבה, ובאים וזוקפים אותן בצדי המזבח וראשיהן כפופים על גבי המזבח; תקעו והריעו ותקעו; בכל יום מקיפים את המזבח פעם אחת ואומרים אנא ה' הושיעה נא, אנא ה' הצליחה נא, ואותו היום שבע פעמים; בשעת פטירתן אומרים יופי לך מזבח. תנא: מקום קלניא הוה, ומשום דמיפק מכרגא דמלכא קרי ליה מוצא."
+      },
+      "revision": "7b9726f5d91aab9b1c49308df237f0c8e249e8207fe105bd339e4b732b241c34",
+      "sources": [
+        {
+          "en": "Sukkah 45a",
+          "he": "סוכה מ״ה א",
+          "url": "https://www.sefaria.org/Sukkah_45a"
+        },
+        {
+          "en": "Sukkah 45b",
+          "he": "סוכה מ״ה ב",
+          "url": "https://www.sefaria.org/Sukkah_45b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-46": {
+      "ben_yehoyada": {
+        "en": "The Gemara contrasts ordinary containers with the Divine measure, in which what is already full can hold still more. Ben Yehoyada applies the image to the order of Torah study. Someone who has put in the work of learning the text and retaining what it says has material within reach when questions arise. HaShem can give that person the wisdom to hold deeper analysis and reasoning as well. The first kind of fullness is what makes the further capacity possible. The image is particularly apt in a discussion of hearing Torah. What a person has already taken in makes room to grasp what can be learned from it.",
+        "he": "הגמרא מעמידה כנגד הכלי הרגיל את מידת הקב״ה, שבה דווקא כלי מלא מחזיק עוד. בן יהוידע מפרש את המשל על סדר לימוד התורה. מי שטרח בגרסה ומילא עצמו במה ששנה, עומדים הדברים לפניו בשעה שהוא בא לעיין בהם. הקב״ה נותן לו חכמה שיוכל להחזיק גם לימוד של עיון וסברה. המילוי הראשון הוא המכשיר אותו לקבל את השני. המשל מתאים לדיון על שמיעת תורה, לפי שמה שכבר קיבל הלומד הוא המפנה מקום להבנה נוספת במה שלמד.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 46b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף מ״ו ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L417"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is the lulav blessed every day but the sukkah once?",
+        "question": "How often are the blessings on lulav, sukkah and tefillin said, and when may the etrog be eaten?",
+        "reading": "A baraita: one who makes a lulav for himself says sheheḥeyanu, on taking it, “who commanded us on taking the lulav,” and repeats all seven days; one who makes a sukkah says sheheḥeyanu, on sitting, “to dwell in the sukkah,” and once blessed on the first day no more. The lulav contradiction is resolved by Temple times; the sukkah by a tannaitic dispute on tefillin, blessed each time, says Rebbe, or only in the morning."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מברכים על לולב בכל יום ועל סוכה פעם אחת?",
+        "question": "כמה פעמים מברכים על לולב, סוכה ותפילין, ומתי מותר לאכול את האתרוג?",
+        "reading": "ברייתא: העושה לולב לעצמו אומר ברוך שהחיינו; נטלו לצאת בו אומר אשר קדשנו במצוותיו וצונו על נטילת לולב, וחוזר ומברך כל שבעה; העושה סוכה לעצמו אומר שהחיינו, נכנס לישב בה אומר לישב בסוכה, וכיון שבירך יום ראשון שוב אינו מברך. לולב אלולב, כאן בזמן שבית המקדש קיים; סוכה אסוכה, תנאי היא: תפילין כל זמן שמניחן מברך, דברי רבי, וחכמים אומרים שחרית בלבד."
+      },
+      "revision": "15210d57dd7404ed5717c103066fdefbc2047ea4800dc7c8b8f20f30724f6b03",
+      "sources": [
+        {
+          "en": "Sukkah 46a",
+          "he": "סוכה מ״ו א",
+          "url": "https://www.sefaria.org/Sukkah_46a"
+        },
+        {
+          "en": "Sukkah 46b",
+          "he": "סוכה מ״ו ב",
+          "url": "https://www.sefaria.org/Sukkah_46b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-47": {
+      "ben_yehoyada": {
+        "en": "Rabbi Yehudah says Shemini Atzeres is a regel in its own right and counts an offering among its obligations. Ben Yehoyada’s reading of the king’s feast on Sukkah 55b gives that distinct offering a meaning. During Sukkos seventy bulls are offered. At the close the king asks his beloved for a small meal, and Shemini Atzeres has a single bull. Ben Yehoyada explains that a rich banquet can itself be reason to attend. The small meal makes clear why the king comes. In that light, the offering marks the character of the meeting. The king comes because he wants to spend time with his beloved friend.",
+        "he": "רבי יהודה אומר ששמיני עצרת הוא רגל בפני עצמו ומונה את הקרבן בין חובותיו. פירוש הבן יהוידע למשל סעודת המלך בסוכה נה ע״ב מעניק משמעות לקרבן המיוחד של היום. בחג הסוכות מקריבים שבעים פרים, ובסיומו המלך מבקש מאוהבו סעודה קטנה ובשמיני עצרת מקריבים פר אחד. הבן יהוידע מסביר שסעודה עשירה יכולה כשלעצמה למשוך את האורח. סעודה קטנה מגלה מדוע המלך בא. כך הקרבן מבטא את אופי המפגש, שכן המלך בא מפני שהוא מבקש לשהות במחיצת אוהבו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 55b (parallel to Sukkah 47a). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף נ״ה ע״ב (מקבילה לסוכה מ״ז ע״א). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L533"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why do we sit but not bless on the doubtful eighth?",
+        "question": "Does one sit in the sukkah on the doubtful eighth day, and is the eighth day a festival of its own?",
+        "reading": "Rav Yehuda son of Rav Shmuel bar Shilat in Rav’s name: on the doubtful eighth, seventh for the sukkah and eighth for the blessing; Rabbi Yoḥanan: eighth for both. All agree we sit; on blessing they differ. Rav Yosef: hold Rabbi Yoḥanan, for Rav Huna bar Bizna and the greats sat and did not bless; perhaps they hold one blesses only the first day? We know they came from the ash."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יושבים ואין מברכים בשמיני ספק שביעי?",
+        "question": "האם יושבים בסוכה בשמיני ספק שביעי, והאם שמיני הוא רגל בפני עצמו?",
+        "reading": "רב יהודה בריה דרב שמואל בר שילת משמיה דרב: שמיני ספק שביעי, שביעי לסוכה ושמיני לברכה; ורבי יוחנן: שמיני לזה ולזה. מיתב כולי עלמא לא פליגי דיתבינן, כי פליגי לברוכי. רב יוסף: נקוט דרבי יוחנן בידך, דרב הונא בר ביזנא וכל גדולי הדור מיתב הוו יתבי, ברוכי לא בריכי. ודלמא סבירא להו שבירך יום ראשון שוב אינו מברך? גמירי דמאפר אתו."
+      },
+      "revision": "1fd3c9aec1cd358e4566536d8dd255489ee834230c6575a30502d0142bdf61bf",
+      "sources": [
+        {
+          "en": "Sukkah 47a",
+          "he": "סוכה מ״ז א",
+          "url": "https://www.sefaria.org/Sukkah_47a"
+        },
+        {
+          "en": "Sukkah 47b",
+          "he": "סוכה מ״ז ב",
+          "url": "https://www.sefaria.org/Sukkah_47b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-48": {
+      "ben_yehoyada": {
+        "en": "The Mishnah describes the golden flask holding three log of water for the libation. Ben Yehoyada reads the water as Torah and associates gold with gevurah. When water, which also signifies chesed, is held in gold, the vessel pictures kindness tempering severity through study. He gives the measure of three log two readings. It can stand for peshat, pilpul, and sod. It can also stand for the three generations named by Yeshayahu when he speaks of Torah remaining in the mouths of Israel and their descendants. The amount held by the flask can thus suggest both the range of study and its continuity across generations.",
+        "he": "המשנה מתארת צלוחית זהב המחזקת שלושה לוגים לניסוך המים. בן יהוידע מפרש את המים כרמז לתורה, ואת הזהב כרמז לגבורה. המים הרומזים גם לחסד נתונים בזהב, ובכך נראה מיתוק הגבורה בחסד על ידי הלימוד. לשיעור שלושה לוגים הוא נותן שני ביאורים. הוא יכול לרמוז לפשט, לפלפול ולסוד, ויכול לרמוז לשלושה דורות שנמנו בישעיהו בהבטחה שדברי התורה לא ימושו מפי ישראל וזרעם. נמצא ששיעור הצלוחית מורה על דרכי הלימוד או על המשכו מדור לדור.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 48a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף מ״ח ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L429"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is the last night included in rejoicing?",
+        "question": "Why does rejoicing extend to the last festival day, and how was the water libation performed?",
+        "reading": "The eighth is its own festival in lot, blessing, festival, offering, song and blessing. The mishnah: Hallel and rejoicing eight days, so one is obligated in Hallel, rejoicing and honor on the last festival day. A baraita: “you shall be only joyful” includes the last night, not the first, for the last has rejoicing before it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לילי יום טוב האחרון נכלל בשמחה?",
+        "question": "מדוע השמחה נמשכת ליום טוב האחרון, וכיצד נעשה ניסוך המים?",
+        "reading": "רגל בפני עצמו לעניין פז\"ר קש\"ב: פייס, זמן, רגל, קרבן, שירה וברכה בפני עצמו. המשנה: ההלל והשמחה שמונה, מלמד שחייב אדם בהלל ובשמחה ובכבוד יום טוב האחרון של חג כשאר ימות החג. תנו רבנן: \"והיית אך שמח\", לרבות לילי יום טוב האחרון, ולא הראשון, שיש שמחה לפניו."
+      },
+      "revision": "dbd7eb86400aeb5539030fb229d89186515dafad261b64f3b8dcd3d73b28ac34",
+      "sources": [
+        {
+          "en": "Sukkah 48a",
+          "he": "סוכה מ״ח א",
+          "url": "https://www.sefaria.org/Sukkah_48a"
+        },
+        {
+          "en": "Sukkah 48b",
+          "he": "סוכה מ״ח ב",
+          "url": "https://www.sefaria.org/Sukkah_48b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-49": {
+      "ben_yehoyada": {
+        "en": "The Gemara says that tzedakah is rewarded according to the gemilus chasadim it contains. Ben Yehoyada explains how the same kind of gift can carry different weight. One recipient might already have enough to live on very narrowly. In another case the money itself can be decisive, as when it makes needed treatment possible for someone in danger. The amount given is only one part of what happens. The kindness within a gift includes what it enables this particular person to do and how much it changes that person's situation. In this reading, the Gemara measures the help accomplished through the money as well as the transfer of the money itself.",
+        "he": "הגמרא אומרת שאין הצדקה משתלמת אלא לפי גמילות החסדים שבה. בן יהוידע מבאר כיצד נתינה ממין אחד עשויה לקבל משקל שונה. עני אחד כבר יכול להתקיים בדוחק, ואילו לאחר עשוי הממון להכריע את גורלו, כגון שעל ידו יכול חולה מסוכן להשיג את רפואתו. סכום הנתינה הוא רק חלק מן המעשה. החסד שבמתנה תלוי גם במה שהתאפשר למקבל המסוים על ידה ובמידה ששינתה את מצבו. לפי דרכו, הגמרא מודדת הן את מעשה נתינת הממון הן את העזרה שנעשתה באמצעותו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 49b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף מ״ט ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L446"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why were the cavities beneath the altar?",
+        "question": "What are the cavities beneath the altar, and why is kindness greater than charity?",
+        "reading": "Any altar lacking ramp, horn, base or square is invalid for service, Rabbi Yosei bar Yehuda adds the surrounding ledge. Rabba bar bar Ḥana in Rabbi Yoḥanan’s name: the cavities were created in the six days of creation, “the curves of your thighs like jewels, the work of a master’s hands,” descending to the deep; the school of Rabbi Yishmael reads “bereshit” as “bara shit.” Rabbi Yosei reads the song of the vineyard: tower is the altar, winepress the cavities."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע היו השיתין תחת המזבח?",
+        "question": "מהם השיתין שתחת המזבח, ומדוע גמילות חסדים גדולה מן הצדקה?",
+        "reading": "שכל מזבח שאין לו כבש, קרן, יסוד וריבוע פסול לעבודה, רבי יוסי בר יהודה אומר אף הסובב. רבה בר בר חנה אמר רבי יוחנן: שיתין מששת ימי בראשית נבראו, \"חמוקי ירכיך כמו חלאים מעשה ידי אמן\", שמחוללים ויורדים עד התהום; תנא דבי רבי ישמעאל: \"בראשית\", ברא שית. רבי יוסי: \"כרם היה לידידי\", ויבן מגדל בתוכו זה מזבח, וגם יקב חצב בו אלו השיתין."
+      },
+      "revision": "29e527804c8459557628c4498abdab51ca315aff602f1468a52fb4fbf1711e84",
+      "sources": [
+        {
+          "en": "Sukkah 49a",
+          "he": "סוכה מ״ט א",
+          "url": "https://www.sefaria.org/Sukkah_49a"
+        },
+        {
+          "en": "Sukkah 49b",
+          "he": "סוכה מ״ט ב",
+          "url": "https://www.sefaria.org/Sukkah_49b"
         }
       ]
     },
@@ -42478,6 +44421,254 @@
           "en": "Sukkah 5b",
           "he": "סוכה ה׳ ב",
           "url": "https://www.sefaria.org/Sukkah_5b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-50": {
+      "ben_yehoyada": {
+        "en": "Sukkah distinguishes the music accompanying the korban from the music of the celebration at the water drawing. The dispute about whether the essential sacrificial song is vocal or instrumental belongs to the first setting. In Arachin 11a, Ben Yehoyada hears a relation between the two kinds of music in the phrase la’avod avodas avodah, a service that serves another service. The singing is a service of the mouth that calls for the service of playing the harp by hand. The verse can describe the two as parts of one act of avodah. This reading gives the accompaniment a clear place when we consider which part of the song is primary.",
+        "he": "סוכה מבדילה בין השיר המלווה את הקרבן לבין הנגינה של שמחת בית השואבה. המחלוקת אם עיקר שירת הקרבן בפה או בכלי שייכת להקשר הראשון. בערכין יא ע״א הבן יהוידע שומע בביטוי ״לעבוד עבודת עבודה״ זיקה בין שני אופני השיר, עבודה המסייעת לעבודה אחרת. השירה היא עבודת הפה הזקוקה לעבודת הנגינה בכינור הנעשית ביד. הפסוק יכול לתאר את שתיהן כחלקים של מעשה עבודה אחד. קריאה זו מבהירה את מקום הליווי כאשר שואלים איזה חלק בשיר הוא העיקר.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Arachin, Daf 11a (parallel to Sukkah 50b). Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ערכין, דף י״א ע״א (מקבילה לסוכה נ׳ ע״ב). מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Arakhin%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L100"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why was the water not filled in a sacred vessel?",
+        "question": "Why was the water not kept in a sacred vessel, and does the music of the celebration override Shabbat?",
+        "reading": "If brought in a sacred vessel it would be invalidated overnight. Ḥizkiya: sacred vessels consecrate only with intent, and it is decreed lest they say it was consecrated with intent; Rabbi Yannai in Rabbi Zeira’s name: even with a measure and intent, lest they say it was filled for washing hands and feet."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לא מילאו את המים בכלי שרת?",
+        "question": "מדוע לא הוחזקו המים בכלי שרת, והאם השיר של בית השואבה דוחה את השבת?",
+        "reading": "ואי מייתי במקודשת, איפסילו בלינה. חזקיה: כלי שרת אין מקדשים אלא מדעת, וגזירה שמא יאמרו לדעת נתקדשו. רבי ינאי אמר רבי זירא: אפילו תימא יש שיעור למים וכלי שרת אין מקדשים אלא מדעת, גזירה שמא יאמרו לקידוש ידיים ורגליים מילאן."
+      },
+      "revision": "b55e868cae632ed57960a683e569da963856db2d14dc5c77e9cc827c799a1e27",
+      "sources": [
+        {
+          "en": "Sukkah 50a",
+          "he": "סוכה נ׳ א",
+          "url": "https://www.sefaria.org/Sukkah_50a"
+        },
+        {
+          "en": "Sukkah 50b",
+          "he": "סוכה נ׳ ב",
+          "url": "https://www.sefaria.org/Sukkah_50b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-51": {
+      "ben_yehoyada": {
+        "en": "The wicks for the Temple celebration were made from worn priestly trousers and belts. Ben Yehoyada takes up the question raised by Tosafos about why the tunics were not included. He recalls that the garments are associated with distinct forms of atonement. The trousers and belts are linked to sexual wrongdoing and to improper thoughts. In his reading, those were the concerns particularly relevant to a large, joyful gathering. The choice of wicks therefore has two effects. The garments have a protective significance when put to use for a mitzvah, and the light reminds the participants who see it to attend to their own conduct.",
+        "he": "פתילות השמחה במקדש נעשו מבלאי מכנסי הכהנים ואבנטיהם. בן יהוידע נזקק לשאלת התוספות למה לא נטלו אף מן הכותנות. הוא מזכיר שבגדי הכהונה מכפרים על עניינים שונים. המכנסיים שייכים לכפרת עריות, והאבנט להרהור הלב. דווקא בעניינים אלו נצרכה זהירות בקיבוץ גדול של אנשים הבאים לשמוח. לבחירת הפתילות יש אפוא שתי פעולות לפי ביאורו. הבגדים משמשים להגנה כשהם נעשים להדלקת מצווה, והאור מעורר את המשתתפים הרואים אותו לתת דעתם להנהגתם.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 51a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף נ״א ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L462"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why might the players’ identity matter?",
+        "question": "Who played in the Temple, and what did the celebration of the water drawing look like?",
+        "reading": "Rav Pappa: like the tanna’im: they were priests’ servants, says Rabbi Meir; Rabbi Yosei, families of Israelites who married into priesthood; Rabbi Ḥanina ben Antigonos, Levites. Rather all hold song vocal, and they dispute what happened, mattering for raising one from the platform to lineage and to tithe."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע זהות המנגנים חשובה?",
+        "question": "מי ניגן במקדש, וכיצד נראתה שמחת בית השואבה?",
+        "reading": "אמר רב פפא: כתנאי, עבדי כהנים היו, דברי רבי מאיר; רבי יוסי אומר משפחת בית הפגרים ומשפחת בית ציפריא ומאמאום, שהיו משיאים לכהונה; רבי חנינא בן אנטיגנוס אומר לוים היו. אלא דכולי עלמא עיקר שירה בפה, ומר סבר הכי הוה מעשה ומר סבר הכי הוה, ונפקא מינה למעלים מדוכן ליוחסין ולמעשר."
+      },
+      "revision": "1be37aede0aca4578fcaf692f7fc5d3dd85689ce38a0ad6da625135a245febf2",
+      "sources": [
+        {
+          "en": "Sukkah 51a",
+          "he": "סוכה נ״א א",
+          "url": "https://www.sefaria.org/Sukkah_51a"
+        },
+        {
+          "en": "Sukkah 51b",
+          "he": "סוכה נ״א ב",
+          "url": "https://www.sefaria.org/Sukkah_51b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-52": {
+      "ben_yehoyada": {
+        "en": "Rabbi Asi pictures the yetzer hara first as a spider's thread and later as the ropes of a wagon. Ben Yehoyada asks what makes the web a fitting image for the beginning. A web is formed from what comes out of the spider's mouth. In one reading, improper speech can likewise be where a person's entanglement begins. In a second reading, the early thread can still be dissolved by tears. The change to thick ropes conveys what happens if the beginning goes unchecked. It also explains why the early stage deserves attention even while the thing that has begun still looks thin and easily broken.",
+        "he": "רבי אסי מדמה את היצר הרע בתחילתו לחוט של עכביש ובסופו לעבותות העגלה. בן יהוידע שואל מה מתאים בקורי העכביש לצייר את ההתחלה. הקורים נעשים ממה שיוצא מפי העכביש, ולפי פירוש אחד אף הסתבכותו של אדם מתחילה בדיבור אסור היוצא מפיו. לפי פירוש אחר, עדיין אפשר להמיס את החוט הראשון בדמעות. כשהוא נעשה כעבותות עבות ניכר מה קרה משלא נשמר האדם בראשיתו. משום כך ההתחלה טעונה תשומת לב אף בשעה שמה שנוצר בה עודנו נראה דק וקל לקריעה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 52a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף נ״ב ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L480"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why were men and women separated in the celebration?",
+        "question": "What did the Sages learn from the verse on separate mourning, and how does one overcome the evil inclination?",
+        "reading": "“The land shall mourn, each family apart, and their wives apart”: if in future mourning, when the inclination does not rule, men and women are apart, how much more now in rejoicing. The mourning is for Mashiaḥ ben Yosef, says one, or for the evil inclination, says another; Rabbi Yehuda expounded that God slaughters it before the righteous, to whom it seems a high mountain, and the wicked, a hair’s thread, and both weep."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הופרדו אנשים ונשים בשמחה?",
+        "question": "מה למדו החכמים מפסוק ההספד לבד, וכיצד מתגברים על יצר הרע?",
+        "reading": "\"וספדה הארץ משפחות משפחות לבד... ונשיהם לבד\": ומה לעתיד לבוא שעוסקים בהספד ואין יצר הרע שולט בהם אמרה תורה אנשים לבד ונשים לבד, עכשיו שעסוקים בשמחה על אחת כמה וכמה. הספד זה, רבי דוסא ורבנן, חד אמר על משיח בן יוסף, וחד אמר על יצר הרע שנהרג; ודרש רבי יהודה: לעתיד לבוא מביאו הקב\"ה ושוחטו בפני הצדיקים ובפני הרשעים, לצדיקים נדמה כהר גבוה ולרשעים כחוט השערה, והללו והללו בוכים."
+      },
+      "revision": "32789d9b5868d5b2d6f5a8b3214ac6338f9b68cb706dcb85618e8a61a930df8d",
+      "sources": [
+        {
+          "en": "Sukkah 52a",
+          "he": "סוכה נ״ב א",
+          "url": "https://www.sefaria.org/Sukkah_52a"
+        },
+        {
+          "en": "Sukkah 52b",
+          "he": "סוכה נ״ב ב",
+          "url": "https://www.sefaria.org/Sukkah_52b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-53": {
+      "ben_yehoyada": {
+        "en": "Hillel says at the celebration of the water drawing that if he is there, everyone is there. Ben Yehoyada reads the first person through the tradition that Hillel carried a spark of Moshe. Moshe is described as corresponding to all Israel. Hillel's presence can therefore point beyond his own person to what that spark represents. Ben Yehoyada also finds an aleph and the word me'ayin in the letters of im ani. The letters of me'ayin are added when the names of the letters of Moshe are spelled out. The allusion is consistent with the humility attributed to both figures and gives the otherwise surprising statement its particular reference.",
+        "he": "הלל אומר בשמחת בית השואבה שאם הוא כאן הכול כאן. בן יהוידע מפרש את לשון ״אני״ על פי המסורת שהיה בהלל ניצוץ ממשה. משה שקול כנגד כל ישראל, ולכן מציאותו של הלל כאן יכולה לרמוז למה שמייצג אותו ניצוץ. עוד הוא מצרף את אותיות ״אם אני״ לאל״ף ולתיבת ״מאין״, שאותיותיה הן אותיות המילוי של ״משה״. הרמז מתיישב עם הענווה שנאמרה בשניהם ומבאר למי מכוונת האמירה המפתיעה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 53a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף נ״ג ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L505"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "What did the pious and the penitent say?",
+        "question": "How did the sages rejoice at the water drawing, and how many trumpet blasts were sounded in the Temple?",
+        "reading": "A woman sorted wheat by the light of the water drawing. Some said, fortunate our youth that did not shame our old age, the pious; others, fortunate our old age that atoned for our youth, the penitent; and both, fortunate is one who did not sin, and one who sinned should return and be forgiven. Hillel said in the celebration, if I am here all is here, and if not, who is here; to the place I love my feet lead me, “in every place where I mention My name I will come to you.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה אמרו החסידים ובעלי התשובה?",
+        "question": "כיצד שמחו החכמים בשמחת בית השואבה, וכמה תקיעות תקעו במקדש?",
+        "reading": "אשה היתה בוררת חיטים לאור של בית השואבה. יש מהם אומרים: אשרי ילדותנו שלא ביישה את זקנותנו, אלו חסידים ואנשי מעשה; ויש אומרים: אשרי זקנותנו שכיפרה את ילדותנו, אלו בעלי תשובה; אלו ואלו אומרים: אשרי מי שלא חטא, ומי שחטא ישוב וימחול לו. הלל הזקן, כשהיה שמח בשמחת בית השואבה, אמר: אם אני כאן הכל כאן, ואם איני כאן מי כאן; למקום שאני אוהב שם רגלי מוליכות אותי, \"בכל המקום אשר אזכיר את שמי אבוא אליך\"."
+      },
+      "revision": "988686145450b06abe7782428d2e6b90d18cad442d4ffe15a1e39b8bf649675a",
+      "sources": [
+        {
+          "en": "Sukkah 53a",
+          "he": "סוכה נ״ג א",
+          "url": "https://www.sefaria.org/Sukkah_53a"
+        },
+        {
+          "en": "Sukkah 53b",
+          "he": "סוכה נ״ג ב",
+          "url": "https://www.sefaria.org/Sukkah_53b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-54": {
+      "en": {
+        "discuss": "Why might nine blasts over nine hours suffice?",
+        "question": "Which blasts did the mishnah omit, and how did the Temple mark that the new month was fixed in time?",
+        "reading": "Rav Kahana: there is nothing between long and short blast; were it Rabbi Yehuda, obvious, so it might follow the Rabbis, rejecting Rabbi Yoḥanan who says nine blasts over nine hours suffice; then what is “nothing”? The mishnah omits the tenth step, following Rabbi Eliezer ben Yaakov, who puts three on the altar, since the gate was already sounded; the Rabbis since the altar was sounded for the water."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע תשע תקיעות בתשע שעות עשויות להועיל?",
+        "question": "אילו תקיעות השמיטה המשנה, וכיצד ציינו במקדש שראש חודש נקבע בזמנו?",
+        "reading": "רב כהנא: אין בין תקיעה לתרועה ולא כלום; אי רבי יהודה פשיטא, מהו דתימא אפילו כרבנן, ולאפוקי מדרבי יוחנן, דאמר שמע תשע תקיעות בתשע שעות ביום יצא; ואי הכי מאי \"ולא כלום\"? מתניתין, דלא קתני למעלה עשירית, רבי אליעזר בן יעקב היא, ששלוש על גבי המזבח, כיון דתקע לפתיחת שערים; ורבנן, כיון דתקע למילוי המים על גבי המזבח, למעלה עשירית עדיף."
+      },
+      "revision": "f852f138756723110f70ca38a4a82a9be018a8510605d8359df64da6642bd821",
+      "sources": [
+        {
+          "en": "Sukkah 54a",
+          "he": "סוכה נ״ד א",
+          "url": "https://www.sefaria.org/Sukkah_54a"
+        },
+        {
+          "en": "Sukkah 54b",
+          "he": "סוכה נ״ד ב",
+          "url": "https://www.sefaria.org/Sukkah_54b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-55": {
+      "ben_yehoyada": {
+        "en": "The discussion of the festival songs states that the song beginning yimotu is displaced when Shabbos intervenes. Ben Yehoyada uses that detail to explain a custom in Baghdad. People who took particular Torah scrolls at Kol Nidrei ordinarily received aliyos in a set order the next morning. A groom or the father of a newborn could take the third aliyah when Yom Kippur fell on Shabbos. This moved the person associated with Kol Nidrei to fourth place and shifted the others. Ben Yehoyada takes the displaced song as a precedent for the holder of the fifth of the additional scrolls falling outside the obligatory readings. A settled order can give way at one point when a prior call must be accommodated.",
+        "he": "בסדר שירי החג נאמר ששיר ״ימוטו״ נדחה כשחל בו שבת. בן יהוידע מביא מכאן ראיה למנהג בגדאד. נושאי ספרי התורה בשעת כל נדרי היו עולים למחרת בבוקר בסדר קבוע. כשחל יום הכיפורים בשבת ונצרך להעלות שלישי חתן או אבי הבן, בעל ספר כל נדרי עלה רביעי והבאים אחריו נדחו כסדרם. בן יהוידע לומד מדחיית ״ימוטו״ שגם בעל הספר החמישי מבין הספרים הנוספים עשוי להידחות אל מחוץ לחובת היום. סדר קבוע יכול להידחות במקום אחד כשיש לקיים לפניו קריאה קודמת.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 55a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף נ״ה ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L529"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why make two signs for the new month?",
+        "question": "Which psalms were sung on the intermediate days, and what do the seventy bulls of Sukkot represent?",
+        "reading": "Rabbi Yoḥanan: we make two signs, one who sees this sees, one who sees that sees. Rava bar Shmuel taught: one might blow separately for each additional offering, so “and on your new months” compares all months, refuting Rabbi Aḥa bar Ḥanina. Abaye explains the comparison; Rav Ashi: “your month” has two heads, Rosh Hashana, and the Torah calls it one."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עושים שתי היכרות לראש חודש?",
+        "question": "אילו מזמורים נאמרו בחול המועד, ומה מסמלים שבעים הפרים של סוכות?",
+        "reading": "רבי יוחנן: תרי היכירא עבדינן, דחזי האי חזי, וחזי בהאי חזי. מיתיבי, דתני רבא בר שמואל: יכול כשם שתוקעים על שבת בפני עצמו ועל ראש חודש בפני עצמו, כך על כל מוסף? תלמוד לומר \"ובראשי חדשיכם\", תיובתא דרבי אחא. אביי: הוקשו כל החודשים זה לזה; רב אשי: \"חדשכם\" ו\"ובראשי\", איזה חודש שיש לו שני ראשים, זה ראש השנה, ואמר רחמנא חדשכם, חד היא."
+      },
+      "revision": "e685eee9cf69b87e49ce5141ded1e4f8e87f8af3dbc076b2b134f19a225fd9e9",
+      "sources": [
+        {
+          "en": "Sukkah 55a",
+          "he": "סוכה נ״ה א",
+          "url": "https://www.sefaria.org/Sukkah_55a"
+        },
+        {
+          "en": "Sukkah 55b",
+          "he": "סוכה נ״ה ב",
+          "url": "https://www.sefaria.org/Sukkah_55b"
+        }
+      ]
+    },
+    "cycle-15-sukkah-56": {
+      "ben_yehoyada": {
+        "en": "The tractate closes by pairing the woe that reaches a wrongdoer and the neighbor with the good that reaches a righteous person and the neighbor. Ben Yehoyada finds the same value, seventeen, in oy, tov, and zevach. He links the first pairing to the story of the altar insult, in which the speaker's words are doubled and the consequence reaches her family's watch. He finds a corresponding doubling on the side of good. A sacrifice can be honored in deed and its Torah can also be studied in speech. The shared number lets him read the two endings together as consequences that extend beyond the person who first acts.",
+        "he": "המסכת מסיימת ב״אוי לרשע אוי לשכנו״ וכנגדו ״טוב לצדיק טוב לשכנו״. בן יהוידע מוצא מניין אחד, י״ז, ב״אוי״, ב״טוב״ וב״זבח״. את הכפל הראשון הוא קושר למעשה הביזוי של המזבח, שבו הוכפלה האמירה ותוצאתה הגיעה גם למשמרת משפחתה של המדברת. בצד הטוב הוא מוצא כפל מקביל. אפשר לקיים את הזבח במעשה וגם ללמוד את תורתו בדיבור. המניין המשותף נותן לקרוא את שני חלקי הסיום יחד, על תוצאה הנמשכת מעבר למי שהתחיל במעשה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Sukkah, Daf 56b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת סוכה, דף נ״ו ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sukkah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L543"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why are all watches equal in eating the showbread?",
+        "question": "In what order are sukkah and sheheḥeyanu blessed, and why did the watch of Bilga always divide in the south?",
+        "reading": "“Portion like portion they shall eat,” as in service so in eating, meaning the showbread, since offerings belong to the officiant; not for obligations unrelated to the festival, “apart from his sales by the fathers,” I in my week and you in yours."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כל המשמרות שוות באכילת לחם הפנים?",
+        "question": "באיזה סדר מברכים סוכה וזמן, ומדוע משמר בילגה לעולם חולק בדרום?",
+        "reading": "תלמוד לומר \"חלק כחלק יאכלו\", כחלק עבודה כך חלק אכילה; ומאי אכילה? לא קרבנות, ד\"לכהן המקריב אותה לו תהיה\", אלא לחם הפנים. יכול אף בחובות הבאות שלא מחמת הרגל? תלמוד לומר \"לבד ממכריו על האבות\", מה מכרו האבות זה לזה, אני בשבתי ואתה בשבתך."
+      },
+      "revision": "a431a90661e893439e4af02aee36d74cb778a18102b7b2f4af207745342cb52c",
+      "sources": [
+        {
+          "en": "Sukkah 56a",
+          "he": "סוכה נ״ו א",
+          "url": "https://www.sefaria.org/Sukkah_56a"
+        },
+        {
+          "en": "Sukkah 56b",
+          "he": "סוכה נ״ו ב",
+          "url": "https://www.sefaria.org/Sukkah_56b"
         }
       ]
     },
