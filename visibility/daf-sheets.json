@@ -22,7 +22,6 @@
     "cycle-14-keritot-4": "2026-12-12",
     "cycle-14-keritot-5": "2026-12-12",
     "cycle-14-keritot-6": "2026-12-12",
-    "cycle-14-temurah-12": "2026-12-12",
     "cycle-14-temurah-13": "2026-12-12",
     "cycle-14-temurah-14": "2026-12-12",
     "cycle-14-temurah-15": "2026-12-12",
@@ -6606,6 +6605,32 @@
           "en": "Temurah 11b",
           "he": "תמורה י״א ב",
           "url": "https://www.sefaria.org/Temurah_11b"
+        }
+      ]
+    },
+    "cycle-14-temurah-12": {
+      "en": {
+        "discuss": "Why do some statuses pass only in proportion?",
+        "question": "Why do some statuses pass only in proportion, and why can an exchange not create another exchange?",
+        "reading": "Rav Yosef answers that slaughtering a peace offering with an ordinary fetus inside does not violate ordinary animals in the courtyard, since “far from you is the place” does not apply; and an ordinary animal carrying a peace offering slaughtered outside is not liable, since “they shall bring them to the Lord” does not apply. Later authorities discuss these cases."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דינים מסוימים עוברים רק לפי חשבון?",
+        "question": "מדוע דינים מסוימים עוברים רק לפי חשבון, ומדוע תמורה אינה עושה תמורה?",
+        "reading": "רב יוסף משיב שהשוחט שלמים וולדה חולין בפנים אינו עובר משום חולין בעזרה, שאין קורא בו \"כי ירחק ממך המקום\"; וחולין וולדה שלמים שנשחטה בחוץ אינו חייב, שאין קורא בו \"והביאום לה׳\". פוסקים מאוחרים דנים במקרים אלה."
+      },
+      "revision": "31d8f439f7686343e88fddf435bf9731802b2489d21cbc2e8a690d32e286c020",
+      "sources": [
+        {
+          "en": "Temurah 12a",
+          "he": "תמורה י״ב א",
+          "url": "https://www.sefaria.org/Temurah_12a"
+        },
+        {
+          "en": "Temurah 12b",
+          "he": "תמורה י״ב ב",
+          "url": "https://www.sefaria.org/Temurah_12b"
         }
       ]
     },
@@ -21501,6 +21526,266 @@
         }
       ]
     },
+    "cycle-15-chagigah-10": {
+      "en": {
+        "discuss": "What do Rav, Shmuel, and Rabbi Yoḥanan each mean by leaving one kind of learning for another, and what do their views share?",
+        "question": "The Torah commands Israel to celebrate the festival. How do the sages establish that this calls for an animal offering, and why does the Mishnah say the law hangs by a hair?",
+        "reading": "Ben Yehoyada explains why one who leaves halakha for Scripture “has no more peace” through a kabbalistic count. Torah study draws the lights of Ḥokhmah and Binah, four combinations of the names YHVH and EHYH, each 47, together 188, the value of pike’aḥ, a clear-minded person. Following the Tikkunim and the Arizal, Scripture belongs to the world of Asiyah, while Mishna and the rulings of the Talmud belong to Yetzirah. One who studies halakha receives 188 from Yetzirah and, necessarily, also from the world below it, Asiyah; twice 188 is the value of שלום. One who leaves halakha for Scripture keeps only the lights of Asiyah, and so he “has no peace.” On “one sharp pepper is better than a basket of squash,” he notes that the letter alef stands for Ḥokhmah and Binah, “alef binah, alef ḥokhmah,” and the spelling-out letters of two alefs form פלפל, pepper; hence a sharp mind is likened to a pepper."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "למה מתכוונים רב, שמואל ורבי יוחנן ביציאה מסוג לימוד אחד לאחר, ומה משותף לשיטותיהם?",
+        "question": "התורה מצווה על ישראל לחוג את החג. כיצד לומדים חכמים שיש להביא קרבן בהמה, ומדוע המשנה אומרת שהלכה זו תלויה בשערה?",
+        "reading": "בן יהוידע מסביר מדוע מי שיוצא מדבר הלכה לדבר מקרא ״שוב אין לו שלום״ בחשבון על פי הקבלה. עסק התורה ממשיך אורות חכמה ובינה, ארבעה שילובים של הוי־ה ואהי־ה, כל אחד מ״ז, יחד קפ״ח, כמניין ״פקח״. על פי התיקונים והאר״י, מארי מקרא הם בעשיה, ומשנה והלכות התלמוד הם ביצירה. העוסק בהלכה זוכה לקפ״ח מן היצירה, ובהכרח גם מן העולם שתחתיו, העשיה; ופעמיים קפ״ח הוא מניין ״שלום״. היוצא מדבר הלכה לדבר מקרא נשאר רק עם אורות העשיה, ולכן ״אין לו שלום״. על ״טבא חדא פלפלתא חריפתא ממלי צנא דקרי״ הוא מעיר שאות אל״ף רומזת לחכמה ולבינה, ״אלף בינה, אלף חכמה״, ואותיות המילוי של שתי אלפין יוצרות ״פלפל״; לכן החכם החריף נמשל לפלפל."
+      },
+      "revision": "d03eed92b8a5808abc95a11d676ea00f0bf1eeb187155d948eb0a1a0f5aace07",
+      "sources": [
+        {
+          "en": "Chagigah 10a",
+          "he": "חגיגה י׳ א",
+          "url": "https://www.sefaria.org/Chagigah_10a"
+        },
+        {
+          "en": "Chagigah 10b",
+          "he": "חגיגה י׳ ב",
+          "url": "https://www.sefaria.org/Chagigah_10b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-11": {
+      "en": {
+        "discuss": "Why is Rava’s case of the owner who remembered accepted as a true “mountain suspended by a hair” while the other cases are explained away?",
+        "question": "When a teacher explains the less obvious laws of forbidden relations, what might three students miss that two students would hear?",
+        "reading": "On the new chapter, Ben Yehoyada cites Rabbi Ḥayyim Vital in the name of the Arizal: the act of Creation concerns the teachings of the world of Tohu, before the Tikkun, and the Chariot concerns the teachings of the Tikkun and the enclothing of the partzufim in one another. Why may the first be taught to one student and the second only to a sage who understands on his own? Teachings about what preceded the Tikkun are stated briefly and generally, since the verses, mitzvot, and prayers are not built on them; teachings about what follows the Tikkun require depth, images, and parables, and a student would ask many questions. He reads “unless he was wise” as “unless the teacher already knows,” from studying the plain sense with him, that the student is wise. On “ask now of the days past,” he answers the Iyun Ya’akov: reason alone would not distinguish one from two, and the verse uses the singular twice, “ask” and “before you,” so the baraita relies on both."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המקרה של רבא, בעל הבית שנזכר, מתקבל כ״הר התלוי בשערה״ אמיתי, ואילו שאר המקרים מוסברים?",
+        "question": "כשרב דורש בסתרי עריות, מה עלולים שלושה תלמידים להחמיץ ששני תלמידים היו שומעים?",
+        "reading": "על הפרק החדש מביא בן יהוידע את דברי מורנו הרב רבי חיים ויטאל בשם האר״י: מעשה בראשית הם דרושי עולם התוהו, שקודם התיקון, ומעשה מרכבה הם דרושי התיקון והתלבשות הפרצופים זה בזה. מדוע את הראשון מלמדים לתלמיד יחיד ואת השני רק לחכם המבין מדעתו? הדרושים על מה שקודם התיקון נאמרים בקיצור ודרך כלל, שהרי אין המקראות והמצוות והתפילות בנויים עליהם; ואילו הדרושים על מה שאחר התיקון מחייבים עומק, ציורים ומשלים, והתלמיד היה מרבה לשאול. את ״אלא אם כן היה חכם״ הוא קורא: אלא אם כן כבר נודע לרב, מלימוד הפשט עמו, שהתלמיד חכם. על ״כי שאל נא לימים ראשנים״ הוא משיב לעיון יעקב: מצד הסברא אין לחלק בין יחיד לשנים, והפסוק נוקט לשון יחיד פעמיים, ״שאל נא״ ו״אשר היו לפניך״, והברייתא סומכת על שתיהן."
+      },
+      "revision": "320d11051f1ca7a0f636afda5db30eef94360d540d8e101ce0c98a7642e79d49",
+      "sources": [
+        {
+          "en": "Chagigah 11a",
+          "he": "חגיגה י״א א",
+          "url": "https://www.sefaria.org/Chagigah_11a"
+        },
+        {
+          "en": "Chagigah 11b",
+          "he": "חגיגה י״א ב",
+          "url": "https://www.sefaria.org/Chagigah_11b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-12": {
+      "en": {
+        "discuss": "Why does the Gemara read “since the day God created man upon the earth” as a statement about Adam’s stature, and what does the image of contraction after the sin express?",
+        "question": "If the sun and moon were set in the sky on the fourth day, what was the light of the first day according to Rabbi Ya’akov and according to the other sages?",
+        "reading": "Ben Yehoyada insists, following the Arizal, that Adam’s stature “from the earth to the firmament” is not a bodily measure but a hint to the souls contained in him. The difference between ארץ (291) and רקיע (380) is 89, the value of גוף, the treasury of souls; and since earth to firmament and the firmament’s thickness are each five hundred years, Adam held souls from a thousand sefirot, of which after the sin only ten remained, the “hundred cubits.” “From one end of the world to the other” points to the final mem of עולם, open and closed, whose difference, 560, is “waters of rest,” the flow of the upper sefirot; after the sin God’s “hand” on him meant a flow only from ḥesed and gevurah. The light was hidden rather than created later so that the righteous would know they toil for what is already prepared, and to teach that light of Torah should be withheld from the unworthy."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הגמרא קוראת ״למן היום אשר ברא אלהים אדם על הארץ״ כאמירה על קומת אדם הראשון, ומה מבטא דימוי הצמצום אחרי החטא?",
+        "question": "אם השמש והירח נתלו ברקיע ביום הרביעי, מה היה האור של היום הראשון לדעת רבי יעקב ולדעת חכמים?",
+        "reading": "בן יהוידע עומד על כך, בעקבות האר״י, ש״אדם הראשון מן הארץ ועד לרקיע״ אינו שיעור קומת הגוף, אלא רמז לנשמות הכלולות בו. ההפרש בין ״ארץ״ (291) ל״רקיע״ (380) הוא 89, כמניין ״גוף״, אוצר הנשמות; וכיון שמן הארץ לרקיע ועוביו של רקיע הם כל אחד מהלך חמש מאות שנה, היה אדם כולל נשמות מאלף ספירות, ואחר החטא נשארו בו רק עשר, ״מאה אמה״. ״מסוף העולם ועד סופו״ רומז למ״ם שבסוף ״עולם״, פתוחה וסתומה, שההפרש ביניהן, תק״ס, כמניין ״מי מנוחות״, שפע שלוש ראשונות; ואחר החטא, ״הניח ידו עליו״ — שפעו נמשך רק מחסד וגבורה. האור נגנז ולא נברא אחר כך כדי שידעו הצדיקים שהם טורחים לקחת את המוכן להם כבר, וכדי ללמד שאור תורה יש לגנוז מפני מי שאינם מהוגנים."
+      },
+      "revision": "0ca522efee93ed36281e0a08ec3e0ce75522ab8419ff8ba8934afbf8ebc59bf5",
+      "sources": [
+        {
+          "en": "Chagigah 12a",
+          "he": "חגיגה י״ב א",
+          "url": "https://www.sefaria.org/Chagigah_12a"
+        },
+        {
+          "en": "Chagigah 12b",
+          "he": "חגיגה י״ב ב",
+          "url": "https://www.sefaria.org/Chagigah_12b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-13": {
+      "en": {
+        "discuss": "What is the function of “until here you have permission to speak” after the detailed description of the seven firmaments?",
+        "question": "What must a teacher know about a student before entrusting him even with the chapter headings of Ezekiel’s vision of the Chariot?",
+        "reading": "Ben Yehoyada finds Nebuchadnezzar’s fate in his name: נבוכדנצר equals 422, “in the shadow of Nimrod,” and its letters contain בור with the rest equal to ירד, “he went down to the pit.” He explains Isaiah’s five qualities for receiving secrets: a captain of fifty has servants and a free mind; a man of favor is not given to anger, which shows in the face and drives away wisdom; a counselor understands one thing from another, since secrets are given in hints; a wise craftsman knows whom it is fit to teach; one skilled in whispering can speak in veiled terms, as Rabbi Shimon bar Yoḥai could, which is why he was permitted to write the Zohar. The ban on teaching Torah to a gentile concerns, in his reading, the reasons of their own commandments or wisdom derived from verses, not the bare rulings. “Honey and milk” equal 346, רצון, and their letters form שח לב בד, the scholar speaks with one alone; ḥashmal equals 378, מלבוש, hence “lambs for your clothing.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה תפקידו של ״עד כאן יש לך רשות לדבר״ אחרי התיאור המפורט של שבעת הרקיעים?",
+        "question": "מה צריך הרב לדעת על תלמידו לפני שימסור לו אפילו ראשי פרקים במעשה מרכבה שבחזון יחזקאל?",
+        "reading": "בן יהוידע מוצא את גורלו של נבוכדנצר בשמו: ״נבוכדנצר״ עולה 422, כמניין ״בצל נמרוד״, ובאותיותיו יש ״בור״, ושאר האותיות כמניין ״ירד״ — ״ירד בור״. הוא מבאר את חמשת הדברים שבישעיהו למקבל סתרי תורה: שר חמשים יש לו משרתים ולבו פנוי; נשוא פנים אינו כעסן, שהכעס ניכר בפנים ומסלק את החכמה; יועץ מבין דבר מתוך דבר, שהרי הסודות נמסרים ברמז; חכם חרשים יודע מי ראוי ללמדו; נבון לחש יודע לדבר בכינוי ובהעלם, כרבי שמעון בר יוחאי, שלכן ניתנה לו רשות לכתוב את הזוהר. האיסור למסור דברי תורה לגוי נוגע לפי דרכו לטעמי שבע מצוותיהם או לחכמה הנלמדת מן הפסוקים, ולא להלכות הפסוקות. ״דבש וחלב״ עולים 346, כמניין ״רצון״, ואותיותיהם יוצרות ״שח לב בד״ — התלמיד חכם שח עם יחיד; ״חשמל״ עולה 378, כמניין ״מלבוש״, ומכאן ״כבשים ללבושך״."
+      },
+      "revision": "1eea29e4d96d035384b03bfef1e1ed23d73df03c0c1c146b79a9aac5ae0eba9b",
+      "sources": [
+        {
+          "en": "Chagigah 13a",
+          "he": "חגיגה י״ג א",
+          "url": "https://www.sefaria.org/Chagigah_13a"
+        },
+        {
+          "en": "Chagigah 13b",
+          "he": "חגיגה י״ג ב",
+          "url": "https://www.sefaria.org/Chagigah_13b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-14": {
+      "en": {
+        "discuss": "Why does Rabbi Yosei HaGelili object so strongly to “one for Him and one for David,” and what does Rabbi Elazar ben Azarya’s further correction add?",
+        "question": "Why did Rabban Yoḥanan ben Zakkai decline to teach Rabbi Elazar ben Arakh the Chariot, yet dismount to listen when his student began to expound it himself?",
+        "reading": "Ben Yehoyada reads Rabbi Akiva’s “one for Him and one for David” kabbalistically: the two thrones are Tiferet and Malkhut, and Malkhut is called “David” in the Zohar. Rabbi Yosei HaGelili knew this, but objected for the sake of listeners in the study hall who did not know these secrets and would hear a human king beside God; Rabbi Akiva therefore restated the same idea as “one for judgment and one for righteousness,” since Tiferet works righteousness and Malkhut judgment. By the time the Talmud was redacted this wisdom had spread among the amoraim, so the redactor kept “one for Him and one for David.” The white hair in the academy and black locks in war are images of ḥasadim and gevurot, since prophets see according to what they can grasp; they also teach that study needs an elder’s deliberation and war a youth’s speed. The eighteen curses are counted as curses only because they remove Torah, which otherwise shields against punishment."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי יוסי הגלילי מתנגד כל כך ל״אחד לו ואחד לדוד״, ומה מוסיף התיקון הנוסף של רבי אלעזר בן עזריה?",
+        "question": "מדוע נמנע רבן יוחנן בן זכאי מללמד את רבי אלעזר בן ערך מעשה מרכבה, ובכל זאת ירד מן החמור כדי לשמוע את תלמידו דורש בעצמו?",
+        "reading": "בן יהוידע קורא את ״אחד לו ואחד לדוד״ של רבי עקיבא על פי הסוד: שני הכסאות הם תפארת ומלכות, והמלכות נקראת ״דוד״ בזוהר. רבי יוסי הגלילי ידע זאת, אבל ערער מפני השומעים בבית המדרש שאינם בקיאים בסודות ויבינו שמדובר בדוד המלך לצד השכינה; לכן חזר רבי עקיבא ואמר את אותו עניין עצמו בלשון ״אחד לדין ואחד לצדקה״, שהתפארת פועלת צדקה והמלכות פועלת דין. בזמן חתימת התלמוד כבר נתפשטה חכמה זו אצל רוב האמוראים, ולכן מסדר התלמוד מסיק ״אחד לו ואחד לדוד״. השיער הלבן בישיבה והקווצות השחורות במלחמה הם ציור של חסדים וגבורות, שהנביאים רואים כפי השגתם; ועוד הם מלמדים שבישיבה צריך כבדות של זקן ובמלחמה זריזות של בחור. שמונה עשרה הקללות נחשבות קללות רק מפני שהן מבטלות את התורה, המגינה בדרך כלל מפני הפורענות."
+      },
+      "revision": "8f3efc020fa3d40e854823ffad9f5ce5afde11757701f72c91a7dc63de03caea",
+      "sources": [
+        {
+          "en": "Chagigah 14a",
+          "he": "חגיגה י״ד א",
+          "url": "https://www.sefaria.org/Chagigah_14a"
+        },
+        {
+          "en": "Chagigah 14b",
+          "he": "חגיגה י״ד ב",
+          "url": "https://www.sefaria.org/Chagigah_14b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-15": {
+      "en": {
+        "discuss": "Why does Rabbi Yehoshua say that ben Zoma is “still outside,” and how does the Gemara justify that judgment from the verses?",
+        "question": "What does the image of eating a pomegranate and discarding its peel explain about Rabbi Meir’s decision to keep learning Torah from Aḥer?",
+        "reading": "Ben Yehoyada rejects the view that Rabbi Yehoshua’s “from where and to where, ben Zoma?” suspected pride. Rather, he understood that ben Zoma was absorbed in the unification of the worlds, where the Keter of each world is called ayin, “nothing,” and the Malkhut of one world becomes the ayin of the next; so the unification runs “from ayin to ayin,” and that is why he did not notice his teacher. The “three fingers” between the upper and lower waters hint that the hidden and revealed Torah are still taught differently because the three worlds of Beriah, Yetzirah, and Asiyah are not yet fully repaired; in the future even children will learn the secrets like Scripture. He finds the name Aḥer in arithmetic: a sage receives the light called rav, 202, and when Elisha (411) lost it, 209 remained, אחר. Rabbi Meir pulled him to the study hall because he read “except Aḥer” as refusing only repentance out of fear, not repentance out of love."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי יהושע אומר שבן זומא ״עדיין מבחוץ״, וכיצד הגמרא מצדיקה הכרעה זו מן הפסוקים?",
+        "question": "כיצד מסביר משל הרימון, שרבי מאיר אכל את תוכו וזרק את קליפתו, את בחירתו להמשיך ללמוד תורה מאחר?",
+        "reading": "בן יהוידע דוחה את הדעה ש״מאין ולאין בן זומא״ של רבי יהושע בא מחשד של גאוה. אלא הבין שבן זומא עסוק ביחוד העולמות, שבו הכתר של כל עולם נקרא ״אין״, והמלכות של עולם אחד נעשית ״אין״ של העולם שתחתיו; לכן היחוד הוא ״מאין לאין״, ומשום כך לא שם לבו לרבו. ״שלש אצבעות״ בין המים העליונים לתחתונים רומזות שחלק הסוד וחלק הנגלה עדיין נלמדים באופן שונה מפני ששלושת עולמות בריאה, יצירה ועשיה עדיין לא נתקנו לגמרי; לעתיד גם התינוקות ילמדו את הסוד כמו המקרא. את השם ״אחר״ הוא מוצא בחשבון: החכם מקבל הארה הנקראת ״רב״, 202, וכאשר נסתלקה מאלישע (411) נשארו 209, ״אחר״. רבי מאיר תקפו והכניסו לבית המדרש מפני שפירש ״חוץ מאחר״ כדחיית תשובה מיראה בלבד, אבל לא תשובה מאהבה."
+      },
+      "revision": "3fb4797cb655e8ed04395b4e0133c430a739149ae4bc17e14535fab08f98af43",
+      "sources": [
+        {
+          "en": "Chagigah 15a",
+          "he": "חגיגה ט״ו א",
+          "url": "https://www.sefaria.org/Chagigah_15a"
+        },
+        {
+          "en": "Chagigah 15b",
+          "he": "חגיגה ט״ו ב",
+          "url": "https://www.sefaria.org/Chagigah_15b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-16": {
+      "en": {
+        "discuss": "How do the four verses attributed to Rabbi Akiva answer the error that led Aḥer astray?",
+        "question": "Why does it matter, when laying hands on a festival offering, whether a person leans on the animal with full force or merely rests both hands on it?",
+        "reading": "Ben Yehoyada says that the four verses by which Rabbi Akiva avoided error correspond to the four worlds, and he cites the Arizal on “he ascended in peace and descended in peace”: he lowered the Yesod of Ḥokhmah, called shalom, and raised the Yesod of Binah; so “ot,” He is a sign among His myriads, refers to these, as does the “still small voice,” דממה, which with the kolel equals tzadi, the letter of Yesod. The ban on asking “what was before” refers to what preceded the Tikkun, the seven kings whose shattered vessels were mixed with dregs and husks in that high place; the king’s palace built on a garbage heap is those great lights mixed with impurity, which one should not recall after the building. Gazing at a rainbow is forbidden not because the Shekhina resembles its brightness, but because, as Sefer HaBerit explains, its colors are an optical appearance of sunlight in droplets, not a substance, just as a prophet’s vision is an image formed for the eye; one honors that likeness by not staring."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד ארבעת הפסוקים המיוחסים לרבי עקיבא משיבים על הטעות שהביאה את אחר לסור מן הדרך?",
+        "question": "מה ההבדל לעניין סמיכה על קרבן ביום טוב בין מי שנשען על הבהמה בכל כוחו לבין מי שרק מניח עליה את שתי ידיו?",
+        "reading": "בן יהוידע אומר שארבעת הפסוקים שבהם ניצל רבי עקיבא מטעות הם כנגד ארבעת העולמות, ומביא את דברי האר״י על ״עלה בשלום וירד בשלום״: הוריד את יסוד דחכמה הנקרא שלום, והעלה את יסוד דבינה; ולכן ״אות הוא ברבבה שלו״ רומז להם, וכן ״קול דממה דקה״, ש״דממה״ עם הכולל כמניין צד״י, אות היסוד. האיסור לשאול ״מה לפנים״ נוגע למה שהיה קודם התיקון, שבעת המלכים שכליהם נשברו ושהיו מעורבים בהם שמרים וקליפות באותו מקום עליון; הפלטרין שנבנו על אשפה הם אותם אורות עצומים שנתערבה בהם הפסולת, ואין זה מן הכבוד להזכירה אחר הבנין. ההסתכלות בקשת אסורה לא מפני שהשכינה דומה לזוהרה, אלא מפני שכפי שמבאר ספר הברית, גווני הקשת הם מראה הנוצר מאור השמש בטיפות ואינם ממשות, כשם שמראה הנבואה הוא ציור הנראה לעין; ולכן נוהגים כבוד בדמיון זה ואין מסתכלים בו."
+      },
+      "revision": "3232b065f2b2d0559f300818e577a87227fbd8f33820c75150f082f1fb404d46",
+      "sources": [
+        {
+          "en": "Chagigah 16a",
+          "he": "חגיגה ט״ז א",
+          "url": "https://www.sefaria.org/Chagigah_16a"
+        },
+        {
+          "en": "Chagigah 16b",
+          "he": "חגיגה ט״ז ב",
+          "url": "https://www.sefaria.org/Chagigah_16b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-17": {
+      "en": {
+        "discuss": "Why do the Sages permit eulogy and fasting on the day of slaughter after Shabbat, and what does this show about the relation between ritual and polemic?",
+        "question": "Shavuot lasts one day. Why does the Gemara allow seven days in all to bring its festival offering when the comparison with Sukkot could suggest eight?",
+        "reading": "Ben Yehoyada, whose commentary is devoted mainly to the aggadic passages of the Talmud, has no entry on Chagigah 17: in the Senlake edition both 17a and 17b are empty. The daf is entirely halakhic, concerning offerings on a Festival, the “day of slaughter” after Shavuot, and the days of redress for Shavuot, together with the comparisons between the three pilgrimage Festivals. No essence of Ben Yehoyada can therefore be given for this daf, and none is supplied in its place. His commentary does not resume until 20a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע התירו חכמים הספד ותענית ביום טבוח שאחר השבת, ומה זה מראה על היחס בין פולחן לפולמוס?",
+        "question": "שבועות חל יום אחד בלבד. מדוע קובעת הגמרא שיש בסך הכול שבעה ימים להבאת קרבן החגיגה שלו, אף שמן ההשוואה לסוכות אפשר ללמוד שמונה?",
+        "reading": "בן יהוידע, שפירושו מוקדש בעיקר לאגדות שבתלמוד, אינו מעיר דבר על חגיגה י״ז: במהדורת סנלייק עמודים י״ז א ו־י״ז ב ריקים. הדף כולו הלכתי, ועוסק בקרבנות ביום טוב, ב״יום טבוח״ שאחר עצרת ובימי התשלומין של עצרת, וכן בהיקשים בין שלושת הרגלים. לכן אין אפשרות להביא תמצית מדברי בן יהוידע לדף זה, ואין בא במקומה דבר אחר. פירושו אינו חוזר עד כ׳ א."
+      },
+      "revision": "0189cdc87d4111e4105c5e4a5485186c553602510f0c9230d3eae655967856c2",
+      "sources": [
+        {
+          "en": "Chagigah 17a",
+          "he": "חגיגה י״ז א",
+          "url": "https://www.sefaria.org/Chagigah_17a"
+        },
+        {
+          "en": "Chagigah 17b",
+          "he": "חגיגה י״ז ב",
+          "url": "https://www.sefaria.org/Chagigah_17b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-18": {
+      "en": {
+        "discuss": "How does Rabbi Yoḥanan’s parallel with “the Festival of ingathering” undo Reish Lakish’s proof from “the Festival of harvest”?",
+        "question": "How do the sages read the Torah’s distinction between the seventh day of Pesaḥ and the preceding days to decide who determines which work is permitted on Ḥol HaMoed?",
+        "reading": "Ben Yehoyada, whose commentary is devoted mainly to the aggadic passages of the Talmud, has no entry on Chagigah 18: in the Senlake edition both 18a and 18b are empty. The daf is entirely halakhic: it treats the derivation of the days of redress for Shavuot, the prohibition of labor on the intermediate days of a Festival, eulogies on the day of slaughter, and, with the third chapter, the gradations of ritual purity for non-sacred food, tithes, teruma, sacrificial food, and the waters of purification. No essence of Ben Yehoyada can therefore be given for this daf, and none is supplied in its place."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד ההקבלה של רבי יוחנן ל״חג האסיף״ מבטלת את ראיית ריש לקיש מ״חג הקציר״?",
+        "question": "כיצד לומדים חכמים מן ההבחנה בתורה בין שביעי של פסח לימים שלפניו למי מסורה ההכרעה אילו מלאכות מותרות בחול המועד?",
+        "reading": "בן יהוידע, שפירושו מוקדש בעיקר לאגדות שבתלמוד, אינו מעיר דבר על חגיגה י״ח: במהדורת סנלייק עמודים י״ח א ו־י״ח ב ריקים. הדף כולו הלכתי: הוא עוסק בלימוד ימי התשלומין של עצרת, באיסור מלאכה בחולו של מועד, בהספד ביום טבוח, ועם הפרק השלישי — בדרגות הטהרה לחולין, למעשר, לתרומה, לקודש ולמי חטאת. לכן אין אפשרות להביא תמצית מדברי בן יהוידע לדף זה, ואין בא במקומה דבר אחר."
+      },
+      "revision": "b2b4d3cbefd8517f41586ec7d1fd4844cb843fc4ca13261004db3f124c9f3f80",
+      "sources": [
+        {
+          "en": "Chagigah 18a",
+          "he": "חגיגה י״ח א",
+          "url": "https://www.sefaria.org/Chagigah_18a"
+        },
+        {
+          "en": "Chagigah 18b",
+          "he": "חגיגה י״ח ב",
+          "url": "https://www.sefaria.org/Chagigah_18b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-19": {
+      "en": {
+        "discuss": "Why does the Gemara reject the proof from the wave of forty se’a, and what does the rule about arcs add to the definition of a ritual bath?",
+        "question": "When someone seeks a higher degree of purity after immersing, what difference does it make whether one foot is still in the mikveh or both feet are already out?",
+        "reading": "Ben Yehoyada, whose commentary is devoted mainly to the aggadic passages of the Talmud, has no entry on Chagigah 19: in the Senlake edition both 19a and 19b are empty. The daf is entirely halakhic, dealing with intention in washing and immersion, the moment at which a person counts as still immersing, the principles of extending a partition downward and upward in the ritual bath, and the attribution of the mishna on degrees of purity. No essence of Ben Yehoyada can therefore be given for this daf, and none is supplied in its place; his commentary resumes on 20a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הגמרא דוחה את הראיה מגל של ארבעים סאה, ומה מוסיף הדין בכיפין להגדרת המקוה?",
+        "question": "מי שטבל ומבקש להחזיק את עצמו לדרגת טהרה חמורה יותר, מה ההבדל בין מצב שבו רגלו האחת עדיין במקווה לבין מצב שבו כבר יצא כולו?",
+        "reading": "בן יהוידע, שפירושו מוקדש בעיקר לאגדות שבתלמוד, אינו מעיר דבר על חגיגה י״ט: במהדורת סנלייק עמודים י״ט א ו־י״ט ב ריקים. הדף כולו הלכתי, ועוסק בכוונה בנטילה ובטבילה, ברגע שבו אדם נחשב עדיין טובל, בכללי גוד אחית וגוד אסיק במקוה, ובשאלת שיוכה של המשנה על דרגות הטהרה. לכן אין אפשרות להביא תמצית מדברי בן יהוידע לדף זה, ואין בא במקומה דבר אחר; פירושו נמשך בכ׳ א."
+      },
+      "revision": "9d53765da7179e524ead39e00fe8b41cd610d8fdb63edffe292a20f15201fbe0",
+      "sources": [
+        {
+          "en": "Chagigah 19a",
+          "he": "חגיגה י״ט א",
+          "url": "https://www.sefaria.org/Chagigah_19a"
+        },
+        {
+          "en": "Chagigah 19b",
+          "he": "חגיגה י״ט ב",
+          "url": "https://www.sefaria.org/Chagigah_19b"
+        }
+      ]
+    },
     "cycle-15-chagigah-2": {
       "en": {
         "discuss": "Why does the Gemara need several different answers to the question of what “all” includes, and what does each answer assume about the days of the Festival?",
@@ -21524,6 +21809,209 @@
           "en": "Chagigah 2b",
           "he": "חגיגה ב׳ ב",
           "url": "https://www.sefaria.org/Chagigah_2b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-20": {
+      "en": {
+        "discuss": "Why does Yoḥanan ben Gudgeda’s cloth prove that non-sacred food prepared in the purity of sacrificial food is like sacrificial food?",
+        "question": "A man guarded a barrel he thought held wine and later found it held oil. What exactly had he guarded it against, and why does that determine whether the oil may be eaten?",
+        "reading": "Ben Yehoyada comments on Rabbi Yishmael’s exclamation, “how great are the words of the Sages, who said: if his heart is on guarding it, it is pure; if not, it is impure.” What did Rabbi Yishmael newly learn from the case? He had wondered why the Sages stated both the positive and the negative, since “if his heart is not on guarding it, it is impure” would seem to suffice. The case showed him why: one might have thought that if a person is certain that no impurity occurred, that certainty counts as guarding. The woman said she was certain she had woven in purity and only lacked the intention to guard; yet under questioning she recalled that a menstruating woman had pulled the rope with her. The Sages therefore had to state explicitly that purity exists only where the heart was set on guarding, and that being sure nothing happened is not enough."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מטפחתו של יוחנן בן גודגדא מוכיחה שחולין שנעשו על טהרת הקודש כקודש דמו?",
+        "question": "אדם שמר על חבית וחשב שיש בה יין, ולבסוף התברר שיש בה שמן. מפני מה בדיוק שמר עליה, וכיצד הדבר קובע אם מותר לאכול את השמן?",
+        "reading": "בן יהוידע מעיר על קריאתו של רבי ישמעאל ״כמה גדולים דברי חכמים שהיו אומרים: בלבו לשמרו טהור, אין בלבו לשמרו טמא״. מה נתחדש לו באותה שעה? היה קשה לו מדוע כפלו החכמים את לשונם והזכירו דבר והפוכו, שהרי די היה לומר ״אין בלבו לשמרו טמא״. המעשה הראה לו את הטעם: היה אפשר לחשוב שאם ברור לאדם שלא קרתה לו שום טומאה, ודאות זו נחשבת כשמירה. האשה אמרה שברור לה שארגה בטהרה, ורק לא היה בלבה לשמרו; ואחר שנחקרה נזכרה שנדה אחת משכה עמה בחבל. לכן הוצרכו החכמים לפרש ש״בלבו לשמרו טהור״ — אין שום מציאות שיהיה טהור אלא אם כן היה בלבו לשמרו, ולא די באמירה ״ברור לי שלא קרה לי טומאה״."
+      },
+      "revision": "617eddc28647c1f97872f232108ae05f0687243844056eda2249793d53d185a5",
+      "sources": [
+        {
+          "en": "Chagigah 20a",
+          "he": "חגיגה כ׳ א",
+          "url": "https://www.sefaria.org/Chagigah_20a"
+        },
+        {
+          "en": "Chagigah 20b",
+          "he": "חגיגה כ׳ ב",
+          "url": "https://www.sefaria.org/Chagigah_20b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-21": {
+      "en": {
+        "discuss": "Why do an onen and one lacking atonement need immersion for sacrificial food even though they are not impure in the usual sense?",
+        "question": "When one vessel is immersed inside another for use with sacrificial food, why does Rabbi Ila focus on where the vessels touch, while Rava focuses on the width of the opening?",
+        "reading": "Ben Yehoyada, whose commentary is devoted mainly to the aggadic passages of the Talmud, has no entry on Chagigah 21: in the Senlake edition both 21a and 21b are empty. The daf is entirely halakhic and short, concerned with the reasons for the stringencies of sacrificial food over teruma, especially the rule against immersing vessels inside other vessels, the concept of interposition, and the count of the mishna’s stringencies. No essence of Ben Yehoyada can therefore be given for this daf, and none is supplied in its place."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אונן ומחוסר כפורים צריכים טבילה לקודש אף שאינם טמאים במובן הרגיל?",
+        "question": "כשמטבילים כלי בתוך כלי לצורך הקודש, מדוע רבי אילא מתמקד במקום המגע בין הכלים ואילו רבא מתמקד ברוחב הפתח?",
+        "reading": "בן יהוידע, שפירושו מוקדש בעיקר לאגדות שבתלמוד, אינו מעיר דבר על חגיגה כ״א: במהדורת סנלייק עמודים כ״א א ו־כ״א ב ריקים. הדף כולו הלכתי וקצר, ועוסק בטעמי החומרות שבקודש יותר מבתרומה, ובעיקר באיסור להטביל כלים בתוך כלים, במושג החציצה ובמניין החומרות שבמשנה. לכן אין אפשרות להביא תמצית מדברי בן יהוידע לדף זה, ואין בא במקומה דבר אחר."
+      },
+      "revision": "3bb5032c750d6b8d1433b621aca3ac1100d0c9f26a390249f205b6004c844cfd",
+      "sources": [
+        {
+          "en": "Chagigah 21a",
+          "he": "חגיגה כ״א א",
+          "url": "https://www.sefaria.org/Chagigah_21a"
+        },
+        {
+          "en": "Chagigah 21b",
+          "he": "חגיגה כ״א ב",
+          "url": "https://www.sefaria.org/Chagigah_21b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-22": {
+      "en": {
+        "discuss": "Why does a basket filled with vessels mark the practical difference between Rava and Rabbi Ila?",
+        "question": "Why does Rabbi Yosei fear that refusing to trust an am ha’aretz about the purity of wine and oil for the Temple could lead him to build his own altar?",
+        "reading": "Ben Yehoyada, whose commentary is devoted mainly to the aggadic passages of the Talmud, has no entry on Chagigah 22: in the Senlake edition both 22a and 22b are empty. The daf is almost entirely halakhic, concerned with immersing vessels inside vessels, with the trust placed in the am ha’aretz, and with the clauses of the mishna; even the account of Rabbi Yehoshua at the graves of Beit Shammai on 22b carries no comment in this edition. No essence of Ben Yehoyada can therefore be given for this daf, and none is supplied in its place."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סל שמילאוהו כלים הוא הנפקא מינה בין רבא לרבי אילא?",
+        "question": "מדוע חושש רבי יוסי שאם לא יאמינו לעם הארץ על טהרת יין ושמן למקדש, הוא עלול לבנות במה לעצמו?",
+        "reading": "בן יהוידע, שפירושו מוקדש בעיקר לאגדות שבתלמוד, אינו מעיר דבר על חגיגה כ״ב: במהדורת סנלייק עמודים כ״ב א ו־כ״ב ב ריקים. הדף כמעט כולו הלכתי, ועוסק בהטבלת כלים בתוך כלים, בנאמנותו של עם הארץ ובסעיפי המשנה; ואף המעשה ברבי יהושע שנשתטח על קברי בית שמאי בכ״ב ב אין עליו הערה במהדורה זו. לכן אין אפשרות להביא תמצית מדברי בן יהוידע לדף זה, ואין בא במקומה דבר אחר."
+      },
+      "revision": "6a32471349a06f3cd13bfa0f0dd98f102cb385e6e48bda20976aa06a69b297d3",
+      "sources": [
+        {
+          "en": "Chagigah 22a",
+          "he": "חגיגה כ״ב א",
+          "url": "https://www.sefaria.org/Chagigah_22a"
+        },
+        {
+          "en": "Chagigah 22b",
+          "he": "חגיגה כ״ב ב",
+          "url": "https://www.sefaria.org/Chagigah_22b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-23": {
+      "en": {
+        "discuss": "What does Rabbi Ḥananya ben Akavya’s principle teach about how far a decree born of an incident reaches?",
+        "question": "How did a broken sandal strap that fell into a barrel of sacrificial wine lead to a rule about what may be carried together, and why was teruma left outside that rule?",
+        "reading": "Ben Yehoyada, whose commentary is devoted mainly to the aggadic passages of the Talmud, has no entry on Chagigah 23: in the Senlake edition both 23a and 23b are empty. The daf is entirely halakhic, concerned with decrees that arose from specific incidents, with vessels completed in purity, with the tube cut for the ashes of the red heifer, and with the rule that a vessel combines what is inside it. No essence of Ben Yehoyada can therefore be given for this daf, and none is supplied in its place."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמד עקרונו של רבי חנניה בן עקביא על השאלה עד היכן מגיעה גזירה שנולדה ממעשה?",
+        "question": "כיצד הביא מעשה ברצועת סנדל שנפלה לחבית של יין קודש לגזירה על נשיאת מדרס עם הקודש, ומדוע לא כללו בה גם תרומה?",
+        "reading": "בן יהוידע, שפירושו מוקדש בעיקר לאגדות שבתלמוד, אינו מעיר דבר על חגיגה כ״ג: במהדורת סנלייק עמודים כ״ג א ו־כ״ג ב ריקים. הדף כולו הלכתי, ועוסק בגזירות שנולדו ממעשים מסוימים, בכלים הנגמרים בטהרה, בשפופרת שנחתכה לאפר הפרה ובדין שהכלי מצרף מה שבתוכו. לכן אין אפשרות להביא תמצית מדברי בן יהוידע לדף זה, ואין בא במקומה דבר אחר."
+      },
+      "revision": "39c1265d0f9aec5e9f4a475789a96d9fdff7622c05921666b7e85d17d04ff4d9",
+      "sources": [
+        {
+          "en": "Chagigah 23a",
+          "he": "חגיגה כ״ג א",
+          "url": "https://www.sefaria.org/Chagigah_23a"
+        },
+        {
+          "en": "Chagigah 23b",
+          "he": "חגיגה כ״ג ב",
+          "url": "https://www.sefaria.org/Chagigah_23b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-24": {
+      "en": {
+        "discuss": "What principle distinguishes a vessel’s combining from the Torah from the combining added by the Sages?",
+        "question": "If an impure hand touches someone else’s hand, can that second hand merely disqualify sacrificial food, or can it make the food transmit impurity in turn?",
+        "reading": "Ben Yehoyada, whose commentary is devoted mainly to the aggadic passages of the Talmud, has no entry on Chagigah 24: in the Senlake edition both 24a and 24b are empty. The daf is entirely halakhic, concerned with the combining of a vessel’s contents, with the degrees of impurity in sacrificial food, with the rule that one impure hand renders the other impure, and with the new mishna on stringencies that apply to teruma. No essence of Ben Yehoyada can therefore be given for this daf, and none is supplied in its place."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "איזה עיקרון מבחין בין צירוף הכלי מן התורה לבין הצירוף שהוסיפו חכמים?",
+        "question": "אם יד טמאה נגעה ביד חברו, האם היד השנייה רק פוסלת את הקודש שהיא נוגעת בו, או שהיא אף מטמאת אותו כך שיוכל לטמא קודש אחר?",
+        "reading": "בן יהוידע, שפירושו מוקדש בעיקר לאגדות שבתלמוד, אינו מעיר דבר על חגיגה כ״ד: במהדורת סנלייק עמודים כ״ד א ו־כ״ד ב ריקים. הדף כולו הלכתי, ועוסק בצירוף הכלי למה שבתוכו, בדרגות הטומאה בקודש, בדין שיד טמאה מטמאה את חבירתה ובמשנה החדשה על חומרות שבתרומה. לכן אין אפשרות להביא תמצית מדברי בן יהוידע לדף זה, ואין בא במקומה דבר אחר."
+      },
+      "revision": "c3f6cd6cf0d8e223667a7c40de66d44582f84a10326f640a092aadd724059284",
+      "sources": [
+        {
+          "en": "Chagigah 24a",
+          "he": "חגיגה כ״ד א",
+          "url": "https://www.sefaria.org/Chagigah_24a"
+        },
+        {
+          "en": "Chagigah 24b",
+          "he": "חגיגה כ״ד ב",
+          "url": "https://www.sefaria.org/Chagigah_24b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-25": {
+      "en": {
+        "discuss": "Why does the strip of Samaritan land prevent even ḥaverim in the Galilee from bringing pure wine and oil to the Temple?",
+        "question": "When an am ha’aretz says he added a quarter-log of sacrificial wine to a barrel of teruma, why is his word accepted about the purity of the whole barrel?",
+        "reading": "Ben Yehoyada, whose commentary is devoted mainly to the aggadic passages of the Talmud, has no entry on Chagigah 25: in the Senlake edition both 25a and 25b are empty. The daf is almost entirely halakhic, concerned with the geography of trust in the purity of amei ha’aretz, with the season of the winepresses and olive presses, with the examination of a field that held a grave, and with the potters around Jerusalem; its brief mention of the purity of the road awaiting Elijah carries no comment in this edition. No essence of Ben Yehoyada can therefore be given for this daf, and none is supplied in its place."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רצועת הכותים מונעת אפילו מחברים שבגליל להביא יין ושמן בטהרה אל המקדש?",
+        "question": "מדוע מאמינים לעם הארץ על טהרת חבית שלמה של תרומה כשהוא אומר שנתן בתוכה רביעית יין קודש?",
+        "reading": "בן יהוידע, שפירושו מוקדש בעיקר לאגדות שבתלמוד, אינו מעיר דבר על חגיגה כ״ה: במהדורת סנלייק עמודים כ״ה א ו־כ״ה ב ריקים. הדף כמעט כולו הלכתי, ועוסק בגאוגרפיה של הנאמנות על טהרת עמי הארץ, בשעת הגיתות והבדים, בבדיקת שדה שנחרש בו קבר ובקדרים שסביב ירושלים; ואף האזכור הקצר של הדרך הממתינה לאליהו שיטהרנה אין עליו הערה במהדורה זו. לכן אין אפשרות להביא תמצית מדברי בן יהוידע לדף זה, ואין בא במקומה דבר אחר."
+      },
+      "revision": "a8fa1e323d38e37f795f05e328c9c5f9e6e51db1b2094b2065eff8d763afdc09",
+      "sources": [
+        {
+          "en": "Chagigah 25a",
+          "he": "חגיגה כ״ה א",
+          "url": "https://www.sefaria.org/Chagigah_25a"
+        },
+        {
+          "en": "Chagigah 25b",
+          "he": "חגיגה כ״ה ב",
+          "url": "https://www.sefaria.org/Chagigah_25b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-26": {
+      "en": {
+        "discuss": "Why does Modi’im count as inside when the potter is leaving and the ḥaver is entering, but as outside when both move in the same direction?",
+        "question": "A merchant opens a barrel of wine in Jerusalem during the festival, when everyone is trusted about purity. What happens to the wine that is still in the barrel when the pilgrims go home?",
+        "reading": "Ben Yehoyada comments on Rabbi Yehoshua ben Levi’s words, “a great miracle was performed with the shewbread: as at its arrangement, so at its removal.” He offers, with the help of Heaven, a reason for the miracle: it teaches about the Torah, which is alluded to in the shewbread. A person’s enthusiasm and warm desire for Torah should be at the end of a session of study, after he has toiled, as it was at the beginning of the session, before he had tired. He adds that he wrote about this in tractate Yoma."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המודיעים נחשבת כלפנים כשהקדר יוצא והחבר נכנס, וכלחוץ כששניהם נעים לאותו כיוון?",
+        "question": "סוחר פתח חבית יין בירושלים ברגל, בשעה שהכול נאמנים על הטהרה. מה דינו של היין שנשאר בחבית לאחר שעולי הרגל חוזרים לביתם?",
+        "reading": "בן יהוידע מעיר על דברי רבי יהושע בן לוי ״נס גדול נעשה בלחם הפנים, כסידורו כך סילוקו״. הוא מציע בסייעתא דשמיא טעם לנס זה: ללמדנו על התורה הרמוזה בלחם הפנים, שיהיו התלהבות האדם וחמימות חשקו בה בסוף שעת הלימוד, לאחר שנתייגע, כבתחילת שעת לימודו, כשעדיין לא יגע. ומוסיף שכתב על כך במסכת יומא."
+      },
+      "revision": "76a74e7257d0a4e16fae64cd117d0810925a5ea1eb98d26e77b51d9f6760db63",
+      "sources": [
+        {
+          "en": "Chagigah 26a",
+          "he": "חגיגה כ״ו א",
+          "url": "https://www.sefaria.org/Chagigah_26a"
+        },
+        {
+          "en": "Chagigah 26b",
+          "he": "חגיגה כ״ו ב",
+          "url": "https://www.sefaria.org/Chagigah_26b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-27": {
+      "en": {
+        "discuss": "Why does the verse in Ezekiel, which calls the table wood, settle whether the gold-coated table can become impure?",
+        "question": "How does the argument move, on this single amud, from the table of the shewbread to the close of the tractate?",
+        "reading": "Ben Yehoyada reads the teaching that, now that the altar no longer stands, a person’s table atones for him, in the letters of the word shulḥan. Its value, 388, equals “yekhaper ke-mizbe’aḥ,” “it atones like an altar,” 387, with the kolel, and asham, guilt-offering, is formed by the initials of “shulḥan adam mekhaper.” In Daniel’s prayer, “O Lord, hear; O Lord, forgive,” he reads shema’ah as the initials of “shulḥan mekhaper al ha-adam”: look, Lord, at this merit and forgive, though we have no altar now. The word itself also says when the table atones: divided in two it reads shel ḥen, “of grace,” recalling the Torah, which is called “a graceful doe”; a table at which words of Torah are spoken is the table that atones."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הפסוק ביחזקאל, הקורא לשלחן עץ, מכריע אם השלחן המצופה זהב מקבל טומאה?",
+        "question": "כיצד מתקדם הדיון בעמוד יחיד זה, משלחן לחם הפנים אל סיום המסכת?",
+        "reading": "בן יהוידע קורא את המימרה ״עכשיו שאין המזבח קיים, שלחנו של אדם מכפר עליו״ באותיות המילה ״שלחן״. מניינה, 388, שווה ל״יכפר כמזבח״, 387, עם הכולל, ו״אשם״ הוא ראשי תיבות ״שלחן אדם מכפר״. בתפילת דניאל, ״אדני שמעה אדני סלחה״, הוא קורא ״שמעה״ ראשי תיבות ״שלחן מכפר על האדם״: הבט, ה׳, בזכות זו וסלח, אף על פי שאין לנו מזבח עתה. והמילה עצמה אומרת מתי השלחן מכפר: כשמחלקים אותה לשתים נקרא בה ״של חן״, כנגד התורה שנאמר בה ״ויעלת חן״; שלחן שאומרים עליו דברי תורה — הוא השלחן המכפר."
+      },
+      "revision": "2da4240adcbef8e8b35d6cebaa49e6bf2f8089684249f3b16bc0bbf9c56ef8f0",
+      "sources": [
+        {
+          "en": "Chagigah 27a",
+          "he": "חגיגה כ״ז א",
+          "url": "https://www.sefaria.org/Chagigah_27a"
         }
       ]
     },
@@ -21576,6 +22064,136 @@
           "en": "Chagigah 4b",
           "he": "חגיגה ד׳ ב",
           "url": "https://www.sefaria.org/Chagigah_4b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-5": {
+      "en": {
+        "discuss": "What does the refrain “is there a remedy for him?” express, and how do the teachings of Rabbi Ḥanina bar Pappa and Rabbi Yoḥanan on one day of Torah qualify it?",
+        "question": "Why did Rabbi Yannai rebuke a man who gave a poor person a coin in public, and how does the Gemara connect the recipient’s shame to the judgment of a good deed?",
+        "reading": "Ben Yehoyada asks how the repeated cry “is there a remedy for him?” fits the rule that nothing stands before repentance. He offers several readings: following the Arizal, such a sinner has lost the garment of his soul entirely and needs a new one, “who clothes the naked,” rather than repair, “who gives strength to the weary”; or Torah study alone is not enough for him without further atonement; or the word takkanah equals 555, the three names El in full spelling, a flow of kindness that he no longer receives. On “one who does something and regrets it,” he stresses the word “it”: regret attached to the deed itself, out of disgust with it, comes from awe of God’s majesty and brings immediate forgiveness, while regret from fear of punishment does not. The scholar who overlooks insults earns added years because, being young and heated by Torah, his restraint is especially great."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מבטא הפזמון ״תקנה יש לו?״, וכיצד דברי רבי חנינא בר פפא ודברי רבי יוחנן על יום אחד של תורה מסייגים אותו?",
+        "question": "מדוע גער רבי ינאי במי שנתן מטבע לעני בפרהסיה, וכיצד קושרת הגמרא בין בושתו של העני לבין הדין על מעשה טוב?",
+        "reading": "בן יהוידע שואל כיצד הקריאה החוזרת ״תקנה יש לו?״ מתיישבת עם הכלל שאין לך דבר עומד בפני התשובה. הוא מציע כמה פירושים: על פי האר״י, חוטא כזה איבד את לבוש נשמתו לגמרי וצריך לבוש חדש, ״מלביש ערומים״, ולא תיקון, ״הנותן ליעף כח״; או שעסק התורה לבדו אינו מספיק לו בלי כפרה נוספת; או ש״תקנה״ עולה תקנ״ה, כמניין שלושה שמות א־ל במילואם, שפע של חסד שאינו זוכה לו עוד. על ״כל העושה דבר ומתחרט בו״ הוא מדייק בתיבת ״בו״: חרטה הדבוקה בגוף המעשה, מפני שנמאס בעיניו, באה מיראת הרוממות ומביאה מחילה מיד, ואילו חרטה מיראת העונש אינה כן. הצורבא מרבנן המעביר על מדותיו זוכה לתוספת שנים, מפני שהוא צעיר ותורתו מרתחא ליה, ולכן ויתורו גדול במיוחד."
+      },
+      "revision": "4990535523ba9f896dfb6370792e53f24f5d82df33c315a241ca73ed6d609be8",
+      "sources": [
+        {
+          "en": "Chagigah 5a",
+          "he": "חגיגה ה׳ א",
+          "url": "https://www.sefaria.org/Chagigah_5a"
+        },
+        {
+          "en": "Chagigah 5b",
+          "he": "חגיגה ה׳ ב",
+          "url": "https://www.sefaria.org/Chagigah_5b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-6": {
+      "en": {
+        "discuss": "How does Abaye’s answer to Rabbi Zeira connect the minor’s obligation to his mother’s obligation of rejoicing?",
+        "question": "Was the burnt offering at Sinai the communal tamid or an individual’s offering of appearance, and why does that matter to Beit Shammai and Beit Hillel when they set the value of the festival offerings?",
+        "reading": "Ben Yehoyada comments only on Rav Ḥisda’s question of how Exodus 24:5 is to be read. He accepts that the question concerns the division of the verse by its cantillation, as Mar Zutra said, since “how is it written” points to the text itself, and he notes that Rav Aḥa added a practical consequence for a vow. In the same spirit he proposes a consequence of his own, drawn from commercial documents of his day: a deed or will that obligates “a hundred liras and a hundred riyals in Ottoman coin.” Does the qualifier apply only to the riyals, so that the liras are paid in the lower-valued common coin, or to both? The ambiguity of a qualifier standing after two nouns is the same as in the verse, and he points to the dispute in Rosh Hashanah 10b over Genesis 8:13 as a further model."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד תשובת אביי לרבי זירא קושרת את חיוב הקטן לחיוב אמו בשמחה?",
+        "question": "האם העולה שהקריבו ישראל בסיני הייתה עולת תמיד של הציבור או עולת ראייה של יחיד, ומה תלוי בכך במחלוקת בית שמאי ובית הלל על שווי קרבנות הרגל?",
+        "reading": "בן יהוידע מעיר רק על שאלת רב חסדא כיצד יש לקרוא את הפסוק בשמות כד, ה. הוא מקבל שהשאלה נוגעת לפיסוק הטעמים, כדברי מר זוטרא, שהרי לשון ״היכי כתיב״ מורה על הכתב עצמו, ומציין שרב אחא הוסיף נפקותא לעניין נדר. ברוח זו הוא מציע נפקותא משלו מתוך שטרות של זמנו: מי שכתב בשטר או בצוואה ״מאה ליראס ומאה רייאל מטבע עתמלי״ — האם התואר חל רק על הרייאל, כך שהליראס ניתנים מן המטבע הפשוט והזול יותר, או על שניהם? הספק בתואר העומד אחרי שני שמות הוא אותו ספק שבפסוק, והוא מפנה למחלוקת בראש השנה י׳ ב על בראשית ח, יג כדגם נוסף."
+      },
+      "revision": "3aa2a8a74022d092af1690b0867879544867b6ee1c8dbedfc23f8f20b1b8d058",
+      "sources": [
+        {
+          "en": "Chagigah 6a",
+          "he": "חגיגה ו׳ א",
+          "url": "https://www.sefaria.org/Chagigah_6a"
+        },
+        {
+          "en": "Chagigah 6b",
+          "he": "חגיגה ו׳ ב",
+          "url": "https://www.sefaria.org/Chagigah_6b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-7": {
+      "en": {
+        "discuss": "What does Rabbi Yoḥanan’s report that he changed his mind after Rabbi Oshaya’s teaching add to the claim that appearance has no measure?",
+        "question": "When a pilgrim returns to the Temple courtyard during the same festival, what has no limit according to Rabbi Yoḥanan and Reish Lakish — the visits, the offerings, or both?",
+        "reading": "Ben Yehoyada comments on Rabbi Levi’s contradiction between “Let your foot be seldom in your neighbor’s house” (Proverbs) and “I will come into Your house with burnt-offerings” (Psalms). The Iyun Ya’akov asked why Rabbi Levi cites Proverbs first, though Psalms comes earlier in Scripture. Ben Yehoyada answers that the verse in Proverbs is difficult on its own terms: if offerings are a mitzva and honor to Heaven, why should one’s foot be rare? The verse from Psalms only sharpens that difficulty. He adds a second answer: on its plain sense the verse in Proverbs speaks of a friend’s house, as its ending shows, so there is no contradiction at all. Rabbi Levi raised one because he had himself been expounding “let your foot be seldom” as referring to offerings, and so he cited it first and resolved it against Psalms to secure his own homily."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מוסיף דיווחו של רבי יוחנן שחזר בו בעקבות לימודו של רבי אושעיא לקביעה שאין לראיון שיעור?",
+        "question": "כשעולה רגל חוזר ונכנס לעזרה באותו הרגל, מהו הדבר שאין לו שיעור לדעת רבי יוחנן ולדעת ריש לקיש — הכניסות לעזרה, הקרבנות או שניהם?",
+        "reading": "בן יהוידע מעיר על הסתירה של רבי לוי בין ״הוקר רגלך מבית רעך״ שבמשלי לבין ״אבוא ביתך בעולות״ שבתהלים. הרב עיון יעקב הקשה מדוע הקדים רבי לוי את משלי, והלא תהלים קודם למשלי. בן יהוידע משיב שהפסוק במשלי מוקשה מעצמו: אם הקרבנות מצוה וכבוד שמים, מדוע ״הוקר רגלך״? הפסוק מתהלים בא רק להגדיל את הקושיה. הוא מוסיף תירוץ שני: לפי פשוטו הפסוק במשלי מדבר בבית רעהו, כמוכח מסופו, ולכן אין כאן סתירה כלל. רבי לוי התעורר לקושיה מפני שהוא עצמו היה דורש את ״הוקר רגלך״ על הקרבנות, ולכן הקדים אותו ויישבו מול פסוק התהלים כדי לבסס את דרשתו."
+      },
+      "revision": "fb406b776fdcab3662ab63cd8920e30f8ab99a17039667db174b2ef5f99ec33f",
+      "sources": [
+        {
+          "en": "Chagigah 7a",
+          "he": "חגיגה ז׳ א",
+          "url": "https://www.sefaria.org/Chagigah_7a"
+        },
+        {
+          "en": "Chagigah 7b",
+          "he": "חגיגה ז׳ ב",
+          "url": "https://www.sefaria.org/Chagigah_7b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-8": {
+      "en": {
+        "discuss": "How do Ḥizkiya and Rabbi Yoḥanan each define the point at which an obligation has been fulfilled from non-sacred funds?",
+        "question": "May a pilgrim buy one ḥagigah offering with both ordinary money and second-tithe money, or must the first animal be paid for entirely from ordinary funds?",
+        "reading": "Ben Yehoyada, whose commentary is devoted mainly to the aggadic passages of the Talmud, has no entry on Chagigah 8: in the Senlake edition both 8a and 8b are empty. The daf is entirely halakhic, dealing with the funds for the Festival peace-offering, the rules of combining non-sacred and second-tithe money, the offerings that fulfill the mitzva of rejoicing, and offerings left for later days of the Festival. No essence of Ben Yehoyada can therefore be given for this daf, and none is supplied in its place; his commentary resumes on 9b."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מגדירים חזקיה ורבי יוחנן כל אחד את הנקודה שבה החובה כבר התקיימה ממעות חולין?",
+        "question": "האם עולה רגל רשאי לקנות בהמה אחת לחגיגה בכספי חולין ובכספי מעשר שני יחד, או שעליו לקנות את הבהמה הראשונה כולה מן החולין?",
+        "reading": "בן יהוידע, שפירושו מוקדש בעיקר לאגדות שבתלמוד, אינו מעיר דבר על חגיגה ח׳: במהדורת סנלייק עמודים ח׳ א ו־ח׳ ב ריקים. הדף כולו הלכתי, ועוסק במעות שמהן באה החגיגה, בדיני טפילת מעות חולין ומעשר, בקרבנות שבהם יוצאים ידי חובת שמחה ובקרבנות שנשארו לשאר ימות הרגל. לכן אין אפשרות להביא תמצית מדברי בן יהוידע לדף זה, ואין בא במקומה דבר אחר; פירושו נמשך בט׳ ב."
+      },
+      "revision": "b04b5257df06e81c994a2125062c1af15537e4c47c19f1b195a85c0a064250d1",
+      "sources": [
+        {
+          "en": "Chagigah 8a",
+          "he": "חגיגה ח׳ א",
+          "url": "https://www.sefaria.org/Chagigah_8a"
+        },
+        {
+          "en": "Chagigah 8b",
+          "he": "חגיגה ח׳ ב",
+          "url": "https://www.sefaria.org/Chagigah_8b"
+        }
+      ]
+    },
+    "cycle-15-chagigah-9": {
+      "en": {
+        "discuss": "What is the difference between “redress for the first day” and “redress for one another,” and why does the lame man healed on the second day make the difference visible?",
+        "question": "If a pilgrim was unable to walk on the first day of the festival and recovered on the second, do the remaining days give him a new obligation to bring the ḥagigah?",
+        "reading": "Ben Yehoyada gives concrete cases for “one whose friends were counted for a mitzva and he was not counted with them”: they wanted to include him in a minyan and he had already prayed alone, losing the mitzva of public prayer; or he was part of a zimun and recited Grace first, so that his friends fulfilled zimun with him and he did not. Bar Hei Hei, a convert according to Tosafot, asked Hillel, whose name equals 65 like the name Adonai, the Shekhina, under whose wings the convert stands; so he asked about “one who serves God,” which concerns the convert. On the hundred and first review, he cites the kabbalists: the prince of forgetfulness is numbered one hundred, while Michael, the prince of Torah, equals 101, as does the spelling-out of Moses’ name; hence “Moses, Moses” at the bush. “The market of donkey drivers” playfully explains “Issachar is a strong donkey”: the donkey market taught him the worth of the extra review. Poverty is a good trait for the world to come, through atonement, and for the world, which stands on kindness."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין ״תשלומין לראשון״ לבין ״תשלומין זה לזה״, ומדוע החיגר שנתפשט ביום השני ממחיש את ההבדל?",
+        "question": "מי שהיה חיגר ביום הראשון של הרגל ונתרפא ביום השני, האם שאר ימי הרגל מחייבים אותו כעת להביא קרבן חגיגה?",
+        "reading": "בן יהוידע מביא דוגמאות מעשיות ל״זה שנמנו חבריו לדבר מצוה ולא נמנה עמהם״: רצו לצרפו למנין והוא קדם והתפלל ביחיד, ופרחה ממנו מצות תפלה בציבור; או שנצטרף לזימון וקדם ובירך ברכת המזון, כך שחבריו קיימו מצות זימון בצירופו והוא לא קיים. בר הי הי, גר לפי התוספות, שאל את הלל, ששמו עולה 65 כמניין שם אדנ־י, סוד השכינה שהגר נכנס תחת כנפיה; לכן שאל על ״עובד אלהים״, הנוגע לגר. על השונה מאה ואחד הוא מביא מן המקובלים: שר השכחה מספרו מאה, ואילו מיכאל, שר התורה, עולה ק״א, וכן מילוי שם משה; ומכאן ״משה משה״ בסנה. ״שוק של חמרים״ מתפרש בדרך צחות על ״יששכר חמור גרם״: שכירות החמור לימדה אותו את ערך החזרה הנוספת. העניות מדה טובה לעולם הבא, בכפרת עוונות, ולעולם, שעומד על גמילות חסדים."
+      },
+      "revision": "b6bf9f0ab69cda671f63c6d9a451217cb32f7aabede1406621d4bd07634828a0",
+      "sources": [
+        {
+          "en": "Chagigah 9a",
+          "he": "חגיגה ט׳ א",
+          "url": "https://www.sefaria.org/Chagigah_9a"
+        },
+        {
+          "en": "Chagigah 9b",
+          "he": "חגיגה ט׳ ב",
+          "url": "https://www.sefaria.org/Chagigah_9b"
         }
       ]
     },
@@ -49258,6 +49876,1046 @@
           "en": "Taanit 9b",
           "he": "תענית ט׳ ב",
           "url": "https://www.sefaria.org/Taanit_9b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-10": {
+      "en": {
+        "discuss": "How does Rav Adda Karḥina explain Rebbe’s answer to Levi?",
+        "question": "Does Rebbe accept the rules of the fifteen women, and what is the status of a woman whose levir performed chalitza and then betrothed her?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מפרש רב אדא קרחינא את תשובת רבי ללוי?",
+        "question": "האם מקבל רבי את כללי חמש עשרה נשים, ומה דינה של יבמה שחלץ לה וחזר וקדשה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "f151845bb984506133f778b3349856b25b2e1d46a78a379a97c168810c75b575",
+      "sources": [
+        {
+          "en": "Yevamot 10a",
+          "he": "יבמות י׳ א",
+          "url": "https://www.sefaria.org/Yevamot_10a"
+        },
+        {
+          "en": "Yevamot 10b",
+          "he": "יבמות י׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_10b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-11": {
+      "en": {
+        "discuss": "How do Rav Ashi and Ravina each explain the baraita on the chalutza?",
+        "question": "Is the rival of a sota, or of a divorcee whose husband remarried her, forbidden in levirate marriage?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מפרשים רב אשי ורבינא את הברייתא בחלוצה?",
+        "question": "האם צרת סוטה, או צרת גרושה שהחזירה בעלה, אסורה ביבום?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "058613abade470e1c03e1f5ea9327d235ca826ee3c802c1a25fadf0b3675f3d3",
+      "sources": [
+        {
+          "en": "Yevamot 11a",
+          "he": "יבמות י״א א",
+          "url": "https://www.sefaria.org/Yevamot_11a"
+        },
+        {
+          "en": "Yevamot 11b",
+          "he": "יבמות י״א ב",
+          "url": "https://www.sefaria.org/Yevamot_11b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-12": {
+      "en": {
+        "discuss": "Why does Shmuel forbid the rival of a refuser to the levir himself?",
+        "question": "Are the rivals of a refuser, of an aylonit and of a remarried divorcee forbidden, and when is a young girl considered able to bear children?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אוסר שמואל את צרת הממאנת על היבם עצמו?",
+        "question": "האם צרת ממאנת, צרת אילונית וצרת מחזיר גרושתו אסורות, ומתי נחשבת קטנה ראויה ללדת?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "31ec16f41b8e887ec06be07207b20df84e533cdaf10a05f02b87af92677193b2",
+      "sources": [
+        {
+          "en": "Yevamot 12a",
+          "he": "יבמות י״ב א",
+          "url": "https://www.sefaria.org/Yevamot_12a"
+        },
+        {
+          "en": "Yevamot 12b",
+          "he": "יבמות י״ב ב",
+          "url": "https://www.sefaria.org/Yevamot_12b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-13": {
+      "en": {
+        "discuss": "Why are children not checked for signs according to Rav Zevid?",
+        "question": "How do the fifteen exempt their rivals, and why may a levirate widow not marry outside the family?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין בודקים סימנים לדברי רב זביד?",
+        "question": "כיצד פוטרות חמש עשרה נשים את צרותיהן, ומדוע אין יבמה נישאת לאיש זר?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "2b8153fab8818770297303bcaffd3c0897a185784f409e296c9827b6fc3a24bb",
+      "sources": [
+        {
+          "en": "Yevamot 13a",
+          "he": "יבמות י״ג א",
+          "url": "https://www.sefaria.org/Yevamot_13a"
+        },
+        {
+          "en": "Yevamot 13b",
+          "he": "יבמות י״ג ב",
+          "url": "https://www.sefaria.org/Yevamot_13b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-14": {
+      "en": {
+        "discuss": "On what does it depend whether Beit Shammai acted before or after the heavenly voice?",
+        "question": "Did Beit Shammai act on their ruling about rivals, and how could the two schools keep marrying one another?",
+        "reading": "Ben Yehoyada reads “love truth and peace” through the saying that the world stands on law, truth and peace: law is the Torah, truth is the teaching of the Sages, and peace is the teaching of the pious; the verse means that the masters of both love one another. He adds that sometimes peace is made through altering the truth, as Aaron did between quarrelling people, which is permitted for the sake of peace; yet better is peace that rests on truth itself. So in the disputes of Beit Shammai and Beit Hillel, each side spoke the truth as it saw it, neither misled the other, and still they did not part until there was peace between them; truth and peace remained joined."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה תלוי אם עשו בית שמאי כדבריהם קודם בת קול או לאחריה?",
+        "question": "האם עשו בית שמאי כדבריהם בצרות, וכיצד המשיכו שני הבתים לישא נשים אלו מאלו?",
+        "reading": "בן יהוידע מפרש \"האמת והשלום אהבו\" על פי המאמר שהעולם עומד על הדין ועל האמת ועל השלום: דין הוא דברי תורה, אמת היא משנת חכמים, ושלום הוא משנת חסידים; והכתוב אומר שבעלי שתיהן אוהבים זה את זה. ועוד, יש שלום הנעשה על ידי שינוי מן האמת, כמו שעשה אהרן בין אנשים מריבים, ומותר לשנות מפני השלום; אבל משובח יותר שלום הבנוי על האמת עצמה. וכך במחלוקות בית שמאי ובית הלל, כל אחד אמר אמת כפי שראה, ואין אחד מטעה את חבירו, ועם כל זה לא עמדו משם עד שעשו שלום ביניהם, והאמת והשלום נשארו נצמדים יחד."
+      },
+      "revision": "9ceffdd22d3771e3fe1e162aa86982b9c889bfb8927fecace04bf54bdbcb9d67",
+      "sources": [
+        {
+          "en": "Yevamot 14a",
+          "he": "יבמות י״ד א",
+          "url": "https://www.sefaria.org/Yevamot_14a"
+        },
+        {
+          "en": "Yevamot 14b",
+          "he": "יבמות י״ד ב",
+          "url": "https://www.sefaria.org/Yevamot_14b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-15": {
+      "en": {
+        "discuss": "Why did Rav Naḥman bar Yitzḥak say chalitza for those rivals was not a solution?",
+        "question": "What do the stories of the Sages prove about Beit Shammai’s practice, and why did Rabbi Yehoshua fear to decide?",
+        "reading": "Ben Yehoyada explains why Rabbi Yehoshua called Beit Shammai and Beit Hillel “two great mountains”: each had a claim of majority, Beit Hillel the majority in number and Beit Shammai the majority in wisdom, being sharper, so each held an advantage the other lacked and both were great mountains. He adds that these two disputes were great because they touch lineage and the suspicion of mamzerut, unlike disputes over other prohibitions."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אמר רב נחמן בר יצחק שחליצה לאותן צרות אינה פתרון?",
+        "question": "מה מוכיחים מעשי החכמים על מנהגם של בית שמאי, ומדוע ירא רבי יהושע להכריע?",
+        "reading": "בן יהוידע מבאר מדוע קרא רבי יהושע לבית שמאי ולבית הלל \"שני הרים גדולים\": לכל אחד מהם טענה של רוב, לבית הלל רוב מנין ולבית שמאי רוב בנין, דחריפי טפי, ונמצא שיש יתרון בזה מה שאין בזה ויתרון בזה מה שאין בזה, ושניהם הרים גדולים. ועוד, שתי המחלוקות האלה גדולות מפני שהן נוגעות בענין היחוס ולעז ממזרות, ואינן דומות למחלוקת של שאר איסורין."
+      },
+      "revision": "0490dd70b6552bbed20734ce3657668f20913075176079b2e8fea4517ca4e8d5",
+      "sources": [
+        {
+          "en": "Yevamot 15a",
+          "he": "יבמות ט״ו א",
+          "url": "https://www.sefaria.org/Yevamot_15a"
+        },
+        {
+          "en": "Yevamot 15b",
+          "he": "יבמות ט״ו ב",
+          "url": "https://www.sefaria.org/Yevamot_15b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-16": {
+      "en": {
+        "discuss": "Why did Rabbi Dosa say “Did you hear Dosa or ben Harkinas”?",
+        "question": "How was the law of a daughter’s rival confirmed before Rabbi Dosa, and from which peoples are converts accepted?",
+        "reading": "Ben Yehoyada explains why Rabbi Dosa took Rabbi Yehoshua and Rabbi Elazar by the hand to seat them on his golden couch but only told Rabbi Akiva to sit: the couch held three, and out of respect they would not have sat with him unless drawn by hand, while Rabbi Akiva sat on one of the chairs set for guests. On “does Azarya have a son,” he says a son who absorbs all his father gathered over many years counts as old though young, as Rabbi Elazar ben Azarya said “I am like seventy years”; so the verse “I was young and also old” fits him. “From end to end” hints at two mems, forty years of learning and forty of teaching, and “sit, my son, sit” at two seats, among learners and teachers. Yonatan’s three hundred answers match the shin of Shammai and could be overturned only by a received tradition, Ḥaggai’s testimony. Rabbi Akiva’s reply “not even shepherds” he reads as humility about his spiritual level. And Rabbi Yoḥanan’s ban on Tarmod converts, despite Ḥaggai, he explains as a later rabbinic decree."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אמר רבי דוסא \"דוסא שמעתם או בן הרכינס שמעתם\"?",
+        "question": "כיצד נתברר דין צרת הבת לפני רבי דוסא, ומאילו אומות מקבלים גרים?",
+        "reading": "בן יהוידע מבאר מדוע תפס רבי דוסא את רבי יהושע ואת רבי אלעזר בידו להושיבם על מטה של זהב, ולרבי עקיבא אמר רק שב: המטה הכילה שלשה, ומפני כבודו לא היו יושבים עמו אלא אם כן תפסם בידו, ורבי עקיבא ישב על אחד הכסאות המונחים לאורחים. ב\"ויש לו בן לעזריה\" הוא אומר שבן הקולט כל מה שאסף אביו ברבוי שנים נחשב לזקן אף שהוא נער, כמו שאמר רבי אלעזר בן עזריה \"הריני כבן שבעים שנה\", ולכן \"נער הייתי גם זקנתי\" נאמר עליו. \"מסוף העולם ועד סופו\" רומז לשני מ\"ם, ארבעים שנה למד וארבעים לימד, ו\"שב בני שב\" לשתי ישיבות, של לומדים ושל מלמדים. שלש מאות התשובות של יונתן כנגד ש' של שמאי, ואין לסתרן אלא בקבלה, בעדות חגי. תשובת רבי עקיבא \"ואפילו לרועי צאן\" היא ענוה על מדרגתו. ואיסורו של רבי יוחנן בגרי תרמוד אף על פי עדות חגי, גזירה של חכמים היא שגזרו אחר כך."
+      },
+      "revision": "305b385e0dc88cac501d4a4253eaa36efd926664180cd870b7d6a60f251ee56e",
+      "sources": [
+        {
+          "en": "Yevamot 16a",
+          "he": "יבמות ט״ז א",
+          "url": "https://www.sefaria.org/Yevamot_16a"
+        },
+        {
+          "en": "Yevamot 16b",
+          "he": "יבמות ט״ז ב",
+          "url": "https://www.sefaria.org/Yevamot_16b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-17": {
+      "en": {
+        "discuss": "What did Shmuel learn from “your son” about the exiled tribes?",
+        "question": "Where did the exiled tribes settle, and why does a brother born after his brother’s death not take part in levirate marriage?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה למד שמואל מ\"בנך\" על השבטים שגלו?",
+        "question": "היכן ישבו השבטים שגלו, ומדוע אין אח שנולד לאחר מות אחיו נוהג ביבום?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "9985fbde6208c1c787d45f17576b31c71013e42f7707de17c69e897a148f79c5",
+      "sources": [
+        {
+          "en": "Yevamot 17a",
+          "he": "יבמות י״ז א",
+          "url": "https://www.sefaria.org/Yevamot_17a"
+        },
+        {
+          "en": "Yevamot 17b",
+          "he": "יבמות י״ז ב",
+          "url": "https://www.sefaria.org/Yevamot_17b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-18": {
+      "en": {
+        "discuss": "Why was it necessary to say that the bond does not lapse after her death?",
+        "question": "Does the levirate bond create a relationship like marriage, and how does Rabbi Shimon treat the brother born after yibum?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נצרך לומר שהזיקה אינה פוקעת לאחר מיתה?",
+        "question": "האם הזיקה יוצרת קשר כנישואין, וכיצד דן רבי שמעון באח שנולד אחר הייבום?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "a040de9d7488c1ff555e45bb9cb479255f3b31429ce6628e621ee20ad6ab820f",
+      "sources": [
+        {
+          "en": "Yevamot 18a",
+          "he": "יבמות י״ח א",
+          "url": "https://www.sefaria.org/Yevamot_18a"
+        },
+        {
+          "en": "Yevamot 18b",
+          "he": "יבמות י״ח ב",
+          "url": "https://www.sefaria.org/Yevamot_18b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-19": {
+      "en": {
+        "discuss": "Why may Rabbi Shimon not take both widows in yibum, nor take one and release the other?",
+        "question": "Does Rabbi Shimon hold that the levirate bond is like marriage, and when does he permit the widow of a brother born later?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לא ייבם רבי שמעון את שתיהן, ולא ייבם אחת ויפטור את חברתה?",
+        "question": "האם סובר רבי שמעון שזיקה ככנוסה דמיא, ומתי מתיר הוא את אשת האח כשנולד אח אחר כך?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "06fc8cb55670df4724e48035b3d740a3eb55aa286cd24b2ac3cd1eaa5afd4749",
+      "sources": [
+        {
+          "en": "Yevamot 19a",
+          "he": "יבמות י״ט א",
+          "url": "https://www.sefaria.org/Yevamot_19a"
+        },
+        {
+          "en": "Yevamot 19b",
+          "he": "יבמות י״ט ב",
+          "url": "https://www.sefaria.org/Yevamot_19b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-2": {
+      "en": {
+        "discuss": "Why are the rivals of these fifteen women exempt from levirate duty?",
+        "question": "Which women exempt their rival wives from levirate duty, and why is the list ordered as it is?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פטורות צרותיהן של חמש עשרה נשים אלו מן הייבום?",
+        "question": "אילו נשים פוטרות את צרותיהן מן הייבום ומן החליצה, ומדוע נסדרה הרשימה כפי שנסדרה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "fdf83fb7ea2eff44c31007a4ee3a6768bbb6df832faa9662dc04e3219fd3931b",
+      "sources": [
+        {
+          "en": "Yevamot 2a",
+          "he": "יבמות ב׳ א",
+          "url": "https://www.sefaria.org/Yevamot_2a"
+        },
+        {
+          "en": "Yevamot 2b",
+          "he": "יבמות ב׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_2b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-20": {
+      "en": {
+        "discuss": "Why may the half-sister not enter yibum even for Rabbi Shimon?",
+        "question": "What are the prohibitions “of mitzva” and “of holiness,” and why may such widows perform chalitza but not yibum?",
+        "reading": "Ben Yehoyada explains why one who keeps the words of the Sages is called holy. Rabbinic commandments belong, in the language of the Kabbalists, to the attribute called “Yosef HaTzaddik,” whose letters add up to 365; and one who keeps the words of the Sages is called “adam,” a human, as it says, if the earlier ones were like angels, we are like humans, meaning that when we regard the first Sages as angels and heed them, we are counted as humans. Add “adam,” 45, to 365 and the sum is 410, the number of “kadosh,” holy; so whoever keeps the words of the Sages is called holy."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין אחותו מאמו מתייבמת אף לרבי שמעון?",
+        "question": "מהם איסור מצוה ואיסור קדושה, ומדוע חולצות אלו ולא מתייבמות?",
+        "reading": "בן יהוידע מבאר מדוע המקיים דברי חכמים נקרא קדוש. מצות דרבנן הן ביסוד הנקרא \"יוסף הצדיק\", שמספרו שס\"ה; והמקיים דברי חכמים נקרא אדם, כמו שאמרו \"אם ראשונים כמלאכים אנו כבני אדם\", כלומר אם נראה בעינינו את החכמים הראשונים כמלאכים לשמוע ולקיים דבריהם, אז אנו חשובים בני אדם. ואם תוסיף מספר \"אדם\", מ\"ה, על שס\"ה, יעלה מספר \"קדוש\", ת\"י; לכך המקיים דברי חכמים נקרא קדוש."
+      },
+      "revision": "ef561a2616cc70ca43190a981a6960f71ea97ffbc50f26d8dcfab84a407bc9ac",
+      "sources": [
+        {
+          "en": "Yevamot 20a",
+          "he": "יבמות כ׳ א",
+          "url": "https://www.sefaria.org/Yevamot_20a"
+        },
+        {
+          "en": "Yevamot 20b",
+          "he": "יבמות כ׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_20b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-21": {
+      "en": {
+        "discuss": "Why does Reish Lakish say chalitza here is no mitzva?",
+        "question": "What hints does the Torah give for the secondary relations, and which relatives did the Sages forbid?",
+        "reading": "Ben Yehoyada asks why the Gemara proves that “el” means harsh from a verse in Yeḥezkel and not from the Torah’s “eilei Moav”; there, he answers, one might have read it as the idolatrous priests, named after their idols, “elilim.” On Shlomo making “ears” for the Torah, he explains that the Oral Torah is linked to the ear, since it may not be written, and the Written Torah to the eye; when Shlomo enacted the secondary relations, eruvin and hand washing, he strengthened the Oral Torah, and people would now incline their ears to learn, having many reasons for every word of the scribes. His son Rabbi Yaakov read “he listened, searched and set in order” as hint, interpretation and plain meaning."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אומר ריש לקיש שחליצה כאן אינה מצוה?",
+        "question": "מה הרמזים בתורה לשניות, ואילו קרובות אסרו חכמים?",
+        "reading": "בן יהוידע שואל מדוע הוכיחה הגמרא ש\"אל\" לשון קשה מפסוק ביחזקאל ולא מ\"אילי מואב\" שבתורה; ומשיב שהתם היה אפשר לפרש על כומרי עבודה זרה, הנקראים על שם אליליהם. ב\"עשה לה אזנים\" הוא מבאר שתורה שבעל פה מתייחסת לאזן, שאי אתה רשאי לאומרה בכתב, ותורה שבכתב לעין; וכאשר תיקן שלמה שניות, עירובין ונטילת ידים, נתחזקה תורה שבעל פה, ובני אדם יטו אזניהם ללמוד, כי הוכנו לפניהם כמה טעמים לכל דבר מדברי סופרים. ובנו רבי יעקב פירש \"ואזן וחקר תקן\" כנגד רמז, דרש ופשט."
+      },
+      "revision": "9a3ad2e087100005ed298c6083983cd190923fd4e3497b37a49c6825cc319bb3",
+      "sources": [
+        {
+          "en": "Yevamot 21a",
+          "he": "יבמות כ״א א",
+          "url": "https://www.sefaria.org/Yevamot_21a"
+        },
+        {
+          "en": "Yevamot 21b",
+          "he": "יבמות כ״א ב",
+          "url": "https://www.sefaria.org/Yevamot_21b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-22": {
+      "en": {
+        "discuss": "How does Ravina explain the counting of the wife above and not below?",
+        "question": "Who counts as a brother or a son for levirate law, and is a son liable for striking a father whose child is a mamzer?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מבאר רבינא שנמנית אשתו למעלה ולא למטה?",
+        "question": "מי נחשב אח ובן לענין יבום, והאם חייב בן על מכת אביו שהוליד ממזר?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "f4bb8f1ecd21314fe21be1255b812bfbad9d64e2777e2c7cebe4b77cd0e37126",
+      "sources": [
+        {
+          "en": "Yevamot 22a",
+          "he": "יבמות כ״ב א",
+          "url": "https://www.sefaria.org/Yevamot_22a"
+        },
+        {
+          "en": "Yevamot 22b",
+          "he": "יבמות כ״ב ב",
+          "url": "https://www.sefaria.org/Yevamot_22b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-23": {
+      "en": {
+        "discuss": "How does Rav Pappa prove that betrothal takes effect with negatives?",
+        "question": "Whose betrothal takes effect, and what is done when a man does not know which of two sisters he betrothed?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מוכיח רב פפא שחייבי לאוין תפשי בהו קדושין?",
+        "question": "באילו נשים תופסים קידושין, ומה עושים כשאדם אינו יודע איזו משתי אחיות קידש?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "acbb59d2b3f285ebcb21b3bcb515157f423ae3b87f707633bbb333da80ca7cf7",
+      "sources": [
+        {
+          "en": "Yevamot 23a",
+          "he": "יבמות כ״ג א",
+          "url": "https://www.sefaria.org/Yevamot_23a"
+        },
+        {
+          "en": "Yevamot 23b",
+          "he": "יבמות כ״ג ב",
+          "url": "https://www.sefaria.org/Yevamot_23b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-24": {
+      "en": {
+        "discuss": "Why does a doubtful chalutza not forbid a priest?",
+        "question": "Why is the mitzva of yibum given to the eldest brother, and whose conversion and marriage are accepted after suspicion?",
+        "reading": "Ben Yehoyada asks why the baraita chose the names Yosef and Yaakov as examples, rather than Reuven and Shimon or Avraham and Yitzḥak, and why Yosef first. He answers that both names were transferred to others by Heaven: all the tribes are called by Yosef’s name, as in “the sons of Yaakov and Yosef,” and all Israel are called by Yaakov’s. Since the baraita speaks of passing a name from one person to another, it brings these two, and puts Yosef first because the transfer of his name to his brothers’ sons resembles our case most, where the deceased’s name would pass to his brother’s son."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין ספק חלוצה אוסר כהן?",
+        "question": "מדוע מצות יבום מוטלת על האח הגדול, ואילו גרות ונישואין מתקבלים לאחר חשד?",
+        "reading": "בן יהוידע שואל מדוע בחרה הברייתא בשמות יוסף ויעקב לדוגמא, ולא ראובן ושמעון או אברהם ויצחק, ומדוע הקדים יוסף. ומשיב שבשני השמות האלה מצינו העתקה מפי הגבורה: כל השבטים נקראו על שם יוסף, כמו שנאמר \"בני יעקב ויוסף\", וכל ישראל נקראו בשם יעקב. וכיון שמדבר כאן בהעתקת השם מזה לזה, הביא דוגמא שם יוסף ושם יעקב, והקדים שם יוסף, כי העתקת שמו לבני אחיו השבטים דומה יותר לענין זה, שבו נעתק שם הנפטר לבן אחיו."
+      },
+      "revision": "5f941449c98ce8bea6894c85d989cf5fab290f2bed7992417b63dcc02f82732a",
+      "sources": [
+        {
+          "en": "Yevamot 24a",
+          "he": "יבמות כ״ד א",
+          "url": "https://www.sefaria.org/Yevamot_24a"
+        },
+        {
+          "en": "Yevamot 24b",
+          "he": "יבמות כ״ד ב",
+          "url": "https://www.sefaria.org/Yevamot_24b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-25": {
+      "en": {
+        "discuss": "How are the rulings like Rav and like Rebbe reconciled?",
+        "question": "When may one who brought a get or testified to a death marry the woman, and why?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מיישבים את ההלכה כרב וכרבי?",
+        "question": "מתי רשאי מי שהביא גט או העיד על מיתה לישא את האשה, ומדוע?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "fac7a46dd37190a3e49473084ec18b51541f542e10707f29ee6ef18f95680511",
+      "sources": [
+        {
+          "en": "Yevamot 25a",
+          "he": "יבמות כ״ה א",
+          "url": "https://www.sefaria.org/Yevamot_25a"
+        },
+        {
+          "en": "Yevamot 25b",
+          "he": "יבמות כ״ה ב",
+          "url": "https://www.sefaria.org/Yevamot_25b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-26": {
+      "en": {
+        "discuss": "How is the permission to marry a divorced woman explained?",
+        "question": "Whom may the agent, the witness and the sage marry after the husband’s death, and what happens when sisters fall to brothers for yibum?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מתבאר ההיתר לישא גרושה?",
+        "question": "את מי רשאים השליח, העד והחכם לישא לאחר מות הבעל, ומה דינן של אחיות שנפלו לפני אחים ליבום?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "062b91b438d19de2aea33b190bf404e4e092ccb3ae8c79e03062fae7ff141296",
+      "sources": [
+        {
+          "en": "Yevamot 26a",
+          "he": "יבמות כ״ו א",
+          "url": "https://www.sefaria.org/Yevamot_26a"
+        },
+        {
+          "en": "Yevamot 26b",
+          "he": "יבמות כ״ו ב",
+          "url": "https://www.sefaria.org/Yevamot_26b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-27": {
+      "en": {
+        "discuss": "Why does chalitza with the sisters not release the rivals, according to Shmuel?",
+        "question": "Does chalitza with one woman release her rival, and which widow takes priority for chalitza?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין חליצה לאחיות פוטרת את הצרות לדברי שמואל?",
+        "question": "האם חליצה לאחת פוטרת את צרתה, ואיזו יבמה קודמת לחליצה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "6e8f413f889229b0d4b63323acd20a7eeade8d68fb67ddab2a6914ef7cafc9a9",
+      "sources": [
+        {
+          "en": "Yevamot 27a",
+          "he": "יבמות כ״ז א",
+          "url": "https://www.sefaria.org/Yevamot_27a"
+        },
+        {
+          "en": "Yevamot 27b",
+          "he": "יבמות כ״ז ב",
+          "url": "https://www.sefaria.org/Yevamot_27b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-28": {
+      "en": {
+        "discuss": "Why does Rabbi Yoḥanan not answer that one of the sisters might die?",
+        "question": "Why could Rabbi Yoḥanan not explain the mishnah of the sisters, and how do the repeated clauses of the mishnah each teach something new?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין רבי יוחנן משיב שמא תמות אחת מן האחיות?",
+        "question": "מדוע לא יכול היה רבי יוחנן ליישב את משנת האחיות, וכיצד מלמדת כל אחת מן הבבות הכפולות דבר חדש?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "68df88ed317ad8e2b16c3176228416d225c492f0880265588741407fab34c94f",
+      "sources": [
+        {
+          "en": "Yevamot 28a",
+          "he": "יבמות כ״ח א",
+          "url": "https://www.sefaria.org/Yevamot_28a"
+        },
+        {
+          "en": "Yevamot 28b",
+          "he": "יבמות כ״ח ב",
+          "url": "https://www.sefaria.org/Yevamot_28b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-29": {
+      "en": {
+        "discuss": "Why does Rabbi Shimon decree for the sister but not for a relative?",
+        "question": "What does a levirate statement acquire according to Beit Shammai, and who may annul a levirate widow’s vows?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גוזר רבי שמעון באחותה ולא בערוה?",
+        "question": "מה קונה מאמר לבית שמאי, ומי מפר נדרי שומרת יבם?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "56a00871385c9a867950f3dd612d905c6d86fe9f3683d3e1c653ddeb4d0b2057",
+      "sources": [
+        {
+          "en": "Yevamot 29a",
+          "he": "יבמות כ״ט א",
+          "url": "https://www.sefaria.org/Yevamot_29a"
+        },
+        {
+          "en": "Yevamot 29b",
+          "he": "יבמות כ״ט ב",
+          "url": "https://www.sefaria.org/Yevamot_29b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-3": {
+      "en": {
+        "discuss": "Why is the daughter’s prohibition considered learned by exposition?",
+        "question": "Why does the mishnah speak of exemption from both chalitza and levirate marriage, and where does the Torah teach that rivals are exempt?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עיקר איסור בתו מדרשא אתיא?",
+        "question": "מדוע מדברת המשנה על פטור מן החליצה ומן הייבום, והיכן מלמדת התורה שהצרות פטורות?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "6978f89685d4c2c415d71215d7be7d26c0255919b5e49d7bfa439e947588722f",
+      "sources": [
+        {
+          "en": "Yevamot 3a",
+          "he": "יבמות ג׳ א",
+          "url": "https://www.sefaria.org/Yevamot_3a"
+        },
+        {
+          "en": "Yevamot 3b",
+          "he": "יבמות ג׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_3b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-30": {
+      "en": {
+        "discuss": "What does Rav Naḥman infer from the stranger’s chalitza?",
+        "question": "Is there a levirate bond even with one brother, and why does a doubtful betrothal require chalitza while a doubtful divorce is defined differently?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מדייק רב נחמן מחליצת הנכרית?",
+        "question": "האם יש זיקה אף באח אחד, ומדוע ספק קידושין מצריך חליצה בעוד שספק גירושין מוגדר אחרת?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "ebdd34e7110c84d63b0d08e3838eadd290ae5523b87eac4e6eb9f927648891ba",
+      "sources": [
+        {
+          "en": "Yevamot 30a",
+          "he": "יבמות ל׳ א",
+          "url": "https://www.sefaria.org/Yevamot_30a"
+        },
+        {
+          "en": "Yevamot 30b",
+          "he": "יבמות ל׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_30b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-31": {
+      "en": {
+        "discuss": "Why may the doubtfully divorced woman’s rival enter yibum?",
+        "question": "When is a doubtful get treated as a rabbinic doubt, and why did the Sages not require a date in a betrothal document?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מתייבמת צרת הספק מגורשת?",
+        "question": "מתי נחשב ספק גט לספק דרבנן, ומדוע לא תיקנו חכמים זמן בשטר קידושין?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "f293228ca7049d2dc19b36d6481c94cdc811207159f1d383c9c0eec956405f83",
+      "sources": [
+        {
+          "en": "Yevamot 31a",
+          "he": "יבמות ל״א א",
+          "url": "https://www.sefaria.org/Yevamot_31a"
+        },
+        {
+          "en": "Yevamot 31b",
+          "he": "יבמות ל״א ב",
+          "url": "https://www.sefaria.org/Yevamot_31b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-32": {
+      "en": {
+        "discuss": "Why may he not first perform chalitza and then yibum in the same house?",
+        "question": "Is one liable twice for a brother’s wife who is also a wife’s sister, and when does one prohibition take effect upon another?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין לחלוץ תחילה ואחר כך לייבם באותו בית?",
+        "question": "האם חייב פעמיים על אשת אח שהיא גם אחות אשה, ומתי חל איסור על איסור?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "c084c45d3a7cc17d7a93ee20a81bdcb4421ac17bcb414d7b5f2dda40f30acbf9",
+      "sources": [
+        {
+          "en": "Yevamot 32a",
+          "he": "יבמות ל״ב א",
+          "url": "https://www.sefaria.org/Yevamot_32a"
+        },
+        {
+          "en": "Yevamot 32b",
+          "he": "יבמות ל״ב ב",
+          "url": "https://www.sefaria.org/Yevamot_32b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-33": {
+      "en": {
+        "discuss": "Why is the bird offering not an inclusive prohibition?",
+        "question": "What exactly did Rabbi Ḥiyya and Bar Kappara dispute, and what is the law when two brides were exchanged at the wedding?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין מליקה איסור כולל?",
+        "question": "במה בדיוק נחלקו רבי חייא ובר קפרא, ומה הדין כשהוחלפו שתי כלות בשעת החופה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "02ae5ae75f2b78f02f51bfd61ee09c05a99287540850beee6622ec09043f131a",
+      "sources": [
+        {
+          "en": "Yevamot 33a",
+          "he": "יבמות ל״ג א",
+          "url": "https://www.sefaria.org/Yevamot_33a"
+        },
+        {
+          "en": "Yevamot 33b",
+          "he": "יבמות ל״ג ב",
+          "url": "https://www.sefaria.org/Yevamot_33b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-34": {
+      "en": {
+        "discuss": "Which case does Rabbi Meir give of one act of eating with four sin offerings?",
+        "question": "Who is the tanna of the exchanged brides, and why must a woman wait three months before marrying again?",
+        "reading": "Ben Yehoyada, following the Arizal, discusses the Gemara’s remark that the custom in great households was named after Tamar, and asks why it is named for her and not for earlier women such as Leah. He suggests that the others acted on instruction, while Tamar acted on her own initiative, guided by holy spirit, and finds a hint of this in her words “to the man to whom these belong,” “eleh” having the letters of “Leah.” He also offers explanations of Er’s conduct, including one based on the rule that before the Torah a Noahide acquired a wife only through marital union, which also explains how Yehuda’s union with Tamar did not count as with his daughter-in-law. This is summarized briefly."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "איזה מקרה מביא רבי מאיר לאוכל אכילה אחת וחייב ארבע חטאות?",
+        "question": "מי הוא התנא של הכלות שהוחלפו, ומדוע צריכה אשה להמתין שלשה חדשים לפני שתינשא שוב?",
+        "reading": "בן יהוידע, על פי דברי האר\"י, דן בדברי הגמרא שהמנהג בבתי הגדולים נקרא על שם תמר, ושואל מדוע נקרא על שמה ולא על שם נשים קודמות כמו לאה. ומיישב שהאחרות עשו כן על פי ציווי, ואילו תמר עשתה מדעתה ורצונה ברוח הקודש, ומוצא לכך רמז בדבריה \"לאיש אשר אלה לו\", ש\"אלה\" אותיות \"לאה\". עוד הוא מביא טעמים למעשה ער, ובהם טעם על פי הכלל שקודם מתן תורה לא קנה בן נח אשה אלא בביאה, ובזה מתיישב גם שלא נחשבה תמר כלתו של יהודה. הדברים מובאים כאן בקצרה."
+      },
+      "revision": "f6ebf6c347d06c6b18278817237efed306add7a2016fa8e20fd77127b3be480b",
+      "sources": [
+        {
+          "en": "Yevamot 34a",
+          "he": "יבמות ל״ד א",
+          "url": "https://www.sefaria.org/Yevamot_34a"
+        },
+        {
+          "en": "Yevamot 34b",
+          "he": "יבמות ל״ד ב",
+          "url": "https://www.sefaria.org/Yevamot_34b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-35": {
+      "en": {
+        "discuss": "What does Rav Giddel mean by “a temporary ruling”?",
+        "question": "Who must wait three months, and is chalitza or yibum performed with a pregnant widow valid?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה פירוש \"הוראת שעה\" של רב גידל?",
+        "question": "מי צריכה להמתין שלשה חדשים, והאם חליצה או ייבום במעוברת נחשבים?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "69f73afc807137cd4ae52c6585ec857e160b45ef311f9fd08fa027ee25a0e4d0",
+      "sources": [
+        {
+          "en": "Yevamot 35a",
+          "he": "יבמות ל״ה א",
+          "url": "https://www.sefaria.org/Yevamot_35a"
+        },
+        {
+          "en": "Yevamot 35b",
+          "he": "יבמות ל״ה ב",
+          "url": "https://www.sefaria.org/Yevamot_35b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-36": {
+      "en": {
+        "discuss": "When does the child release his father’s widow from yibum, according to Rava?",
+        "question": "When does a child release his father’s widow from yibum, and in which three cases does the law follow Reish Lakish against Rabbi Yoḥanan?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מתי פוטר הולד את אשת אביו מן היבום לדברי רבא?",
+        "question": "מתי פוטר הולד את אשת אביו מן היבום, ובאילו שלשה דברים הלכה כריש לקיש נגד רבי יוחנן?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "67cc3a38437a36c58793f6bd06a56151b9de0db089eff2be4313f017b241915f",
+      "sources": [
+        {
+          "en": "Yevamot 36a",
+          "he": "יבמות ל״ו א",
+          "url": "https://www.sefaria.org/Yevamot_36a"
+        },
+        {
+          "en": "Yevamot 36b",
+          "he": "יבמות ל״ו ב",
+          "url": "https://www.sefaria.org/Yevamot_36b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-37": {
+      "en": {
+        "discuss": "Why was the priest’s wife given no remedy in the case of another’s pregnant wife?",
+        "question": "How is a child of doubtful paternity treated, and why may a man not marry in two countries or marry intending to divorce?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לא עשו תקנה לאשת כהן במעוברת חבירו?",
+        "question": "כיצד דנים בולד שאביו בספק, ומדוע לא ישא אדם אשה בשתי מדינות ולא ישא ודעתו לגרשה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "524a7efa2099c27812c1bec31d29e27c67ec1fa3ad69acfcc3230cb7a80cddf5",
+      "sources": [
+        {
+          "en": "Yevamot 37a",
+          "he": "יבמות ל״ז א",
+          "url": "https://www.sefaria.org/Yevamot_37a"
+        },
+        {
+          "en": "Yevamot 37b",
+          "he": "יבמות ל״ז ב",
+          "url": "https://www.sefaria.org/Yevamot_37b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-38": {
+      "en": {
+        "discuss": "How is the remaining sixth divided between the doubtful son and the levir’s sons?",
+        "question": "Who inherits the property of a levirate widow who died, and how strong is the levirate bond in money matters?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מתחלק הדנקא הנותר בין הספק לבני היבם?",
+        "question": "מי יורש את נכסי שומרת יבם שמתה, ומה כוחה של הזיקה בדיני ממונות?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "55dbfeebdfb01fb29ede4ba1db32cc7f6ee268bf6e094dec389976ee9d004bd1",
+      "sources": [
+        {
+          "en": "Yevamot 38a",
+          "he": "יבמות ל״ח א",
+          "url": "https://www.sefaria.org/Yevamot_38a"
+        },
+        {
+          "en": "Yevamot 38b",
+          "he": "יבמות ל״ח ב",
+          "url": "https://www.sefaria.org/Yevamot_38b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-39": {
+      "en": {
+        "discuss": "How does Rava explain the statement for Beit Shammai?",
+        "question": "Should one wait to perform the levirate mitzva in the best way, and does yibum or chalitza take precedence?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מבאר רבא את המאמר לבית שמאי?",
+        "question": "האם ממתינים כדי לקיים את מצות יבום באופן המהודר, והאם יבום או חליצה קודמים?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "c1236994340f9752badc137283bfdff0c1c174a590b80282dd83c74a03af2b6b",
+      "sources": [
+        {
+          "en": "Yevamot 39a",
+          "he": "יבמות ל״ט א",
+          "url": "https://www.sefaria.org/Yevamot_39a"
+        },
+        {
+          "en": "Yevamot 39b",
+          "he": "יבמות ל״ט ב",
+          "url": "https://www.sefaria.org/Yevamot_39b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-4": {
+      "en": {
+        "discuss": "How does Rabbi Elazar prove that juxtapositions carry law?",
+        "question": "When does the Gemara learn law from the juxtaposition of verses, and why is Deuteronomy treated differently?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מוכיח רבי אלעזר שסמוכים מן התורה?",
+        "question": "מתי לומדת הגמרא דין מסמיכות פסוקים, ומדוע משנה תורה שונה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "fc14bc69070e26febf7105df0c48e86042df30072b3ff2e4b218054f4d117baf",
+      "sources": [
+        {
+          "en": "Yevamot 4a",
+          "he": "יבמות ד׳ א",
+          "url": "https://www.sefaria.org/Yevamot_4a"
+        },
+        {
+          "en": "Yevamot 4b",
+          "he": "יבמות ד׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_4b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-40": {
+      "en": {
+        "discuss": "Why can the “two ways” for Abba Shaul not mean eating with or without appetite?",
+        "question": "Does eating without appetite count as eating, who inherits the brother after chalitza or yibum, and did the Sages extend secondary relations to a chalutza?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין \"תרי גווני\" לאבא שאול יכולים להיות לתאבון ואכילה גסה?",
+        "question": "האם אכילה גסה שמה אכילה, מי יורש את האח לאחר חליצה או ייבום, והאם גזרו שניות בחלוצה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "37f1c1c5072fe5ce68735660449fb33fb4dcecf78f828860fde203f3ac0408cb",
+      "sources": [
+        {
+          "en": "Yevamot 40a",
+          "he": "יבמות מ׳ א",
+          "url": "https://www.sefaria.org/Yevamot_40a"
+        },
+        {
+          "en": "Yevamot 40b",
+          "he": "יבמות מ׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_40b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-41": {
+      "en": {
+        "discuss": "Why is the chalutza’s sister forbidden only rabbinically?",
+        "question": "Why must a levirate widow wait three months before chalitza or yibum, and who supports her meanwhile?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אחות חלוצה אסורה רק מדברי סופרים?",
+        "question": "מדוע צריכה יבמה להמתין שלשה חדשים לפני חליצה או ייבום, ומי זן אותה בינתיים?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "6cd8643cd33ea00f8f9c891d744caa9e5dfe7cb2942887e3fdd540b0aff00876",
+      "sources": [
+        {
+          "en": "Yevamot 41a",
+          "he": "יבמות מ״א א",
+          "url": "https://www.sefaria.org/Yevamot_41a"
+        },
+        {
+          "en": "Yevamot 41b",
+          "he": "יבמות מ״א ב",
+          "url": "https://www.sefaria.org/Yevamot_41b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-5": {
+      "en": {
+        "discuss": "Why is rounding the head a weak source for overriding?",
+        "question": "How do the Rabbis derive that a positive command overrides a negative one, and could it override one carrying karet?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הקפת הראש אינה מקור מספיק לדחייה?",
+        "question": "כיצד לומדים חכמים שעשה דוחה לא תעשה, והאם ידחה לא תעשה שיש בו כרת?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "669a905738584ca34b8b63f3c5b19655b564a2c686fb36057af0b225ef70968a",
+      "sources": [
+        {
+          "en": "Yevamot 5a",
+          "he": "יבמות ה׳ א",
+          "url": "https://www.sefaria.org/Yevamot_5a"
+        },
+        {
+          "en": "Yevamot 5b",
+          "he": "יבמות ה׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_5b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-6": {
+      "en": {
+        "discuss": "Why does a parent’s command to transgress not override the Torah?",
+        "question": "Why does neither honoring parents nor building the Temple override Shabbat, and what does “fear of the Sanctuary” require?",
+        "reading": "Ben Yehoyada explains why fear is said of the Sanctuary but only “keeping” of Shabbat. One might not learn fear for Shabbat from the Sanctuary, for Shabbat shows no visible change from weekdays, as Turnus Rufus asked what makes this day different, while the Temple displayed open wonders, such as people standing crowded yet bowing with room; so one might have come to fear the place itself, and the verse teaches that one fears only Him who commanded it. Fear is not written of Shabbat, he suggests, lest one think the day itself is to be feared, as philosophers held it ruled by Saturn and unlucky, so the Torah wrote “keep,” for Israel who keep Shabbat need not fear it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין ציווי האב לעבור עבירה דוחה את התורה?",
+        "question": "מדוע אין כבוד אב ואם ובנין בית המקדש דוחים שבת, ומה מחייב מורא מקדש?",
+        "reading": "בן יהוידע מבאר מדוע נאמר מורא במקדש ובשבת רק שמירה. אין ללמוד מורא לשבת מן המקדש, כי בשבת אין שינוי נראה לעין משאר ימי החול, כמו ששאל טורנוסרופוס מה היום מיומים, ואילו בבית המקדש היו נסים גלויים, עומדים צפופים ומשתחוים רווחים; לכן היה עולה על הדעת שיתיירא אדם מן המקדש עצמו, וההיקש מלמד שאינו מתיירא אלא ממי שהזהיר עליו. ולא נאמר מורא בשבת, כדבריו, שלא יחשוב אדם שירא מן היום עצמו כדעת הפילוסופים שאמרו ששולט בו שבתאי ואין העסק מצליח בו, לכך נאמר בו שמירה, כי ישראל השומרים שבת אין להם מורא ממנו."
+      },
+      "revision": "557cf64d9e3070d0bc10c018860ba1496460a19e5ec1452e2e477045cb844a21",
+      "sources": [
+        {
+          "en": "Yevamot 6a",
+          "he": "יבמות ו׳ א",
+          "url": "https://www.sefaria.org/Yevamot_6a"
+        },
+        {
+          "en": "Yevamot 6b",
+          "he": "יבמות ו׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_6b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-7": {
+      "en": {
+        "discuss": "How does Rav Shimi bar Ashi read the baraita on execution and Shabbat?",
+        "question": "Why was “upon her” needed to forbid the wife’s sister in levirate marriage, and when does a permitted case open others?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מפרש רב שימי בר אשי את הברייתא במיתת בית דין ושבת?",
+        "question": "מדוע נצרך \"עליה\" לאסור אחות אשה ביבום, ומתי היתר אחד פותח היתר אחר?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "cc0aaf50a7e3468033d6a116004413ee78f84290873c0d3503addaa8af93cf35",
+      "sources": [
+        {
+          "en": "Yevamot 7a",
+          "he": "יבמות ז׳ א",
+          "url": "https://www.sefaria.org/Yevamot_7a"
+        },
+        {
+          "en": "Yevamot 7b",
+          "he": "יבמות ז׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_7b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-8": {
+      "en": {
+        "discuss": "Why did Ulla’s “since it was permitted” not cover every case?",
+        "question": "Why is the wife’s sister forbidden in levirate marriage, and what permits her rival outside the place of the mitzva?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לא כיסתה סברת \"הואיל ואישתרי\" של עולא כל מקרה?",
+        "question": "מדוע אסורה אחות אשה ביבום, ומה מתיר את צרתה שלא במקום מצוה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "e58bfce32185f455c1b487ee713fa7e4f7adaea26bca4199be044630eabe12e3",
+      "sources": [
+        {
+          "en": "Yevamot 8a",
+          "he": "יבמות ח׳ א",
+          "url": "https://www.sefaria.org/Yevamot_8a"
+        },
+        {
+          "en": "Yevamot 8b",
+          "he": "יבמות ח׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_8b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-9": {
+      "en": {
+        "discuss": "How does Rebbe derive the offerings for idolatry?",
+        "question": "How is the law of sin offerings for idolatry and other sins derived, and why does the mishnah count fifteen women?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד לומד רבי את הקרבנות על עבודה זרה?",
+        "question": "כיצד נלמדים דיני קרבנות על עבודה זרה ועל שאר מצות, ומדוע מנתה המשנה חמש עשרה נשים?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "8483352f3895bb1ca37af36e0ac8742554ec213c341668d6af651630c2d630cf",
+      "sources": [
+        {
+          "en": "Yevamot 9a",
+          "he": "יבמות ט׳ א",
+          "url": "https://www.sefaria.org/Yevamot_9a"
+        },
+        {
+          "en": "Yevamot 9b",
+          "he": "יבמות ט׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_9b"
         }
       ]
     },
