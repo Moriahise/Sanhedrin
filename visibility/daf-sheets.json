@@ -49905,6 +49905,162 @@
         }
       ]
     },
+    "cycle-15-yevamot-100": {
+      "en": {
+        "discuss": "Why are the woman and the slave not given teruma at the threshing floor?",
+        "question": "Why are women attended to first in distribution and in court, and how is a child of uncertain paternity treated?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין חולקין תרומה בגורן לאשה ולעבד?",
+        "question": "מדוע מקדימים אשה בחלוקה ובדין, וכיצד נדון ולד שאביו אינו ידוע בודאות?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "1f3b9a19ab6d81e2608628c28f4cede6c7e1590898ac6fdb8c09ba360f3591fa",
+      "sources": [
+        {
+          "en": "Yevamot 100a",
+          "he": "יבמות ק׳ א",
+          "url": "https://www.sefaria.org/Yevamot_100a"
+        },
+        {
+          "en": "Yevamot 100b",
+          "he": "יבמות ק׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_100b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-101": {
+      "en": {
+        "discuss": "Why is one who curses both fathers at once exempt according to one view?",
+        "question": "What kind of court is required for chalitza, and may a judge rely on a trusted person’s word in money matters?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המקלל את שני האבות בבת אחת פטור לדעה אחת?",
+        "question": "איזה בית דין נצרך לחליצה, והאם רשאי דיין לסמוך על דברי אדם נאמן בדיני ממונות?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "3efd8a8cc90b88911b60daa73e4c72b08c881f50d3d13f26a4586d269fe1ec70",
+      "sources": [
+        {
+          "en": "Yevamot 101a",
+          "he": "יבמות ק״א א",
+          "url": "https://www.sefaria.org/Yevamot_101a"
+        },
+        {
+          "en": "Yevamot 101b",
+          "he": "יבמות ק״א ב",
+          "url": "https://www.sefaria.org/Yevamot_101b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-102": {
+      "en": {
+        "discuss": "Why must both parents of the levir be Israelites?",
+        "question": "What counts as a shoe for chalitza and for Yom Kippur, and how far does established custom carry weight?",
+        "reading": "Ben Yehoyada explains why chalitza requires that both father and mother be Israelites: “his name shall be called in Israel” could have said “called Israel,” so the extra letter reads as Israel from both sides. Unlike “in Yitzḥak,” which teaches only part of Yitzḥak, here no shorter phrasing was possible, so the word must teach completeness. On “and He will strengthen your bones,” the highest of blessings, he explains that skin, flesh, sinews and bones correspond to ascending worlds, the bones to the highest; therefore the merits of the righteous are engraved on their bones, as “all my bones shall say,” and Yosef is called by his bones. The essence: what is deepest and most enduring in a person carries his true identity and his merits."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צריך שיהיו אביו ואמו של היבם מישראל?",
+        "question": "מהו מנעל לענין חליצה ולענין יום הכפורים, ועד כמה יש משקל למנהג שנהגו?",
+        "reading": "בן יהוידע מבאר מדוע בחליצה בעינן אביו ואמו מישראל: \"ונקרא שמו בישראל\" היה יכול לומר \"ישראל\", ולכן נדרש שיהיה ישראל משני צדדים. ושונה מ\"ביצחק\", שנדרש \"ולא כל יצחק\", כי כאן לא היה אפשר לומר בקיצור אחר, ובעל כרחו בא ללמד שלימות. ועל \"ועצמותיך יחליץ\", מעולה שבברכות, הוא מבאר שעור, בשר, גידים ועצמות כנגד העולמות, והעצמות כנגד העליון שבהם; לכן זכויות הצדיקים חקוקות על עצמותיהם, כמו שנאמר \"כל עצמותי תאמרנה\", ויוסף נקרא בשם עצמותיו. העיקר: מה שעמוק ומתמיד באדם נושא את זהותו האמיתית ואת זכויותיו."
+      },
+      "revision": "2dca13e3502d2e994f366038e30e030cce769c1e08e78e5c47db5d8350867297",
+      "sources": [
+        {
+          "en": "Yevamot 102a",
+          "he": "יבמות ק״ב א",
+          "url": "https://www.sefaria.org/Yevamot_102a"
+        },
+        {
+          "en": "Yevamot 102b",
+          "he": "יבמות ק״ב ב",
+          "url": "https://www.sefaria.org/Yevamot_102b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-103": {
+      "en": {
+        "discuss": "How do Abaye and Rava reconcile the amputee’s support with the cloth sock?",
+        "question": "What counts as the foot and the shoe in chalitza, and why is the favor of the wicked harmful to the righteous?",
+        "reading": "Ben Yehoyada addresses the apparent contradiction between the Gemara’s statement about Sisera and the midrash in which God testifies that “that wicked one did not touch her.” Following the Arizal, he explains that Sisera drew immense power from a spiritual source of severity, which is why “the stars fought from their courses” against him; Yael’s act broke that power at its root, and in the inner sense she remained untouched by his will. The essence: the Gemara’s words, read in their depth, speak of the subduing of evil’s strength, while the midrash affirms the purity of the one through whom deliverance came. This passage is given briefly and in neutral terms."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מיישבים אביי ורבא את קב הקיטע עם אנפיליא של בגד?",
+        "question": "מה נחשב רגל ומנעל בחליצה, ומדוע טובתן של רשעים רעה אצל צדיקים?",
+        "reading": "בן יהוידע עוסק בסתירה לכאורה בין דברי הגמרא על סיסרא לבין המדרש שבו הקב\"ה מעיד \"שלא נגע בה אותו רשע\". על פי האר\"י ז\"ל הוא מבאר שסיסרא ינק כח עצום ממקור של גבורות, ולכן \"הכוכבים ממסלותם נלחמו\" בו; מעשה יעל שבר את הכח הזה בשרשו, ובפנימיות נשארה נקיה מרצונו. העיקר: דברי הגמרא, בעומקם, מדברים על הכנעת כח הרע, והמדרש מעיד על טהרת מי שעל ידה באה הישועה. הדברים מובאים כאן בקצרה ובלשון נקיה."
+      },
+      "revision": "1ed7d54d633b1c576acc865a7747e44f64973d75fca54566e4822abc4260ae60",
+      "sources": [
+        {
+          "en": "Yevamot 103a",
+          "he": "יבמות ק״ג א",
+          "url": "https://www.sefaria.org/Yevamot_103a"
+        },
+        {
+          "en": "Yevamot 103b",
+          "he": "יבמות ק״ג ב",
+          "url": "https://www.sefaria.org/Yevamot_103b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-104": {
+      "en": {
+        "discuss": "Why is the elder’s honorary shoe invalid for chalitza?",
+        "question": "Must chalitza be done on the right foot, also for one who is left-footed, and which parts of the rite are indispensable?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מנעל הזקן העשוי לכבודו פסול לחליצה?",
+        "question": "האם חליצה צריכה להיות ברגל ימין, גם אצל מי שהוא שולט בשמאלו, ואילו חלקים במצוה מעכבים?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "1ee0c7fc055a38d1d4476e464d18e1bd46b6addbd13a7a8fdae6edcec2faf167",
+      "sources": [
+        {
+          "en": "Yevamot 104a",
+          "he": "יבמות ק״ד א",
+          "url": "https://www.sefaria.org/Yevamot_104a"
+        },
+        {
+          "en": "Yevamot 104b",
+          "he": "יבמות ק״ד ב",
+          "url": "https://www.sefaria.org/Yevamot_104b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-105": {
+      "en": {
+        "discuss": "Why may a widow who already spat not spit again?",
+        "question": "What can atone for a decree upon a family, and is Torah study alone enough or must one turn to acts of kindness?",
+        "reading": "Ben Yehoyada explains why Rabba, who engaged in Torah, lived forty years and Abaye, who engaged in Torah and kindness, lived sixty: as descendants of Eli they were decreed eighteen years; Torah, linked to the letter vav whose full spelling equals twenty-two, added twenty-two years, while kindness, which repairs the two letters heh, added twenty more. On “one who prays should set his eyes below and his heart above,” he reads it as longing like silver, kesef, below the letters of the eye, and humility, akh, above the letters of the heart, so that the prayer is heartfelt and humble. On Avdan, he explains that Avdan rebuked Rabbi Yishmael son of Rabbi Yosei because of his past service to the authorities, and was punished threefold for slighting the honor of his Torah, his righteousness and his father; Rebbe had meant to rebuke him privately. The essence: kindness joined to Torah lengthens life, true prayer joins longing with humility, and a scholar’s honor must be guarded."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין יבמה שרקקה רוקקת שנית?",
+        "question": "מה מכפר על גזר דין של משפחה, והאם די בתלמוד תורה או שצריך לפנות גם לגמילות חסדים?",
+        "reading": "בן יהוידע מבאר מדוע רבה שעסק בתורה חי ארבעים שנה ואביי שעסק בתורה ובגמילות חסדים חי שישים: מבית עלי היו, שנגזר עליהם שמונה עשרה שנה; התורה, בסוד הוי\"ו שבמילואה כ\"ב, הוסיפה כ\"ב שנים, וגמילות חסדים המתקנת את שתי ההי\"ן הוסיפה עוד עשרים. ועל \"המתפלל צריך שיתן עיניו למטה ולבו למעלה\" הוא דורש: למטה מאותיות עין, כסף, לשון כיסופין, ולמעלה מאותיות לב, אך, לשון מיעוט וענוה, שתהא התפלה בחשק ובענוה. ועל אבדן הוא מבאר שקנתר את רבי ישמעאל ברבי יוסי משום עבודתו לפנים בשביל המלכות, ולקה בשלשה עונשים על שנגע בכבוד תורתו, צדקתו ואביו; ורבי רצה להוכיחו בינו לבינו. העיקר: גמילות חסדים עם תורה מאריכה ימים, תפלה אמיתית מחברת כיסופין וענוה, וכבוד תלמיד חכם צריך שמירה."
+      },
+      "revision": "4b4552a746b20db32e426ad8e2b1758d6110177157fdcf46f49b9b52bae5b7ab",
+      "sources": [
+        {
+          "en": "Yevamot 105a",
+          "he": "יבמות ק״ה א",
+          "url": "https://www.sefaria.org/Yevamot_105a"
+        },
+        {
+          "en": "Yevamot 105b",
+          "he": "יבמות ק״ה ב",
+          "url": "https://www.sefaria.org/Yevamot_105b"
+        }
+      ]
+    },
     "cycle-15-yevamot-11": {
       "en": {
         "discuss": "How do Rav Ashi and Ravina each explain the baraita on the chalutza?",
@@ -50789,6 +50945,214 @@
         }
       ]
     },
+    "cycle-15-yevamot-42": {
+      "en": {
+        "discuss": "How does Rava’s a fortiori count three months from the husband’s death?",
+        "question": "Why must every woman wait three months before remarrying, and from when are they counted?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מונה הקל וחומר של רבא שלשה חדשים משעת מיתת הבעל?",
+        "question": "מדוע צריכה כל אשה להמתין שלשה חדשים לפני שתינשא שוב, ומאימתי הם נמנים?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "f299c2ccbc04b8232258592f21f5b7ef71d5e1120b3f972f409d56822f4550f6",
+      "sources": [
+        {
+          "en": "Yevamot 42a",
+          "he": "יבמות מ״ב א",
+          "url": "https://www.sefaria.org/Yevamot_42a"
+        },
+        {
+          "en": "Yevamot 42b",
+          "he": "יבמות מ״ב ב",
+          "url": "https://www.sefaria.org/Yevamot_42b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-43": {
+      "en": {
+        "discuss": "Why is the mishnah of the comb “not a mishnah”?",
+        "question": "When may a woman be betrothed within three months, and does mourning forbid betrothal?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע משנת המסרק \"אינה משנה\"?",
+        "question": "מתי רשאית אשה להתארס בתוך שלשה חדשים, והאם האבילות אוסרת אירוסין?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "c44c267c4b8eac72fcf0ab10f81c3cc4c1541419432b9fbcdddf3d28227e1bd9",
+      "sources": [
+        {
+          "en": "Yevamot 43a",
+          "he": "יבמות מ״ג א",
+          "url": "https://www.sefaria.org/Yevamot_43a"
+        },
+        {
+          "en": "Yevamot 43b",
+          "he": "יבמות מ״ג ב",
+          "url": "https://www.sefaria.org/Yevamot_43b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-44": {
+      "en": {
+        "discuss": "What advice do the elders give the levir?",
+        "question": "May one levir take all four widows, and what is the status of children from relationships that are forbidden or invalid?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "איזו עצה משיאים הזקנים ליבם?",
+        "question": "האם רשאי יבם אחד לייבם את כל ארבע הנשים, ומה מעמדם של ילדים מקשרים אסורים או שאין בהם קידושין?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "fc8cf5c499c0a3abbc8cea41c0d4ba3ec928427047b6e88219e5aad595147963",
+      "sources": [
+        {
+          "en": "Yevamot 44a",
+          "he": "יבמות מ״ד א",
+          "url": "https://www.sefaria.org/Yevamot_44a"
+        },
+        {
+          "en": "Yevamot 44b",
+          "he": "יבמות מ״ד ב",
+          "url": "https://www.sefaria.org/Yevamot_44b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-45": {
+      "en": {
+        "discuss": "Why does Shimon HaTemani treat a gentile or slave like karet relations?",
+        "question": "Is the child of a Jewish mother and a non-Jewish or slave father fit, and what immersion counts for conversion?",
+        "reading": "Ben Yehoyada explains Shimi bar Ḥiyya’s proverb, “a camel in Media dances on a kav”: the camel, with one sign of purity and one of impurity, stands for the man of mixed descent; the kav, a vessel, stands for Rav’s daughter, for a woman is called a vessel; and Media for Rav. He then asks why the man died after Rav looked at him, since even Shimi agreed Rav could give his daughter. He answers that this ruling, that the child is fit, was still unsteady then, and Rav strengthened it by ruling it in practice; had the man kept pressing, people would have attributed Rav’s refusal to doubt about the ruling and weakened it, so Heaven decreed an end to the matter, to protect the ruling."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דן שמעון התימני עובד כוכבים ועבד כחייבי כריתות?",
+        "question": "האם ולד מאם ישראלית ואב עובד כוכבים או עבד כשר, ואיזו טבילה נחשבת לגרות?",
+        "reading": "בן יהוידע מבאר את משלו של שימי בר חייא, \"גמלא במדי אקבא רקדא\": הגמל, שיש בו סימן טהרה אחד וסימן טומאה אחד, משל לאיש שנולד מנכרי ובת ישראל; הקב, כלי, משל לבתו של רב, שהאשה נקראת כלי; ומדי משל לרב. ושואל מדוע מת האיש כשנתן בו רב עיניו, והלא גם רב שימי הסכים שיתן לו רב את בתו. ומשיב שהלכה זו שהולד כשר היתה רופפת בימים ההם, ורב חיזק אותה בהוראה למעשה; ואילו היה ממשיך להפציר, היו תולים את מניעת רב בספק בהלכה ונחלש כוחה של ההוראה, לכן נגזר מן השמים לבטל את הדבר כדי לשמור על ההוראה."
+      },
+      "revision": "bf9b7bfc9400add7e0fa3266771717430153efad3a7befc28b07d019dba01f29",
+      "sources": [
+        {
+          "en": "Yevamot 45a",
+          "he": "יבמות מ״ה א",
+          "url": "https://www.sefaria.org/Yevamot_45a"
+        },
+        {
+          "en": "Yevamot 45b",
+          "he": "יבמות מ״ה ב",
+          "url": "https://www.sefaria.org/Yevamot_45b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-46": {
+      "en": {
+        "discuss": "How did Ravina and Rav Aḥa make sure Minyamin did not immerse for freedom?",
+        "question": "What makes a convert, circumcision, immersion or both, and how is a slave’s immersion for freedom treated?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד הבטיחו רבינא ורב אחא שמנימין לא יטבול לשם בן חורין?",
+        "question": "מה עושה גר, מילה, טבילה או שתיהן, וכיצד נדונה טבילת עבד לשם בן חורין?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "58c439359be4f7918d58192f3789932f7db8ac05ec0ef99b89b274d79ffec417",
+      "sources": [
+        {
+          "en": "Yevamot 46a",
+          "he": "יבמות מ״ו א",
+          "url": "https://www.sefaria.org/Yevamot_46a"
+        },
+        {
+          "en": "Yevamot 46b",
+          "he": "יבמות מ״ו ב",
+          "url": "https://www.sefaria.org/Yevamot_46b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-47": {
+      "en": {
+        "discuss": "Why may a convert in the Land of Israel also be accepted?",
+        "question": "How is a prospective convert received and taught, and what must he accept?",
+        "reading": "Ben Yehoyada explains the four words the Sages tell a convert: Israel are “afflicted,” weak like the sick; “pushed,” driven from their Land and inheritance; “bowed,” bent by poverty; “torn,” by the nations, while sufferings come from Heaven, “only you have I known.” On Ruth’s answers he asks why Naomi began with the Shabbat boundary, a lesser prohibition: because labor is wholly forbidden and easy to guard, whereas walking is permitted up to a limit and so easier to stumble in. Ruth answered the 613 commandments with “your people are my people,” knowing not every commandment applies to each person, yet each is bound for all through mutual responsibility. On idolatry, Naomi meant even benefit from images she still held. And on burial, Naomi was not satisfied when Ruth trusted herself never to incur a court death, so Ruth accepted in advance burial in the court’s graves should she sin, like the student who, unlike his overconfident friend, accepted the heat of Gehinnom if his sins so caused."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מקבלים גר אף בארץ ישראל?",
+        "question": "כיצד מקבלים ומלמדים את הבא להתגייר, ומה עליו לקבל?",
+        "reading": "בן יהוידע מבאר את ארבע המלים שאומרים לגר: ישראל \"דוויים\", חלשים כחולים; \"דחופים\", שנדחפו מארצם ומנחלתם; \"סחופים\", כפופים מצד העניות; \"מטורפים\", מצד האומות, ויסורין באים עליהם מן השמים, \"רק אתכם ידעתי\". בתשובות רות הוא שואל מדוע פתחה נעמי בתחום שבת, איסור קל יותר: כי מלאכה אסורה לגמרי וקל להישמר ממנה, אבל ההילוך מותר עד גבול, ולכן קרוב יותר למכשול. על תרי\"ג מצות השיבה רות \"עמך עמי\", כי ידעה שלא כל המצות שייכות בכל אדם, אבל כל אחד מתחייב בכולן מדין ערבות. בעבודה זרה כוונה נעמי אף לאיסור הנאה מצלמים שבידה. ובקבורה לא ערבה לנעמי תשובת רות שבטחה בעצמה שלא תבוא לידי מיתת בית דין, לכן קיבלה רות מעכשיו להיקבר בקברי בית דין אם תחטא, כתלמיד שקיבל על עצמו חום גיהנם אם יגרמו עונותיו, שלא כחבירו שבטח בצדקתו."
+      },
+      "revision": "b50e9e226d7f232fb574c04e591892c2b7967deae896b3bc3a01e2f10f34e687",
+      "sources": [
+        {
+          "en": "Yevamot 47a",
+          "he": "יבמות מ״ז א",
+          "url": "https://www.sefaria.org/Yevamot_47a"
+        },
+        {
+          "en": "Yevamot 47b",
+          "he": "יבמות מ״ז ב",
+          "url": "https://www.sefaria.org/Yevamot_47b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-48": {
+      "en": {
+        "discuss": "How does Rava explain Rabbi Shimon ben Elazar on circumcising a slave?",
+        "question": "Must a slave accept the commandments, may an uncircumcised slave be kept, and why do converts suffer?",
+        "reading": "Ben Yehoyada asks why Rabbi Eliezer said the captive woman should “cut,” since the aim is to make her unattractive; following Rashi, it refers to her nails, and he explains that growing nails are a hold for forces of impurity, while the goal is to draw her near to holiness, so Rabbi Eliezer would not read “make” as growing. On why converts suffer for not keeping the seven Noahide laws, he asks: testing converts made sense when Israel was strong and one might convert for gain, but why now, when Israel is downtrodden and converts surely come out of love? His son Rabbi Yaakov answered that the Gemara gives one reason, and there is a plain second reason as well, to test them and see whether they will rebel."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מבאר רבא את רבי שמעון בן אלעזר במילת עבד?",
+        "question": "האם צריך עבד לקבל עליו מצות, האם מקיימין עבד ערל, ומדוע גרים מעונים?",
+        "reading": "בן יהוידע שואל מדוע אמר רבי אליעזר \"תקוץ\", והלא צריך לנוולה; ועל פי רש\"י הדבר אמור בצפרנים, ומבאר שבגידול הצפרנים יש אחיזה לכחות הטומאה, ואנו רוצים לקרבה אל הקדושה, לכן לא ניחא לרבי אליעזר לפרש \"ועשתה\" לשון גידול. בשאלה מדוע גרים מעונים מפני שלא קיימו שבע מצות בני נח, הוא שואל: בזמן שיד ישראל תקיפה היה צורך לנסות את הגרים אם באו בשביל פניה, אבל עתה שישראל דווים וסחופים, פשיטא שבאים מאהבת הדת. ובנו רבי יעקב השיב שהגמרא נוקטת טעם אחד, ויש עוד טעם פשוט, כדי לבחון אותם אם יבעטו או לא."
+      },
+      "revision": "481565110e2a41bbe227b5c4fe7513ce4890c9199326847f2dfd195310139f74",
+      "sources": [
+        {
+          "en": "Yevamot 48a",
+          "he": "יבמות מ״ח א",
+          "url": "https://www.sefaria.org/Yevamot_48a"
+        },
+        {
+          "en": "Yevamot 48b",
+          "he": "יבמות מ״ח ב",
+          "url": "https://www.sefaria.org/Yevamot_48b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-49": {
+      "en": {
+        "discuss": "On what verse does Rabbi Akiva base his definition of a mamzer?",
+        "question": "From which relations does a mamzer come, and what did Shimon ben Azzai find in the scroll of lineage in Jerusalem?",
+        "reading": "Ben Yehoyada explains that Yeshayahu was swallowed specifically by a cedar because the righteous are likened to the cedar, and finds in the full spelling of “erez” the numerical value of “the mouth of Yeshayahu,” hinting that his words caused it. Following the Yerushalmi, the fringe of his garment stayed outside the tree and revealed him; he links this to the teaching that the fringes show Israel are called children even when they stray, which is why Yeshayahu was held to account for calling them “a people of unclean lips.” He adds that Yeshayahu died naturally when the saw reached his mouth, and that by the Arizal Yeshayahu thought he had seen the clear lens but had not erred, which also answers why Menashe did not challenge the elders’ vision at Sinai. Finally, “the ten days between Rosh Hashana and Yom Kippur” hints, by numerical value, at the difference between the two names. This is summarized briefly."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "על איזה כתוב מבסס רבי עקיבא את הגדרת הממזר?",
+        "question": "מאילו ביאות בא ממזר, ומה מצא שמעון בן עזאי במגלת יוחסין בירושלים?",
+        "reading": "בן יהוידע מבאר שישעיהו נבלע דוקא בארז, כי הצדיק נמשל לארז, ומוצא במילוי \"ארז\" את מספר \"פה ישעיה\", לרמוז שפיו גרם לו. על פי הירושלמי נשארה ציצית בגדו מחוץ לארז וגילתה אותו, וקושר זאת לכך שהציציות מורות שישראל נקראים בנים אף כשאינם עושים רצונו של מקום, ולכן נענש ישעיהו על שאמר עליהם \"עם טמא שפתים\". עוד הוא מוסיף שכשהגיע המסור לפיו נח נפשו כדרך כל הארץ, ושעל פי האר\"י חשב ישעיהו שראה באספקלריא המאירה ולא טעה, ובזה מתורץ מדוע לא הקשה מנשה מראיית הזקנים בסיני. ולבסוף, \"עשרה ימים שבין ראש השנה ליום הכפורים\" רומז במספר להפרש שבין שני השמות. הדברים מובאים כאן בקצרה."
+      },
+      "revision": "fdac2318b3669630adb49fce7b2c10b01df55bd291ed26557cbeb56baa748c99",
+      "sources": [
+        {
+          "en": "Yevamot 49a",
+          "he": "יבמות מ״ט א",
+          "url": "https://www.sefaria.org/Yevamot_49a"
+        },
+        {
+          "en": "Yevamot 49b",
+          "he": "יבמות מ״ט ב",
+          "url": "https://www.sefaria.org/Yevamot_49b"
+        }
+      ]
+    },
     "cycle-15-yevamot-5": {
       "en": {
         "discuss": "Why is rounding the head a weak source for overriding?",
@@ -50812,6 +51176,266 @@
           "en": "Yevamot 5b",
           "he": "יבמות ה׳ ב",
           "url": "https://www.sefaria.org/Yevamot_5b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-50": {
+      "en": {
+        "discuss": "How does Rabbi Akiva prove that Ḥizkiyahu’s years came “from his own”?",
+        "question": "Does a second get or betrothal statement work on a levirate widow, and what follows an invalid chalitza or union?",
+        "reading": "Ben Yehoyada asks why Rabbi Akiva said Ḥizkiyahu’s years were added “from his own” and not from others, as in the story of Miriam in Ḥagiga. There, he notes, years are added only to a scholar who forgoes his due, and Ḥizkiyahu stood on strict justice, insisting the prophet come to him, so he could not claim that; moreover a great righteous king would not receive life from ordinary people. On “I will fill the number of your days,” the two generations, he explains that over a lifetime a person sees two generations, the elders in youth and the young in old age."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מוכיח רבי עקיבא שנוספו לחזקיהו שנים \"משלו\"?",
+        "question": "האם יש גט אחר גט ומאמר אחר מאמר ביבמה, ומה יש לאחר חליצה או ביאה פסולה?",
+        "reading": "בן יהוידע שואל מדוע אמר רבי עקיבא שנוספו לחזקיהו שנים \"משלו\" ולא משל אחרים, כמעשה מרים בחגיגה. שם, כדבריו, מוסיפין רק לתלמיד חכם המעביר על מדותיו, וחזקיהו הלך על קו הדין ואמר יבוא ישעיהו אצלי, לכן לא היה אפשר לומר כן; ועוד, מלך וצדיק גדול אינו מקבל חיים מבני אדם פשוטים. ב\"את מספר ימיך אמלא\", אלו שני דורות, הוא מבאר שבשנות חייו רואה האדם שני דורות, בתחלת ימיו דור הזקנים ובסוף ימיו דור הבחורים."
+      },
+      "revision": "4e973f4ce0928a5f1744f69a74507b325e2a75f2823a42bcdd6f7efd009fff39",
+      "sources": [
+        {
+          "en": "Yevamot 50a",
+          "he": "יבמות נ׳ א",
+          "url": "https://www.sefaria.org/Yevamot_50a"
+        },
+        {
+          "en": "Yevamot 50b",
+          "he": "יבמות נ׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_50b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-51": {
+      "en": {
+        "discuss": "Why does Abaye reject Rava’s explanation of Rabban Gamliel?",
+        "question": "Why does Rabban Gamliel hold that a second get or statement has no effect, and who holds that a levirate statement acquires fully?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דוחה אביי את פירושו של רבא לרבן גמליאל?",
+        "question": "מדוע סובר רבן גמליאל שאין גט אחר גט ומאמר אחר מאמר, ומי סובר שמאמר קונה קנין גמור?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "64c458b1a55f468296d74098cb459a0a921894345364dd2028fe4be9d2709a5d",
+      "sources": [
+        {
+          "en": "Yevamot 51a",
+          "he": "יבמות נ״א א",
+          "url": "https://www.sefaria.org/Yevamot_51a"
+        },
+        {
+          "en": "Yevamot 51b",
+          "he": "יבמות נ״א ב",
+          "url": "https://www.sefaria.org/Yevamot_51b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-52": {
+      "en": {
+        "discuss": "What is the proper order of levirate marriage, according to Rav Huna?",
+        "question": "How should a levirate marriage properly begin, and for what conduct did Rav impose lashes of discipline?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהו סדר המצוה ביבום לדברי רב הונא?",
+        "question": "כיצד מצוה להתחיל את הייבום, ועל אילו מעשים הלקה רב מכת מרדות?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "c4b638ac912e512cb4b00c7a2a97d6dfd0f26d84d1dfc8fd3ac2787e407b784a",
+      "sources": [
+        {
+          "en": "Yevamot 52a",
+          "he": "יבמות נ״ב א",
+          "url": "https://www.sefaria.org/Yevamot_52a"
+        },
+        {
+          "en": "Yevamot 52b",
+          "he": "יבמות נ״ב ב",
+          "url": "https://www.sefaria.org/Yevamot_52b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-53": {
+      "en": {
+        "discuss": "How do Rav Sherabya, Rav Ashi and Ravina explain the dispute of Rebbe and the Sages?",
+        "question": "Does the levirate union acquire even without intent for the mitzva, and why do the cases of the previous chapter take the form they do?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מבארים רב שרביא, רב אשי ורבינא את מחלוקת רבי וחכמים?",
+        "question": "האם ביאת היבם קונה אף בלי כוונה למצוה, ומדוע נשנו מקרי הפרק הקודם כפי שנשנו?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "57260c195b94afb5b1ec263c70df815c12757a3959f57aecd54dde3580104ecf",
+      "sources": [
+        {
+          "en": "Yevamot 53a",
+          "he": "יבמות נ״ג א",
+          "url": "https://www.sefaria.org/Yevamot_53a"
+        },
+        {
+          "en": "Yevamot 53b",
+          "he": "יבמות נ״ג ב",
+          "url": "https://www.sefaria.org/Yevamot_53b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-54": {
+      "en": {
+        "discuss": "Why does one who fell from a roof not acquire his levirate widow?",
+        "question": "Which levirate unions acquire without intent, and how does the Torah define the beginning of a forbidden union?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין הנופל מן הגג קונה את יבמתו?",
+        "question": "אילו ביאות יבום קונות בלי כוונה, וכיצד מגדירה התורה את תחילת הביאה האסורה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "6f862882f917d6b21eea13dc614c9b15389e2603ce3e59c7ad0134bc2a825572",
+      "sources": [
+        {
+          "en": "Yevamot 54a",
+          "he": "יבמות נ״ד א",
+          "url": "https://www.sefaria.org/Yevamot_54a"
+        },
+        {
+          "en": "Yevamot 54b",
+          "he": "יבמות נ״ד ב",
+          "url": "https://www.sefaria.org/Yevamot_54b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-55": {
+      "en": {
+        "discuss": "Why is the wife’s sister derived from the brother’s wife?",
+        "question": "How are the relations on both sides derived, and does a wife remain her husband’s kin after death?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נלמדת אחות אשה מאשת אח?",
+        "question": "כיצד נלמדות הקרובות משני הצדדים, והאם האשה נשארת שארו של בעלה לאחר מיתה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "98a748086e744e0eb512d831f23cb367b6bcdc60124a3992b236d189cc77e1d2",
+      "sources": [
+        {
+          "en": "Yevamot 55a",
+          "he": "יבמות נ״ה א",
+          "url": "https://www.sefaria.org/Yevamot_55a"
+        },
+        {
+          "en": "Yevamot 55b",
+          "he": "יבמות נ״ה ב",
+          "url": "https://www.sefaria.org/Yevamot_55b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-56": {
+      "en": {
+        "discuss": "What do Rav and Shmuel dispute about the levir’s acquisition?",
+        "question": "What does the levirate union acquire, and when do forbidden marriage or coerced relations disqualify a woman from teruma or priesthood?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה נחלקו רב ושמואל בקנין היבם?",
+        "question": "מה קונה ביאת היבם, ומתי פוסלים נישואי עבירה או ביאת אונס את האשה מתרומה ומכהונה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "8464166cb246f405d7854a68f92e4538e0c6b69bba7f334b861c80090b90f758",
+      "sources": [
+        {
+          "en": "Yevamot 56a",
+          "he": "יבמות נ״ו א",
+          "url": "https://www.sefaria.org/Yevamot_56a"
+        },
+        {
+          "en": "Yevamot 56b",
+          "he": "יבמות נ״ו ב",
+          "url": "https://www.sefaria.org/Yevamot_56b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-57": {
+      "en": {
+        "discuss": "How do Abaye and Rava explain how a petzua daka priest grants teruma?",
+        "question": "May a priest who is a petzua daka grant teruma to his wife, and does the wedding canopy apply to women disqualified from him?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מבארים אביי ורבא כיצד מאכיל כהן פצוע דכא בתרומה?",
+        "question": "האם כהן פצוע דכא מאכיל את אשתו בתרומה, והאם יש חופה לפסולות?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "766af3ee4f9a98f71dbee6c77a321ecab1c45aaf0e8c1e6ba31e2f29f0218dcc",
+      "sources": [
+        {
+          "en": "Yevamot 57a",
+          "he": "יבמות נ״ז א",
+          "url": "https://www.sefaria.org/Yevamot_57a"
+        },
+        {
+          "en": "Yevamot 57b",
+          "he": "יבמות נ״ז ב",
+          "url": "https://www.sefaria.org/Yevamot_57b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-58": {
+      "en": {
+        "discuss": "How does Rabbi Yishmael son of Rabbi Yoḥanan ben Beroka link canopy and union?",
+        "question": "Does the wedding canopy alone have legal force for disqualified women, and may a levirate widow with a statement eat teruma?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד קושר רבי ישמעאל בנו של רבי יוחנן בן ברוקה בין חופה לביאה?",
+        "question": "האם יש תוקף לחופה לבדה בפסולות, והאם אוכלת בתרומה יבמה שעשה בה מאמר?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "5abfcbaf409d82e1c9f8eef7a51b3a93ec71b5199efcdbf6c75ee2f607b3c363",
+      "sources": [
+        {
+          "en": "Yevamot 58a",
+          "he": "יבמות נ״ח א",
+          "url": "https://www.sefaria.org/Yevamot_58a"
+        },
+        {
+          "en": "Yevamot 58b",
+          "he": "יבמות נ״ח ב",
+          "url": "https://www.sefaria.org/Yevamot_58b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-59": {
+      "en": {
+        "discuss": "What did Rabbi Ḥiyya bar Yosef ask Shmuel?",
+        "question": "Whom may a high priest marry, and what disqualifies a woman from marrying him?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה שאל רבי חייא בר יוסף את שמואל?",
+        "question": "את מי רשאי כהן גדול לישא, ומה פוסל אשה מלהינשא לו?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "328838d4a65e061fab917c332c2b65c9f208eb71f058416ea4cccf2bb0659497",
+      "sources": [
+        {
+          "en": "Yevamot 59a",
+          "he": "יבמות נ״ט א",
+          "url": "https://www.sefaria.org/Yevamot_59a"
+        },
+        {
+          "en": "Yevamot 59b",
+          "he": "יבמות נ״ט ב",
+          "url": "https://www.sefaria.org/Yevamot_59b"
         }
       ]
     },
@@ -50841,6 +51465,266 @@
         }
       ]
     },
+    "cycle-15-yevamot-60": {
+      "en": {
+        "discuss": "How does Rav Ashi explain the dispute about a profaned child?",
+        "question": "When does a priest become impure for his sister, and may a priest marry a girl who converted when very young?",
+        "reading": "Ben Yehoyada comments on the episode of Midian and the tzitz. He reads Rav Naḥman’s “a sign of sin is dropsy” as fitting the sin that blemishes the attribute called “Yosef HaTzaddik,” whose number, 365, equals that of the illness, and explains that the tzitz, inscribed “holy to the Lord,” was used because wherever there is a fence against sin there is holiness. Comparing it with the test of wine, he notes that “wine” equals “secret” in number, yet the holy tzitz, given to Israel “for favor,” reveals hidden matters more than wine does; and he reads “your love is better than wine” as the tzitz bringing love between Israel and their Father in Heaven. The details are summarized briefly."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מבאר רב אשי את המחלוקת בולד חלל?",
+        "question": "מתי מטמא כהן לאחותו, והאם רשאי כהן לישא גיורת שנתגיירה בקטנותה?",
+        "reading": "בן יהוידע מעיר על מעשה מדין והציץ. הוא מפרש \"סימן לעבירה הדרוקן\" של רב נחמן כמתאים לעבירה הפוגמת ביסוד הנקרא \"יוסף הצדיק\", שמספרו שס\"ה כמספר \"הדרוקן\", ומבאר שהעבירום לפני הציץ שכתוב עליו \"קודש לה'\", כי כל מקום שיש גדר ערוה יש קדושה. ובהשוואה למבחן היין הוא מעיר ש\"יין\" במספר \"סוד\", אך הציץ הקדוש שניתן לישראל \"לרצון\" מברר הסתומות יותר מן היין; ובזה מפרש \"כי טובים דודיך מיין\", שהציץ משים אהבה בין ישראל לאביהם שבשמים. הפרטים מובאים כאן בקצרה."
+      },
+      "revision": "b883c1ab26c6982c004e62ce276fa836c30821de28ebc1a66a87dfaede1cbbcc",
+      "sources": [
+        {
+          "en": "Yevamot 60a",
+          "he": "יבמות ס׳ א",
+          "url": "https://www.sefaria.org/Yevamot_60a"
+        },
+        {
+          "en": "Yevamot 60b",
+          "he": "יבמות ס׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_60b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-61": {
+      "en": {
+        "discuss": "How does Ravina limit Rabbi Shimon ben Yoḥai’s ruling on graves?",
+        "question": "Do the graves of idolaters convey impurity in a tent, whom may a priest marry, and when has one fulfilled the duty of procreation?",
+        "reading": "Ben Yehoyada asks, following Tosafot, why Israel are called “adam” and the nations “ha-adam.” In “adam,” he explains, the aleph is one, the mem is the thirteenth letter, equal to “eḥad,” and the dalet in the middle hints at the four elements clothing the soul, so the word signals unity, while the added heh in “ha-adam” is a letter split in two and without a partner among the units, hinting at division. Israel, 541, equals twelve tribes times “adam,” 540, plus one, “one nation in the land.” On “it is not good for man to be alone” even for one with children, he explains the reason is “a helper against him,” to keep him from improper thoughts, and “ha-adam” refers to mankind generally. On Beit Shammai’s view, he offers a hint from the divine name shared between husband and wife, completed by son and daughter."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מגביל רבינא את פסקו של רבי שמעון בן יוחי בקברים?",
+        "question": "האם קברי עובדי כוכבים מטמאין באהל, את מי רשאי כהן לישא, ומתי קיים אדם פריה ורביה?",
+        "reading": "בן יהוידע שואל, בעקבות התוספות, מדוע ישראל נקראים \"אדם\" והעמים \"האדם\". ב\"אדם\", כדבריו, הא' היא אחד, המ\"ם היא האות הי\"ג כמנין \"אחד\", והד' שבאמצע רומזת לארבעה יסודות שבהם מתלבשת הנשמה, והשם מורה על אחדות; ואילו הה\"א הנוספת ב\"האדם\" חלוקה לשתים ואין לה זוג באותיות האחדים, ורומזת לפירוד. \"ישראל\", תקמ\"א, הוא י\"ב שבטים פעמים \"אדם\", תק\"ם, ועוד אחד, \"גוי אחד בארץ\". ב\"לא טוב היות האדם לבדו\" אף למי שיש לו בנים, הוא מבאר שהטעם \"עזר כנגדו\", להצילו מהרהור, ו\"האדם\" בה\"א הידיעה על מין האדם. ובשיטת בית שמאי הוא מביא רמז משם י\"ה שבין איש לאשה, הנשלם בבן ובבת."
+      },
+      "revision": "867c993cfd7b14690f0d7ca803f352d3043faeeb8c4786d6c9d83925a072b8fe",
+      "sources": [
+        {
+          "en": "Yevamot 61a",
+          "he": "יבמות ס״א א",
+          "url": "https://www.sefaria.org/Yevamot_61a"
+        },
+        {
+          "en": "Yevamot 61b",
+          "he": "יבמות ס״א ב",
+          "url": "https://www.sefaria.org/Yevamot_61b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-62": {
+      "en": {
+        "discuss": "What three things did Moshe do on his own, and how did God agree?",
+        "question": "When has a person fulfilled the commandment of procreation, and why should he continue to build family and students into old age?",
+        "reading": "Ben Yehoyada reads “the son of David will not come until all souls in the body are finished” as the delay of the fourth spirit to be revealed with the Messiah, until the stored souls come. On marrying and teaching in both youth and old age, he weighs the advantages: children of youth can be raised for many years, children of old age have a purer temperament; students of youth benefit from the teacher’s strength and patience, those of old age from his clear, tested rulings; his son Rabbi Yaakov adds that youth gives strength and sharpness, age gives wisdom and truth. Rabbi Akiva’s students are counted in “pairs” because he paired younger with older to prevent jealousy, yet it did not help; they died between Pesaḥ and Shavuot to teach that greatness and smallness alternate, so the great should not look down on the small; their “bad death” was the loss of speech, and their deaths were for the desecration of God’s name their conduct caused. Finally he explains the blessings a wife brings, joy, blessing, good, Torah, a wall and peace, with the Ḥida’s acronym and the seven pillars of the house."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "אילו שלשה דברים עשה משה מדעתו, וכיצד הסכימה דעתו לדעת המקום?",
+        "question": "מתי קיים אדם מצות פריה ורביה, ומדוע ימשיך לבנות משפחה ותלמידים גם בזקנותו?",
+        "reading": "בן יהוידע מפרש \"אין בן דוד בא עד שיכלו כל הנשמות שבגוף\" כהתאחרות הרוח הרביעית העתידה להתגלות במשיח, עד שיבואו כל הנשמות שבאוצר. בנשיאת אשה ולימוד תורה בילדות ובזקנה הוא שוקל את היתרונות: בני הילדות אפשר לגדלם שנים רבות, ובני הזקנה מזגם זך יותר; תלמידי הילדות נהנים מכחו ומסבלנותו של הרב, ותלמידי הזקנה מהלכותיו הברורות והמנופות; ובנו רבי יעקב מוסיף שהילדות נותנת כח וחריפות, והזקנה חכמה ואמת. תלמידי רבי עקיבא נמנו \"זוגים\" משום שזיווג קטן עם גדול כדי למנוע קנאה, ולא הועיל; מתו מפסח ועד עצרת ללמד שגדלות וקטנות מתחלפות, שלא יגבה לב הגדול על הקטן; \"מיתה רעה\" היא סילוק כח הדיבור, ומיתתם היתה על חילול השם שיצא מהנהגתם. ולבסוף הוא מבאר את הברכות שהאשה מביאה, שמחה, ברכה, טובה, תורה, חומה ושלום, עם סימן החיד\"א ושבעה עמודי הבית."
+      },
+      "revision": "03040d1199db0671963c0b6ba751ae7219b3247fd0af87149547d506b89ff82f",
+      "sources": [
+        {
+          "en": "Yevamot 62a",
+          "he": "יבמות ס״ב א",
+          "url": "https://www.sefaria.org/Yevamot_62a"
+        },
+        {
+          "en": "Yevamot 62b",
+          "he": "יבמות ס״ב ב",
+          "url": "https://www.sefaria.org/Yevamot_62b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-63": {
+      "en": {
+        "discuss": "How does a wife “light his eyes,” according to Elijah?",
+        "question": "What does a good wife bring a man, what does a bad one cost him, and how serious is neglecting the duty of procreation?",
+        "reading": "Ben Yehoyada reads “then you shall call and the Lord will answer” as measure for measure: one who lends to the poor in his time of need is answered at once, as with “He causes the wind to blow” and the wind came. A man without a wife is not “adam”: the aleph is formed of an upper yud and a lower yud, the seed of father and mother, with a vav between for the child, and the remaining letters “dam,” 44, equal “av” and “em” together. One without land is not “adam,” for by the Arizal Kayin, Adam’s firstborn, took the land, and Yeḥezkel was called “son of man” for that root. Rav’s teacher blessed him only by hint, being in his own house, lest his wife hear. Rabbi Ḥiyya wrapped gifts for his wife in his scholar’s scarf, the “sudar,” to show her the honor due to one who raises children for Torah. On “found” or “finds,” he explains by the Arizal that souls are paired above before birth, and the question asks whether he found his own match. And he asks how Ben Azzai could set aside a commandment for Torah, explaining that his soul’s root was already complete in Torah."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד אשה \"מאירה עיניו\" לדברי אליהו?",
+        "question": "מה מביאה אשה טובה לאדם, מה עולה לו אשה רעה, וכמה חמור הוא ביטול פריה ורביה?",
+        "reading": "בן יהוידע מפרש \"אז תקרא וה' יענה\" מדה כנגד מדה: המלוה לעני בשעת דחקו נענה מיד, כמו \"משיב הרוח\" ונשיב זיקא. מי שאין לו אשה אינו \"אדם\": האל\"ף עשויה יו\"ד למעלה ויו\"ד למטה, זרע האב וזרע האם, ווא\"ו באמצע לגוף הולד, והאותיות הנותרות \"דם\", מ\"ד, כמספר \"אב\" ו\"אם\". מי שאין לו קרקע אינו \"אדם\", כי על פי האר\"י קין, בכורו של אדם, לקח את הקרקע, ויחזקאל נקרא \"בן אדם\" מצד שורש זה. רבי חייא בירך את רב ברמז בלבד, כי היה בביתו וחשש שתשמע אשתו. רבי חייא צר מתנות לאשתו בסודרו, סודרא דרבנן, להראות לה כבוד כמי שמגדלת בנים לתורה. ב\"מצא או מוצא\" הוא מבאר על פי האר\"י שהנשמות מזדווגות למעלה קודם לידתן, והשאלה היא אם מצא את בת זוגו. ושואל כיצד הניח בן עזאי מצוה בשביל התורה, ומבאר ששורש נשמתו כבר נשלם בתורה."
+      },
+      "revision": "0ed364aa69b1624ad7b2f48f60d680c09df2231dfbc76c74e5fb22eb7c7a3465",
+      "sources": [
+        {
+          "en": "Yevamot 63a",
+          "he": "יבמות ס״ג א",
+          "url": "https://www.sefaria.org/Yevamot_63a"
+        },
+        {
+          "en": "Yevamot 63b",
+          "he": "יבמות ס״ג ב",
+          "url": "https://www.sefaria.org/Yevamot_63b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-64": {
+      "en": {
+        "discuss": "Why does one who neglects procreation cause the Presence to depart?",
+        "question": "What must a man do if his marriage remains childless for ten years, and when is something established by repetition?",
+        "reading": "Ben Yehoyada explains why the Presence requires twenty-two thousand: each Israelite is blessed as worth eleven thousand, “a thousand at your side and ten thousand at your right,” and a man without his wife is half a world, so with his wife they are twenty-two thousand; and “one sinner destroys much good,” “tova” equalling twenty-two. The prayer of a righteous son of a righteous man is better, for grandchildren are like children, so the father’s merit joins the prayer. Prayer turns anger to mercy because “raḥem,” 248, exceeds “rogez,” 216, by “lev,” 32: prayer from the heart turns anger into mercy. He explains that Avraham and Sara were made unable to bear because Yitzḥak embodied the root of strict strength, which the world could not bear revealed in a natural birth. And Rav Aḥa bar Yaakov alone was spared because, as one of the great scholars, he sat near the lecturer and had to arrive hours early, and so was not weakened by the long session."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גורם המבטל פריה ורביה לשכינה שתסתלק?",
+        "question": "מה על אדם לעשות אם נישואיו נשארו בלא ילדים עשר שנים, ומתי נקבעת חזקה בחזרה?",
+        "reading": "בן יהוידע מבאר מדוע צריכה השכינה שני אלפים ושני רבבות: כל ישראל מבורך כשקול כנגד י\"א אלף, \"יפל מצדך אלף ורבבה מימינך\", ואדם בלא אשתו פלג עולם, ועם אשתו הם כ\"ב אלף; ו\"חוטא אחד יאבד טובה הרבה\", \"טובה\" במספר כ\"ב. תפלת צדיק בן צדיק עדיפה, כי בני בנים הרי הם כבנים, וזכות אביו מצטרפת לתפלה. התפלה מהפכת רוגז לרחמים, כי \"רחם\", רמ\"ח, יתר על \"רוגז\", רי\"ו, במספר \"לב\", ל\"ב: תפלה היוצאת מן הלב הופכת רוגז לרחמים. ומבאר שאברהם ושרה נעשו כך מפני שיצחק היה שורש מדת הגבורה, ולא היה העולם יכול לסבול את גילויה בלידה טבעית. ורב אחא בר יעקב לבדו ניצל, כי כאחד הגדולים ישב סמוך לדרשן ובא שעות קודם, ולכן לא נחלש מאורך הדרשה."
+      },
+      "revision": "5d485cc9877e8325af1d271f514b4572e4d01a4208bd0cc0ab98f8a582bf6b63",
+      "sources": [
+        {
+          "en": "Yevamot 64a",
+          "he": "יבמות ס״ד א",
+          "url": "https://www.sefaria.org/Yevamot_64a"
+        },
+        {
+          "en": "Yevamot 64b",
+          "he": "יבמות ס״ד ב",
+          "url": "https://www.sefaria.org/Yevamot_64b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-65": {
+      "en": {
+        "discuss": "When may a woman married three times without children claim against her husbands?",
+        "question": "Who bears the obligation of procreation, and when may a wife claim divorce because of it?",
+        "reading": "Ben Yehoyada asks why a woman is exempt from procreation, since it is not a time-bound commandment. He answers that a woman cannot be married to two men: were she obligated, and her husband could not give her children yet refused to divorce her, or was far from a court, she would have no way to fulfill it, and God does not make impossible demands of His creatures; a man, by contrast, may take another wife. He derives the duty not to say what will not be heeded from the doubled “you shall surely rebuke.” He notes that “sheker,” falsehood, equals 600, as does “derekh shalom,” the way of peace, teaching that a change of words for peace is permitted. And on Rabbi Ḥiyya’s wish for “one more pregnancy,” he explains through the full spellings of the divine name, which twins of boys and of girls had answered, that one more birth of a boy and a girl together was still lacking."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מתי רשאית אשה שנישאה לשלשה בלא בנים לתבוע את בעליה?",
+        "question": "על מי מוטלת מצות פריה ורביה, ומתי רשאית אשה לתבוע גט בגללה?",
+        "reading": "בן יהוידע שואל מדוע פטורה האשה מפריה ורביה, והלא אינה מצות עשה שהזמן גרמא. ומשיב שאשה לבי תרי לא חזיא: אילו היתה חייבת, ובעלה לא היה בונה אותה ואינו רוצה לגרשה, או שאינו במקום בית דין, לא היתה לה דרך לקיים, ואין הקדוש ברוך הוא בא בטרוניא עם בריותיו; ואילו האיש יכול לישא אשה אחרת. את החובה שלא לומר דבר שאינו נשמע הוא לומד מן הכפל \"הוכח תוכיח\". ומעיר ש\"שקר\" במספר ת\"ר, כמספר \"דרך שלום\", ללמד שמותר לשנות מפני השלום. וב\"איכו ילדת לי חדא כרסא אחריתי\" של רבי חייא הוא מבאר על פי מילויי השם, שתאומי הזכרים והנקבות כבר כנגדם, ועדיין חסר כרס שיהיו בה זכר ונקבה יחד."
+      },
+      "revision": "3a8c9c72851fec5aabcee61ca26242c0d9cb883cb890bb0ea8a6f56def711fc1",
+      "sources": [
+        {
+          "en": "Yevamot 65a",
+          "he": "יבמות ס״ה א",
+          "url": "https://www.sefaria.org/Yevamot_65a"
+        },
+        {
+          "en": "Yevamot 65b",
+          "he": "יבמות ס״ה ב",
+          "url": "https://www.sefaria.org/Yevamot_65b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-66": {
+      "en": {
+        "discuss": "Why did the court compel the master of the half-freed woman?",
+        "question": "Which of a wife’s slaves may eat teruma in a priest’s house, and who owns the value of property she brought in?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כפו את רבה של האשה שחציה שפחה?",
+        "question": "אילו מעבדי האשה אוכלים בתרומה בבית כהן, ולמי השבח של נכסים שהכניסה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "d229988414b8bb46bf990cdda88f764824bf219fc5e677862a3833e4ad776f4a",
+      "sources": [
+        {
+          "en": "Yevamot 66a",
+          "he": "יבמות ס״ו א",
+          "url": "https://www.sefaria.org/Yevamot_66a"
+        },
+        {
+          "en": "Yevamot 66b",
+          "he": "יבמות ס״ו ב",
+          "url": "https://www.sefaria.org/Yevamot_66b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-67": {
+      "en": {
+        "discuss": "How do Rabba and Rav Yosef explain Rabbi Yosei’s reason?",
+        "question": "How does an unborn child affect the right of his mother’s slaves to eat teruma, and who else disqualifies without granting?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מבארים רבה ורב יוסף את טעמו של רבי יוסי?",
+        "question": "כיצד משפיע העובר על זכות עבדי אמו לאכול בתרומה, ומי עוד פוסל ואינו מאכיל?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "e7dda9f83cde3f6268000830b076a14f05cd25dd010b424c40950b39303d2002",
+      "sources": [
+        {
+          "en": "Yevamot 67a",
+          "he": "יבמות ס״ז א",
+          "url": "https://www.sefaria.org/Yevamot_67a"
+        },
+        {
+          "en": "Yevamot 67b",
+          "he": "יבמות ס״ז ב",
+          "url": "https://www.sefaria.org/Yevamot_67b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-68": {
+      "en": {
+        "discuss": "Why does the deaf man disqualify but not grant teruma?",
+        "question": "How does a forbidden union disqualify a priest’s daughter from teruma and priesthood, and from where is this derived?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע החרש פוסל ואינו מאכיל?",
+        "question": "כיצד פוסלת ביאה אסורה את בת הכהן מתרומה ומכהונה, ומנין הדבר נלמד?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "f1f2caacba28b3dda560d0d56c330dee1850dd6dc3dfe26c7902cd2379dee672",
+      "sources": [
+        {
+          "en": "Yevamot 68a",
+          "he": "יבמות ס״ח א",
+          "url": "https://www.sefaria.org/Yevamot_68a"
+        },
+        {
+          "en": "Yevamot 68b",
+          "he": "יבמות ס״ח ב",
+          "url": "https://www.sefaria.org/Yevamot_68b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-69": {
+      "en": {
+        "discuss": "Why does one who remarried his divorcee not disqualify her?",
+        "question": "Who disqualifies and who grants teruma by relations or by offspring, and how is a child’s lineage determined in doubtful cases?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין המחזיר גרושתו פוסל אותה?",
+        "question": "מי פוסל ומי מאכיל בתרומה בביאה או בזרע, וכיצד נקבע יחוס הולד במקרי ספק?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "a05a905b20e5406e474ed50b6d802821080fa6f167f4cba8aab93654f8b9c1b2",
+      "sources": [
+        {
+          "en": "Yevamot 69a",
+          "he": "יבמות ס״ט א",
+          "url": "https://www.sefaria.org/Yevamot_69a"
+        },
+        {
+          "en": "Yevamot 69b",
+          "he": "יבמות ס״ט ב",
+          "url": "https://www.sefaria.org/Yevamot_69b"
+        }
+      ]
+    },
     "cycle-15-yevamot-7": {
       "en": {
         "discuss": "How does Rav Shimi bar Ashi read the baraita on execution and Shabbat?",
@@ -50864,6 +51748,266 @@
           "en": "Yevamot 7b",
           "he": "יבמות ז׳ ב",
           "url": "https://www.sefaria.org/Yevamot_7b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-70": {
+      "en": {
+        "discuss": "Why does a mamzer grandson grant his grandmother teruma?",
+        "question": "Why may an uncircumcised priest not eat teruma, and how is this derived from the laws of Pesaḥ?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מאכיל בן ממזר את אם אמו בתרומה?",
+        "question": "מדוע אין כהן ערל אוכל בתרומה, וכיצד נלמד הדבר מדיני הפסח?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "20bbeb2c390f561fff74fafb31571d316681d8c9730e68fbfa191d3cc3690cb8",
+      "sources": [
+        {
+          "en": "Yevamot 70a",
+          "he": "יבמות ע׳ א",
+          "url": "https://www.sefaria.org/Yevamot_70a"
+        },
+        {
+          "en": "Yevamot 70b",
+          "he": "יבמות ע׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_70b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-71": {
+      "en": {
+        "discuss": "Why are both “uncircumcised” and “foreigner” needed for Pesaḥ?",
+        "question": "Does uncircumcision before its time count, may an uncircumcised man receive sprinkling, and why was the second stage of circumcision first commanded to Yehoshua?",
+        "reading": "Ben Yehoyada explains why the completion of circumcision was not given to Avraham. There is an advantage in one who is commanded and acts that is not found in one who acts uncommanded, and an advantage in one who acts uncommanded that is not found in the commanded; so God gave both: He commanded circumcision, so that Avraham would act as one commanded, and did not command its completion, so that he would do it of his own accord, as one uncommanded, and indeed Avraham did so."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נצרכו גם \"ערל\" וגם \"בן נכר\" בפסח?",
+        "question": "האם ערלות שלא בזמנה הויא ערלות, האם ערל מקבל הזאה, ומדוע נצטוה על פריעת מילה רק ביהושע?",
+        "reading": "בן יהוידע מבאר מדוע לא ניתנה פריעת מילה לאברהם אבינו. יש יתרון במצוה ועושה שאינו נמצא במי שאינו מצוה ועושה, ויש יתרון במי שאינו מצוה ועושה שאינו נמצא במצוה ועושה; לכן עשה הקדוש ברוך הוא שתיהן: על המילה ציוהו, כדי שיהא מצוה ועושה, ועל הפריעה לא ציוהו, כדי שיעשנה מעצמו כאינו מצוה ועושה, וכך עשה אברהם."
+      },
+      "revision": "bf5a218d157b3de287545e00f6ca6c1c2a6ad2d54d02601dca017d29e0077130",
+      "sources": [
+        {
+          "en": "Yevamot 71a",
+          "he": "יבמות ע״א א",
+          "url": "https://www.sefaria.org/Yevamot_71a"
+        },
+        {
+          "en": "Yevamot 71b",
+          "he": "יבמות ע״א ב",
+          "url": "https://www.sefaria.org/Yevamot_71b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-72": {
+      "en": {
+        "discuss": "Why did no north wind blow in the desert?",
+        "question": "Why were the Israelites not circumcised in the desert, may one whose circumcision is concealed eat teruma, and is an uncircumcised man’s sprinkling valid?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לא נשבה רוח צפונית במדבר?",
+        "question": "מדוע לא נימולו ישראל במדבר, האם משוך אוכל בתרומה, והאם הזאת ערל כשרה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "dbf97c0cd0e69886af2b239613a46341da473e0a90bf728491b9ae10d7f398a3",
+      "sources": [
+        {
+          "en": "Yevamot 72a",
+          "he": "יבמות ע״ב א",
+          "url": "https://www.sefaria.org/Yevamot_72a"
+        },
+        {
+          "en": "Yevamot 72b",
+          "he": "יבמות ע״ב ב",
+          "url": "https://www.sefaria.org/Yevamot_72b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-73": {
+      "en": {
+        "discuss": "What do “and they shall take” and “and he shall put” teach together?",
+        "question": "May an uncircumcised man eat second tithe, and how do the laws of tithe, first fruits and teruma differ?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמדים יחד \"ולקחו\" ו\"ונתן\"?",
+        "question": "האם ערל אוכל מעשר שני, וכיצד נבדלים דיני מעשר, ביכורים ותרומה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "084c5de660da281f3570e55b66cf6b74addacab201a6a310ded4b431d2758f99",
+      "sources": [
+        {
+          "en": "Yevamot 73a",
+          "he": "יבמות ע״ג א",
+          "url": "https://www.sefaria.org/Yevamot_73a"
+        },
+        {
+          "en": "Yevamot 73b",
+          "he": "יבמות ע״ג ב",
+          "url": "https://www.sefaria.org/Yevamot_73b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-74": {
+      "en": {
+        "discuss": "Which tithe is forbidden to one with shreds that prevent circumcision?",
+        "question": "Is an uncircumcised man forbidden second tithe, and when may an impure person eat tithe, teruma and sacrifices after immersion?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "איזה מעשר אסור למי שנשתיירו בו ציצין?",
+        "question": "האם ערל אסור במעשר שני, ומתי אוכל טמא מעשר, תרומה וקדשים לאחר טבילה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "536b47a4959e804944074d9219acc83619f3c5cdc88bf84e2c8998efc4a31277",
+      "sources": [
+        {
+          "en": "Yevamot 74a",
+          "he": "יבמות ע״ד א",
+          "url": "https://www.sefaria.org/Yevamot_74a"
+        },
+        {
+          "en": "Yevamot 74b",
+          "he": "יבמות ע״ד ב",
+          "url": "https://www.sefaria.org/Yevamot_74b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-75": {
+      "en": {
+        "discuss": "Why are three verses needed for the return to teruma?",
+        "question": "When does an impure person regain access to teruma, and what injuries disqualify a man from marrying into the community?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נצרכו שלשה כתובים לחזרה לתרומה?",
+        "question": "מתי חוזר טמא להיתר תרומה, ואילו פגיעות פוסלות אדם מלבוא בקהל?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "8aa2deab1cca67625e1e18bf15f141008c7136de5de19d1fb57cfa1b387d1651",
+      "sources": [
+        {
+          "en": "Yevamot 75a",
+          "he": "יבמות ע״ה א",
+          "url": "https://www.sefaria.org/Yevamot_75a"
+        },
+        {
+          "en": "Yevamot 75b",
+          "he": "יבמות ע״ה ב",
+          "url": "https://www.sefaria.org/Yevamot_75b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-76": {
+      "en": {
+        "discuss": "What is “a disqualification that returns to fitness”?",
+        "question": "Whom may a petzua daka marry, and why are Ammonite and Moabite women permitted at once while the men are forbidden forever?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהו \"פסול שחוזר להכשירו\"?",
+        "question": "את מי רשאי פצוע דכא לישא, ומדוע מותרות נקבות עמון ומואב מיד והזכרים אסורים איסור עולם?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "5c7c656d6fbfb6537b392bc3cd1d331cabc5255d4ff8cfdb5ce9a59df6212454",
+      "sources": [
+        {
+          "en": "Yevamot 76a",
+          "he": "יבמות ע״ו א",
+          "url": "https://www.sefaria.org/Yevamot_76a"
+        },
+        {
+          "en": "Yevamot 76b",
+          "he": "יבמות ע״ו ב",
+          "url": "https://www.sefaria.org/Yevamot_76b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-77": {
+      "en": {
+        "discuss": "Why was Yitra believed when he stated his ruling?",
+        "question": "Why are Ammonite and Moabite women permitted, and when is a scholar believed when he states a ruling only after the fact?",
+        "reading": "Ben Yehoyada asks why Shaul’s garments miraculously fit David; he explains that David’s throne could be prepared only through Shaul’s kingship preceding it, as Raḥel preceded Leah, and the fitting garments showed that Shaul’s kingship was the vessel for David’s. He asks how Doeg could think to challenge the court of Boaz, which had permitted Ruth; he answers that Doeg did not dispute their ruling but sought to undermine its basis. Yitra “girded his sword like Yishmael,” whose heavenly patron, by the Zohar, stands on the side of water and kindness, unlike Esav’s fire, for he came to defend with a ruling of mercy. And Yitra added to Avner’s answer because they argued from reasoning, which Doeg could refute, while Yitra brought a received tradition from Shmuel’s court, which needs no reason. Finally, “on me and on you” he explains from Tosafot’s reading of the letter yud in “Ammoni” and “Moavi.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע היה יתרא נאמן כשאמר את הלכתו?",
+        "question": "מדוע מותרות עמונית ומואבית, ומתי נאמן תלמיד חכם המורה הלכה לאחר מעשה?",
+        "reading": "בן יהוידע שואל מדוע עלו בגדי שאול כמדתו של דוד בנס; ומבאר שכסא דוד לא היה יכול להיות מוכן אלא בהקדמת מלכות שאול, כמו שקדמה רחל ללאה, והבגדים שעלו כמדתו הראו שמלכות שאול היא הכלי למלכות דוד. ושואל כיצד עלה בדעת דואג לחלוק על בית דינו של בועז שהתיר את רות; ומשיב שדואג לא חלק על הוראתם אלא ביקש לערער את יסודה. יתרא \"חגר חרבו כישמעאל\", שהממונה שלו לפי הזוהר עומד על המים בימין, בצד החסד, שלא כעשו שעל האש, כי בא להגן בהוראה של רחמים. ויתרא הוסיף על דברי אבנר, כי הם אמרו מסברא, שדואג יכול היה להקשות עליה, ואילו יתרא הביא קבלה מבית דינו של שמואל, שאינה צריכה טעם. ולבסוף \"עלי ועליך\" הוא מבאר על פי התוספות באות יו\"ד שב\"עמוני\" ו\"מואבי\"."
+      },
+      "revision": "8432afb64a4b6a9250b30ebcecddf9a1d78f8051503ff2af282d617be15357c1",
+      "sources": [
+        {
+          "en": "Yevamot 77a",
+          "he": "יבמות ע״ז א",
+          "url": "https://www.sefaria.org/Yevamot_77a"
+        },
+        {
+          "en": "Yevamot 77b",
+          "he": "יבמות ע״ז ב",
+          "url": "https://www.sefaria.org/Yevamot_77b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-78": {
+      "en": {
+        "discuss": "Why are both “sons” and “generations” written?",
+        "question": "By which parent is a child’s status determined, and how long are mamzerim and netinim forbidden?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נכתבו גם \"בנים\" וגם \"דורות\"?",
+        "question": "אחר מי מן ההורים הולכים ביחוס הולד, ועד מתי אסורים ממזרים ונתינים?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "9d5eaf94a36eedea6e5b9e5f8d282282840ae5ddd1c6349feb77b353bcc015a0",
+      "sources": [
+        {
+          "en": "Yevamot 78a",
+          "he": "יבמות ע״ח א",
+          "url": "https://www.sefaria.org/Yevamot_78a"
+        },
+        {
+          "en": "Yevamot 78b",
+          "he": "יבמות ע״ח ב",
+          "url": "https://www.sefaria.org/Yevamot_78b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-79": {
+      "en": {
+        "discuss": "What three signs mark the Jewish people, according to David?",
+        "question": "Why did David decree against the Givonim, and when does a eunuch perform chalitza or yibum?",
+        "reading": "Ben Yehoyada asks why the verse mentions Shaul’s eulogy before the killing of the Givonim, which came earlier; the order teaches that the eulogy could no longer be remedied after so long, while the Givonim’s claim could still be appeased. He asks why the three signs are listed out of the order of the verses, and explains that the proof of mercy, “He will give you,” to you and no other nation, is the strongest, so it comes first. Following the Ritva, those whom the ark took were liable to death for another, hidden cause, and David’s prayer for Mefiboshet was that, if liable, he die another way, not this disgraceful one. He explains why passing the sons of Mikhal first made sparing Mefiboshet look like favoritism, since the son of Yehonatan was closer to Shaul’s line. And he discusses Tosafot’s view that the “one letter uprooted” is the word “not.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "אילו שלשה סימנים מציינים את ישראל לדברי דוד?",
+        "question": "מדוע גזר דוד על הגבעונים, ומתי חולץ או מייבם סריס?",
+        "reading": "בן יהוידע שואל מדוע הקדים הכתוב את הספד שאול להריגת הגבעונים שקדמה לו; והסדר מלמד שההספד כבר לא היה לו תקנה אחר ימים רבים, ואילו את הגבעונים עוד אפשר היה לפייס. ושואל מדוע לא נמנו שלשת הסימנים כסדר הכתובים, ומבאר שהוכחת הרחמנים, \"ונתן לך\", לך ולא לאומה אחרת, אלימתא טפי, לכן נקטה ראשונה. על פי הריטב\"א, אלו שקלטם הארון היו חייבי מיתה מצד אחר שאינו ידוע, ותפלת דוד על מפיבושת היתה שאם חייב, ימות מיתה אחרת ולא מיתה זו שיש בה זלזול. הוא מבאר מדוע אחרי שהעביר את בני מיכל נראה ההצלה של מפיבושת כמשוא פנים, כי בן יהונתן קרוב יותר לבית שאול. ודן בדברי התוספות שהאות הנעקרת היא תיבת \"לא\"."
+      },
+      "revision": "e53b29c06eab8bc0f30496988d6b453d57d7c5e6e07453357b59b8a6fc1e807e",
+      "sources": [
+        {
+          "en": "Yevamot 79a",
+          "he": "יבמות ע״ט א",
+          "url": "https://www.sefaria.org/Yevamot_79a"
+        },
+        {
+          "en": "Yevamot 79b",
+          "he": "יבמות ע״ט ב",
+          "url": "https://www.sefaria.org/Yevamot_79b"
         }
       ]
     },
@@ -50893,6 +52037,266 @@
         }
       ]
     },
+    "cycle-15-yevamot-80": {
+      "en": {
+        "discuss": "Why do we not fear that a natural eunuch was cured?",
+        "question": "How is it determined that a person is a eunuch or an aylonit, and when may one rely on such signs?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין חוששין שמא הבריא סריס חמה?",
+        "question": "כיצד נקבע שאדם הוא סריס או אילונית, ומתי סומכים על סימנים אלה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "e718cfca0a90833d6408dce5e15a8226565e1abb13d94945dafcdb7163e166fb",
+      "sources": [
+        {
+          "en": "Yevamot 80a",
+          "he": "יבמות פ׳ א",
+          "url": "https://www.sefaria.org/Yevamot_80a"
+        },
+        {
+          "en": "Yevamot 80b",
+          "he": "יבמות פ׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_80b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-81": {
+      "en": {
+        "discuss": "Why is the aylonit disqualified only by a union?",
+        "question": "May a natural eunuch or an androgynos priest grant teruma, and is teruma today a rabbinic or Torah obligation?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נפסלת האילונית רק בביאה?",
+        "question": "האם סריס חמה או אנדרוגינוס כהן מאכילים בתרומה, והאם תרומה בזמן הזה דאורייתא או דרבנן?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "7b371a47b1178a7418c95f38b33e9d1c2da0737493afb65f39e1fd9086078767",
+      "sources": [
+        {
+          "en": "Yevamot 81a",
+          "he": "יבמות פ״א א",
+          "url": "https://www.sefaria.org/Yevamot_81a"
+        },
+        {
+          "en": "Yevamot 81b",
+          "he": "יבמות פ״א ב",
+          "url": "https://www.sefaria.org/Yevamot_81b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-82": {
+      "en": {
+        "discuss": "How does Rav Sheisha distinguish the two clauses of the baraita?",
+        "question": "When is a forbidden item nullified in a mixture, and is teruma in our time a Torah obligation?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מחלק רב שישא בין שתי בבות הברייתא?",
+        "question": "מתי בטל דבר אסור בתערובת, והאם תרומה בזמן הזה דאורייתא?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "0b5685f9da537aa5d1d89177286b3292ca66c6014dbdf20fb735702f6bf963b5",
+      "sources": [
+        {
+          "en": "Yevamot 82a",
+          "he": "יבמות פ״ב א",
+          "url": "https://www.sefaria.org/Yevamot_82a"
+        },
+        {
+          "en": "Yevamot 82b",
+          "he": "יבמות פ״ב ב",
+          "url": "https://www.sefaria.org/Yevamot_82b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-83": {
+      "en": {
+        "discuss": "Why does Rav hold that the baraita prevails?",
+        "question": "In which matters does the law follow Rabbi Yosei, and how is the androgynos treated in halakha?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סובר רב שהברייתא עדיפה?",
+        "question": "באילו ענינים הלכה כרבי יוסי, וכיצד נדון האנדרוגינוס בהלכה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "93fc58bc45e6e28eb1467ee4f369b388c9334b77bf9061e23dad2af27ca5bb53",
+      "sources": [
+        {
+          "en": "Yevamot 83a",
+          "he": "יבמות פ״ג א",
+          "url": "https://www.sefaria.org/Yevamot_83a"
+        },
+        {
+          "en": "Yevamot 83b",
+          "he": "יבמות פ״ג ב",
+          "url": "https://www.sefaria.org/Yevamot_83b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-84": {
+      "en": {
+        "discuss": "What one thing did Rebbe learn with Rabbi Elazar ben Shamua?",
+        "question": "Are women warned by the marriage prohibitions that bind men, and which women are forbidden to husbands or levirs?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "איזה דבר אחד למד רבי אצל רבי אלעזר בן שמוע?",
+        "question": "האם נשים מוזהרות באיסורי נישואין שבאנשים, ואילו נשים אסורות לבעליהן או ליבמיהן?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "7d77de643cdc7c1356a936cf0e39fed7819659d2f485d03e1b1484c12a7b4903",
+      "sources": [
+        {
+          "en": "Yevamot 84a",
+          "he": "יבמות פ״ד א",
+          "url": "https://www.sefaria.org/Yevamot_84a"
+        },
+        {
+          "en": "Yevamot 84b",
+          "he": "יבמות פ״ד ב",
+          "url": "https://www.sefaria.org/Yevamot_84b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-85": {
+      "en": {
+        "discuss": "How is the proof from priestly impurity answered?",
+        "question": "Who provides the ketubba of a woman who falls to a levir, and why does a forbidden marriage cost her it?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד נדחית הראיה מטומאת כהנים?",
+        "question": "מי משלם כתובתה של אשה שנפלה ליבם, ומדוע מפסידה אותה בנישואין אסורים?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "de1d0eb3c6ba228bd9e8b995546e29342401277a4afadfaa228d26ca860278fe",
+      "sources": [
+        {
+          "en": "Yevamot 85a",
+          "he": "יבמות פ״ה א",
+          "url": "https://www.sefaria.org/Yevamot_85a"
+        },
+        {
+          "en": "Yevamot 85b",
+          "he": "יבמות פ״ה ב",
+          "url": "https://www.sefaria.org/Yevamot_85b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-86": {
+      "en": {
+        "discuss": "How does Rabbi Meir derive that first tithe is forbidden to strangers?",
+        "question": "How strict is the prohibition of untithed produce, and to whom is the first tithe given?",
+        "reading": "Ben Yehoyada explains Rabbi Elazar ben Azarya’s words “Akiva with his pouch, and I live” not as a slight but as a gentle jest: Rabbi Akiva remains as shrewd in worldly matters as in the days when he carried a shepherd’s pouch, for he wisely turned the gate to another side. On the Levites as the first officers, he gives the reason that they did not sin with the golden calf but stood zealous for God, as Moshe blessed them, “who said of his father and mother, I have not seen him”; therefore Heaven granted them this distinction of enforcing justice. The essence: true zeal for God’s honor earns the authority to uphold His law, and even sharp words between sages are spoken with love."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד לומד רבי מאיר שמעשר ראשון אסור לזרים?",
+        "question": "עד כמה חמור איסור טבל, ולמי ניתן מעשר ראשון?",
+        "reading": "בן יהוידע מפרש את דברי רבי אלעזר בן עזריה \"עקיבא בתרמילו ואנא חיי\" לא כזלזול אלא כדרך בדיחות: רבי עקיבא עודנו פקח גדול במילי דעלמא כבימים שהיה תרמילו בידו, שגם עתה דבר חכמה עשה שהסב את הפתח לצד אחר. ועל השוטרים מן הלוים הוא נותן טעם שלא חטאו בעגל, ואדרבה נתקנאו קנאת ה', כמו שברכם משה \"האומר לאביו ולאמו לא ראיתיו\"; לכן פסקו להם מן השמים מעלה זו לעשות דין. העיקר: קנאה אמיתית לכבוד ה' זוכה לסמכות להעמיד את תורתו, וגם דברים חדים בין חכמים נאמרים באהבה."
+      },
+      "revision": "e3cd0d1072eb235ca6addac40540ba5bf4dfd684b81b8045508cb1fc24d54fb3",
+      "sources": [
+        {
+          "en": "Yevamot 86a",
+          "he": "יבמות פ״ו א",
+          "url": "https://www.sefaria.org/Yevamot_86a"
+        },
+        {
+          "en": "Yevamot 86b",
+          "he": "יבמות פ״ו ב",
+          "url": "https://www.sefaria.org/Yevamot_86b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-87": {
+      "en": {
+        "discuss": "How do we know a priest’s daughter eats again because of her son?",
+        "question": "When does a priest’s daughter return to eat teruma, and how far is a single witness believed about a husband’s death?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מנין שבת כהן חוזרת ואוכלת בשביל בנה?",
+        "question": "מתי חוזרת בת כהן לאכול בתרומה, ועד כמה נאמן עד אחד על מיתת הבעל?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "65d4b73d5ca83d0eff7b9707de48bc3489242e750520d35fa7d4fe30b6d31c19",
+      "sources": [
+        {
+          "en": "Yevamot 87a",
+          "he": "יבמות פ״ז א",
+          "url": "https://www.sefaria.org/Yevamot_87a"
+        },
+        {
+          "en": "Yevamot 87b",
+          "he": "יבמות פ״ז ב",
+          "url": "https://www.sefaria.org/Yevamot_87b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-88": {
+      "en": {
+        "discuss": "Why is the proof from silence rejected?",
+        "question": "Why is a single witness believed in matters of prohibition, and what happens when two contradict two?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נדחית הראיה משתיקה?",
+        "question": "מדוע נאמן עד אחד באיסורים, ומה הדין כשתרי ותרי מכחישים זה את זה?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "ee52b10458770a8131406e7b3959ac95ebcd7053d4c9749c7b28d6713536d8b2",
+      "sources": [
+        {
+          "en": "Yevamot 88a",
+          "he": "יבמות פ״ח א",
+          "url": "https://www.sefaria.org/Yevamot_88a"
+        },
+        {
+          "en": "Yevamot 88b",
+          "he": "יבמות פ״ח ב",
+          "url": "https://www.sefaria.org/Yevamot_88b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-89": {
+      "en": {
+        "discuss": "Why is the first clause a fine and not a mistaken marriage?",
+        "question": "May the Sages uproot a matter of Torah law, and who must bury one whom no heir will tend?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ברישא קנסוה ואין אומרים נישואי טעות?",
+        "question": "האם יש כח ביד חכמים לעקור דבר מן התורה, ומי חייב לקבור את מי שאין יורש מטפל בו?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "dd8406753700deeeaa0ff7b3bebc9c2bd2e9640070b5f009bd1416a0525bdefd",
+      "sources": [
+        {
+          "en": "Yevamot 89a",
+          "he": "יבמות פ״ט א",
+          "url": "https://www.sefaria.org/Yevamot_89a"
+        },
+        {
+          "en": "Yevamot 89b",
+          "he": "יבמות פ״ט ב",
+          "url": "https://www.sefaria.org/Yevamot_89b"
+        }
+      ]
+    },
     "cycle-15-yevamot-9": {
       "en": {
         "discuss": "How does Rebbe derive the offerings for idolatry?",
@@ -50916,6 +52320,266 @@
           "en": "Yevamot 9b",
           "he": "יבמות ט׳ ב",
           "url": "https://www.sefaria.org/Yevamot_9b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-90": {
+      "en": {
+        "discuss": "How does Rabbi Yosei bar Ḥanina explain “not accepted”?",
+        "question": "How far may the Sages go in setting aside a Torah law, and what limits remain?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מפרש רבי יוסי בר חנינא \"לא הורצה\"?",
+        "question": "עד היכן יכולים חכמים לעקור דבר מן התורה, ואילו גבולות נשארים?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "f57ebb7234cc61af4c5bdc373332f2b90424ce05e0c81dc038fc5ce32550696a",
+      "sources": [
+        {
+          "en": "Yevamot 90a",
+          "he": "יבמות צ׳ א",
+          "url": "https://www.sefaria.org/Yevamot_90a"
+        },
+        {
+          "en": "Yevamot 90b",
+          "he": "יבמות צ׳ ב",
+          "url": "https://www.sefaria.org/Yevamot_90b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-91": {
+      "en": {
+        "discuss": "Why does a Levite woman still eat tithe after a forbidden union?",
+        "question": "Is a woman who remarried by the court’s ruling to be excused because she could not have known?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לויה אוכלת במעשר אף אחר בעילה אסורה?",
+        "question": "האם יש לפטור אשה שניסת על פי בית דין משום שלא יכלה לדעת?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "c0469005eeeb10f4c52e0937f87449501b2f86ddd5bc734bd6b1399b6abc4c09",
+      "sources": [
+        {
+          "en": "Yevamot 91a",
+          "he": "יבמות צ״א א",
+          "url": "https://www.sefaria.org/Yevamot_91a"
+        },
+        {
+          "en": "Yevamot 91b",
+          "he": "יבמות צ״א ב",
+          "url": "https://www.sefaria.org/Yevamot_91b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-92": {
+      "en": {
+        "discuss": "How do Zeiri and Rav Naḥman differ on a mistaken court ruling?",
+        "question": "Is a court that ruled on a mistaken premise considered to have issued a ruling or merely to have erred?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה נחלקו זעירי ורב נחמן בהוראת בית דין מוטעית?",
+        "question": "בית דין שהורה על יסוד מוטעה, האם הוראה היא או טעות בעלמא?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "0d0ff7efb8a3f9130c4abfbd4a0bfce79e20382749074a7112d77f77c0a91216",
+      "sources": [
+        {
+          "en": "Yevamot 92a",
+          "he": "יבמות צ״ב א",
+          "url": "https://www.sefaria.org/Yevamot_92a"
+        },
+        {
+          "en": "Yevamot 92b",
+          "he": "יבמות צ״ב ב",
+          "url": "https://www.sefaria.org/Yevamot_92b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-93": {
+      "en": {
+        "discuss": "How does Rav Huna son of Rav Yehoshua explain Rabbi Akiva on the vow?",
+        "question": "Can a person transfer or tithe on behalf of what is not yet in the world or not yet in hand?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מסביר רב הונא בריה דרב יהושע את רבי עקיבא בקונם?",
+        "question": "האם יכול אדם להקנות או לעשר בעבור דבר שלא בא לעולם או שאינו בידו?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "d5e117d7eafee9cb50826771c913b3b1a7ac4b0fa6d0aff9adb3b4bb22632ac7",
+      "sources": [
+        {
+          "en": "Yevamot 93a",
+          "he": "יבמות צ״ג א",
+          "url": "https://www.sefaria.org/Yevamot_93a"
+        },
+        {
+          "en": "Yevamot 93b",
+          "he": "יבמות צ״ג ב",
+          "url": "https://www.sefaria.org/Yevamot_93b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-94": {
+      "en": {
+        "discuss": "How is Rav Sheshet’s proof rejected?",
+        "question": "How far did the Sages go to find a leniency so that a woman should not remain chained, and where did they stop?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד נדחית ראיית רב ששת?",
+        "question": "עד היכן הלכו חכמים לחפש קולא כדי שלא תישאר אשה עגונה, והיכן עצרו?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "6c880c077d8fc21aa37ec1eef61dd5694aca9c17718a3e8559ad67f35c72ab99",
+      "sources": [
+        {
+          "en": "Yevamot 94a",
+          "he": "יבמות צ״ד א",
+          "url": "https://www.sefaria.org/Yevamot_94a"
+        },
+        {
+          "en": "Yevamot 94b",
+          "he": "יבמות צ״ד ב",
+          "url": "https://www.sefaria.org/Yevamot_94b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-95": {
+      "en": {
+        "discuss": "Why is a wife not forbidden through her sister’s union?",
+        "question": "Does a forbidden union committed by the husband, after he heard his wife had died, forbid his wife to him?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין אשה נאסרת בשכיבת אחותה?",
+        "question": "האם ביאה אסורה של הבעל, לאחר ששמע שמתה אשתו, אוסרת עליו את אשתו?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "e05fd0cd8843cae569667e45d255ee866460b81f5cb254b7a63f5f9ae3a22fa1",
+      "sources": [
+        {
+          "en": "Yevamot 95a",
+          "he": "יבמות צ״ה א",
+          "url": "https://www.sefaria.org/Yevamot_95a"
+        },
+        {
+          "en": "Yevamot 95b",
+          "he": "יבמות צ״ה ב",
+          "url": "https://www.sefaria.org/Yevamot_95b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-96": {
+      "en": {
+        "discuss": "Which of the four sisters may he keep?",
+        "question": "What legal force does the act of a boy who is not yet of age have in yibum, and why did Rabbi Yoḥanan insist on being quoted?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "באילו מן האחיות מותר?",
+        "question": "מה כוחו בייבום של מעשה נער שעדיין לא הגדיל, ומדוע הקפיד רבי יוחנן שיאמרו שמועה משמו?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "1cd1539b496c32d26e9babea8d2f2c57d540e80a1f35c911af6ea803d640e4c8",
+      "sources": [
+        {
+          "en": "Yevamot 96a",
+          "he": "יבמות צ״ו א",
+          "url": "https://www.sefaria.org/Yevamot_96a"
+        },
+        {
+          "en": "Yevamot 96b",
+          "he": "יבמות צ״ו ב",
+          "url": "https://www.sefaria.org/Yevamot_96b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-97": {
+      "en": {
+        "discuss": "What did Rabbi Yitzḥak ben Zeiri compare scholars to?",
+        "question": "Why is a teaching repeated in its author’s name, and do converts retain family bonds after conversion?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "למה דימה רבי יצחק בן זעירי את תלמידי החכמים?",
+        "question": "מדוע אומרים שמועה בשם אומרה, והאם נשארים לגרים קשרי משפחה לאחר הגיור?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "72cf03c40f67aac38f8b381aeff905a57d7017f90f1083eaff0297e9e995907c",
+      "sources": [
+        {
+          "en": "Yevamot 97a",
+          "he": "יבמות צ״ז א",
+          "url": "https://www.sefaria.org/Yevamot_97a"
+        },
+        {
+          "en": "Yevamot 97b",
+          "he": "יבמות צ״ז ב",
+          "url": "https://www.sefaria.org/Yevamot_97b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-98": {
+      "en": {
+        "discuss": "Why does Rava hold that even known paternity is disregarded?",
+        "question": "May a scholar rely on his own report of a ruling after the fact, and do family ties remain for converts?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סובר רבא שאף אבהות ידועה אינה נחשבת?",
+        "question": "האם סומכים על חכם המביא הוראה לאחר מעשה, והאם נשארים קשרי משפחה לגרים?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "605d806d1749e1b3bdaf917e6420f5081e084bb63abfc14af1d45244dce2bf91",
+      "sources": [
+        {
+          "en": "Yevamot 98a",
+          "he": "יבמות צ״ח א",
+          "url": "https://www.sefaria.org/Yevamot_98a"
+        },
+        {
+          "en": "Yevamot 98b",
+          "he": "יבמות צ״ח ב",
+          "url": "https://www.sefaria.org/Yevamot_98b"
+        }
+      ]
+    },
+    "cycle-15-yevamot-99": {
+      "en": {
+        "discuss": "How can a man perform chalitza for his mother in doubt?",
+        "question": "How is a priest’s status established, and why was distribution of teruma guarded so carefully?",
+        "reading": "Ben Yehoyada does not comment on this daf."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד חולץ אדם לאמו מספק?",
+        "question": "כיצד נקבע מעמדו של כהן, ומדוע נשמרה חלוקת התרומה בקפידה כזו?",
+        "reading": "בן יהוידע אינו מפרש בדף זה."
+      },
+      "revision": "26d6c7eb6639a3ae1efb05f9d885f9768edacc430b7bd2ba7b5cd054c81a3955",
+      "sources": [
+        {
+          "en": "Yevamot 99a",
+          "he": "יבמות צ״ט א",
+          "url": "https://www.sefaria.org/Yevamot_99a"
+        },
+        {
+          "en": "Yevamot 99b",
+          "he": "יבמות צ״ט ב",
+          "url": "https://www.sefaria.org/Yevamot_99b"
         }
       ]
     },
