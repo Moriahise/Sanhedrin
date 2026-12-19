@@ -22,7 +22,6 @@
     "cycle-14-keritot-4": "2026-12-12",
     "cycle-14-keritot-5": "2026-12-12",
     "cycle-14-keritot-6": "2026-12-12",
-    "cycle-14-temurah-13": "2026-12-12",
     "cycle-14-temurah-14": "2026-12-12",
     "cycle-14-temurah-15": "2026-12-12",
     "cycle-14-temurah-16": "2026-12-12",
@@ -6631,6 +6630,32 @@
           "en": "Temurah 12b",
           "he": "תמורה י״ב ב",
           "url": "https://www.sefaria.org/Temurah_12b"
+        }
+      ]
+    },
+    "cycle-14-temurah-13": {
+      "en": {
+        "discuss": "Why might birds and meal offerings not exchange?",
+        "question": "Which offerings cannot be exchanged, and what does animal tithe teach about the limits of exchange?",
+        "reading": "One who ploughs a grave makes a beit peras of a full furrow, a hundred cubits. Teruma after teruma follows Rabbi Akiva, who says that when partners separate one after another, neither is teruma; the Sages say the second is teruma only if the first did not separate the full measure."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עופות ומנחות אינם עושים תמורה?",
+        "question": "אילו קרבנות אינם עושים תמורה, ומה מלמד מעשר בהמה על גבולות התמורה?",
+        "reading": "החורש את הקבר עושה בית הפרס מלוא מענה מאה אמה. אין תרומה אחר תרומה כרבי עקיבא, האומר שבשותפים שתרמו זה אחר זה אין תרומת שניהם תרומה; וחכמים אומרים שתרומת השני תרומה רק אם הראשון לא תרם כשיעור."
+      },
+      "revision": "9b8f22349cb2742e3a68eb40753ab313e6ac5bf5b76a3224795f077013f21930",
+      "sources": [
+        {
+          "en": "Temurah 13a",
+          "he": "תמורה י״ג א",
+          "url": "https://www.sefaria.org/Temurah_13a"
+        },
+        {
+          "en": "Temurah 13b",
+          "he": "תמורה י״ג ב",
+          "url": "https://www.sefaria.org/Temurah_13b"
         }
       ]
     },
@@ -27587,6 +27612,266 @@
         }
       ]
     },
+    "cycle-15-ketubot-100": {
+      "en": {
+        "discuss": "Why does the halakha treat an agent like a widow?",
+        "question": "Why does Rav Naḥman allow a court’s mistaken sale to be overturned, yet uphold its division of an estate when grown orphans would simply have preferred different plots?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 100. The daf deals with court sales on behalf of orphans, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ההלכה רואה בשליח כאלמנה?",
+        "question": "מדוע רב נחמן מאפשר לבטל מכירה של בית דין שטעה בשומה, אך מקיים חלוקת עיזבון כאשר היתומים שגדלו רק היו מעדיפים חלקות אחרות?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף ק. הדף עוסק במכירות בית דין עבור יתומים, והפירוש אינו עוסק בו."
+      },
+      "revision": "482acc9f6afe58c133b720d343f689d5516a881c258b6a135e69f031a669d22f",
+      "sources": [
+        {
+          "en": "Kesuvos 100a",
+          "he": "כתובות ק׳ א",
+          "url": "https://www.sefaria.org/Ketubot_100a"
+        },
+        {
+          "en": "Kesuvos 100b",
+          "he": "כתובות ק׳ ב",
+          "url": "https://www.sefaria.org/Ketubot_100b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-101": {
+      "en": {
+        "discuss": "How do Rav and Shmuel each read Rabbi Yehoshua?",
+        "question": "When two successive husbands have each promised to support the same stepdaughter for five years, can they share the cost of her meals, or does each owe her the full value of his promise?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 101. The daf deals with kesubah rights and a husband's undertaking to support his stepdaughter, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד קוראים רב ושמואל כל אחד את רבי יהושע?",
+        "question": "כששני בעלים בזה אחר זה התחייבו כל אחד לזון את בתה של האישה חמש שנים, האם הם יכולים להתחלק בהוצאות מזונותיה או שכל אחד חייב לה את מלוא התחייבותו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף קא. הדף עוסק בזכויות הכתובה ובהתחייבות הבעל לזון את בת אשתו, והפירוש אינו עוסק בו."
+      },
+      "revision": "cd22956e77c557aac2e4175d382bf50fdd7c72e5dc0986acfa656d9ecef38dc5",
+      "sources": [
+        {
+          "en": "Kesuvos 101a",
+          "he": "כתובות ק״א א",
+          "url": "https://www.sefaria.org/Ketubot_101a"
+        },
+        {
+          "en": "Kesuvos 101b",
+          "he": "כתובות ק״א ב",
+          "url": "https://www.sefaria.org/Ketubot_101b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-102": {
+      "en": {
+        "discuss": "Why are parents' wedding pledges acquired by words alone?",
+        "question": "When the two families agree on what each will give the couple, why can the betrothal itself make their spoken pledges binding without a separate act of acquisition?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 102. The daf deals with binding verbal commitments and the custody of children, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע התחייבויות החיתון נקנות באמירה?",
+        "question": "כשהמשפחות מסכמות מה תיתן כל אחת לבני הזוג, מדוע הקידושין עצמם יכולים לתת תוקף להבטחות שבעל פה בלי מעשה קניין נוסף?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף קב. הדף עוסק בהתחייבויות בעל פה ובמשמורת ילדים, והפירוש אינו עוסק בו."
+      },
+      "revision": "9dafc7edfd3b96c2e90b00b5bd827e25a9cdb10aa04d0ac09a439f3c42d65c24",
+      "sources": [
+        {
+          "en": "Kesuvos 102a",
+          "he": "כתובות ק״ב א",
+          "url": "https://www.sefaria.org/Ketubot_102a"
+        },
+        {
+          "en": "Kesuvos 102b",
+          "he": "כתובות ק״ב ב",
+          "url": "https://www.sefaria.org/Ketubot_102b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-103": {
+      "en": {
+        "discuss": "Why can a tenant not refuse to pay in money when the owner has his own grinding?",
+        "question": "What does the ketubah’s promise that a widow may live in her husband’s house give her if the heirs sell the house, and what happens if it collapses?",
+        "reading": "On Rebbi's instruction that a lamp, a table and a bed be kept in their places, Ben Yehoyada notes that their initials (ner, shulḥan, mitah) spell shemen, oil, fulfilling “let oil not be lacking on your head”. The word also hints at a merit given to Rebbi alone, to return openly after his death; in this he rose above all others, as oil floats above every liquid."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין השוכר יכול לסרב לשלם בכסף כשיש לבעלים טחינה משלהם?",
+        "question": "איזו זכות מקנה לאלמנה ההבטחה שבכתובה שתדור בבית בעלה אם היורשים מוכרים את הבית, ומה דינה אם הוא נפל?",
+        "reading": "על צוואת רבי ״נר יהא דלוק במקומו, שלחן יהא ערוך במקומו, מטה תהא מוצעת במקומה״ כותב הבן יהוידע ששלושתם — נר, שלחן, מטה — ראשי תיבות ״שמן״, לקיים ״ושמן על ראשך אל יחסר״. ועוד נרמז בשמן מעלה שניתנה לרבי בלבד, שיבוא בגלוי אחר פטירתו, ובזה הוא צף על כולם כשמן הצף על כל המשקין."
+      },
+      "revision": "48d51d7cedc2cc089c17acd2051bc71b61e5a1bfb23195151cb29404694c4e70",
+      "sources": [
+        {
+          "en": "Kesuvos 103a",
+          "he": "כתובות ק״ג א",
+          "url": "https://www.sefaria.org/Ketubot_103a"
+        },
+        {
+          "en": "Kesuvos 103b",
+          "he": "כתובות ק״ג ב",
+          "url": "https://www.sefaria.org/Ketubot_103b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-104": {
+      "en": {
+        "discuss": "Why did the maid change her prayer?",
+        "question": "Why do Rabbi Meir and the sages reach opposite conclusions about which widow can still collect her ketubah after twenty-five years — the one living with her husband’s family or the one in her father’s house?",
+        "reading": "On the decree that whoever says “Rebbi's soul has rested” would be struck by the sword, Ben Yehoyada recalls that Torah scholars have no rest in this world or the next. To say his soul “rested” implies he ceased from Torah. Alternatively, an ordinary soul strains against the body, but a perfect tzaddik's soul is at peace within it and does not wish to part. Whoever announced that parting would be struck by the sword of Rebbi's Torah, “a double-edged sword in their hand”."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שינתה האמה את תפילתה?",
+        "question": "מדוע נחלקו רבי מאיר וחכמים בשאלה איזו אלמנה עדיין יכולה לגבות את כתובתה לאחר עשרים וחמש שנה — זו היושבת בבית בעלה או זו היושבת בבית אביה?",
+        "reading": "על הגזירה ״כל מאן דאמר נח נפשיה דרבי ידקר בחרב״ מזכיר הבן יהוידע שתלמידי חכמים אין להם מנוחה לא בעולם הזה ולא בעולם הבא, ו״נח״ הוא לשון בטלה, כאילו פסק מן התורה. עוד מבאר: נשמת כל אדם אינה עומדת במנוחה בגופו ורוצה לצאת, אבל צדיק גמור כרבי — נפשו נחה בגופו ואוהבת אותו ואינה רוצה להיפרד. והאומר ״נח נפשיה״ על הפרדתה — ידקר בחרב הנעשית מתורתו של רבי, ״וחרב פיפיות בידם״."
+      },
+      "revision": "e66ee2cb44c17a29a316783c648410fc55dd6aa22a680dc2a6cf49a087d1ab53",
+      "sources": [
+        {
+          "en": "Kesuvos 104a",
+          "he": "כתובות ק״ד א",
+          "url": "https://www.sefaria.org/Ketubot_104a"
+        },
+        {
+          "en": "Kesuvos 104b",
+          "he": "כתובות ק״ד ב",
+          "url": "https://www.sefaria.org/Ketubot_104b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-105": {
+      "en": {
+        "discuss": "How could Karna take money from both parties?",
+        "question": "Why did Rabbi Yishmael son of Rabbi Yosei withdraw from his sharecropper’s case when the man merely brought him his own fruit a day early?",
+        "reading": "On the 394 courts in Jerusalem, matched by as many synagogues, study halls and schools, Ben Yehoyada notes that 394 is the sum of Yosef (156) and Rachel (238), hinting at the union of the sefirot Yesod and Malkhut. The four sets match the four worlds, and together they form the three pillars of the world. Schools and study halls are Torah, written and oral; synagogues are service, which is prayer; and courts are kindness, since justice is a kindness to the world, “for without it, people would swallow each other alive”."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד יכול היה קרנא ליטול מן שני הצדדים?",
+        "question": "מדוע פסל רבי ישמעאל ברבי יוסי את עצמו מלדון את אריסו, אף שהאריס רק הקדים ביום את הבאת הפירות שהגיעו לרב ממילא?",
+        "reading": "על שצ״ד בתי דינין שהיו בירושלים, וכנגדם בתי כנסיות, בתי מדרשות ובתי סופרים, כותב הבן יהוידע ששצ״ד הוא מספר ״יוסף״ (156) ו״רחל״ (238), לחבר יסוד ומלכות. ארבעתם כנגד ארבעה עולמות, והם שלשה העמודים שהעולם עומד עליהם: בתי מדרשות ובתי סופרים — עמוד התורה שבעל פה ושבכתב; בתי כנסיות — עמוד העבודה, היא התפלה; ובתי דינין — עמוד גמילות חסדים, כי עשיית משפט היא חסד לעולם, ״שאלמלא מוראה איש את רעהו חיים בלעו״."
+      },
+      "revision": "9c3b2dd99ddcaab61adaef4b32fb0ec58478c0d4d911d89729546a7d6a10ac5e",
+      "sources": [
+        {
+          "en": "Kesuvos 105a",
+          "he": "כתובות ק״ה א",
+          "url": "https://www.sefaria.org/Ketubot_105a"
+        },
+        {
+          "en": "Kesuvos 105b",
+          "he": "כתובות ק״ה ב",
+          "url": "https://www.sefaria.org/Ketubot_105b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-106": {
+      "en": {
+        "discuss": "What went wrong when Rav Anan sent the case to Rav Naḥman?",
+        "question": "How did Rav Anan’s decision to send a litigant to Rav Naḥman end up making it harder for the opposing party to present his case?",
+        "reading": "Why did Rav Anan have to sit in a box before Elijah? Ben Yehoyada sees it as measure for measure. He concealed his reason when writing to Rav Naḥman, who assumed the litigant was his relative. The honor shown to that litigant left the other side's claims “closed up”, and he lost unjustly. Because Rav Anan caused two concealments, he could receive Elijah's teaching only while hidden in a box. The gift of fish, whose eyes are always open, hints that Rav Anan lacked the open eye to foresee the result."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה השתבש כששלח רב ענן את הדין לרב נחמן?",
+        "question": "כיצד גרמה החלטתו של רב ענן להפנות בעל דין לרב נחמן לכך שבעל הדין שכנגד התקשה להשמיע את טענותיו?",
+        "reading": "מדוע הוצרך רב ענן לישב בתיבה לפני אליהו? הבן יהוידע רואה בכך מידה כנגד מידה: רב ענן העלים והסתיר את טעמו בשליחותו לרב נחמן, ורב נחמן חשב שהבעל דין קרובו וכיבדו. על ידי זה נסתתמו טענותיו של בעל דינו, ולקה שלא כדין. ונמצא רב ענן גרם לשני כיסויים, ולכן גם כשחזר אליהו לא יכול לקבל דבריו בגלוי, אלא מכוסה בתוך התיבה. והדורון היה דגים, שיש להם עינא פקיחא, ללמד שלא היתה לרב ענן עין פקוחה לראות את הנולד."
+      },
+      "revision": "28ff65a8ba71f85f91dbbad9dc71d46d3e0523a856310605b2261b485fe149d5",
+      "sources": [
+        {
+          "en": "Kesuvos 106a",
+          "he": "כתובות ק״ו א",
+          "url": "https://www.sefaria.org/Ketubot_106a"
+        },
+        {
+          "en": "Kesuvos 106b",
+          "he": "כתובות ק״ו ב",
+          "url": "https://www.sefaria.org/Ketubot_106b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-107": {
+      "en": {
+        "discuss": "What are the two reasons given for Shmuel's view?",
+        "question": "If a man goes abroad, how can the court’s decision about his wife’s maintenance turn on whether he left her money or told her to live on her earnings?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 107. The daf deals with support for a wife whose husband is away, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהם שני הטעמים לשיטת שמואל?",
+        "question": "כשאדם יוצא למדינת הים, כיצד תלויה פסיקת המזונות לאשתו בשאלה אם חוששים שהשאיר לה כסף או שאמר לה להתפרנס ממעשה ידיה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף קז. הדף עוסק במזונות לאשה שבעלה נעדר, והפירוש אינו עוסק בו."
+      },
+      "revision": "4a876d7289409cab2c421507aa9cff160eaeaecbcab6aadffa103545b75951f7",
+      "sources": [
+        {
+          "en": "Kesuvos 107a",
+          "he": "כתובות ק״ז א",
+          "url": "https://www.sefaria.org/Ketubot_107a"
+        },
+        {
+          "en": "Kesuvos 107b",
+          "he": "כתובות ק״ז ב",
+          "url": "https://www.sefaria.org/Ketubot_107b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-108": {
+      "en": {
+        "discuss": "Why is paying another's debt problematic when he is barred by vow?",
+        "question": "How can paying another person’s debt be compared to driving away a lion, and why does that comparison matter when a vow forbids the debtor to benefit from the payer?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 108. The daf deals with debts, inheritance and partial admission, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פריעת חוב בעייתית כשהלווה מודר הנאה?",
+        "question": "כיצד אפשר לדמות פירעון חובו של הזולת להברחת ארי, ומדוע ההשוואה חשובה כשהחייב מודר הנאה ממי שפרע את חובו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף קח. הדף עוסק בחובות, בירושה ובהודאה במקצת, והפירוש אינו עוסק בו."
+      },
+      "revision": "5b703bed45e3195b5e0eea539d4d0219469c6e768a43b8f671c9c2a23d879788",
+      "sources": [
+        {
+          "en": "Kesuvos 108a",
+          "he": "כתובות ק״ח א",
+          "url": "https://www.sefaria.org/Ketubot_108a"
+        },
+        {
+          "en": "Kesuvos 108b",
+          "he": "כתובות ק״ח ב",
+          "url": "https://www.sefaria.org/Ketubot_108b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-109": {
+      "en": {
+        "discuss": "Why can a daughter whose father defaulted say “marry me or release me”?",
+        "question": "A landowner returns from abroad and cannot locate the path to his field. What can he claim from a neighbor who has bought the four surrounding plots from four different owners?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 109. The daf deals with Admon's rulings on dowries and land claims, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יכולה הבת שאביה פשט את הרגל לומר ״או כנוס או פטור״?",
+        "question": "בעל שדה חזר ממדינת הים ואבדה דרך שדהו. מה הוא יכול לתבוע משכן שקנה את ארבע החלקות המקיפות את שדהו מארבעה בעלים שונים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף קט. הדף עוסק בדברי אדמון בנדוניה ובטענות קרקע, והפירוש אינו עוסק בו."
+      },
+      "revision": "03b7c169127f1e99993976c49eada02c5f66b7cb9940bce60524dd8374639524",
+      "sources": [
+        {
+          "en": "Kesuvos 109a",
+          "he": "כתובות ק״ט א",
+          "url": "https://www.sefaria.org/Ketubot_109a"
+        },
+        {
+          "en": "Kesuvos 109b",
+          "he": "כתובות ק״ט ב",
+          "url": "https://www.sefaria.org/Ketubot_109b"
+        }
+      ]
+    },
     "cycle-15-ketubot-11": {
       "en": {
         "discuss": "Why does Rav Huna’s rule depend on the claim that a minor, unlike an adult, benefits from conversion?",
@@ -27610,6 +27895,58 @@
           "en": "Kesuvos 11b",
           "he": "כתובות י״א ב",
           "url": "https://www.sefaria.org/Ketubot_11b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-110": {
+      "en": {
+        "discuss": "How do Rav Naḥman and Rav Sheshes differ on mutual debts?",
+        "question": "If the wife wants to move to the Land of Israel and the husband refuses, who can insist on the move, and what becomes of her ketubah if they part?",
+        "reading": "On “whoever lives in the Land of Israel is like one who has a God”, Ben Yehoyada sees a hint to a garment of the soul drawn from the Name Eloah, the mystery of El and Vav-He, as in “when Eloah guarded me”. This garment shines more in the Land of Israel, whose air is holy, than outside it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה נחלקו רב נחמן ורב ששת בשטרות זה על זה?",
+        "question": "אם האישה מבקשת לעלות לארץ ישראל ובעלה מסרב, מי רשאי לעמוד על העלייה ומה דין כתובתה אם ייפרדו?",
+        "reading": "על ״כל הדר בארץ ישראל דומה כמי שיש לו אלוה״ כותב הבן יהוידע שנרמז כאן לבוש הנשמה הנמשך משם ״אלוה״, שהוא סוד א־ל ו־ה, כמו ״אלוה ישמרני״. ולבוש זה יש לו מעלה בארץ ישראל שאוירה קדוש, ולא כחוץ לארץ."
+      },
+      "revision": "473d8d682406f7db9f4579c9db535ab5239d2f1346fae4f40f68f0bd5bd7550a",
+      "sources": [
+        {
+          "en": "Kesuvos 110a",
+          "he": "כתובות ק״י א",
+          "url": "https://www.sefaria.org/Ketubot_110a"
+        },
+        {
+          "en": "Kesuvos 110b",
+          "he": "כתובות ק״י ב",
+          "url": "https://www.sefaria.org/Ketubot_110b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-111": {
+      "en": {
+        "discuss": "How do Rabbi Zeira and Rav Yehudah read the verses about Babylon and the oaths?",
+        "question": "Why did Rabbi Zeira understand the oath against ascending “as a wall” to leave room for his own move from Babylonia to the Land of Israel?",
+        "reading": "On “whoever lives in the Land of Israel dwells without sin”, Ben Yehoyada says residents of the Land still need repentance, fasting and charity for their sins, just like those abroad. The difference, following Rabbi Ḥayyim Vital, is that in the Land the impurity of sin is not imprinted on a person's forehead as it is outside it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד קוראים רבי זירא ורב יהודה את הפסוקים על בבל ועל השבועות?",
+        "question": "מדוע הבין רבי זירא שהשבועה שלא לעלות ״בחומה״ עדיין מניחה לו לעלות בעצמו מבבל לארץ ישראל?",
+        "reading": "על ״כל הדר בארץ ישראל שרוי בלא עון״ כותב הבן יהוידע שגם הדרים בארץ צריכים תיקון וכפרה בתשובה, תענית וצדקה על העונות כמו הדרים בחוץ לארץ. ההבדל הוא, כדברי מהרח״ו, שבארץ ישראל אין כח טומאת העון נרשם על מצח האדם, כפי שהוא בחוצה לארץ."
+      },
+      "revision": "fbe3560fa6c1e862e396e40f65c2de42f2f0e96fbcfb87761c255110ce79f629",
+      "sources": [
+        {
+          "en": "Kesuvos 111a",
+          "he": "כתובות קי״א א",
+          "url": "https://www.sefaria.org/Ketubot_111a"
+        },
+        {
+          "en": "Kesuvos 111b",
+          "he": "כתובות קי״א ב",
+          "url": "https://www.sefaria.org/Ketubot_111b"
         }
       ]
     },
@@ -28653,6 +28990,32 @@
         }
       ]
     },
+    "cycle-15-ketubot-49": {
+      "en": {
+        "discuss": "Why can a father no longer annul his daughter's vows after she has left his authority even briefly?",
+        "question": "When a father refuses to feed his young children, why do the sages rebuke one father in public yet compel another to provide for them from his wealth?",
+        "reading": "On Rav Ḥisda's instruction to “overturn a mortar in public” before a father who refuses to support his children, Ben Yehoyada defends the Ritva's reason against the objection of Iyun Yaakov from Mo'ed Katan. Where the same sign is made at the death of a nasi, the reason still fits, because the world is sustained through the merit of the great man of the generation."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין האב יכול להפר נדרי בתו אחרי שיצאה מרשותו אפילו לשעה?",
+        "question": "כשאב מסרב לזון את ילדיו הקטנים, מדוע יש אב שחכמים מוכיחים אותו ברבים ויש אב שכופים אותו לפרנסם מממונו?",
+        "reading": "על הוראת רב חסדא ״כפו ליה אסיתא בציבורא״ לפני אב שאינו רוצה לזון את בניו, מגן בן יהוידע על טעם הריטב״א מפני קושיית העיון יעקב ממועד קטן. גם שם, כשכופין את המכתשת במות הנשיא, הטעם שייך, כי העולם ניזון בזכות גדול הדור, כמו שאמרה בת קול ״כל העולם כולו ניזון בשביל חנינא בני״."
+      },
+      "revision": "cfc78701599de55a8a578f59a1909c1918e46f8d3f36273a3b65cc4864d3b6e0",
+      "sources": [
+        {
+          "en": "Kesuvos 49a",
+          "he": "כתובות מ״ט א",
+          "url": "https://www.sefaria.org/Ketubot_49a"
+        },
+        {
+          "en": "Kesuvos 49b",
+          "he": "כתובות מ״ט ב",
+          "url": "https://www.sefaria.org/Ketubot_49b"
+        }
+      ]
+    },
     "cycle-15-ketubot-5": {
       "en": {
         "discuss": "Why does Abaye bring so many sources against Rabbi Zeira’s reason of calculations, and what do they show about planning for a mitzvah on Shabbat?",
@@ -28676,6 +29039,266 @@
           "en": "Kesuvos 5b",
           "he": "כתובות ה׳ ב",
           "url": "https://www.sefaria.org/Ketubot_5b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-50": {
+      "en": {
+        "discuss": "Why did the Sages limit charity to a fifth?",
+        "question": "Why did the sages at Usha set a limit of one fifth for a generous donor, and how does Rav Ashi read Jacob’s promise to tithe twice as two equal shares?",
+        "reading": "On “one who spends freely should not spend more than a fifth”, Ben Yehoyada reads the word as covering even someone seen spending freely on optional things: in charity he is still limited to a fifth. He explains the fifth in kabbalistic terms as the repair of Malkhut, the fifth of the five partzufim, and links it to the fifth that Joseph set for Pharaoh, since the earthly kingdom mirrors the heavenly one. The fifth is given as two tenths so as not to seek the reward in this world, created with the letter he (five), but in the world to come, created with yod (ten)."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הגבילו חכמים את הצדקה לחומש?",
+        "question": "מדוע הגבילו חכמי אושא את המבזבז לצדקה לחומש, וכיצד קורא רב אשי בהבטחת יעקב ״עשר אעשרנו״ שני מעשרות שווים?",
+        "reading": "על ״המבזבז אל יבזבז יותר מחומש״ קורא בן יהוידע: אף מי שרואים בו שהוא מבזבז בדבר הרשות, בצדקה אומרים לו אל יבזבז יותר מחומש. הוא מבאר את החומש על דרך הסוד כתיקון המלכות, הפרצוף החמישי בחמשה פרצופים, ומקשר זאת לחומש שקבע יוסף לפרעה, כי מלכותא דארעא כעין מלכותא דרקיעא. החומש ניתן כשני מעשרות, לרמוז שאל יבקש שכר בעולם הזה שנברא בה״א, אלא בעולם הבא שנברא ביו״ד."
+      },
+      "revision": "0c457ea06357cecce392daa16d7e246f92a417e2be05ccf246951510a2763fb5",
+      "sources": [
+        {
+          "en": "Kesuvos 50a",
+          "he": "כתובות נ׳ א",
+          "url": "https://www.sefaria.org/Ketubot_50a"
+        },
+        {
+          "en": "Kesuvos 50b",
+          "he": "כתובות נ׳ ב",
+          "url": "https://www.sefaria.org/Ketubot_50b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-51": {
+      "en": {
+        "discuss": "Why may a husband divorce his sick wife to avoid healing her, but not his captive wife to avoid ransoming her?",
+        "question": "If a ketubah says nothing about ransom, what obligates the husband to redeem his captive wife, and can he discharge that duty by divorcing her and paying the ketubah?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 51. The daf deals with the court-imposed conditions of the kesubah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רשאי הבעל לגרש את אשתו החולה כדי להיפטר מריפויה, ואינו רשאי לגרש את השבויה כדי להיפטר מפדיונה?",
+        "question": "כשלא נכתב בכתובה דבר על פדיון, מה מחייב את הבעל לפדות את אשתו שנשבתה, והאם הוא יכול להיפטר מכך בגט ובתשלום כתובתה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף נא. הדף עוסק בתנאי בית דין שבכתובה, והפירוש אינו עוסק בו."
+      },
+      "revision": "604c50795626e0a241bbd54f39ac516c130886ed45dd5e5b7793a1999a713c3f",
+      "sources": [
+        {
+          "en": "Kesuvos 51a",
+          "he": "כתובות נ״א א",
+          "url": "https://www.sefaria.org/Ketubot_51a"
+        },
+        {
+          "en": "Kesuvos 51b",
+          "he": "כתובות נ״א ב",
+          "url": "https://www.sefaria.org/Ketubot_51b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-52": {
+      "en": {
+        "discuss": "What is the difference between Abaye and Rava regarding the High Priest married to a widow?",
+        "question": "When a widow needs ongoing medical care, why could agreeing on a fixed fee with the physician shift the cost from her maintenance to her ketubah?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 52. The daf deals with the legal duties of ransom, healing and inheritance, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין אביי לרבא באלמנה לכהן גדול?",
+        "question": "כשאלמנה זקוקה לרפואה מתמשכת, מדוע קביעת שכר קצוב עם הרופא עשויה להעביר את ההוצאה מכלל מזונותיה לחשבון כתובתה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף נב. הדף עוסק בחובות ההלכתיות של פדיון, ריפוי וירושה, והפירוש אינו עוסק בו."
+      },
+      "revision": "5c7c8c1e933211af2e550c75d02a7ee6e82684f9c9ae414d37aa3160413395fe",
+      "sources": [
+        {
+          "en": "Kesuvos 52a",
+          "he": "כתובות נ״ב א",
+          "url": "https://www.sefaria.org/Ketubot_52a"
+        },
+        {
+          "en": "Kesuvos 52b",
+          "he": "כתובות נ״ב ב",
+          "url": "https://www.sefaria.org/Ketubot_52b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-53": {
+      "en": {
+        "discuss": "Why did Shmuel warn against transferring an inheritance even to a better son?",
+        "question": "Why might a woman who sells her ketubah preserve her sons’ right to inherit its amount, while a woman who waives it to her husband loses that right for them?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 53. The daf deals with the kesubah of male children and the support of daughters, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הזהיר שמואל מפני העברת נחלה אפילו לבן טוב יותר?",
+        "question": "מדוע עשויה אישה שמכרה את כתובתה לשמור לבניה את הזכות לכתובת בנין דכרין, ואילו במחילת הכתובה לבעלה היא מפסידה להם זכות זו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף נג. הדף עוסק בכתובת בנין דכרין ובמזונות הבנות, והפירוש אינו עוסק בו."
+      },
+      "revision": "9397d8ebc099b48c3984a63278cb7a1a9bbc86fdb5a8e721022a5d8ff06f1018",
+      "sources": [
+        {
+          "en": "Kesuvos 53a",
+          "he": "כתובות נ״ג א",
+          "url": "https://www.sefaria.org/Ketubot_53a"
+        },
+        {
+          "en": "Kesuvos 53b",
+          "he": "כתובות נ״ג ב",
+          "url": "https://www.sefaria.org/Ketubot_53b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-54": {
+      "en": {
+        "discuss": "Why are three questions on the support of daughters left unresolved?",
+        "question": "Can heirs end a widow’s right to maintenance by paying her ketubah, and how did the different customs of Judea and Galilee shape the answer?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 54. The daf deals with a widow's support and the rules of the kesubah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שלוש השאלות על מזונות הבנות נשארו בתיקו?",
+        "question": "האם היורשים רשאים להפסיק את מזונות האלמנה על ידי תשלום כתובתה, וכיצד השפיעו מנהגי יהודה והגליל על התשובה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף נד. הדף עוסק במזונות האלמנה ובדיני הכתובה, והפירוש אינו עוסק בו."
+      },
+      "revision": "03fa93a7168bfb8fd00a7ac71cba54ac08d02664a814ec5dd649981a63eebacf",
+      "sources": [
+        {
+          "en": "Kesuvos 54a",
+          "he": "כתובות נ״ד א",
+          "url": "https://www.sefaria.org/Ketubot_54a"
+        },
+        {
+          "en": "Kesuvos 54b",
+          "he": "כתובות נ״ד ב",
+          "url": "https://www.sefaria.org/Ketubot_54b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-55": {
+      "en": {
+        "discuss": "Why does it matter that the Mishnah says “to add” rather than “to write”?",
+        "question": "If the groom promises more than the basic ketubah but dies before the wedding, what can the court infer about when he meant the additional sum to become payable?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 55. The daf deals with collecting the kesubah and assessing a person's intent, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חשוב שהמשנה אומרת ״להוסיף״ ולא ״לכתוב״?",
+        "question": "כשחתן התחייב להוסיף על עיקר הכתובה ומת לפני הנישואין, כיצד אומדים הדיינים את דעתו בשאלה ממתי ביקש להתחייב בתוספת?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף נה. הדף עוסק בגביית הכתובה ובאומדן דעתו של אדם, והפירוש אינו עוסק בו."
+      },
+      "revision": "0cd2090829f993ddbd308e3bf9bfee1ff6847727cfcdd8d84ed7a826e4fd89b1",
+      "sources": [
+        {
+          "en": "Kesuvos 55a",
+          "he": "כתובות נ״ה א",
+          "url": "https://www.sefaria.org/Ketubot_55a"
+        },
+        {
+          "en": "Kesuvos 55b",
+          "he": "כתובות נ״ה ב",
+          "url": "https://www.sefaria.org/Ketubot_55b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-56": {
+      "en": {
+        "discuss": "How can Rav and Rabbi Natan both follow estimation of intent and still disagree?",
+        "question": "If the bride entered the ḥuppah but the marriage was never consummated, what determines whether she can collect the additional sum in her ketubah?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 56. The daf deals with the legal rules of the kesubah and its addition, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד יכולים רב ורבי נתן ללכת שניהם אחר האומדנא ועדיין לחלוק?",
+        "question": "אם הכלה נכנסה לחופה אך לא נבעלה, במה תלויה זכותה לגבות את תוספת הכתובה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף נו. הדף עוסק בדיני הכתובה ותוספתה, והפירוש אינו עוסק בו."
+      },
+      "revision": "fd8719dd34122a5bfc4d2bfabc8836b21df105c0d32246ba7e68aa4db0f55d87",
+      "sources": [
+        {
+          "en": "Kesuvos 56a",
+          "he": "כתובות נ״ו א",
+          "url": "https://www.sefaria.org/Ketubot_56a"
+        },
+        {
+          "en": "Kesuvos 56b",
+          "he": "כתובות נ״ו ב",
+          "url": "https://www.sefaria.org/Ketubot_56b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-57": {
+      "en": {
+        "discuss": "What does Rav Pappa's comment teach about how the Gemara handles conflicting reports?",
+        "question": "Why might a kohen’s betrothed have to wait to eat terumah even though the Torah already permits it, and what risk does each explanation identify?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 57. The daf deals with the legal timeline of betrothal and marriage, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמדת הערת רב פפא על דרך הטיפול של הגמרא בגרסאות סותרות?",
+        "question": "מדוע עשויה ארוסתו של כהן להידרש להמתין מלאכול בתרומה אף שמדין תורה כבר הותר לה, ולאיזה חשש מכוון כל אחד מההסברים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף נז. הדף עוסק בלוח הזמנים ההלכתי של אירוסין ונישואין, והפירוש אינו עוסק בו."
+      },
+      "revision": "99e918fc980b889690772698f9f71930aa6050d81e298bbf9b308652071a1e5d",
+      "sources": [
+        {
+          "en": "Kesuvos 57a",
+          "he": "כתובות נ״ז א",
+          "url": "https://www.sefaria.org/Ketubot_57a"
+        },
+        {
+          "en": "Kesuvos 57b",
+          "he": "כתובות נ״ז ב",
+          "url": "https://www.sefaria.org/Ketubot_57b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-58": {
+      "en": {
+        "discuss": "What is the difference between Ulla's reason and the concern of a defect?",
+        "question": "If a wife declines maintenance and chooses to support herself, can her husband still consecrate the earnings she will use to feed herself?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 58. The daf deals with teruma and the legal status of a wife's earnings, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין טעמו של עולא לבין חשש הסימפון?",
+        "question": "אם אישה מוותרת על מזונותיה ובוחרת לפרנס את עצמה, האם בעלה עדיין יכול להקדיש את מעשה ידיה שמהם היא ניזונת?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף נח. הדף עוסק בתרומה ובמעמדם ההלכתי של מעשה ידי האישה, והפירוש אינו עוסק בו."
+      },
+      "revision": "9327f31fb2862b6b3c050ff4a765c3745d2eb86e2288ba7bdb608259f3736605",
+      "sources": [
+        {
+          "en": "Kesuvos 58a",
+          "he": "כתובות נ״ח א",
+          "url": "https://www.sefaria.org/Ketubot_58a"
+        },
+        {
+          "en": "Kesuvos 58b",
+          "he": "כתובות נ״ח ב",
+          "url": "https://www.sefaria.org/Ketubot_58b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-59": {
+      "en": {
+        "discuss": "What is the difference between pairing the frequent and pairing the fixed?",
+        "question": "Why does Rabbi Eliezer say that even a wife who brings a hundred maidservants can still be required to work in wool?",
+        "reading": "On Rabbi Ḥiyya's sayings “a wife is only for beauty, only for children, only for adornment”, Ben Yehoyada explains that they do not mean a man should marry for these things. They describe what a wife is concerned to preserve, so she may decline tasks that would harm her appearance, her ability to bear children, or her adornment, since she did not marry on that understanding."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין צימוד ״מידי דשכיח״ לבין ״מידי דקייץ״?",
+        "question": "מדוע אומר רבי אליעזר שגם אישה שהכניסה לבעלה מאה שפחות עדיין אפשר לחייבה לעשות בצמר?",
+        "reading": "על דברי רבי חייא ״אין אשה אלא ליופי, אין אשה אלא לבנים, אין אשה אלא לתכשיטי אשה״ מסביר בן יהוידע שאין הכוונה שאדם ישא אשה בשביל דברים אלה. הם מתארים מה שהאישה מקפידה לשמור, ולכן היא יכולה להשמט ממלאכות שמכחישות את יופיה, מעכבות עיבורה או מונעות ממנה תכשיטיה, כי אדעתא דהכי לא נישאת לו."
+      },
+      "revision": "7619291ee2afb1e2d4469fd14ffa065237b5a9fa9d9cb5997159e8024f713e90",
+      "sources": [
+        {
+          "en": "Kesuvos 59a",
+          "he": "כתובות נ״ט א",
+          "url": "https://www.sefaria.org/Ketubot_59a"
+        },
+        {
+          "en": "Kesuvos 59b",
+          "he": "כתובות נ״ט ב",
+          "url": "https://www.sefaria.org/Ketubot_59b"
         }
       ]
     },
@@ -28705,6 +29328,266 @@
         }
       ]
     },
+    "cycle-15-ketubot-60": {
+      "en": {
+        "discuss": "Why does recognizing the mother matter for a divorced mother's duty to nurse?",
+        "question": "When a divorced mother is asked to continue nursing, should the court rely on the child’s age or test whether this particular child already recognizes her?",
+        "reading": "On the Gemara's list of folk beliefs about how a woman's diet and conduct affect her children, Ben Yehoyada explains that these refer to the time of pregnancy, when what she eats and drinks affects the child in her womb. He adds that such statements mostly applied to earlier generations, whose constitutions were stronger, so the effects were noticeable afterwards in the child's scent or appearance."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חשוב שהתינוק מכיר את אמו לחובת האם הגרושה להניק?",
+        "question": "כשמבקשים מגרושה להמשיך להניק, האם על בית הדין להסתמך על גיל התינוק או לבדוק אם התינוק הזה כבר מכיר את אמו?",
+        "reading": "על רשימת האמונות העממיות בגמרא בדבר השפעת מאכלה ומעשיה של האישה על ילדיה, מסביר בן יהוידע שהדברים אמורים בימי עיבורה, שאז מאכלה ומשקה פועלים בוולד שבבטנה. הוא מוסיף שעל הרוב דברים אלה נאמרו בדורות הראשונים, שכוחם היה חזק, ולכן הפעולה הייתה ניכרת ונרגשת בעובר אחר כך, בריח ובמראה."
+      },
+      "revision": "a78843c1afb9861a08c78b5e511de3a778a71fe4cd9a810725bda49775e380d9",
+      "sources": [
+        {
+          "en": "Kesuvos 60a",
+          "he": "כתובות ס׳ א",
+          "url": "https://www.sefaria.org/Ketubot_60a"
+        },
+        {
+          "en": "Kesuvos 60b",
+          "he": "כתובות ס׳ ב",
+          "url": "https://www.sefaria.org/Ketubot_60b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-61": {
+      "en": {
+        "discuss": "What does “she rises with him and does not descend with him” mean for a wife's duties?",
+        "question": "Why does Rav Huna single out pouring a cup, preparing a bed, and washing the husband’s face, hands, and feet even in a household with four maidservants?",
+        "reading": "On the belief that a woman who ate coriander would have healthy, well-fleshed children, Ben Yehoyada explains a custom of his city, Baghdad. When a woman's first pregnancy became known, her parents' home prepared ground coriander with sugar, together with a sour dish. People wondered what coriander had to do with pregnancy, and he says the custom rests on this saying."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה פירוש ״עולה עמו ואינה יורדת עמו״ לחובות האישה?",
+        "question": "מדוע מייחד רב הונא את מזיגת הכוס, הצעת המיטה ורחיצת פניו, ידיו ורגליו של הבעל גם בבית שיש בו ארבע שפחות?",
+        "reading": "על ״דאכלה כוסברתא הוו לה בני בשרני״ מסביר בן יהוידע מנהג בעירו בגדאד: כשהוכר עוברה הראשון של אישה, עשו לה בבית אביה כזבר״א שחוקה עם סוכ״ר ועוד מין חמוץ. רבים שאלו מה שייכות יש לכוסברה לעוברה, והוא משיב שהמנהג בנוי על מאמר זה."
+      },
+      "revision": "f234a2f43e4bbca8ab65e81a7b8506d56ce6aa2cf1b9ea84e6bcdc094bd07ace",
+      "sources": [
+        {
+          "en": "Kesuvos 61a",
+          "he": "כתובות ס״א א",
+          "url": "https://www.sefaria.org/Ketubot_61a"
+        },
+        {
+          "en": "Kesuvos 61b",
+          "he": "כתובות ס״א ב",
+          "url": "https://www.sefaria.org/Ketubot_61b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-62": {
+      "en": {
+        "discuss": "How do Rav and Rabbi Yoḥanan derive their schedules from different verses?",
+        "question": "What does the story of Rav Reḥumi, whose wife expected him home on the eve of Yom Kippur, ask a Torah student to consider before extending his time away?",
+        "reading": "On the wives of Torah scholars who “drive sleep from their eyes in this world and come to the life of the world to come”, Ben Yehoyada explains in kabbalistic terms that Torah study draws light from the upper levels. The wives' sacrifice enables a still higher light, which is what the Sages call the life of the world to come."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד לומדים רב ורבי יוחנן את לוחות הזמנים שלהם מפסוקים שונים?",
+        "question": "מה מלמד סיפורו של רב רחומי, שאשתו ציפתה לשובו בערב יום הכיפורים, על מה שתלמיד חכם צריך לשקול לפני שיאריך את שהותו הרחק מביתו?",
+        "reading": "על נשותיהם של תלמידי חכמים ״שמנדדות שינה מעיניהן בעולם הזה ובאות לחיי העולם הבא״ מסביר בן יהוידע על דרך הסוד, שבעסק התורה ממשיך האדם אורות מוחין מן החכמה והבינה. מסירותן של הנשים מאפשרת המשכה גדולה יותר מן הכתר, והארה זו נקראת חיי העולם הבא."
+      },
+      "revision": "15a99f9099ac72aca2d15cb989fa1201d1a1132c49a63ef8a2c51a80cf5e97a6",
+      "sources": [
+        {
+          "en": "Kesuvos 62a",
+          "he": "כתובות ס״ב א",
+          "url": "https://www.sefaria.org/Ketubot_62a"
+        },
+        {
+          "en": "Kesuvos 62b",
+          "he": "כתובות ס״ב ב",
+          "url": "https://www.sefaria.org/Ketubot_62b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-63": {
+      "en": {
+        "discuss": "What does Rabbi Akiva's statement “mine and yours are hers” teach?",
+        "question": "What did Rabbi Akiva hear his wife say that allowed him to study for twelve more years, and why did he later tell his students that their Torah was hers?",
+        "reading": "On Rabbi Akiva's wife, who wished him to study twelve more years, Ben Yehoyada explains the twenty-four years in kabbalistic terms: they correspond to the twenty-four adornments of the bride, or to six sefirot in each of four worlds. On her words “the righteous knows the soul of his animal”, he explains that she meant his love for her was a love of the soul, so she did not need fine clothes to appear before him."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמד מאמר רבי עקיבא ״שלי ושלכם שלה הוא״?",
+        "question": "מה שמע רבי עקיבא מפי אשתו שאִפשר לו ללמוד עוד שתים עשרה שנה, ומדוע אמר אחר כך לתלמידיו שהתורה שלהם היא שלה?",
+        "reading": "על אשתו של רבי עקיבא, שרצתה שילמד עוד שתים עשרה שנה, מסביר בן יהוידע את עשרים וארבע השנים על דרך הסוד: הן כנגד עשרים וארבעה קישוטי כלה, או כנגד ששה ספירות בכל אחד מארבעה עולמות. על דבריה ״יודע צדיק נפש בהמתו״ הוא מסביר שכוונתה שאהבתו אליה אהבת נפש, ולכן אינה צריכה לבגדים נאים כדי להתראות לפניו."
+      },
+      "revision": "75bc915882cb01cd9e1abe665ff5459392743221a64a996f56f01723a2a69b3d",
+      "sources": [
+        {
+          "en": "Kesuvos 63a",
+          "he": "כתובות ס״ג א",
+          "url": "https://www.sefaria.org/Ketubot_63a"
+        },
+        {
+          "en": "Kesuvos 63b",
+          "he": "כתובות ס״ג ב",
+          "url": "https://www.sefaria.org/Ketubot_63b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-64": {
+      "en": {
+        "discuss": "Why is the get delayed twelve months for a rebellious wife?",
+        "question": "When a husband supplies his wife’s food through a third party, how does the Gemara turn the weekly wheat allowance into a count of meals that includes Shabbat?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 64. The daf deals with the legal rules of rebellion and a wife's provisions, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מעכבים את הגט שנים עשר חודש למורדת?",
+        "question": "כשהבעל מפרנס את אשתו על ידי שליש, כיצד מחשבת הגמרא כמה סעודות, ובהן סעודות השבת, אפשר להכין מקצבת החיטים השבועית שלה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף סד. הדף עוסק בדיני מרד ובמזונות האישה, והפירוש אינו עוסק בו."
+      },
+      "revision": "bc91ab49fdb732f640650b6f22fd06106e1339937867e8596545b906f1aa6fc4",
+      "sources": [
+        {
+          "en": "Kesuvos 64a",
+          "he": "כתובות ס״ד א",
+          "url": "https://www.sefaria.org/Ketubot_64a"
+        },
+        {
+          "en": "Kesuvos 64b",
+          "he": "כתובות ס״ד ב",
+          "url": "https://www.sefaria.org/Ketubot_64b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-65": {
+      "en": {
+        "discuss": "How does the change from “she drank” to “he drank” show that Hannah did not drink?",
+        "question": "If only the husband is accustomed to a pillow and mattress, why does Rabbi Natan consider what might happen to his wife’s bedding when he returns from a journey?",
+        "reading": "On the Baraisa that warns against a woman drinking several cups of wine, Ben Yehoyada asks how the Sages could then require four cups for women on Seder night. He answers that the Baraisa speaks of cups drunk one after another, while the four cups of the Seder are spread out by the Haggadah, the meal, Grace and Hallel, so each cup's effect fades before the next."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד השינוי מ״שתת״ ל״שתה״ מראה שחנה לא שתתה?",
+        "question": "אם רק הבעל רגיל בכר וכסת, מדוע מביא רבי נתן בחשבון מה עלול לקרות למצעה של האישה כשבעלה חוזר מן הדרך?",
+        "reading": "על הברייתא המזהירה מפני כוסות יין רבים לאישה, שואל בן יהוידע כיצד תיקנו חכמים ארבע כוסות לנשים בליל פסח. הוא משיב שהברייתא מדברת בשותה אותם תכופים זה לזה, ואילו ארבע הכוסות בליל הסדר רחוקות זו מזו — קריאת ההגדה, הסעודה, ברכת המזון וההלל מפרידים ביניהן — ולכן כוח כל כוס נחלש לפני שתשתה את הבאה."
+      },
+      "revision": "d9a78750162545e68207feb68c808dfd854085c904847b40042e26e28b8a9152",
+      "sources": [
+        {
+          "en": "Kesuvos 65a",
+          "he": "כתובות ס״ה א",
+          "url": "https://www.sefaria.org/Ketubot_65a"
+        },
+        {
+          "en": "Kesuvos 65b",
+          "he": "כתובות ס״ה ב",
+          "url": "https://www.sefaria.org/Ketubot_65b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-66": {
+      "en": {
+        "discuss": "Why does Rava reverse the attribution in the Baraisa about a wife's finds?",
+        "question": "Why is a dowry of a thousand dinars in cash entered as fifteen hundred in the ketubah, while appraised goods can be entered at less than their valuation?",
+        "reading": "On Nakdimon ben Guryon's daughter gathering barley from among the animals' dung, Ben Yehoyada explains in kabbalistic terms that when Israel does God's will they receive the main holy abundance, while the outer forces receive the refuse. When Israel falls, the order is reversed, and she was reduced to gleaning from what others discarded."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הופך רבא את הייחוס בברייתא על מציאת האישה?",
+        "question": "מדוע כותבים בכתובה אלף וחמש מאות דינר כנגד אלף דינר שהביאה הכלה במזומן, ואילו חפצים שהביאה בשומה עשויים להירשם בפחות משווי השומה?",
+        "reading": "על בת נקדימון בן גוריון שליקטה שעורים מבין גללי בהמתן של ערביים, מסביר בן יהוידע על דרך הסוד: כשישראל עושים רצונו של מקום הם לוקחים את עיקר השפע הקדוש, והחיצונים את הפסולת. כשישראל נופלים הסדר מתהפך, והיא הגיעה ללקט ממה שהשליכו אחרים."
+      },
+      "revision": "1dd191c3b4ea713c7c7a94633fa3f9e8684d9090e2167e28a184fcc16dc5e4e0",
+      "sources": [
+        {
+          "en": "Kesuvos 66a",
+          "he": "כתובות ס״ו א",
+          "url": "https://www.sefaria.org/Ketubot_66a"
+        },
+        {
+          "en": "Kesuvos 66b",
+          "he": "כתובות ס״ו ב",
+          "url": "https://www.sefaria.org/Ketubot_66b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-67": {
+      "en": {
+        "discuss": "What do the two explanations of Nakdimon's loss teach about the motive and measure of charity?",
+        "question": "How could a riding horse and someone to run ahead of it count as “what he lacks” for the man Hillel helped, and where does the Gemara draw the limit of that obligation?",
+        "reading": "On the answer that Nakdimon's display of charity was “for his own honor”, Ben Yehoyada explains why this fits his daughter's words “the salt of wealth is diminishing”. Money spent for one's own pleasure or honor is not a real loss, since the honor replaces it; only giving that truly diminishes one's wealth preserves it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמדים שני ההסברים לאבדן ממון נקדימון על הכוונה ועל השיעור של הצדקה?",
+        "question": "כיצד נכללו סוס לרכוב עליו ואדם שירוץ לפניו ב״אשר יחסר לו״ של העני שהלל סייע לו, והיכן מציבה הגמרא גבול לחיוב זה?",
+        "reading": "על התשובה שנקדימון עשה את צדקתו ״לכבודו״, מסביר בן יהוידע כיצד זה מתיישב עם דברי בתו ״מלח ממון חסר״. ממון שאדם מוציא בשביל הנאתו או כבודו אינו נחשב חסרון, כי הכבוד בא במקומו; רק נתינה שמחסרת את ממונו באמת משמרת אותו."
+      },
+      "revision": "7c10ced9e92df8bcacfcd089d8f1ef06946a1ba58f13319d856e5ccecd9328fd",
+      "sources": [
+        {
+          "en": "Kesuvos 67a",
+          "he": "כתובות ס״ז א",
+          "url": "https://www.sefaria.org/Ketubot_67a"
+        },
+        {
+          "en": "Kesuvos 67b",
+          "he": "כתובות ס״ז ב",
+          "url": "https://www.sefaria.org/Ketubot_67b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-68": {
+      "en": {
+        "discuss": "Why should one be grateful to deceivers?",
+        "question": "When setting an orphaned daughter’s dowry, when should the court estimate what her father would have given, and when should it use a tenth of the estate?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 68. The daf continues the laws of charity and of an orphan's dowry, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יש להחזיק טובה לרמאים?",
+        "question": "כשקובעים נדוניה ליתומה, מתי אומדים כמה היה אביה נותן לה ומתי נותנים לה עישור נכסים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף סח. הדף ממשיך בדיני צדקה ונדוניית היתומה, והפירוש אינו עוסק בו."
+      },
+      "revision": "e8bab759a07b5ef2121acfe59798b4c313967dd5f3d66115e2d5ae3dd4d931ad",
+      "sources": [
+        {
+          "en": "Kesuvos 68a",
+          "he": "כתובות ס״ח א",
+          "url": "https://www.sefaria.org/Ketubot_68a"
+        },
+        {
+          "en": "Kesuvos 68b",
+          "he": "כתובות ס״ח ב",
+          "url": "https://www.sefaria.org/Ketubot_68b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-69": {
+      "en": {
+        "discuss": "Why did Rav write “encumbered” rather than “sold” or “pledged”?",
+        "question": "When a daughter claims a tenth of the estate for her dowry, what difference does it make whether she comes to her brothers as an heir or as a creditor?",
+        "reading": "On Rav Ḥuna's two questions to Rav Anan, “from land or from movables?” and “who sits at the head in the house of mourning?”, Ben Yehoyada explains what links them. The first depends on whether the daughter is treated as an heir, who also takes movables, or as a creditor, who takes only land. The second alludes to the custom that the sons of the deceased sit at the head among the mourners because they are his heirs, so both questions turn on the same matter of heirship."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כתב רב ״שיעבדו״ ולא ״מכרו״ או ״משכנו״?",
+        "question": "כשבת תובעת עישור נכסים לנדונייתה, מה ההבדל למעשה בין תביעתה כיורשת לבין תביעתה כבעלת חוב של אחיה?",
+        "reading": "על שתי שאלותיו של רב הונא לרב ענן, ״ממקרקעי או ממטלטלי?״ ו״מאן יתיב בבי מרזחא ברישא?״, מסביר בן יהוידע מה הקשר ביניהן. הראשונה תלויה בשאלה אם לבת דין יורשת, הגובה גם ממטלטלין, או דין בעלת חוב, הגובה רק ממקרקעי. השנייה רומזת למנהג שבני הנפטר יושבים בראש בין האבלים משום שהם יורשיו, ולכן שתי השאלות סובבות על אותו עניין של ירושה."
+      },
+      "revision": "f4d1183a6050d27946a2f675e64ca4b4e0364c9dfd490d915e8b81288348aec4",
+      "sources": [
+        {
+          "en": "Kesuvos 69a",
+          "he": "כתובות ס״ט א",
+          "url": "https://www.sefaria.org/Ketubot_69a"
+        },
+        {
+          "en": "Kesuvos 69b",
+          "he": "כתובות ס״ט ב",
+          "url": "https://www.sefaria.org/Ketubot_69b"
+        }
+      ]
+    },
     "cycle-15-ketubot-7": {
       "en": {
         "discuss": "How does the distinction “stored and released” versus “stored and not released” answer Rabbi Ami’s objection from the abscess?",
@@ -28728,6 +29611,266 @@
           "en": "Kesuvos 7b",
           "he": "כתובות ז׳ ב",
           "url": "https://www.sefaria.org/Ketubot_7b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-70": {
+      "en": {
+        "discuss": "Why does Mar Ukva rule that the sons receive all their needs regardless of their father's words?",
+        "question": "If a husband’s vow bars his wife from benefiting from him, how can he say “whoever feeds her will not lose” without appointing the provider as his agent?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 70. The daf deals with the legal effect of vows between husband and wife, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פוסק מר עוקבא שהבנים מקבלים את כל צורכם בלי קשר ללשון אביהם?",
+        "question": "אם הבעל הדיר את אשתו מליהנות ממנו, כיצד הוא יכול לומר ״כל הזן אינו מפסיד״ בלי למנות את המפרנס לשלוחו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף ע. הדף עוסק בתוקף ההלכתי של נדרים בין בעל לאשתו, והפירוש אינו עוסק בו."
+      },
+      "revision": "e68c1a012b95490735ff6bdabdceb79dac49c93e7cc3ede2ea04208ff04a8431",
+      "sources": [
+        {
+          "en": "Kesuvos 70a",
+          "he": "כתובות ע׳ א",
+          "url": "https://www.sefaria.org/Ketubot_70a"
+        },
+        {
+          "en": "Kesuvos 70b",
+          "he": "כתובות ע׳ ב",
+          "url": "https://www.sefaria.org/Ketubot_70b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-71": {
+      "en": {
+        "discuss": "What is the difference between Abaye's and Rava's understanding of Rabbi Yehudah?",
+        "question": "When a vow keeps a wife from visiting her father, why does the Mishnah measure the separation in months if he lives nearby and in festivals if he lives in another town?",
+        "reading": "On Rabbi Yoḥanan's reading of “then I was in his eyes as one who found peace” as a bride found whole in her father-in-law's house and eager to tell her praise in her father's house, Ben Yehoyada draws on the mishnah in Avot: “whoever's fear precedes his wisdom, his wisdom endures”. He explains that Torah study accompanied by true fear of Heaven counts as if it were fulfilled in deed, and he likens the two houses to fear of Heaven and Torah study."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין הבנת אביי להבנת רבא בשיטת רבי יהודה?",
+        "question": "כשנדר מונע מאישה לבקר את אביה, מדוע המשנה מודדת את משך הפרידה בחודשים אם הוא גר בעירה וברגלים אם הוא גר בעיר אחרת?",
+        "reading": "על דרשת רבי יוחנן ״אז הייתי בעיניו כמוצאת שלום״ — ככלה שנמצאת שלמה בבית חמיה ורדופה לילך ולהגיד שבחה בבית אביה — מביא בן יהוידע את המשנה באבות: ״כל שיראתו קודמת לחכמתו חכמתו מתקיימת״. הוא מבאר שלימוד תורה עם יראת שמים אמיתית נחשב כאילו קיים אותו במעשה, ומדמה את שני הבתים ליראה ולעסק התורה."
+      },
+      "revision": "f87439c316d7d39841a17188ca5b581221d7ec8a5a9e82715f1b250597c522e6",
+      "sources": [
+        {
+          "en": "Kesuvos 71a",
+          "he": "כתובות ע״א א",
+          "url": "https://www.sefaria.org/Ketubot_71a"
+        },
+        {
+          "en": "Kesuvos 71b",
+          "he": "כתובות ע״א ב",
+          "url": "https://www.sefaria.org/Ketubot_71b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-72": {
+      "en": {
+        "discuss": "Why does keeping a wife from a house of mourning harm her?",
+        "question": "If a wife says that a particular kohen tithed the food she served, what must the husband establish before that meal can be grounds for her losing her ketubah?",
+        "reading": "On Rabbi Meir's teaching about “it is better to go to the house of mourning than to the house of feasting... and the living will take it to heart”, Ben Yehoyada notes that the Gemara asks twice — “what is written” and “what is ‘the living will take it to heart’” — and explains how the single answer about reciprocity in mourning resolves both questions."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מניעת האישה מבית האבל פוגעת בה?",
+        "question": "אם אישה אומרת שכהן מסוים עישר את האוכל שהגישה, מה צריך הבעל לברר לפני שיוכל לטעון שבגלל אותה סעודה הפסידה את כתובתה?",
+        "reading": "על דרשת רבי מאיר ב״טוב ללכת אל בית אבל מללכת אל בית משתה... והחי יתן אל לבו״, מעיר בן יהוידע שהגמרא שואלת פעמיים — ״מאי דכתיב״ ו״מאי והחי יתן אל לבו״ — ומבאר כיצד התשובה האחת על ההדדיות באבלות מיישבת את שתי השאלות."
+      },
+      "revision": "44d5cf1823290e27b817bfd436a6820b87d1aa925bde1edb8282eaee5e9bd61c",
+      "sources": [
+        {
+          "en": "Kesuvos 72a",
+          "he": "כתובות ע״ב א",
+          "url": "https://www.sefaria.org/Ketubot_72a"
+        },
+        {
+          "en": "Kesuvos 72b",
+          "he": "כתובות ע״ב ב",
+          "url": "https://www.sefaria.org/Ketubot_72b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-73": {
+      "en": {
+        "discuss": "Why does Abaye reject the explanation that Rav holds the condition was waived?",
+        "question": "If a betrothal was conditional on the bride having no vows but the marriage proceeded without repeating the condition, how can she need a get and still have no claim to the ketubah?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 73. The daf is a technical discussion of conditional betrothal and the need for a get, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דוחה אביי את ההסבר שרב סובר שהתנאי נמחל?",
+        "question": "אם הקידושין היו על תנאי שאין עליה נדרים ואחר כך כנסה סתם, כיצד ייתכן שהיא צריכה גט ובכל זאת אינה גובה כתובה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף עג. הדף הוא דיון טכני בקידושין על תנאי ובצורך בגט, והפירוש אינו עוסק בו."
+      },
+      "revision": "2fe24e2a81fd4fca4d75f043d01ffa7a51ea3b352e7642bfb3b583605e690844",
+      "sources": [
+        {
+          "en": "Kesuvos 73a",
+          "he": "כתובות ע״ג א",
+          "url": "https://www.sefaria.org/Ketubot_73a"
+        },
+        {
+          "en": "Kesuvos 73b",
+          "he": "כתובות ע״ג ב",
+          "url": "https://www.sefaria.org/Ketubot_73b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-74": {
+      "en": {
+        "discuss": "Why are conditions learned from the tribes of Gad and Reuben?",
+        "question": "Why can a sage’s release of a vow change the outcome of a conditional betrothal in a way that a physician’s cure of a preexisting defect cannot?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 74. The daf is a technical discussion of conditions in betrothal and the annulment of vows, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לומדים תנאים מתנאי בני גד ובני ראובן?",
+        "question": "מדוע התרת נדר על ידי חכם יכולה לשנות את דינם של קידושין על תנאי בדרך שריפוי מום שהיה בה על ידי רופא אינו יכול לשנותם?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף עד. הדף הוא דיון טכני בתנאים בקידושין ובהתרת נדרים, והפירוש אינו עוסק בו."
+      },
+      "revision": "a320764a8b199d3811153282c931ca87e3b4d6d4a35bec21f157efc4f7cf6233",
+      "sources": [
+        {
+          "en": "Kesuvos 74a",
+          "he": "כתובות ע״ד א",
+          "url": "https://www.sefaria.org/Ketubot_74a"
+        },
+        {
+          "en": "Kesuvos 74b",
+          "he": "כתובות ע״ד ב",
+          "url": "https://www.sefaria.org/Ketubot_74b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-75": {
+      "en": {
+        "discuss": "Why does Rava say an important woman is different?",
+        "question": "When a previously hidden defect is discovered in a bride, why does the burden of proving when it arose shift once she has entered her husband’s household?",
+        "reading": "On Abaye's saying that one scholar of the Land of Israel is worth two of ours, Ben Yehoyada asks why the ratio is exactly double. He compares it to the festivals: in the Land of Israel one day is kept, while abroad two are needed to achieve the same spiritual repair, because the land's holiness gives its people the power to complete it in one. So too in grasping Torah, one there equals two here, as Rabbi Yirmiyah's growth after going up to the Land showed."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אומר רבא שאשה חשובה שונה?",
+        "question": "כשמתגלה אצל הכלה מום נסתר, מדוע משתנה נטל ההוכחה בדבר הזמן שבו נוצר המום לאחר שנכנסה לרשות בעלה?",
+        "reading": "על דברי אביי ״וחד מינייהו עדיף כתרי מינן״ שואל בן יהוידע מדוע היחס הוא דווקא כפול. הוא משווה זאת לימים טובים: בארץ ישראל עושים יום טוב אחד, ובחוץ לארץ שניים, כי קדושת הארץ נותנת כוח להשלים את התיקון ביום אחד. כך גם בהשגת התורה — אחד שם כשניים כאן, כפי שהראה רבי ירמיה, שנתחכם כשעלה לארץ."
+      },
+      "revision": "d281d8a178f04805fab074423ed727c395b117bfa1595b77ee5815ca88bffb17",
+      "sources": [
+        {
+          "en": "Kesuvos 75a",
+          "he": "כתובות ע״ה א",
+          "url": "https://www.sefaria.org/Ketubot_75a"
+        },
+        {
+          "en": "Kesuvos 75b",
+          "he": "כתובות ע״ה ב",
+          "url": "https://www.sefaria.org/Ketubot_75b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-76": {
+      "en": {
+        "discuss": "How are presumptions weighed when two stand against one?",
+        "question": "In an exchange of a cow for a donkey, who must prove the donkey was alive when the cow was acquired, and what can the case of the bride teach about that burden?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 76. The daf is a legal analysis of presumptions and the burden of proof, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד שוקלים חזקות כששתיים עומדות מול אחת?",
+        "question": "במחליף פרה בחמור, על מי להוכיח שהחמור היה בחיים בשעה שנקנתה הפרה, ומה אפשר ללמוד על נטל זה מדין הכלה שנמצאו בה מומים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף עו. הדף הוא עיון משפטי בחזקות ובנטל הראיה, והפירוש אינו עוסק בו."
+      },
+      "revision": "fa3cc925510be4ab0c92f3c18a07932f1a018782cbe1a42c78daa76e5f21991c",
+      "sources": [
+        {
+          "en": "Kesuvos 76a",
+          "he": "כתובות ע״ו א",
+          "url": "https://www.sefaria.org/Ketubot_76a"
+        },
+        {
+          "en": "Kesuvos 76b",
+          "he": "כתובות ע״ו ב",
+          "url": "https://www.sefaria.org/Ketubot_76b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-77": {
+      "en": {
+        "discuss": "Why are seizures at fixed times considered a hidden defect?",
+        "question": "Why could the widow in Sidon refuse levirate marriage to a tanner even though she had willingly lived with his brother, who practiced the same trade?",
+        "reading": "On the Angel of Death's “knife”, Ben Yehoyada explains that it is not a physical blade but the spiritual power by which the soul is drawn from the body. The place Rabbi Yehoshua ben Levi reached is the lower Garden of Eden, which exists miraculously without taking space in this world, like the Ark in the Temple."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נכפה שזמנו קבוע נחשב מום שבסתר?",
+        "question": "מדוע יכלה האלמנה בצידון לסרב להתייבם לבורסי אף שהסכימה לחיות עם אחיו, שעסק באותה מלאכה?",
+        "reading": "על ״הב לי סכינך״ מסביר בן יהוידע שאין זו סכין ממש, אלא הכוח הרוחני שבו מושך מלאך המוות את הנפש מן הגוף בשעת מיתה. המקום שאליו הגיע רבי יהושע בן לוי הוא גן עדן התחתון, העומד בנס בלי ליטול מקום מן העולם הזה, כארון וכרובים."
+      },
+      "revision": "124d2d7ef883b9e675da15fa8ea2cb7bf544593946ee41203a30076207e8af24",
+      "sources": [
+        {
+          "en": "Kesuvos 77a",
+          "he": "כתובות ע״ז א",
+          "url": "https://www.sefaria.org/Ketubot_77a"
+        },
+        {
+          "en": "Kesuvos 77b",
+          "he": "כתובות ע״ז ב",
+          "url": "https://www.sefaria.org/Ketubot_77b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-78": {
+      "en": {
+        "discuss": "Why does the timing of the inheritance matter for her right to sell?",
+        "question": "A woman inherits a field and sells it. How do her right to sell and the buyer’s right to keep it depend on whether the inheritance came before betrothal, during betrothal, or after marriage?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 78. The daf deals with the legal rights to a wife's property, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מועד הירושה חשוב לזכותה למכור?",
+        "question": "אישה ירשה שדה ומכרה אותו. כיצד תלויים זכותה למכור וזכות הקונה להחזיק בשדה בשאלה אם ירשה אותו לפני האירוסין, בזמן האירוסין או לאחר הנישואין?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף עח. הדף עוסק בזכויות ההלכתיות בנכסי האישה, והפירוש אינו עוסק בו."
+      },
+      "revision": "3f57b16dae0221694bf9786f4870c56a07b36db7725b938c68a5a69d1328bfd4",
+      "sources": [
+        {
+          "en": "Kesuvos 78a",
+          "he": "כתובות ע״ח א",
+          "url": "https://www.sefaria.org/Ketubot_78a"
+        },
+        {
+          "en": "Kesuvos 78b",
+          "he": "כתובות ע״ח ב",
+          "url": "https://www.sefaria.org/Ketubot_78b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-79": {
+      "en": {
+        "discuss": "Why did Shmuel tear up sheltering documents?",
+        "question": "Why did Rav Naḥman tear up the deed by which a woman had transferred all her property to her daughter before marrying?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 79. The daf deals with the legal management of a wife's property, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קרע שמואל שטרי מברחת?",
+        "question": "מדוע קרע רב נחמן את השטר שבו העבירה אישה את כל נכסיה לבתה לפני שנישאה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף עט. הדף עוסק בניהול ההלכתי של נכסי האישה, והפירוש אינו עוסק בו."
+      },
+      "revision": "e8ff13a773cacb9c744982686aef449797bcb874328a7455e4f9008e354cb88e",
+      "sources": [
+        {
+          "en": "Kesuvos 79a",
+          "he": "כתובות ע״ט א",
+          "url": "https://www.sefaria.org/Ketubot_79a"
+        },
+        {
+          "en": "Kesuvos 79b",
+          "he": "כתובות ע״ט ב",
+          "url": "https://www.sefaria.org/Ketubot_79b"
         }
       ]
     },
@@ -28757,6 +29900,266 @@
         }
       ]
     },
+    "cycle-15-ketubot-80": {
+      "en": {
+        "discuss": "Why does eating even a little of the produce cancel the husband's claim for expenses?",
+        "question": "After a divorce, why might sharecroppers hired by the husband be able to stay on his former wife’s land, and what difference does his own occupation make?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 80. The daf deals with expenses on a wife's property and the levirate widow's rights, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אכילת קימעא מן הפירות מבטלת את תביעת הבעל להוצאותיו?",
+        "question": "לאחר הגירושין, מדוע עשויים אריסים שהכניס הבעל לשדה אשתו להישאר בו, וכיצד משפיעה על כך השאלה אם הבעל עצמו אריס?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף פ. הדף עוסק בהוצאות על נכסי האישה ובזכויות שומרת יבם, והפירוש אינו עוסק בו."
+      },
+      "revision": "859bc6c50151afd6f03d7ae8b0940ce991415aa42d92ab44ff9f859b6ab347b5",
+      "sources": [
+        {
+          "en": "Kesuvos 80a",
+          "he": "כתובות פ׳ א",
+          "url": "https://www.sefaria.org/Ketubot_80a"
+        },
+        {
+          "en": "Kesuvos 80b",
+          "he": "כתובות פ׳ ב",
+          "url": "https://www.sefaria.org/Ketubot_80b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-81": {
+      "en": {
+        "discuss": "Why are the heirs of her kesubah obligated to bury her?",
+        "question": "If a woman awaiting levirate marriage dies, how does the right to inherit her ketubah help determine who must pay for her burial?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 81. The daf deals with the legal obligations and rights of the levir, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יורשי כתובתה חייבים בקבורתה?",
+        "question": "אם שומרת יבם מתה, כיצד מסייעת השאלה מי יורש את כתובתה להכריע מי חייב לשלם על קבורתה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף פא. הדף עוסק בחובות ובזכויות ההלכתיות של היבם, והפירוש אינו עוסק בו."
+      },
+      "revision": "2be28da4f116a233fdea161eacb946a38aa23dc8b10814beb300d3c2d0063c04",
+      "sources": [
+        {
+          "en": "Kesuvos 81a",
+          "he": "כתובות פ״א א",
+          "url": "https://www.sefaria.org/Ketubot_81a"
+        },
+        {
+          "en": "Kesuvos 81b",
+          "he": "כתובות פ״א ב",
+          "url": "https://www.sefaria.org/Ketubot_81b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-82": {
+      "en": {
+        "discuss": "Why does no Tanna apply both stringencies to the kesubah?",
+        "question": "Why did Shimon ben Shataḥ secure the ketubah against all the husband’s property after earlier arrangements had set aside money or household vessels for it?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 82. The daf deals with the levir's rights and the history of the kesubah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין תנא שמחמיר שתי חומרות בכתובה?",
+        "question": "מדוע תיקן שמעון בן שטח שכל נכסי הבעל יהיו משועבדים לכתובה, לאחר שבתחילה ייחדו בעבורה כסף או כלי בית?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף פב. הדף עוסק בזכויות היבם ובתולדות הכתובה, והפירוש אינו עוסק בו."
+      },
+      "revision": "c6082856bcb7be59120bf63e43828ba5579f61d820462f89104f1706994bdd7c",
+      "sources": [
+        {
+          "en": "Kesuvos 82a",
+          "he": "כתובות פ״ב א",
+          "url": "https://www.sefaria.org/Ketubot_82a"
+        },
+        {
+          "en": "Kesuvos 82b",
+          "he": "כתובות פ״ב ב",
+          "url": "https://www.sefaria.org/Ketubot_82b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-83": {
+      "en": {
+        "discuss": "Why must the waiver be written while she is betrothed?",
+        "question": "If a man writes to his betrothed “I have no claim to your property,” why might a sale she makes stand while his right to the produce remains intact?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 83. The daf is purely halakhic, dealing with a husband's waiver of rights, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צריך לכתוב את הסילוק בעודה ארוסה?",
+        "question": "אם אדם כותב לארוסתו ״דין ודברים אין לי בנכסייך״, מדוע ייתכן שמכירה שתעשה תהיה תקפה ובכל זאת תישאר לו זכות בפירות?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף פג. הדף הלכתי כולו ועוסק בסילוק הבעל מזכויותיו, והפירוש אינו עוסק בו."
+      },
+      "revision": "9dda32bb9f85773246f491466a9ef74f5133ba564112fb1dc8307e5f1aba9ff8",
+      "sources": [
+        {
+          "en": "Kesuvos 83a",
+          "he": "כתובות פ״ג א",
+          "url": "https://www.sefaria.org/Ketubot_83a"
+        },
+        {
+          "en": "Kesuvos 83b",
+          "he": "כתובות פ״ג ב",
+          "url": "https://www.sefaria.org/Ketubot_83b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-84": {
+      "en": {
+        "discuss": "Why are the first two explanations of Rav's ruling rejected?",
+        "question": "When a widow, a creditor, and heirs all claim money someone held for the deceased, why does Rabbi Akiva give it to the heirs, and whom would Rabbi Tarfon favor?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 84. The daf deals with competing claims against an estate, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נדחים שני הפירושים הראשונים לפסק רב?",
+        "question": "כשאלמנה, בעל חוב ויורשים תובעים כסף שהחזיק אדם אחר בשביל המת, מדוע נותן אותו רבי עקיבא ליורשים ולמי היה רבי טרפון נותן אותו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף פד. הדף עוסק בתביעות מתחרות על עיזבון, והפירוש אינו עוסק בו."
+      },
+      "revision": "0df02e7618e1662e05ab7963e02fe915e3e21bd726dfcfa7e3c3c30053d9f0d3",
+      "sources": [
+        {
+          "en": "Kesuvos 84a",
+          "he": "כתובות פ״ד א",
+          "url": "https://www.sefaria.org/Ketubot_84a"
+        },
+        {
+          "en": "Kesuvos 84b",
+          "he": "כתובות פ״ד ב",
+          "url": "https://www.sefaria.org/Ketubot_84b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-85": {
+      "en": {
+        "discuss": "Why did Rava reject the seizure of the boat?",
+        "question": "Why did seizing the debtor’s boat from the river fail to secure the creditors’ claims once the debtor had died?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 85. The daf is a series of court cases on seizure, testimony and deposits, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דחה רבא את תפיסת הספינה?",
+        "question": "מדוע תפיסת ספינתו של החייב מתוך הנהר לאחר מותו לא הועילה לנושים לגבות את חובם?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף פה. הדף הוא סדרת מעשים בבית דין על תפיסה, עדות ופקדונות, והפירוש אינו עוסק בו."
+      },
+      "revision": "73df398133600f8847ea2ffbee72b5a3ae12cf0c9b4bfba5bc19e6757c3f699f",
+      "sources": [
+        {
+          "en": "Kesuvos 85a",
+          "he": "כתובות פ״ה א",
+          "url": "https://www.sefaria.org/Ketubot_85a"
+        },
+        {
+          "en": "Kesuvos 85b",
+          "he": "כתובות פ״ה ב",
+          "url": "https://www.sefaria.org/Ketubot_85b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-86": {
+      "en": {
+        "discuss": "Why did Rav Naḥman first hesitate, then give the advice?",
+        "question": "If an estate contains a single field worth enough to pay either the widow’s ketubah or a creditor’s loan, who receives it and why?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 86. The daf deals with debts, a deferred bill of divorce and oaths, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע היסס רב נחמן תחילה, ולבסוף נתן את העצה?",
+        "question": "אם בעיזבון יש רק שדה אחד ששוויו מספיק לתשלום כתובת האלמנה או לפירעון ההלוואה, מי מקבל את השדה ומדוע?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף פו. הדף עוסק בחובות, בגט לאחר זמן ובשבועות, והפירוש אינו עוסק בו."
+      },
+      "revision": "a323bcc5d035428faee6d215bc6fbbccfcc6f85977cc1f7746c9c40696c89e13",
+      "sources": [
+        {
+          "en": "Kesuvos 86a",
+          "he": "כתובות פ״ו א",
+          "url": "https://www.sefaria.org/Ketubot_86a"
+        },
+        {
+          "en": "Kesuvos 86b",
+          "he": "כתובות פ״ו ב",
+          "url": "https://www.sefaria.org/Ketubot_86b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-87": {
+      "en": {
+        "discuss": "How does Rav Ashi answer Rav Mordekhai's objection?",
+        "question": "When a woman acknowledges receiving part of her ketubah, why must she swear before collecting the balance, and what makes this oath rabbinic?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 87. The daf deals with oaths in collecting a kesubah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מיישב רב אשי את קושיית רב מרדכי?",
+        "question": "כשאישה מודה שקיבלה מקצת כתובתה, מדוע עליה להישבע לפני שתגבה את היתרה, ומה מלמד ששבועה זו היא מדברי חכמים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף פז. הדף עוסק בשבועות בגביית כתובה, והפירוש אינו עוסק בו."
+      },
+      "revision": "70192c3a4bac1260c89b30c02883f1da22e5cda2e5b86293139290f04c7e4b15",
+      "sources": [
+        {
+          "en": "Kesuvos 87a",
+          "he": "כתובות פ״ז א",
+          "url": "https://www.sefaria.org/Ketubot_87a"
+        },
+        {
+          "en": "Kesuvos 87b",
+          "he": "כתובות פ״ז ב",
+          "url": "https://www.sefaria.org/Ketubot_87b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-88": {
+      "en": {
+        "discuss": "How does Rav Ashi improve on Rav Papa's method?",
+        "question": "Why does Rav Naḥman allow a creditor to collect when the debtor is abroad, and what might happen to future borrowers if the court always waited for his return?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 88. The daf deals with oaths in collecting debts, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד משפר רב אשי את דרכו של רב פפא?",
+        "question": "מדוע מתיר רב נחמן לבעל חוב להיפרע כשהלווה במדינת הים, וכיצד הייתה המתנה קבועה לשובו עלולה לפגוע במי שיבקשו ללוות בעתיד?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף פח. הדף עוסק בשבועות בגביית חובות, והפירוש אינו עוסק בו."
+      },
+      "revision": "8c127da405223fddbdd539e8e480acc4d9b64e5f4d8bcd0908bc1efa506d4011",
+      "sources": [
+        {
+          "en": "Kesuvos 88a",
+          "he": "כתובות פ״ח א",
+          "url": "https://www.sefaria.org/Ketubot_88a"
+        },
+        {
+          "en": "Kesuvos 88b",
+          "he": "כתובות פ״ח ב",
+          "url": "https://www.sefaria.org/Ketubot_88b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-89": {
+      "en": {
+        "discuss": "Why does the first clause seem to imply that we write receipts?",
+        "question": "Under Rav’s revised ruling, what may a divorced woman collect by presenting her get alone, and which part of her claim requires the ketubah document?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 89. The daf deals with documentary proof for collecting a kesubah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נראה מן הרישא שכותבין שובר?",
+        "question": "לאחר שחזר בו רב, מה יכולה גרושה לגבות בהצגת הגט בלבד, ולאיזה חלק מתביעתה היא זקוקה לשטר הכתובה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף פט. הדף עוסק בראיות בשטר לגביית כתובה, והפירוש אינו עוסק בו."
+      },
+      "revision": "27f90d82d8d1edca5de2634da8a86eb7da7534ca48026c9e4dab7662edeae9c2",
+      "sources": [
+        {
+          "en": "Kesuvos 89a",
+          "he": "כתובות פ״ט א",
+          "url": "https://www.sefaria.org/Ketubot_89a"
+        },
+        {
+          "en": "Kesuvos 89b",
+          "he": "כתובות פ״ט ב",
+          "url": "https://www.sefaria.org/Ketubot_89b"
+        }
+      ]
+    },
     "cycle-15-ketubot-9": {
       "en": {
         "discuss": "How does the Gemara reduce a double doubt to a single doubt, and why does that matter for Rabbi Elazar’s ruling?",
@@ -28780,6 +30183,266 @@
           "en": "Kesuvos 9b",
           "he": "כתובות ט׳ ב",
           "url": "https://www.sefaria.org/Ketubot_9b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-90": {
+      "en": {
+        "discuss": "Why does the order of get and kesubah matter?",
+        "question": "Why does it matter, when two families claim against one estate, whether the first wife was alive when the husband died or had died before he married the second?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 90. The daf deals with priority among kesubah claims, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חשוב סדר הגט והכתובה?",
+        "question": "כששתי משפחות תובעות מאותו עיזבון, מדוע חשוב אם האישה הראשונה הייתה בחיים במות הבעל או שמתה עוד לפני שנשא את השנייה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף צ. הדף עוסק בקדימה בין תביעות כתובה, והפירוש אינו עוסק בו."
+      },
+      "revision": "c6f7ad0344043d3faec5940e382a9328747c7309a82c8e93a3cd4185e51f780a",
+      "sources": [
+        {
+          "en": "Kesuvos 90a",
+          "he": "כתובות צ׳ א",
+          "url": "https://www.sefaria.org/Ketubot_90a"
+        },
+        {
+          "en": "Kesuvos 90b",
+          "he": "כתובות צ׳ ב",
+          "url": "https://www.sefaria.org/Ketubot_90b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-91": {
+      "en": {
+        "discuss": "Why is each explanation of the Tannaitic dispute rejected?",
+        "question": "Why can a single dinar left over after covering both mothers’ ketubot change how their sons divide their father’s estate?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 91. The daf deals with dividing an estate and paying off creditors, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נדחה כל פירוש במחלוקת התנאים?",
+        "question": "מדוע דינר אחד שנותר בעיזבון מעבר לסכום שתי הכתובות של האמהות עשוי לשנות את האופן שבו בניהן חולקים את נכסי אביהם?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף צא. הדף עוסק בחלוקת עיזבון ובסילוק בעלי חוב, והפירוש אינו עוסק בו."
+      },
+      "revision": "566ab2ccdaa87f8da7e0be721c3a3f1ef1b6001c14f12921b115edaeea61f9b5",
+      "sources": [
+        {
+          "en": "Kesuvos 91a",
+          "he": "כתובות צ״א א",
+          "url": "https://www.sefaria.org/Ketubot_91a"
+        },
+        {
+          "en": "Kesuvos 91b",
+          "he": "כתובות צ״א ב",
+          "url": "https://www.sefaria.org/Ketubot_91b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-92": {
+      "en": {
+        "discuss": "Why does Rava reject Rami bar Ḥama's first ruling?",
+        "question": "When a creditor tries to seize a field the debtor has sold, what gives the seller standing to defend the buyer, even according to the view that allows this without a guarantee?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 92. The daf deals with liens and guarantees on land, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דוחה רבא את פסקו הראשון של רמי בר חמא?",
+        "question": "כשבעל חוב בא לטרוף שדה שהחייב מכר, מכוח מה יכול המוכר לטעון לטובת הקונה, אפילו לדעה שמתירה זאת גם כשמכר שלא באחריות?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף צב. הדף עוסק בשעבוד ואחריות בקרקעות, והפירוש אינו עוסק בו."
+      },
+      "revision": "4975920cc4c50d0107eb59adafe28cb6d42b6b331c99e1743ec04244bd8e6454",
+      "sources": [
+        {
+          "en": "Kesuvos 92a",
+          "he": "כתובות צ״ב א",
+          "url": "https://www.sefaria.org/Ketubot_92a"
+        },
+        {
+          "en": "Kesuvos 92b",
+          "he": "כתובות צ״ב ב",
+          "url": "https://www.sefaria.org/Ketubot_92b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-93": {
+      "en": {
+        "discuss": "Why does the first wife's 50 need explanation?",
+        "question": "Three women hold ketubot for one hundred, two hundred, and three hundred zuz. When the estate contains only two hundred, how does the Gemara explain the first wife’s share of fifty?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 93. The daf deals with dividing limited assets among claimants, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צריכים חמשים של בעלת המנה הסבר?",
+        "question": "לשלוש נשים כתובות של מאה, מאתיים ושלוש מאות זוז. כשאין בעיזבון אלא מאתיים, כיצד מסבירה הגמרא מדוע בעלת כתובת המאה נוטלת חמישים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף צג. הדף עוסק בחלוקת נכסים מוגבלים בין תובעים, והפירוש אינו עוסק בו."
+      },
+      "revision": "f2c8f226ac68ca0dff00d3704fd68d33a95aa1d7570aaaab77e05986058c79c7",
+      "sources": [
+        {
+          "en": "Kesuvos 93a",
+          "he": "כתובות צ״ג א",
+          "url": "https://www.sefaria.org/Ketubot_93a"
+        },
+        {
+          "en": "Kesuvos 93b",
+          "he": "כתובות צ״ג ב",
+          "url": "https://www.sefaria.org/Ketubot_93b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-94": {
+      "en": {
+        "discuss": "What are the three explanations of the dispute with Ben Nannas?",
+        "question": "If two deeds convey the same field and bear the same date, why does Rav divide the field while Shmuel leaves the choice of recipient to the judges?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 94. The daf deals with competing documents and litigation, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהם שלושת הפירושים למחלוקת בן ננס?",
+        "question": "כששני שטרות מקנים אותו שדה ונושאים אותו תאריך, מדוע רב פוסק שיחלוקו ואילו שמואל משאיר לדיינים להכריע למי יינתן השדה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף צד. הדף עוסק בשטרות מתחרים ובדיני דיון, והפירוש אינו עוסק בו."
+      },
+      "revision": "22ba1f5c50e668082222c5cdd5497d801580a268f8a6850ab0ab74161acb84b3",
+      "sources": [
+        {
+          "en": "Kesuvos 94a",
+          "he": "כתובות צ״ד א",
+          "url": "https://www.sefaria.org/Ketubot_94a"
+        },
+        {
+          "en": "Kesuvos 94b",
+          "he": "כתובות צ״ד ב",
+          "url": "https://www.sefaria.org/Ketubot_94b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-95": {
+      "en": {
+        "discuss": "Why do the claims in the Mishnah go around in a circle?",
+        "question": "How can the first wife’s waiver in favor of a buyer lead the same field to pass from the buyer to the second wife, then to the first wife, and back to the buyer?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 95. The daf deals with liens, waivers and successive gifts, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע התביעות במשנה חוזרות חלילה?",
+        "question": "כיצד ויתורה של האישה הראשונה על תביעתה כלפי הקונה מביא לכך שאותו שדה עובר מן הקונה לשנייה, ממנה לראשונה ומן הראשונה בחזרה לקונה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף צה. הדף עוסק בשעבודים, בסילוקים ובמתנות רצופות, והפירוש אינו עוסק בו."
+      },
+      "revision": "50a7f966457a772e3766c2496a3f93354d758f196c274d2b7e320b35947317ef",
+      "sources": [
+        {
+          "en": "Kesuvos 95a",
+          "he": "כתובות צ״ה א",
+          "url": "https://www.sefaria.org/Ketubot_95a"
+        },
+        {
+          "en": "Kesuvos 95b",
+          "he": "כתובות צ״ה ב",
+          "url": "https://www.sefaria.org/Ketubot_95b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-96": {
+      "en": {
+        "discuss": "Why do a widow's finds belong to her and not the heirs?",
+        "question": "If a widow and the heirs disagree about whether her maintenance was paid, how does her remarriage affect who must bring proof?",
+        "reading": "Ben Yehoyada comments on Rabbi Yoḥanan's teaching: one who prevents his student from serving him is as if he withholds kindness (ḥesed) from him. He connects the Oral Torah to the divine Name Adonai, which has twenty-four permutations, and says Torah study must be complete in action, speech and thought."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מציאת האלמנה שלה ולא של היורשים?",
+        "question": "אם האלמנה והיורשים חלוקים בשאלה אם כבר שולמו מזונותיה, כיצד נישואיה מחדש משפיעים על השאלה מי צריך להביא ראיה?",
+        "reading": "הבן יהוידע מבאר את דברי רבי יוחנן: כל המונע תלמידו מלשמשו כאילו מונע ממנו חסד. לדבריו תורה שבעל פה היא בחינת שם אדנ־י, שיש בו עשרים וארבעה צירופים, והלימוד צריך להיות שלם במחשבה, בדיבור ובמעשה."
+      },
+      "revision": "2de6be61cb85c1c15ee2ff38dfa72e27dfd3e23f14a3007677b34eb6aad48b68",
+      "sources": [
+        {
+          "en": "Kesuvos 96a",
+          "he": "כתובות צ״ו א",
+          "url": "https://www.sefaria.org/Ketubot_96a"
+        },
+        {
+          "en": "Kesuvos 96b",
+          "he": "כתובות צ״ו ב",
+          "url": "https://www.sefaria.org/Ketubot_96b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-97": {
+      "en": {
+        "discuss": "Why does Ameimar rule against Rav Huna?",
+        "question": "When the people of Nehardea sold their homes to buy grain, why did it matter that the grain ship was already on its way when they sold?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 97. The daf deals with selling estate property for a widow, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פוסק אמימר שלא כרב הונא?",
+        "question": "כשאנשי נהרדעא מכרו את בתיהם כדי לקנות תבואה, מדוע היה חשוב שספינת התבואה כבר הייתה בדרכה בשעת המכירה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף צז. הדף עוסק במכירת נכסי העיזבון לאלמנה, והפירוש אינו עוסק בו."
+      },
+      "revision": "2ea18fca24c99fc01b6727e88cdb91b0743d3b6477a41bff81e675bca4fc7224",
+      "sources": [
+        {
+          "en": "Kesuvos 97a",
+          "he": "כתובות צ״ז א",
+          "url": "https://www.sefaria.org/Ketubot_97a"
+        },
+        {
+          "en": "Kesuvos 97b",
+          "he": "כתובות צ״ז ב",
+          "url": "https://www.sefaria.org/Ketubot_97b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-98": {
+      "en": {
+        "discuss": "Why did Rava award support to the woman who seized the cup?",
+        "question": "A widow owed one hundred sells land worth one hundred and one for one hundred. Why might the sale fail even if she offers the heirs the missing dinar?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 98. The daf deals with a widow's sales and the law of agency, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פסק רבא מזונות לאשה שתפסה את הכוס?",
+        "question": "אלמנה שכתובתה מנה מכרה קרקע השווה מנה ודינר במנה. מדוע עשויה המכירה להתבטל גם אם היא מציעה להחזיר ליורשים את הדינר החסר?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף צח. הדף עוסק במכירות האלמנה ובדיני שליחות, והפירוש אינו עוסק בו."
+      },
+      "revision": "6307a50169b9a75db1ee2037f0bf2618f48b1a35e0ec206fe447abcf029657bf",
+      "sources": [
+        {
+          "en": "Kesuvos 98a",
+          "he": "כתובות צ״ח א",
+          "url": "https://www.sefaria.org/Ketubot_98a"
+        },
+        {
+          "en": "Kesuvos 98b",
+          "he": "כתובות צ״ח ב",
+          "url": "https://www.sefaria.org/Ketubot_98b"
+        }
+      ]
+    },
+    "cycle-15-ketubot-99": {
+      "en": {
+        "discuss": "Why might selling less than instructed be either a benefit or a burden?",
+        "question": "When judges sell property from an estate, how does a public notice inviting buyers to inspect it affect a later challenge to the court’s valuation?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Ketubot 99. The daf deals with agency and valuation, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מכירה בפחות מן המצווה עשויה להיות טובה או נטל?",
+        "question": "כשדיינים מוכרים מנכסי עיזבון, כיצד משפיעה הכרזה המזמינה קונים לבדוק את הנכס על האפשרות לערער לאחר מכן על שומת בית הדין?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על כתובות דף צט. הדף עוסק בשליחות ובשומה, והפירוש אינו עוסק בו."
+      },
+      "revision": "5c440085f7695e81aa46cd732a154760c9a5888585826f22946bfb2a84e42fae",
+      "sources": [
+        {
+          "en": "Kesuvos 99a",
+          "he": "כתובות צ״ט א",
+          "url": "https://www.sefaria.org/Ketubot_99a"
+        },
+        {
+          "en": "Kesuvos 99b",
+          "he": "כתובות צ״ט ב",
+          "url": "https://www.sefaria.org/Ketubot_99b"
         }
       ]
     },
