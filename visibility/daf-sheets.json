@@ -27950,6 +27950,32 @@
         }
       ]
     },
+    "cycle-15-ketubot-112": {
+      "en": {
+        "discuss": "Why did the fruit of the Land diminish, according to the Gemara and Ben Yehoyada?",
+        "question": "What do Rabbi Abba’s kiss on the stones of Acre and Rabbi Ḥanina’s work repairing obstacles along the way each express about love for the Land of Israel?",
+        "reading": "Rabbi Yehoshua ben Levi saw grape clusters as large as calves; the next year Rabbi Ḥiyya saw them only as large as goats. Ben Yehoyada notes that the value of egel, calf (103), minus ez, goat (77), is 26, the value of the Divine Name. The bounty shrank because of the desecration of God's Name through sin."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נתמעטו פירות הארץ, לפי הגמרא והבן יהוידע?",
+        "question": "כיצד ביטאו רבי אבא בנשיקת אבני עכו ורבי חנינא בתיקון מכשולי הדרך, כל אחד בדרכו, את חיבתם לארץ ישראל?",
+        "reading": "רבי יהושע בן לוי ראה קטופי ענבים גדולים כעגלים, ולשנה ראה רבי חייא שהם כעיזים. הבן יהוידע מציין שההפרש בין מספר ״עגל״ (103) לבין מספר ״עז״ (77) הוא כ״ו, כמניין שם הוי״ה, לרמוז שבעבור חילול השם שחיללו בעוונות נתמעטה הטובה."
+      },
+      "revision": "d1e03c56f16d323f2adeeb801a7fe83c66c53760096c53f5ba91b25d59f03e46",
+      "sources": [
+        {
+          "en": "Kesuvos 112a",
+          "he": "כתובות קי״ב א",
+          "url": "https://www.sefaria.org/Ketubot_112a"
+        },
+        {
+          "en": "Kesuvos 112b",
+          "he": "כתובות קי״ב ב",
+          "url": "https://www.sefaria.org/Ketubot_112b"
+        }
+      ]
+    },
     "cycle-15-ketubot-12": {
       "en": {
         "discuss": "Why does Rav Ashi limit Rabbah’s inference to a case where a first husband had married the woman?",
@@ -35084,6 +35110,1644 @@
           "en": "Moed Katan 9b",
           "he": "מועד קטן ט׳ ב",
           "url": "https://www.sefaria.org/Moed_Katan_9b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-10": {
+      "en": {
+        "discuss": "Why did the early pious vow naziriteship according to Rabbi Yehudah?",
+        "question": "Is “konam” a word borrowed from another language or a term coined by the sages, and why would the sages want an alternative to the word “korban”?",
+        "reading": "On the early pious who wished to bring a sin-offering, since God does not bring a mishap through them, Ben Yehoyada answers the Ḥida's difficulty: Tosafos limits that protection to forbidden food, yet here it seems total. He explains that this refers to complete tzaddikim who passed most of their years without sin. They are assured, “He guards the feet of His pious”, that no sin will occur at all. Before that point they might still sin in matters other than food."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נזרו חסידים הראשונים לפי רבי יהודה?",
+        "question": "האם ״קונם״ הוא מילה מלשון אומות העולם או כינוי שטבעו חכמים, ומדוע רצו חכמים בלשון חלופית למילה ״קרבן״?",
+        "reading": "על חסידים הראשונים שהתאוו להביא קרבן חטאת, לפי שאין הקדוש ברוך הוא מביא תקלה על ידיהם, מיישב הבן יהוידע את קושיית החיד״א: התוספות מצמצמים זאת למאכלות אסורות, וכאן משמע בכל גוונא. ומבאר שמדובר בצדיקים גמורים שעברו רוב ימיהם ולא חטאו, שהם בטוחים מאתו יתברך, ״רגלי חסידיו ישמר״, שלא יבוא חטא כלל על ידם. אבל קודם שעברו רוב ימיהם, אפשר שיחטאו במידי דלית ביה איסור אכילה."
+      },
+      "revision": "b11bc1f254947cbfa6c0868dd6262894a7a4abcf6816d2c5d65aade407cbc7d4",
+      "sources": [
+        {
+          "en": "Nedarim 10a",
+          "he": "נדרים י׳ א",
+          "url": "https://www.sefaria.org/Nedarim_10a"
+        },
+        {
+          "en": "Nedarim 10b",
+          "he": "נדרים י׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_10b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-11": {
+      "en": {
+        "discuss": "Why can the Mishnah not follow Rabbi Meir?",
+        "question": "If someone points to meat from a peace-offering after its blood has been sprinkled and says of his own food “this is like that,” which status of the meat does his vow invoke?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 11. The daf deals with the wording of vows that associate with offerings, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין המשנה יכולה להיות כרבי מאיר?",
+        "question": "מי שמצביע על בשר שלמים לאחר זריקת הדם ואומר על מאכל של חולין ״זה כזה״, לאיזה מעמד של בשר השלמים הוא מתפיס את מאכלו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף יא. הדף עוסק בלשונות נדר המתפיסים בקרבן, והפירוש אינו עוסק בו."
+      },
+      "revision": "25917eac582c21762d1f710d678b4852474f3861c01bdec7a5259c4e03757733",
+      "sources": [
+        {
+          "en": "Nedarim 11a",
+          "he": "נדרים י״א א",
+          "url": "https://www.sefaria.org/Nedarim_11a"
+        },
+        {
+          "en": "Nedarim 11b",
+          "he": "נדרים י״א ב",
+          "url": "https://www.sefaria.org/Nedarim_11b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-12": {
+      "en": {
+        "discuss": "Why is nosar of a burnt-offering not a proof?",
+        "question": "When a man vows to abstain from meat and wine “as on the day my father died,” why does Shmuel ask whether he had made a vow on that earlier day?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 12. The daf deals with associating a vow with consecrated items, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין ראיה מנותר של עולה?",
+        "question": "כשאדם אוסר על עצמו בשר ויין ״כיום שמת בו אביו״, מדוע שמואל תולה את הדין בשאלה אם כבר נדר באותו יום?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף יב. הדף עוסק בהתפסת נדר בקדשים, והפירוש אינו עוסק בו."
+      },
+      "revision": "d8f0ee3a9be11e35b627c937e0a2b3503f5d8c6d981f5262d41f8c473d6ebbe7",
+      "sources": [
+        {
+          "en": "Nedarim 12a",
+          "he": "נדרים י״ב א",
+          "url": "https://www.sefaria.org/Nedarim_12a"
+        },
+        {
+          "en": "Nedarim 12b",
+          "he": "נדרים י״ב ב",
+          "url": "https://www.sefaria.org/Nedarim_12b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-13": {
+      "en": {
+        "discuss": "Why might a firstborn be excluded from associating a vow?",
+        "question": "How can a vow against speaking with another person take effect when speech has no substance, and what work do the words “my mouth” do in the declaration?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 13. The daf deals with the wording of vows, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עשוי בכור להיות מוצא מהתפסת נדר?",
+        "question": "כיצד יכול לחול נדר האוסר לדבר עם הזולת אם דיבור הוא דבר שאין בו ממש, ומה מוסיפה המילה ״פי״ ללשון הנדר?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף יג. הדף עוסק בלשונות הנדר, והפירוש אינו עוסק בו."
+      },
+      "revision": "2ec59063dc990fe1271ca5eff17173bc7880c5cd36233c7f72f46ed45a00fa9e",
+      "sources": [
+        {
+          "en": "Nedarim 13a",
+          "he": "נדרים י״ג א",
+          "url": "https://www.sefaria.org/Nedarim_13a"
+        },
+        {
+          "en": "Nedarim 13b",
+          "he": "נדרים י״ג ב",
+          "url": "https://www.sefaria.org/Nedarim_13b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-14": {
+      "en": {
+        "discuss": "Why is “ḥullin” in the Mishnah considered incidental?",
+        "question": "When a person vows “by this Torah,” why can holding the scroll change whether the words refer to the parchment or to what is written on it?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 14. The daf deals with the requirement that a vow associate with a vowed item, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ״חולין״ במשנה נחשב ״ממילא נסבה״?",
+        "question": "כשאדם נודר ״בתורה״, כיצד אחיזתו בספר עשויה להכריע אם התכוון לגווילים או למה שכתוב בהם?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף יד. הדף עוסק בדין שהנדר צריך להתפיס בדבר הנדור, והפירוש אינו עוסק בו."
+      },
+      "revision": "b8517b3a2f0efdbb1aae4ce84a121f0435b3075dc9427a0e74415ca281ebcd5f",
+      "sources": [
+        {
+          "en": "Nedarim 14a",
+          "he": "נדרים י״ד א",
+          "url": "https://www.sefaria.org/Nedarim_14a"
+        },
+        {
+          "en": "Nedarim 14b",
+          "he": "נדרים י״ד ב",
+          "url": "https://www.sefaria.org/Nedarim_14b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-15": {
+      "en": {
+        "discuss": "Why is a person careful with a prohibition but not with a condition?",
+        "question": "Why does Rav Yehudah distinguish between forbidding sleep today if one sleeps tomorrow and forbidding sleep tomorrow if one sleeps today?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 15. The daf deals with conditional vows, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אדם נזהר באיסור ולא בתנאי?",
+        "question": "מדוע מבחין רב יהודה בין האוסר על עצמו שינה היום אם יישן למחר לבין האוסר שינה למחר אם יישן היום?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף טו. הדף עוסק בנדרים בתנאי, והפירוש אינו עוסק בו."
+      },
+      "revision": "4c88f7810a3db3770f9d3ed2459a005217437998c61f6791f41076f2f05fddac",
+      "sources": [
+        {
+          "en": "Nedarim 15a",
+          "he": "נדרים ט״ו א",
+          "url": "https://www.sefaria.org/Nedarim_15a"
+        },
+        {
+          "en": "Nedarim 15b",
+          "he": "נדרים ט״ו ב",
+          "url": "https://www.sefaria.org/Nedarim_15b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-16": {
+      "en": {
+        "discuss": "Why does “that I will eat” seem to have opposite meanings?",
+        "question": "Why can a vow forbidding the use of a sukkah prevent someone from fulfilling the mitzvah, while an oath not to sit in a sukkah cannot override it?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 16. The daf deals with the difference between vows and oaths, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נראה ש״שאוכל״ בעל משמעויות הפוכות?",
+        "question": "מדוע נדר האוסר על אדם את ישיבת הסוכה יכול למנוע ממנו לקיים את המצווה, ואילו שבועה שלא לשבת בסוכה אינה דוחה אותה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף טז. הדף עוסק בהבדל בין נדרים לשבועות, והפירוש אינו עוסק בו."
+      },
+      "revision": "65efdf8516c587e3316b0ae6c9bfb3652f7989b500910b8a594234323cb4a4b4",
+      "sources": [
+        {
+          "en": "Nedarim 16a",
+          "he": "נדרים ט״ז א",
+          "url": "https://www.sefaria.org/Nedarim_16a"
+        },
+        {
+          "en": "Nedarim 16b",
+          "he": "נדרים ט״ז ב",
+          "url": "https://www.sefaria.org/Nedarim_16b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-17": {
+      "en": {
+        "discuss": "Why are two verses needed to exempt an oath against a mitzvah?",
+        "question": "If someone twice declares “I am a nazir from today,” why do Rav Huna and Shmuel disagree about whether he must observe a second term of naziriteship?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 17. The daf deals with the halachic question of nezirus within nezirus, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נדרשים שני פסוקים לפטור שבועה לבטל מצוה?",
+        "question": "כשאדם אומר פעמיים ״הריני נזיר היום״, מדוע נחלקו רב הונא ושמואל אם עליו למנות נזירות נוספת?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף יז. הדף עוסק בשאלה ההלכתית של נזירות בתוך נזירות, והפירוש אינו עוסק בו."
+      },
+      "revision": "c4c1b318e3dd8eb4efcd3c55169bb066c5c7ce9f4a3e9b1a4ca46a2b3c7bd9ec",
+      "sources": [
+        {
+          "en": "Nedarim 17a",
+          "he": "נדרים י״ז א",
+          "url": "https://www.sefaria.org/Nedarim_17a"
+        },
+        {
+          "en": "Nedarim 17b",
+          "he": "נדרים י״ז ב",
+          "url": "https://www.sefaria.org/Nedarim_17b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-18": {
+      "en": {
+        "discuss": "How does Rav Huna answer the Baraisa of two nezirus vows?",
+        "question": "Someone swears twice not to eat the same food. If a sage releases him from the first oath, what happens to the second one?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 18. The daf is entirely halachic, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מתרץ רב הונא את ברייתת שתי הנזירות?",
+        "question": "אדם נשבע פעמיים שלא יאכל אותו מאכל. אם חכם מתיר לו את השבועה הראשונה, מה דינה של השבועה השנייה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף יח. הדף כולו הלכתי, והפירוש אינו עוסק בו."
+      },
+      "revision": "d5d0d349614ef3c9661063ebe95f0e7eda0bda4b7c6e71c6fc83ea5d40c8c623",
+      "sources": [
+        {
+          "en": "Nedarim 18a",
+          "he": "נדרים י״ח א",
+          "url": "https://www.sefaria.org/Nedarim_18a"
+        },
+        {
+          "en": "Nedarim 18b",
+          "he": "נדרים י״ח ב",
+          "url": "https://www.sefaria.org/Nedarim_18b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-19": {
+      "en": {
+        "discuss": "Why is firstborn sanctity different from nezirus regarding doubt?",
+        "question": "A man vows to be a nazir if a heap contains one hundred kor of grain, but it disappears before he can measure it. Why might doubt impose a greater burden than certainty?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 19. The daf is a halachic discussion of doubt in vows, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קדושת בכור שונה מנזירות לעניין ספק?",
+        "question": "אדם נדר להיות נזיר אם יש בכרי מאה כור, והכרי אבד לפני שנמדד. מדוע עלול הספק להכביד עליו יותר מנזירות ודאית?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף יט. הדף הוא דיון הלכתי בספק בנדרים, והפירוש אינו עוסק בו."
+      },
+      "revision": "1ec46fca0bd97c05cbbec000c1329b40ca4ec5a1784ff105ccc4ec3e0a5f6371",
+      "sources": [
+        {
+          "en": "Nedarim 19a",
+          "he": "נדרים י״ט א",
+          "url": "https://www.sefaria.org/Nedarim_19a"
+        },
+        {
+          "en": "Nedarim 19b",
+          "he": "נדרים י״ט ב",
+          "url": "https://www.sefaria.org/Nedarim_19b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-2": {
+      "en": {
+        "discuss": "What is the difference between a kinui and a yad?",
+        "question": "When someone says “konam” or begins “I am separated from you,” how does the Mishnah distinguish a substitute word for a vow from an unfinished declaration?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 2. The daf deals with the structure of the opening Mishnah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין כינוי ליד?",
+        "question": "כשאדם אומר ״קונם״ או פותח במילים ״מופרשני ממך״, מה ההבדל במשנה בין כינוי לנדר לבין יד לנדר?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף ב. הדף עוסק במבנה משנת הפתיחה, והפירוש אינו עוסק בו."
+      },
+      "revision": "9719b50710db1e568e0d44aa4eb1cd2af05a28cc613fbb17c66cb2668d007319",
+      "sources": [
+        {
+          "en": "Nedarim 2a",
+          "he": "נדרים ב׳ א",
+          "url": "https://www.sefaria.org/Nedarim_2a"
+        },
+        {
+          "en": "Nedarim 2b",
+          "he": "נדרים ב׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_2b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-20": {
+      "en": {
+        "discuss": "Why do the Sages still find an opening for frivolous vows?",
+        "question": "When a man says that by “ḥerem” he meant a fishing net, why do the sages still want him to learn something about the way he makes vows?",
+        "reading": "On “whoever gazes at women will come to sin”, Ben Yehoyada asks: is gazing not already a serious sin? He explains that the Baraisa speaks even of looking at a drawn image, or merely picturing it in the heart. Such a person will end up looking at a real woman, and from there come to the deed itself."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חכמים פותחים פתח גם לנדרים של קלות ראש?",
+        "question": "כשאדם מסביר שבמילה ״חרם״ התכוון לרשת דייגים, מדוע חכמים בכל זאת מבקשים ללמדו כיצד לנהוג בנדרים?",
+        "reading": "על ״כל הצופה בנשים סופו בא לידי עבירה״ שואל הבן יהוידע: והלא הצפייה עצמה איסור חמור? ומבאר שמדובר אפילו במסתכל בצורה מצויירת, או המצייר אותה בלבו בלבד. סופו להסתכל באשה ממש, ומשם לבוא לידי מעשה."
+      },
+      "revision": "e746582dedf8e2dc4413f599401e79ed379ecbc87a9a6e0a5c4fa38217ec84ee",
+      "sources": [
+        {
+          "en": "Nedarim 20a",
+          "he": "נדרים כ׳ א",
+          "url": "https://www.sefaria.org/Nedarim_20a"
+        },
+        {
+          "en": "Nedarim 20b",
+          "he": "נדרים כ׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_20b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-21": {
+      "en": {
+        "discuss": "Why are bargaining vows not binding?",
+        "question": "A seller vows to take no less than a sela and a buyer vows to pay no more than a shekel. How can they settle at three dinars without either breaking his word?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 21. The daf deals with vows the Sages permitted and with annulment through regret, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נדרי זירוזין אינם חלים?",
+        "question": "המוכר נודר שלא יפחות מסלע והקונה נודר שלא יוסיף על שקל. כיצד יכולים שניהם להתפשר על שלושה דינרים בלי שאחד מהם יחלל את דברו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף כא. הדף עוסק בנדרים שהתירו חכמים ובהתרה על ידי חרטה, והפירוש אינו עוסק בו."
+      },
+      "revision": "9192dc2509f34926cc6fcb45fce1fb97d7b5a864854b7ca78072d2a2ced40430",
+      "sources": [
+        {
+          "en": "Nedarim 21a",
+          "he": "נדרים כ״א א",
+          "url": "https://www.sefaria.org/Nedarim_21a"
+        },
+        {
+          "en": "Nedarim 21b",
+          "he": "נדרים כ״א ב",
+          "url": "https://www.sefaria.org/Nedarim_21b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-22": {
+      "en": {
+        "discuss": "Why don't we use “they open your ledger” as an opening?",
+        "question": "Why are the sages reluctant to use the comparison between vowing and building a private altar as an opening for releasing someone from a vow?",
+        "reading": "On “had you known that they open your ledger and examine your deeds”, Ben Yehoyada asks how this fits the Mishnah in Avos that “the ledger is open” at all times. He answers that there are two ledgers. The general ledger of all Israel's merits and sins is always open, since someone is always acting. Each person's private ledger opens only when he is active, and that is the one opened for the vower."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין פותחין ב״פותחין פנקסך״?",
+        "question": "מדוע נמנעים חכמים מלהשתמש בהשוואה בין נודר לבונה במה כפתח להתרת נדר?",
+        "reading": "על ״אילו הוית ידעת דפתחין פנקסך וממשמשין בעובדך״ מקשה הבן יהוידע: והלא תנן באבות ״והפנקס פתוח״ תמיד? ומתרץ שיש שני פנקסים. פנקס כללי של זכויות ועוונות כל ישראל פתוח תמיד, שאין רגע שאין בו מעשה. פנקס פרטי של כל אדם נפתח רק בשעה שהוא פועל, ועליו אמרו לנודר."
+      },
+      "revision": "ef1ec0955a3835167cedb07cf494989f4dae03fd9e01afd37541fe046ae718f3",
+      "sources": [
+        {
+          "en": "Nedarim 22a",
+          "he": "נדרים כ״ב א",
+          "url": "https://www.sefaria.org/Nedarim_22a"
+        },
+        {
+          "en": "Nedarim 22b",
+          "he": "נדרים כ״ב ב",
+          "url": "https://www.sefaria.org/Nedarim_22b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-23": {
+      "en": {
+        "discuss": "Why was the launderer's blow not considered a new development?",
+        "question": "If someone has declared in advance that his future vows should be void, what difference does it make whether he remembers that declaration when he later makes a vow?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 23. The daf deals with annulling vows and conditions made in advance, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מכת הקצרא אינה נולד?",
+        "question": "מי שהקדים והכריז שנדריו העתידיים יהיו בטלים, מה ההבדל אם בשעת הנדר הוא זוכר את ההכרזה הקודמת או שוכח אותה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף כג. הדף עוסק בהתרת נדרים ובתנאי מראש, והפירוש אינו עוסק בו."
+      },
+      "revision": "0351c1612337ed7ece9284b18cf3d7bce2e422b4cf52b7f4298a3fa8907942be",
+      "sources": [
+        {
+          "en": "Nedarim 23a",
+          "he": "נדרים כ״ג א",
+          "url": "https://www.sefaria.org/Nedarim_23a"
+        },
+        {
+          "en": "Nedarim 23b",
+          "he": "נדרים כ״ג ב",
+          "url": "https://www.sefaria.org/Nedarim_23b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-24": {
+      "en": {
+        "discuss": "What do “I am not a dog” and “I am not a king” express?",
+        "question": "When a man vows to forgo a friend’s hospitality unless the friend accepts a gift for his son, how can the friend’s words “this is my honor” resolve the matter?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 24. The daf deals with motivational vows and vows of exaggeration, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מבטאים ״לא כלבא אנא״ ו״לאו מלכא אנא״?",
+        "question": "אדם נודר שלא ייהנה מחברו אם החבר לא יקבל מתנה לבנו. כיצד יכול החבר לפטור אותו מן הנדר באמירה ״זהו כבודי״?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף כד. הדף עוסק בנדרי זירוזין ובנדרי הבאי, והפירוש אינו עוסק בו."
+      },
+      "revision": "cb70ebccf342ead25ca5e0aaf1ab0e491f1282ea423a2a1a8e3efe19d3e5d6f1",
+      "sources": [
+        {
+          "en": "Nedarim 24a",
+          "he": "נדרים כ״ד א",
+          "url": "https://www.sefaria.org/Nedarim_24a"
+        },
+        {
+          "en": "Nedarim 24b",
+          "he": "נדרים כ״ד ב",
+          "url": "https://www.sefaria.org/Nedarim_24b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-25": {
+      "en": {
+        "discuss": "Why does the court say “on our understanding”?",
+        "question": "How does the episode of the hollow cane explain why a court requires a debtor to swear according to the court’s understanding of his words?",
+        "reading": "On Rava's cane, Ben Yehoyada explains that the borrower did not swear at once. He found a pretext to postpone the oath to the next day, then came pretending to be weak in the legs so he would need the cane. He asks why the cane bears Rava's name and not its owner's. Like the cow of Rabbi Elazar ben Azaryah, which bore his name because he did not object, the cane bears Rava's name because the court should have noticed the signs of the deception before the oath was taken."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אומר בית דין ״על דעתנו״?",
+        "question": "כיצד מסביר מעשה ״קניא דרבא״ מדוע בית הדין משביע את הלווה על דעת בית הדין?",
+        "reading": "על קניא דרבא מבאר הבן יהוידע שהלווה לא נשבע מיד. הוא בדה סיבה לדחות את השבועה למחר, ובא כשהוא עושה עצמו חולה ברגליו כדי שיצטרך להסתמך על הקנה. ושואל מדוע נקרא הקנה על שם רבא ולא על שם בעליו. וכפרתו של רבי אלעזר בן עזריה, שנקראה על שמו משום שלא מיחה, כך נקרא הקנה על שם רבא, שהיה לבית דין להרגיש בדברים המוכיחים קודם השבועה."
+      },
+      "revision": "65ef8e18993027852640205af30954e14265a86f0853980249103d9b0e86e908",
+      "sources": [
+        {
+          "en": "Nedarim 25a",
+          "he": "נדרים כ״ה א",
+          "url": "https://www.sefaria.org/Nedarim_25a"
+        },
+        {
+          "en": "Nedarim 25b",
+          "he": "נדרים כ״ה ב",
+          "url": "https://www.sefaria.org/Nedarim_25b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-26": {
+      "en": {
+        "discuss": "How do Rabbah and Rava differ on the disputed case?",
+        "question": "If someone vowed off all onions because he thought they were bad for the heart, why might learning about one beneficial variety release him from the vow about every onion?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 26. The daf deals with how a partly annulled vow is treated, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה נחלקים רבה ורבא במקרה השנוי במחלוקת?",
+        "question": "מי שנדר מכל הבצלים מפני שחשב שהם רעים ללב, מדוע הגילוי שמין בצל אחד טוב ללב עשוי להתיר לו את כל הבצלים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף כו. הדף עוסק בדין נדר שהותר מקצתו, והפירוש אינו עוסק בו."
+      },
+      "revision": "2058441e0256b7d4fa8430eaa9c60d23a42cffebba8e4666469e70d915c53cd1",
+      "sources": [
+        {
+          "en": "Nedarim 26a",
+          "he": "נדרים כ״ו א",
+          "url": "https://www.sefaria.org/Nedarim_26a"
+        },
+        {
+          "en": "Nedarim 26b",
+          "he": "נדרים כ״ו ב",
+          "url": "https://www.sefaria.org/Nedarim_26b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-27": {
+      "en": {
+        "discuss": "How is Rabbi Nasan's basket explained for Rava?",
+        "question": "If a swollen river keeps a man from the meal he vowed to attend, what does the Mishnah assume about the circumstances he meant his vow to cover?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 27. The daf deals with vows under duress and conditional commitments, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מוסברת כלכלת רבי נתן לשיטת רבא?",
+        "question": "אם נהר שעלה על גדותיו מונע מאדם להגיע לסעודה שהתחייב בנדר לבוא אליה, מה מניחה המשנה לגבי הנסיבות שעליהן קיבל את הנדר?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף כז. הדף עוסק בנדרי אונסין ובהתחייבויות על תנאי, והפירוש אינו עוסק בו."
+      },
+      "revision": "d3792826a7d8c4a5c5739b67943220f42bfbe5a250fbf36bd870c61df25d49f4",
+      "sources": [
+        {
+          "en": "Nedarim 27a",
+          "he": "נדרים כ״ז א",
+          "url": "https://www.sefaria.org/Nedarim_27a"
+        },
+        {
+          "en": "Nedarim 27b",
+          "he": "נדרים כ״ז ב",
+          "url": "https://www.sefaria.org/Nedarim_27b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-28": {
+      "en": {
+        "discuss": "Why does “the law of the kingdom is law” not apply here?",
+        "question": "When someone is forced to make a vow, why can the unspoken qualification “today” limit words that would ordinarily bind him without a time limit?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 28. The daf deals with vows made to protect property and with conditional consecration, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ״דינא דמלכותא דינא״ אינו חל כאן?",
+        "question": "כשאדם אנוס לנדור, מדוע המילה ״היום״ שאמר בלבו יכולה להגביל נדר שלפי הלשון שהוציא מפיו אין לו קצבת זמן?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף כח. הדף עוסק בנדרים להצלת ממון ובהקדש על תנאי, והפירוש אינו עוסק בו."
+      },
+      "revision": "9fcf7a444705141db3d9a55359bbd5231c958021465d8ee5cdd6ce423522994e",
+      "sources": [
+        {
+          "en": "Nedarim 28a",
+          "he": "נדרים כ״ח א",
+          "url": "https://www.sefaria.org/Nedarim_28a"
+        },
+        {
+          "en": "Nedarim 28b",
+          "he": "נדרים כ״ח ב",
+          "url": "https://www.sefaria.org/Nedarim_28b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-29": {
+      "en": {
+        "discuss": "What is Rav Hamnuna's challenge to Ulla?",
+        "question": "If someone consecrates saplings only until they are cut down, does the cutting itself end their sanctity, or must something be done to release them?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 29. The daf deals with whether sanctity can lapse by itself, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהי קושיית רב המנונא על עולא?",
+        "question": "אם אדם מקדיש נטיעות עד שייקצצו, האם הקציצה עצמה מפקיעה את קדושתן או שנדרש מעשה נוסף להוצאתן לחולין?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף כט. הדף עוסק בשאלה אם קדושה פוקעת מאליה, והפירוש אינו עוסק בו."
+      },
+      "revision": "c05ff9f7948fb2203b45c530a0b84a3bb2b24aa04793bf1931f4d7cf644cd68d",
+      "sources": [
+        {
+          "en": "Nedarim 29a",
+          "he": "נדרים כ״ט א",
+          "url": "https://www.sefaria.org/Nedarim_29a"
+        },
+        {
+          "en": "Nedarim 29b",
+          "he": "נדרים כ״ט ב",
+          "url": "https://www.sefaria.org/Nedarim_29b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-3": {
+      "en": {
+        "discuss": "Why does the Gemara move the clause on yados to the start?",
+        "question": "How does the Torah’s pairing of vows with naziriteship help explain why even an unfinished declaration can bind the speaker?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 3. The daf deals with the scriptural source for partial vows, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מקדימה הגמרא את סעיף הידות?",
+        "question": "כיצד מסייע ההיקש בין נדרים לנזירות להסביר מדוע גם אמירה שלא הושלמה עשויה לחייב את אומרה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף ג. הדף עוסק במקור הכתוב לידות נדרים, והפירוש אינו עוסק בו."
+      },
+      "revision": "4cec36e8a25556f8626f9046fbb6fb36781bd5af6b2c5b45754ac66669b38b69",
+      "sources": [
+        {
+          "en": "Nedarim 3a",
+          "he": "נדרים ג׳ א",
+          "url": "https://www.sefaria.org/Nedarim_3a"
+        },
+        {
+          "en": "Nedarim 3b",
+          "he": "נדרים ג׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_3b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-30": {
+      "en": {
+        "discuss": "Why does Rabbi Yirmiyah reject the proof about betrothal?",
+        "question": "Does a short voyage from Acre to Jaffa make someone a “seafarer” for the purpose of a vow, and how does the answer depend on which clause of the Mishnah is being read?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 30. The daf deals with how the wording of a vow is interpreted, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דוחה רבי ירמיה את הראיה לקידושין?",
+        "question": "האם הפלגה קצרה מעכו ליפו מכניסה אדם לכלל ״יורדי הים״ לעניין נדר, וכיצד תלויה התשובה בשאלה לאיזו בבא במשנה מתייחס הסייג?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף ל. הדף עוסק בפירוש לשון הנדר, והפירוש אינו עוסק בו."
+      },
+      "revision": "6801ae153f9a11672f1411ee57aff508a3f22fc701f25256fe4c7f055c99d5ba",
+      "sources": [
+        {
+          "en": "Nedarim 30a",
+          "he": "נדרים ל׳ א",
+          "url": "https://www.sefaria.org/Nedarim_30a"
+        },
+        {
+          "en": "Nedarim 30b",
+          "he": "נדרים ל׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_30b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-31": {
+      "en": {
+        "discuss": "What does “commanded and doing” mean in Abaye's explanation?",
+        "question": "Why does a vow against benefiting from “the uncircumcised” permit benefit from an uncircumcised Jew yet forbid it from a circumcised gentile?",
+        "reading": "On the thirteen covenants made over circumcision, Ben Yehoyada notes that thirteen is the value of אחד, “one”. Circumcision demonstrates that God is One. A man castrated in the lower body grows no beard in the upper body, which shows that one Creator formed both halves, against the heretics who assigned them to two powers."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה פירוש ״מצווה ועושה״ בהסבר אביי?",
+        "question": "מדוע הנודר שלא ליהנות מן ״הערלים״ מותר בערלי ישראל ואסור במולי אומות העולם?",
+        "reading": "על ״שלש עשרה בריתות נכרתו עליה״ מעיר הבן יהוידע ששלש עשרה הוא מניין ״אחד״. ממקום המילה ניכר שה׳ אחד: הסריס שנסתרס בחצי התחתון אין לו זקן בחצי העליון. מכאן ששני החצאים של אלוה אחד, ולא כדברי המינים שייחסו אותם לשתי רשויות."
+      },
+      "revision": "58d9d0ebf773fcc0b44fbb73d6b7feb225bc18bccba0892dafc2631c8e3b112d",
+      "sources": [
+        {
+          "en": "Nedarim 31a",
+          "he": "נדרים ל״א א",
+          "url": "https://www.sefaria.org/Nedarim_31a"
+        },
+        {
+          "en": "Nedarim 31b",
+          "he": "נדרים ל״א ב",
+          "url": "https://www.sefaria.org/Nedarim_31b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-32": {
+      "en": {
+        "discuss": "Why, according to Rabban Shimon ben Gamliel, was the child endangered?",
+        "question": "When Avraham was told to walk before God and be whole, why did he tremble, and how did the promise of a covenant change what he heard in those words?",
+        "reading": "On “Avraham was called whole only because of circumcision”, Ben Yehoyada cites the Arizal: in holiness the term is תם, “whole”, and its opposite in impurity is מת, “dead”. Before circumcision the foreskin, the serpent's impurity, still clings to a man, so he is not fully in the realm of life. Once it is removed he enters the side of life and becomes tam, like “Yaakov, a whole man”."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לפי רבן שמעון בן גמליאל היה התינוק בסכנה?",
+        "question": "כשנאמר לאברהם ״התהלך לפני והיה תמים״, מדוע אחזה בו רעדה, וכיצד שינתה ההבטחה ״ואתנה בריתי ביני ובינך״ את הבנתו?",
+        "reading": "על ״ולא נקרא תמים אלא על שם מילה״ מביא הבן יהוידע את האר״י: בקדושה הכינוי הוא ״תם״, וכנגדו בקליפה ״מת״. קודם המילה הערלה, זוהמת הנחש, עוד דבוקה באדם, ואינו נקרא חי. משנכרתה נכנס לחלק חי ונעשה ״תם״, כ״ויעקב איש תם״."
+      },
+      "revision": "3f6a42bee0cec452dba16624a5610b13e1cd538b050965390b4077e5adb4fdec",
+      "sources": [
+        {
+          "en": "Nedarim 32a",
+          "he": "נדרים ל״ב א",
+          "url": "https://www.sefaria.org/Nedarim_32a"
+        },
+        {
+          "en": "Nedarim 32b",
+          "he": "נדרים ל״ב ב",
+          "url": "https://www.sefaria.org/Nedarim_32b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-33": {
+      "en": {
+        "discuss": "How do Reish Lakish and Rava explain the vessels clause?",
+        "question": "If a vow bars a debtor from benefiting from another person, how can paying his debt be compared to driving away a lion rather than giving him money?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 33. The daf deals with the scope of vows against benefit, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מסבירים ריש לקיש ורבא את דין הכלים?",
+        "question": "כשאדם מודר הנאה מחברו, כיצד ניתן לראות את פירעון חובו בידי החבר כהברחת ארי ולא כנתינת כסף למודר?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף לג. הדף עוסק בהיקף המודר הנאה, והפירוש אינו עוסק בו."
+      },
+      "revision": "dd4531ef9cf407d718cf8e1d7d84cf42a2be3efbc8f47ccdaba30185c15c4f1f",
+      "sources": [
+        {
+          "en": "Nedarim 33a",
+          "he": "נדרים ל״ג א",
+          "url": "https://www.sefaria.org/Nedarim_33a"
+        },
+        {
+          "en": "Nedarim 33b",
+          "he": "נדרים ל״ג ב",
+          "url": "https://www.sefaria.org/Nedarim_33b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-34": {
+      "en": {
+        "discuss": "How do the two versions of Rabbi Ami and Rabbi Assi differ?",
+        "question": "A man tells his friend “my loaf is forbidden to you” and then gives him the loaf. Which words determine whether the prohibition survives the gift?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 34. The daf deals with lost objects and forbidden gifts, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה נבדלות שתי הלשונות של רבי אמי ורבי אסי?",
+        "question": "אדם אומר לחברו ״כיכרי עליך״ ואחר כך נותן לו את הכיכר במתנה. אילו מילים קובעות אם האיסור חל גם לאחר המתנה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף לד. הדף עוסק בהשבת אבדה ובמתנה האסורה בנדר, והפירוש אינו עוסק בו."
+      },
+      "revision": "eda96002729c8a8591fad927c0f574ea77944c06a667385306bcd743610943f7",
+      "sources": [
+        {
+          "en": "Nedarim 34a",
+          "he": "נדרים ל״ד א",
+          "url": "https://www.sefaria.org/Nedarim_34a"
+        },
+        {
+          "en": "Nedarim 34b",
+          "he": "נדרים ל״ד ב",
+          "url": "https://www.sefaria.org/Nedarim_34b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-35": {
+      "en": {
+        "discuss": "How is the cow case reconciled with Rava?",
+        "question": "When a kohen brings an offering for someone barred by a vow from benefiting from him, why does it matter whether the kohen acts for its owner or on behalf of Heaven?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 35. The daf deals with misuse of consecrated property and the role of kohanim, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מתיישב מקרה הפרה עם רבא?",
+        "question": "כשכהן מקריב קרבן בשביל מי שמודר ממנו הנאה, מדוע חשוב אם הכהן פועל כשלוחו של בעל הקרבן או כשלוחו של מקום?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף לה. הדף עוסק במעילה ובמעמד הכהנים, והפירוש אינו עוסק בו."
+      },
+      "revision": "a22659046f8804fce2b6c4fd53402398267b9d7f7912009ecd11726c81c930be",
+      "sources": [
+        {
+          "en": "Nedarim 35a",
+          "he": "נדרים ל״ה א",
+          "url": "https://www.sefaria.org/Nedarim_35a"
+        },
+        {
+          "en": "Nedarim 35b",
+          "he": "נדרים ל״ה ב",
+          "url": "https://www.sefaria.org/Nedarim_35b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-36": {
+      "en": {
+        "discuss": "Why is piggul effective even if kohanim are our agents?",
+        "question": "May someone set aside terumah from his own produce to discharge a neighbor’s obligation without asking, or might the neighbor prefer to perform the mitzvah himself?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 36. The daf deals with acting on another's behalf in offerings and terumah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פיגול חל גם אם הכהנים שלוחי דידן?",
+        "question": "האם רשאי אדם להפריש תרומה מפירותיו על פירות חברו בלי לשאול אותו, או שמא החבר מעדיף לקיים את המצווה בעצמו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף לו. הדף עוסק בעשייה עבור אחר בקרבנות ובתרומה, והפירוש אינו עוסק בו."
+      },
+      "revision": "48387c8c013ea361616df6620b1334e64e95d6edda19f894831f733e6c7add6b",
+      "sources": [
+        {
+          "en": "Nedarim 36a",
+          "he": "נדרים ל״ו א",
+          "url": "https://www.sefaria.org/Nedarim_36a"
+        },
+        {
+          "en": "Nedarim 36b",
+          "he": "נדרים ל״ו ב",
+          "url": "https://www.sefaria.org/Nedarim_36b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-37": {
+      "en": {
+        "discuss": "Why must Midrash be taught for free?",
+        "question": "If Torah must be taught without charge, what are parents paying for when their children learn Scripture, according to Rav and according to Rabbi Yoḥanan?",
+        "reading": "On Rabbi Yitzchak's teaching that the scribal readings, scribal embellishments, words read but not written, and words written but not read are a halachah given to Moshe at Sinai, Ben Yehoyada explains what this means. The Torah scroll Moshe wrote from the Divine word already had these forms. They are not later changes by copyists. At Sinai Moshe was told that words like “afterward you shall pass” were written to beautify the language, not for exegesis. The same holds for the Prophets and Writings, as the prophets who wrote them revealed."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מדרש חייב להילמד בחינם?",
+        "question": "אם תורה נלמדת בחינם, על מה משלמים ההורים כשילדיהם לומדים מקרא, לדעת רב ולדעת רבי יוחנן?",
+        "reading": "על דברי רבי יצחק שמקרא סופרים, עיטור סופרים, קריין ולא כתיבן וכתיבן ולא קריין הלכה למשה מסיני, מבאר הבן יהוידע את פירוש הדבר. כך נכתבו בספר התורה שכתב משה מפי השכינה, ואין זה שינוי שנעשה אחר כך אצל הסופרים המעתיקים. בסיני נאמר למשה שתיבות כ״אחר תעבורו״ לא נכתבו לדרשה אלא ליפות הלשון. וכן הדבר בנביאים ובכתובים, כפי שגילו לנו הנביאים שכתבום."
+      },
+      "revision": "5cfc829ea7177d9ece0e4b7db51c86bd176935de8edca7151b0fd93ae90c8210",
+      "sources": [
+        {
+          "en": "Nedarim 37a",
+          "he": "נדרים ל״ז א",
+          "url": "https://www.sefaria.org/Nedarim_37a"
+        },
+        {
+          "en": "Nedarim 37b",
+          "he": "נדרים ל״ז ב",
+          "url": "https://www.sefaria.org/Nedarim_37b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-38": {
+      "en": {
+        "discuss": "What did Moshe receive alone, according to the conclusion?",
+        "question": "How does Rabbi Yoḥanan find in Moshe’s life the strength, wealth, wisdom, and humility he associates with the resting of the Shekhinah?",
+        "reading": "On “Moshe became wealthy only from the chips of the tablets”, Ben Yehoyada rejects the simple reading that Moshe traded in leftover sapphire from holy stones. Even if he kept them unused, that would hardly be called wealth. He explains the saying as a hidden allusion to the letters of the Torah given through Moshe, who embodies Da'as."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה קיבל משה לבדו לפי המסקנה?",
+        "question": "כיצד לומד רבי יוחנן מחייו של משה על הגבורה, העושר, החכמה והענווה שהוא מונה כתנאים להשראת השכינה?",
+        "reading": "על ״לא העשיר משה אלא מפסולתן של לוחות״ דוחה הבן יהוידע את הפשט שמשה עשה סחורה בפסולת הסנפירינון שהם קדשי שמים. ואף אם השאירם אצלו בלא שימוש, אין זה נקרא עושר. אלא סוד עמוק רמוז בזה, באותיות התורה שניתנה על ידי משה שהוא סוד הדעת."
+      },
+      "revision": "2aaddf52f1a398a37b18e4e25e79c170a0c1cd806ce9d439b74840035b4b2aa2",
+      "sources": [
+        {
+          "en": "Nedarim 38a",
+          "he": "נדרים ל״ח א",
+          "url": "https://www.sefaria.org/Nedarim_38a"
+        },
+        {
+          "en": "Nedarim 38b",
+          "he": "נדרים ל״ח ב",
+          "url": "https://www.sefaria.org/Nedarim_38b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-39": {
+      "en": {
+        "discuss": "Why may the visitor stand but not sit?",
+        "question": "When the sages say visiting the sick “has no measure,” how do Abaye and Rava apply those words to the visitor’s standing and to the number of visits?",
+        "reading": "On “if these die as all men die... visited as all men are visited”, Ben Yehoyada asks why Korach's sin is tied to visiting the sick. Visiting helps because Israel is one body, so a visitor can take one-sixtieth of the illness. Korach openly claimed to champion that unity (“why do you raise yourselves over the congregation”) while in truth he sowed division. So Moshe asked that he not receive the benefit that unity brings to the sick."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המבקר עומד ואינו יושב?",
+        "question": "כשחכמים אומרים ש״ביקור חולים אין לו שיעור״, כיצד מיישמים אביי ורבא את הדברים על מעמד המבקר ועל מספר הביקורים?",
+        "reading": "על ״אם כמות כל האדם ימותון אלה... ופקדת כל האדם״ שואל הבן יהוידע מדוע נתלה חטאו של קרח בביקור חולים. תועלת הביקור, שנוטל אחד מששים בחליו, היא מכח האחדות שיש לישראל. קרח הראה לעין כל שהוא מקנא לאחדות (״ומדוע תתנשאו על קהל ה׳״), ובאמת עשה פירוד לבבות. לכן ביקש משה שלא תהיה לו תועלת האחדות בחליו."
+      },
+      "revision": "d5c0d7c2df4383f0a92ceacbecc005444fe90034bdba0be0886e46ab6a37fdb5",
+      "sources": [
+        {
+          "en": "Nedarim 39a",
+          "he": "נדרים ל״ט א",
+          "url": "https://www.sefaria.org/Nedarim_39a"
+        },
+        {
+          "en": "Nedarim 39b",
+          "he": "נדרים ל״ט ב",
+          "url": "https://www.sefaria.org/Nedarim_39b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-4": {
+      "en": {
+        "discuss": "How does a nazir who vowed in a cemetery violate bal te'aḥer?",
+        "question": "If naziriteship takes effect even in a cemetery, what exactly is a nazir delaying when he stays there instead of leaving?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 4. The daf deals with the laws of delay and annulment in naziriteship, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד עובר בבל תאחר נזיר שנדר בבית הקברות?",
+        "question": "אם נזירות חלה אפילו בבית הקברות, מה בדיוק מאחר הנזיר כשהוא נשאר שם במקום לצאת?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף ד. הדף עוסק בדיני איחור והפרה בנזירות, והפירוש אינו עוסק בו."
+      },
+      "revision": "31abcc44ba3570ea3fd88d25d319371126e775f19d68011a505b45e736a362ff",
+      "sources": [
+        {
+          "en": "Nedarim 4a",
+          "he": "נדרים ד׳ א",
+          "url": "https://www.sefaria.org/Nedarim_4a"
+        },
+        {
+          "en": "Nedarim 4b",
+          "he": "נדרים ד׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_4b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-40": {
+      "en": {
+        "discuss": "Why did Rabbi Akiva's student say “you gave me life”?",
+        "question": "What did having the floor swept for Rabbi Akiva’s sick student accomplish, and why did Rabbi Akiva draw a lesson from it about those who fail to visit?",
+        "reading": "On Rava's instruction not to reveal his illness on the first day, Ben Yehoyada explains, following the Arizal, that illness comes when the light of Chochmah withdraws. Afterward the light of the Shechinah comes to rest above the patient's head to sustain him. On the first day a trace of the departed light remains, and the Shechinah's light does not yet come. So the patient lacks full protection that day, and revealing the illness is a risk."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אמר תלמיד רבי עקיבא ״החייתני״?",
+        "question": "כיצד הועיל לתלמידו החולה של רבי עקיבא שניקו את חדרו בעת הביקור, ומה למד מכך רבי עקיבא על מי שנמנע מביקור חולים?",
+        "reading": "על ״יומא קדמאה דחליש אמר להון לא תגלו לאיניש״ מבאר הבן יהוידע על פי האר״י שהחולי בא מסילוק אור החכמה, ואחר כך בא אור השכינה למעלה מראשו של חולה לסעדו. ביום הראשון נשאר רשימו של האור שנסתלק, ואור השכינה עוד לא בא. לכן אין לו שמירה מעלייתא באותו יום, ויש פחד לגלות חליו."
+      },
+      "revision": "0c7ec49b83706e8caf869a83eeb59d8658776faa687a07a71e84c4815b7d2df3",
+      "sources": [
+        {
+          "en": "Nedarim 40a",
+          "he": "נדרים מ׳ א",
+          "url": "https://www.sefaria.org/Nedarim_40a"
+        },
+        {
+          "en": "Nedarim 40b",
+          "he": "נדרים מ׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_40b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-41": {
+      "en": {
+        "discuss": "What does “there is no poor person except in knowledge” mean?",
+        "question": "How did a launderer who once overheard Rabbi Yehudah HaNasi teach help restore six versions of a halakhah that Rabbi Ḥiyya had never learned from him?",
+        "reading": "On the seven things lacking in “want of everything” (lamp, table, wife, attendant, knowledge, salt, fat), Ben Yehoyada links them to “seven times the righteous falls and rises”. “Falling” here means lacking. The righteous one rises again, and his suffering brings atonement and rising for Israel."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה פירוש ״אין עני אלא בדעה״?",
+        "question": "כיצד סייע כובס ששמע פעם את רבי יהודה הנשיא מלמד להשיב שישה נוסחים של הלכה שרבי חייא לא למד מפיו?",
+        "reading": "על שבעת החסרונות ב״בחסר כל״ (נר, שלחן, אשה, שמש, דעה, מלח, רבב) מבאר הבן יהוידע שהם רמוזים ב״שבע יפול צדיק וקם״. ״יפול״ לשון חסרון, ״וקם״ אחר כך מן החסרון, וצערו של צדיק נעשה קימה לו ולישראל."
+      },
+      "revision": "9c988f94fc2b09404cc994c29c79a745d03bbe908d44a206710ded21114231dd",
+      "sources": [
+        {
+          "en": "Nedarim 41a",
+          "he": "נדרים מ״א א",
+          "url": "https://www.sefaria.org/Nedarim_41a"
+        },
+        {
+          "en": "Nedarim 41b",
+          "he": "נדרים מ״א ב",
+          "url": "https://www.sefaria.org/Nedarim_41b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-42": {
+      "en": {
+        "discuss": "Why may he eat overhanging fruit in Shemittah?",
+        "question": "During Shemittah, why might a person barred by a vow from a neighbor’s property be allowed to pick fruit hanging beyond the boundary yet still be barred from entering the field?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 42. The daf deals with vows and the Sabbatical year, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אוכל מן הנוטות בשביעית?",
+        "question": "בשביעית, מדוע עשוי מי שמודר הנאה מחברו להיות רשאי לקטוף פירות הנוטים מחוץ לשדהו ובכל זאת להישאר אסור בכניסה לשדה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף מב. הדף עוסק בנדרים ובשנת השמיטה, והפירוש אינו עוסק בו."
+      },
+      "revision": "01bf38727949022e8abe0464e412460e2f58ec0855e7caa187438ba3b490909a",
+      "sources": [
+        {
+          "en": "Nedarim 42a",
+          "he": "נדרים מ״ב א",
+          "url": "https://www.sefaria.org/Nedarim_42a"
+        },
+        {
+          "en": "Nedarim 42b",
+          "he": "נדרים מ״ב ב",
+          "url": "https://www.sefaria.org/Nedarim_42b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-43": {
+      "en": {
+        "discuss": "Why may he not borrow from the one he is forbidden to benefit?",
+        "question": "On a journey, how can one traveler feed another who is barred by a vow from benefiting from him, and why does it matter whether a third person is there?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 43. The daf deals with ways to help one under a vow and with ownerless property, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אסור לו לשאול ממנו?",
+        "question": "כששני אנשים מהלכים בדרך ואחד מהם מודר הנאה מחברו, כיצד יכול החבר לספק לו מזון, ומה משתנה אם נמצא עמם אדם שלישי?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף מג. הדף עוסק בדרכים לסייע למודר הנאה ובדיני הפקר, והפירוש אינו עוסק בו."
+      },
+      "revision": "d3f87ac32e00cc7afe2c2091f8ee132ad1981109c9224950825f28a3d7b4dac0",
+      "sources": [
+        {
+          "en": "Nedarim 43a",
+          "he": "נדרים מ״ג א",
+          "url": "https://www.sefaria.org/Nedarim_43a"
+        },
+        {
+          "en": "Nedarim 43b",
+          "he": "נדרים מ״ג ב",
+          "url": "https://www.sefaria.org/Nedarim_43b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-44": {
+      "en": {
+        "discuss": "Why does the Baraisa seem to follow two Tannaim?",
+        "question": "If someone declares a field ownerless for just one day, until what point may he retract, and how does that differ from declaring it ownerless without a time limit?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 44. The daf deals with the laws of ownerless property, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נראית הברייתא כשני תנאים?",
+        "question": "מי שמפקיר שדה ליום אחד בלבד, עד מתי הוא יכול לחזור בו, ובמה שונה דינו ממי שהפקיר שדה בלי לקצוב זמן?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף מד. הדף עוסק בדיני הפקר, והפירוש אינו עוסק בו."
+      },
+      "revision": "54a76b6f78226c798627729d3ea30196b033fdee699e611471bc897cfef2d8d2",
+      "sources": [
+        {
+          "en": "Nedarim 44a",
+          "he": "נדרים מ״ד א",
+          "url": "https://www.sefaria.org/Nedarim_44a"
+        },
+        {
+          "en": "Nedarim 44b",
+          "he": "נדרים מ״ד ב",
+          "url": "https://www.sefaria.org/Nedarim_44b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-45": {
+      "en": {
+        "discuss": "How do two or three witnesses affect ownerlessness?",
+        "question": "When two partners vow not to benefit from one another, can either enter their common courtyard on the understanding that he is entering his own property?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 45. The daf concludes the laws of ownerlessness and opens the chapter on partners, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד משפיעים שנים או שלשה על ההפקר?",
+        "question": "כאשר שני שותפים נודרים שלא ליהנות זה מזה, האם כל אחד יכול להיכנס לחצר המשותפת בטענה שהוא נכנס לתוך שלו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף מה. הדף מסיים את דיני ההפקר ופותח את פרק השותפין, והפירוש אינו עוסק בו."
+      },
+      "revision": "a452f7f2f9c0c695488eabf95d0553c80fb548e4415c31d66ec2a6048251b9be",
+      "sources": [
+        {
+          "en": "Nedarim 45a",
+          "he": "נדרים מ״ה א",
+          "url": "https://www.sefaria.org/Nedarim_45a"
+        },
+        {
+          "en": "Nedarim 45b",
+          "he": "נדרים מ״ה ב",
+          "url": "https://www.sefaria.org/Nedarim_45b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-46": {
+      "en": {
+        "discuss": "Why is the vower compelled to sell his share?",
+        "question": "Why does the possibility of dividing a courtyard matter when the Gemara decides which partners may continue to use it despite a vow?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 46. The daf deals with partners in a courtyard who vowed against each other, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כופין את הנודר למכור את חלקו?",
+        "question": "מדוע האפשרות לחלק חצר חשובה להכרעת הגמרא בשאלה אילו שותפים רשאים להמשיך להשתמש בה למרות הנדר?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף מו. הדף עוסק בשותפים בחצר שנדרו זה מזה, והפירוש אינו עוסק בו."
+      },
+      "revision": "61dcb7b71a0be277c95333dca9ae0ebb4a703956dda85db7f5ec236c8bf30278",
+      "sources": [
+        {
+          "en": "Nedarim 46a",
+          "he": "נדרים מ״ו א",
+          "url": "https://www.sefaria.org/Nedarim_46a"
+        },
+        {
+          "en": "Nedarim 46b",
+          "he": "נדרים מ״ו ב",
+          "url": "https://www.sefaria.org/Nedarim_46b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-47": {
+      "en": {
+        "discuss": "How does Rava prove one can forbid what leaves his domain?",
+        "question": "If someone forbids particular fruits to a friend, does the vow extend to what they are later exchanged for, and why might the answer differ if he had forbidden them to himself?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 47. The daf deals with whether a prohibition extends to exchanges and growths, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מוכיח רבא שאדם אוסר דבר לכשיצא מרשותו?",
+        "question": "מי שאוסר פירות מסוימים על חברו, האם הנדר חל גם על חליפיהם, ומדוע עשוי הדין להיות שונה אילו אסר אותם על עצמו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף מז. הדף עוסק בשאלה אם האיסור חל על חילופין וגידולין, והפירוש אינו עוסק בו."
+      },
+      "revision": "f40163f2fd8cf0d68f5311f4e90f1ba9c580af9bc6e4e02a08f9ee70ece60254",
+      "sources": [
+        {
+          "en": "Nedarim 47a",
+          "he": "נדרים מ״ז א",
+          "url": "https://www.sefaria.org/Nedarim_47a"
+        },
+        {
+          "en": "Nedarim 47b",
+          "he": "נדרים מ״ז ב",
+          "url": "https://www.sefaria.org/Nedarim_47b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-48": {
+      "en": {
+        "discuss": "What is the difference between property of Babylonian returnees and of the town?",
+        "question": "At the wedding in Beit Ḥoron, why did the recipient’s offer to consecrate the courtyard and feast reveal whether the host had really given them away?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 48. The daf deals with public property and gifts used to circumvent vows, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין דבר של עולי בבל לדבר של אותה העיר?",
+        "question": "במעשה החתונה בבית חורון, כיצד גילתה הצעתו של המקבל להקדיש את החצר ואת הסעודה אם בעל השמחה באמת נתן לו אותן במתנה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף מח. הדף עוסק ברכוש ציבורי ובמתנות שנועדו לעקוף נדרים, והפירוש אינו עוסק בו."
+      },
+      "revision": "94810b8963cd51e0282997d111d5eebe825745a3a487ce0d9c1e96e4e030ff9f",
+      "sources": [
+        {
+          "en": "Nedarim 48a",
+          "he": "נדרים מ״ח א",
+          "url": "https://www.sefaria.org/Nedarim_48a"
+        },
+        {
+          "en": "Nedarim 48b",
+          "he": "נדרים מ״ח ב",
+          "url": "https://www.sefaria.org/Nedarim_48b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-49": {
+      "en": {
+        "discuss": "How does the Gemara explain Rabbi Yoshiyah's view?",
+        "question": "If a person vows not to eat cooked food, how does the way people in his town describe roasted meat determine whether he may eat it?",
+        "reading": "On the two Tannaim, one of whom ate porridge with his fingers and one with a wood shaving, Ben Yehoyada asks why the narrator does not name who did which. Naming them would have been shorter. He answers that each disparaged the other's practice, so each practice was improper in the other's eyes. The narrator therefore declined to attach a name to either."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מסבירה הגמרא את שיטת רבי יאשיה?",
+        "question": "מי שנדר מן המבושל, כיצד השימוש במילה ״מבושל״ בפי בני מקומו קובע אם מותר לו לאכול צלי?",
+        "reading": "על ״רבי יהודה ורבי יוסי, חד אכיל דייסא באצבעתיה וחד אכיל בהוצא״ שואל הבן יהוידע מדוע לא פירש בעל המאמר מי אכל כך ומי כך, והיה מקצר. ומבאר: כל אחד גינה את מעשה חבירו, ונמצא מעשה כל אחד מגונה לדעת חבירו. לכן לא רצה בעל המאמר להזכיר את שמותם."
+      },
+      "revision": "cdd22b2df9f1b0b6d05b1d59f31692f2b76283d1f6aa016b7298858aaaf5482b",
+      "sources": [
+        {
+          "en": "Nedarim 49a",
+          "he": "נדרים מ״ט א",
+          "url": "https://www.sefaria.org/Nedarim_49a"
+        },
+        {
+          "en": "Nedarim 49b",
+          "he": "נדרים מ״ט ב",
+          "url": "https://www.sefaria.org/Nedarim_49b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-5": {
+      "en": {
+        "discuss": "How does Rabbi Yosi son of Rabbi Ḥanina distinguish “to you” from “from you”?",
+        "question": "When someone says “I am distanced from you,” what tells us whether he means to forbid your food to himself or simply to keep his distance?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 5. The daf deals with the language of vows, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מבחין רבי יוסי ברבי חנינא בין ״לך״ ל״הימך״?",
+        "question": "כשאדם אומר לחברו ״מרוחקני ממך״, כיצד נדע אם הוא אוסר על עצמו את מאכלו של חברו או רק מתכוון להתרחק ממנו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף ה. הדף עוסק בלשונות הנדר, והפירוש אינו עוסק בו."
+      },
+      "revision": "2a729eb472bc70347ae7f9ada85e6a1714d6f00cd60d203d034651d320e5ecc7",
+      "sources": [
+        {
+          "en": "Nedarim 5a",
+          "he": "נדרים ה׳ א",
+          "url": "https://www.sefaria.org/Nedarim_5a"
+        },
+        {
+          "en": "Nedarim 5b",
+          "he": "נדרים ה׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_5b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-50": {
+      "en": {
+        "discuss": "Why did Rabbi Yehudah refuse wealth?",
+        "question": "What did Rabbi Akiva overhear his wife say after twelve years of study, and why did he later credit her with the Torah learned by his twenty-four thousand students?",
+        "reading": "On Rabbi Yehudah lifting the mat to show the Nasi's messenger the gold beneath, Ben Yehoyada says he was not boasting. He revealed it for the Nasi's honor, so the Nasi would not think his gift was spurned. Heaven made the gold appear only so the messenger would see it, since Rabbi Yehudah would not benefit from a miracle."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סירב רבי יהודה לעושר?",
+        "question": "מה שמע רבי עקיבא מפי אשתו לאחר שתים עשרה שנות לימוד, ומדוע זקף אחר כך לזכותה את התורה שלמדו עשרים וארבעה אלף תלמידיו?",
+        "reading": "על ״דלי ציפתא ואמר ליה לשלוחא חזי מאי איכא״ מבאר הבן יהוידע שלא נתכוון רבי יהודה לפאר עצמו, אלא גילה זאת בשביל כבוד הנשיא, שלא יחשוב שזלזל בכבודו בהחזרת מתנתו. ומן השמים נעשה נס הזהובים רק כדי שיראה השליח ויגיד לנשיא, שהרי רבי יהודה לא נהנה ממעשה נסים."
+      },
+      "revision": "85ba2fb0f825ae5c75b5972148eab120b1145a3fbcf5fceda3a5e39ade22c414",
+      "sources": [
+        {
+          "en": "Nedarim 50a",
+          "he": "נדרים נ׳ א",
+          "url": "https://www.sefaria.org/Nedarim_50a"
+        },
+        {
+          "en": "Nedarim 50b",
+          "he": "נדרים נ׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_50b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-51": {
+      "en": {
+        "discuss": "How did Bar Kappara make Rebbe laugh?",
+        "question": "When someone vows not to eat fish, how does the Gemara weigh the word used for Jonah’s fish against the way people distinguish large fish from small ones in conversation?",
+        "reading": "On Bar Kappara covering a large basket with pitch and placing it over his head, Ben Yehoyada explains the details. The basket was woven wicker, full of holes, and coating it heightened the comic effect. He covered his head so Rebbe would recognize him only after he had spoken and claimed the wheat, and the sudden recognition would make Rebbe laugh all the more."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד הצחיק בר קפרא את רבי?",
+        "question": "כשאדם נודר מן הדגים, כיצד שוקלת הגמרא את המילה ״דגה״ בספר יונה מול האופן שבו בני אדם מבחינים בלשונם בין דגים גדולים לקטנים?",
+        "reading": "על ״שקל דיקולא רבה, טחייה בכופרא, וסחפיה על רישיה״ מבאר הבן יהוידע: הסל היה עשוי מערבה, מעשה רשת מלא נקבים, וטרח לטחותו בכופר כדי להגדיל את השחוק. וסחפו על ראשו כדי שלא יכירנו רבי אלא אחר שידבר ויתבע את החיטים, ופתאום יכירו ויצחק יותר."
+      },
+      "revision": "8d8b73c710c14615b03d0589ee5bd87bb45aa7311c1445a6391c7221fb40c83f",
+      "sources": [
+        {
+          "en": "Nedarim 51a",
+          "he": "נדרים נ״א א",
+          "url": "https://www.sefaria.org/Nedarim_51a"
+        },
+        {
+          "en": "Nedarim 51b",
+          "he": "נדרים נ״א ב",
+          "url": "https://www.sefaria.org/Nedarim_51b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-52": {
+      "en": {
+        "discuss": "Why does Rabbi Yosei forbid curds after a vow on milk?",
+        "question": "Why may someone who vowed off wine eat a dish flavored with it, while someone who forbade himself “this wine” may have to leave the same dish untouched?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 52. The daf deals with vows on foods and their products, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי יוסי אוסר קום בנודר מן החלב?",
+        "question": "מדוע הנודר מן היין רשאי לאכול תבשיל שיש בו טעם יין, ואילו מי שאסר על עצמו ״יין זה״ עשוי להיאסר גם באותו תבשיל?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף נב. הדף עוסק בנדרים על מאכלים ותולדותיהם, והפירוש אינו עוסק בו."
+      },
+      "revision": "2494a1a12823f216e3e679da1648e92f814fd69fdf2ef60aee5cb3d23e530f3c",
+      "sources": [
+        {
+          "en": "Nedarim 52a",
+          "he": "נדרים נ״ב א",
+          "url": "https://www.sefaria.org/Nedarim_52a"
+        },
+        {
+          "en": "Nedarim 52b",
+          "he": "נדרים נ״ב ב",
+          "url": "https://www.sefaria.org/Nedarim_52b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-53": {
+      "en": {
+        "discuss": "What is the difference between the first Tanna and the Sages?",
+        "question": "Why might the single word “oil” forbid olive oil in the Land of Israel, sesame oil in Babylonia, and both in a place that uses both kinds?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 53. The daf deals with how food vows are read by common usage, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין תנא קמא לחכמים?",
+        "question": "מדוע נדר מן ה״שמן״ עשוי לאסור שמן זית בארץ ישראל, שמן שומשמין בבבל ואת שניהם במקום שמשתמשים בשני המינים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף נג. הדף עוסק בפירוש נדרי מאכלים לפי לשון בני אדם, והפירוש אינו עוסק בו."
+      },
+      "revision": "405c0c42bc1b0c21099072743e0673b7bd44d603e52b92ecfbdb16d70b784f18",
+      "sources": [
+        {
+          "en": "Nedarim 53a",
+          "he": "נדרים נ״ג א",
+          "url": "https://www.sefaria.org/Nedarim_53a"
+        },
+        {
+          "en": "Nedarim 53b",
+          "he": "נדרים נ״ג ב",
+          "url": "https://www.sefaria.org/Nedarim_53b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-54": {
+      "en": {
+        "discuss": "What is Rabbi Akiva's test for including gourds?",
+        "question": "If a messenger sent for vegetables finds only gourds, why does his decision to ask the buyer what to do support Rabbi Akiva’s reading of a vow against vegetables?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 54. The daf deals with which foods are included in a category, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהו מבחנו של רבי עקיבא לכלול דלועין?",
+        "question": "שליח שנשלח לקנות ירק מצא רק דלועים וחזר לשאול את משלחו. כיצד תומכת שאלתו בשיטת רבי עקיבא בדין הנודר מן הירק?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף נד. הדף עוסק בשאלה אילו מאכלים בכלל קטגוריה, והפירוש אינו עוסק בו."
+      },
+      "revision": "c4814ffc483d95f78fef33a3b73ff5823b1197b8ff1f87555e054e9acf2aa9ba",
+      "sources": [
+        {
+          "en": "Nedarim 54a",
+          "he": "נדרים נ״ד א",
+          "url": "https://www.sefaria.org/Nedarim_54a"
+        },
+        {
+          "en": "Nedarim 54b",
+          "he": "נדרים נ״ד ב",
+          "url": "https://www.sefaria.org/Nedarim_54b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-55": {
+      "en": {
+        "discuss": "What is the difference between dagan and tevuah according to Rabbi Meir?",
+        "question": "How does Rava read the journey from the wilderness to Matanah as a lesson about the kind of person to whom Torah can be given as a gift?",
+        "reading": "On “once a person makes himself like a wilderness, open to all, the Torah is given to him as a gift”, Ben Yehoyada follows those who explain this as humility, letting all tread on him. Humility is called מה, “what”, and the humble person merits the light of the Name spelled with alephs, which totals 45 (מה). In detail that Name is 45; in its full inclusion, since every holy thing contains ten, it is ten times 45, 450 (תן). Together, “ten” and “mah” spell מתנה, “gift”. So one who is whole in the humility called “mah” receives the Torah as a gift."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין דגן לתבואה לדעת רבי מאיר?",
+        "question": "כיצד קורא רבא את המסע ״וממדבר מתנה״ כלימוד על האדם שהתורה ניתנת לו במתנה?",
+        "reading": "על ״כיון שעושה אדם את עצמו כמדבר שהוא מופקר לכל, תורה ניתנה לו במתנה״ מביא הבן יהוידע את המפרשים שהכוונה לענוה, שיהיו הכל דשים בו. מדת הענוה נקראת ״מה״, והעניו זוכה להארת שם הוי״ה דאלפי״ן שמספרו מ״ה. בפרטו הוא מ״ה, ובכללו, שכל דבר שבקדושה כלול מעשר, הוא ת״ן. נמצא כללו ופרטו הם אותיות ״מתנה״ — ת״ן מ״ה. ולכן מי שהוא שלם בענוה הנקראת ״מה״, התורה ניתנה לו במתנה."
+      },
+      "revision": "6905c14e68f689225dacb8edcc80332267e4580bfd1a48af220671c836c2b2fe",
+      "sources": [
+        {
+          "en": "Nedarim 55a",
+          "he": "נדרים נ״ה א",
+          "url": "https://www.sefaria.org/Nedarim_55a"
+        },
+        {
+          "en": "Nedarim 55b",
+          "he": "נדרים נ״ה ב",
+          "url": "https://www.sefaria.org/Nedarim_55b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-56": {
+      "en": {
+        "discuss": "Why do even the Sages need a verse to include the attic?",
+        "question": "When someone vows not to enter a town, why does the vow reach its immediate outskirts but leave the rest of its Shabbat boundary open to him?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 56. The daf deals with how vows on places and furniture are read, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גם חכמים צריכים פסוק לרבות עלייה?",
+        "question": "מי שנדר שלא להיכנס לעיר, מדוע הנדר כולל את עיבורה של עיר אך מתיר לו להיכנס לשאר תחום השבת שלה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף נו. הדף עוסק בפירוש נדרים על מקומות ורהיטים, והפירוש אינו עוסק בו."
+      },
+      "revision": "eb0b990af76c8cc289ef09f24a57700c8fd4fa58e2d5995d9f4792ec8771da49",
+      "sources": [
+        {
+          "en": "Nedarim 56a",
+          "he": "נדרים נ״ו א",
+          "url": "https://www.sefaria.org/Nedarim_56a"
+        },
+        {
+          "en": "Nedarim 56b",
+          "he": "נדרים נ״ו ב",
+          "url": "https://www.sefaria.org/Nedarim_56b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-57": {
+      "en": {
+        "discuss": "Why does the decomposition of the seed matter?",
+        "question": "An onion is uprooted during Shemittah and replanted the next year. If the new growth outweighs the original bulb, what determines whether the whole onion may be eaten as eighth-year produce?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 57. The daf deals with whether growths of a forbidden item are forbidden, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חשוב אם זרעו כלה?",
+        "question": "בצל שנעקר בשביעית וניטע בשמינית, ורבו גידוליו החדשים על עיקרו — במה תלוי אם אפשר לאכול את הבצל כולו כדין יבול שמינית?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף נז. הדף עוסק בשאלה אם גידולי דבר אסור אסורים, והפירוש אינו עוסק בו."
+      },
+      "revision": "3daf14076f381f2e4fee054824f71adafa2efa91763d124493da3fb7b518766b",
+      "sources": [
+        {
+          "en": "Nedarim 57a",
+          "he": "נדרים נ״ז א",
+          "url": "https://www.sefaria.org/Nedarim_57a"
+        },
+        {
+          "en": "Nedarim 57b",
+          "he": "נדרים נ״ז ב",
+          "url": "https://www.sefaria.org/Nedarim_57b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-58": {
+      "en": {
+        "discuss": "What is Rabbi Shimon's principle about items with a remedy?",
+        "question": "Why does Rabbi Yitzḥak connect the soil that gives produce its Shemittah status with the soil in which later growth can cancel that status?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 58. The daf deals with whether permitted growth neutralizes a forbidden root, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהו כלל רבי שמעון בדבר שיש לו מתירין?",
+        "question": "מדוע קושר רבי יצחק בין הקרקע שמחילה על היבול את דין השביעית לבין הקרקע שבה עשויים גידולים מאוחרים לבטל דין זה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף נח. הדף עוסק בשאלה אם גידולי היתר מעלין את האיסור, והפירוש אינו עוסק בו."
+      },
+      "revision": "4a964559b0e3469bd2945a560f4821f7a506ff003f790ec3260a6e2713beb025",
+      "sources": [
+        {
+          "en": "Nedarim 58a",
+          "he": "נדרים נ״ח א",
+          "url": "https://www.sefaria.org/Nedarim_58a"
+        },
+        {
+          "en": "Nedarim 58b",
+          "he": "נדרים נ״ח ב",
+          "url": "https://www.sefaria.org/Nedarim_58b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-59": {
+      "en": {
+        "discuss": "Why are konamos treated like items with a remedy?",
+        "question": "Why does the possibility of asking a sage to release a konam matter when forbidden produce is mixed with permitted produce, and why is terumah treated differently?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 59. The daf deals with nullification of forbidden produce by growth, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קונמות נידונים כדבר שיש לו מתירין?",
+        "question": "מדוע האפשרות להישאל לחכם על קונם חשובה כשהפירות שנאסרו מתערבים בפירות מותרים, ומדוע הדין שונה בתרומה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף נט. הדף עוסק בביטול איסור על ידי גידולין, והפירוש אינו עוסק בו."
+      },
+      "revision": "abc16155d89decbfd440472c5a3834ea51a2445ba6dd35655d4f213334c30f69",
+      "sources": [
+        {
+          "en": "Nedarim 59a",
+          "he": "נדרים נ״ט א",
+          "url": "https://www.sefaria.org/Nedarim_59a"
+        },
+        {
+          "en": "Nedarim 59b",
+          "he": "נדרים נ״ט ב",
+          "url": "https://www.sefaria.org/Nedarim_59b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-6": {
+      "en": {
+        "discuss": "Why did Abaye retract his view?",
+        "question": "After betrothing one woman, a man turns to her companion and says only “and you.” Is he proposing to her as well, or simply telling her to look?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 6. The daf deals with partial declarations in different areas of law, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חזר בו אביי?",
+        "question": "לאחר שקידש אישה פונה המקדש לחברתה ואומר רק ״ואת״. האם כוונתו ״ואת גם כן״, או שרק ביקש ממנה להסתכל?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף ו. הדף עוסק בידות בתחומי הלכה שונים, והפירוש אינו עוסק בו."
+      },
+      "revision": "b85de6c80f29a6f7fc22c87c118a6270b0949f4ab217396e8bc5b1aebf6f4f6a",
+      "sources": [
+        {
+          "en": "Nedarim 6a",
+          "he": "נדרים ו׳ א",
+          "url": "https://www.sefaria.org/Nedarim_6a"
+        },
+        {
+          "en": "Nedarim 6b",
+          "he": "נדרים ו׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_6b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-60": {
+      "en": {
+        "discuss": "What is the difference between “until Pesach” and “until it is Pesach”?",
+        "question": "When a man vows to abstain from wine “today,” why might he still need a sage’s release after dark, and how would saying “for one day” change the reckoning?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 60. The daf deals with vows limited in time, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה ההבדל בין ״עד הפסח״ ל״עד שיהא״?",
+        "question": "כשאדם נודר מן היין ״היום״, מדוע הוא עשוי להזדקק להתרת חכם גם לאחר שתחשך, וכיצד משתנה חשבון הזמן אם אמר ״יום אחד״?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף ס. הדף עוסק בנדרים המוגבלים בזמן, והפירוש אינו עוסק בו."
+      },
+      "revision": "e7c3948ec33652e8c1e3e408e46dbe8e9dfa664d7c894cb4373f648f453910be",
+      "sources": [
+        {
+          "en": "Nedarim 60a",
+          "he": "נדרים ס׳ א",
+          "url": "https://www.sefaria.org/Nedarim_60a"
+        },
+        {
+          "en": "Nedarim 60b",
+          "he": "נדרים ס׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_60b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-61": {
+      "en": {
+        "discuss": "Why is the leap-year case not a proof about “day”?",
+        "question": "For a vow lasting “until summer” or “until summer is over,” which stages of the fig harvest mark the beginning and the end of the season?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 61. The daf deals with vows tied to seasons and calendar terms, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מקרה השנה המעוברת אינו ראיה ל״יום״?",
+        "question": "לעניין נדר ״עד הקיץ״ או ״עד שיעבור הקיץ״, אילו שלבים בעבודת התאנים מציינים את תחילת הקיץ ואת סופו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף סא. הדף עוסק בנדרים התלויים בעונות ובמונחי לוח, והפירוש אינו עוסק בו."
+      },
+      "revision": "48a3b78245c328f20d233b5e67114e6b03b7c5c09122611a2c78cd1a994ba14d",
+      "sources": [
+        {
+          "en": "Nedarim 61a",
+          "he": "נדרים ס״א א",
+          "url": "https://www.sefaria.org/Nedarim_61a"
+        },
+        {
+          "en": "Nedarim 61b",
+          "he": "נדרים ס״א ב",
+          "url": "https://www.sefaria.org/Nedarim_61b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-62": {
+      "en": {
+        "discuss": "Why did Rabbi Yosei son of Rabbi Yehudah refuse the figs?",
+        "question": "Why did Rabbi Tarfon regret revealing his name to the man who seized him in the fig orchard, even though being recognized saved his life?",
+        "reading": "On Rabbi Tarfon's cry, “woe to Tarfon, for this man is killing him”, Ben Yehoyada asks why he used his name instead of saying “woe is me”. He explains that Rabbi Tarfon read his own name as טרף, “torn”, a sign that he would be torn by others. His lament was that he would die at the hands of a commoner, not as one of those slain by the kingdom for sanctifying God's name."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סירב רבי יוסי בר רבי יהודה לאכול?",
+        "question": "מדוע הצטער רבי טרפון על שגילה את שמו לאדם שתפס אותו במטע התאנים, אף שההכרה בשמו הצילה את חייו?",
+        "reading": "על ״אוי לו לטרפון שזה הורגו״ שואל הבן יהוידע: למה פירש שמו, והוה ליה למימר ״אוי לי שזה הורגני״? ומבאר שרבי טרפון בדק בשמו וחשב שנקרא ״טרפון״ לשון טרוף, שסופו להיטרף ביד אחרים. וקרא ״אוי״ שייהרג ביד אדם הדיוט, ולא ייטרף על ידי מלכות להיות מעשרה הרוגי מלכות."
+      },
+      "revision": "a4dbe54739790426d2bd3fb31667075dcab7df3cce01f148f2e2d8b639518713",
+      "sources": [
+        {
+          "en": "Nedarim 62a",
+          "he": "נדרים ס״ב א",
+          "url": "https://www.sefaria.org/Nedarim_62a"
+        },
+        {
+          "en": "Nedarim 62b",
+          "he": "נדרים ס״ב ב",
+          "url": "https://www.sefaria.org/Nedarim_62b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-63": {
+      "en": {
+        "discuss": "What is the second rainfall used for?",
+        "question": "If a vow lasts “until Adar” and the year has two months of Adar, why does Abaye ask whether the speaker knew it was a leap year?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 63. The daf deals with time-limited vows and their intent, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "לשם מה הרביעה השניה?",
+        "question": "כאשר אדם נודר ״עד אדר״ ויש באותה שנה שני אדרים, מדוע שואל אביי אם הנודר ידע שהשנה מעוברת?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף סג. הדף עוסק בנדרים מוגבלים בזמן ובכוונתם, והפירוש אינו עוסק בו."
+      },
+      "revision": "0ba8ccec4cbf3f372bc57b8681ef56a883d2b527c828141d67a4438db2608eb2",
+      "sources": [
+        {
+          "en": "Nedarim 63a",
+          "he": "נדרים ס״ג א",
+          "url": "https://www.sefaria.org/Nedarim_63a"
+        },
+        {
+          "en": "Nedarim 63b",
+          "he": "נדרים ס״ג ב",
+          "url": "https://www.sefaria.org/Nedarim_63b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-64": {
+      "en": {
+        "discuss": "Why do the Sages reject opening through parents' honor?",
+        "question": "A man vows never to enter a particular house, and it later becomes a synagogue. Can that change give a sage an opening to release him from the vow?",
+        "reading": "On Reish Lakish's explanation that “all the men have died” means they lost their wealth, Ben Yehoyada asks why he did not explain it as tzara'as, which also counts as death. He answers that the extra word כל, “all”, is read as כלכלה, “sustenance”: they became poor and could no longer sustain themselves."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חכמים אוסרים לפתוח בכבוד אביו ואמו?",
+        "question": "אדם נדר שלא להיכנס לבית מסוים ולימים נעשה הבית לבית כנסת. האם השינוי יכול לשמש לחכם פתח להתיר את הנדר?",
+        "reading": "על ״כי מתו כל האנשים — אמר ריש לקיש: שירדו מנכסיהם״ שואל הבן יהוידע מדוע לא פירש שנצטרעו, שגם מצורע חשוב כמת. ומבאר שדרש את תיבת ״כל״ היתרה, שהיה די לומר ״כי מתו האנשים״, לשון כלכלה: שנעשו עניים ואין להם יכולת לכלכל עצמם."
+      },
+      "revision": "10bd4bf596d6f78794320597ba6c545beb08efd82c381152d86852ac3d20e013",
+      "sources": [
+        {
+          "en": "Nedarim 64a",
+          "he": "נדרים ס״ד א",
+          "url": "https://www.sefaria.org/Nedarim_64a"
+        },
+        {
+          "en": "Nedarim 64b",
+          "he": "נדרים ס״ד ב",
+          "url": "https://www.sefaria.org/Nedarim_64b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-7": {
+      "en": {
+        "discuss": "Why might hefker differ from charity regarding yad?",
+        "question": "A man designates one coin for charity, points to a second, and says “and this one.” What would make the second coin a gift to the poor rather than money merely set aside?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nedarim 7. The daf deals with yados and the laws of the ban, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עשוי הפקר להיות שונה מצדקה לענין יד?",
+        "question": "אדם ייחד מטבע לצדקה, הצביע על מטבע שני ואמר ״והדין״. מה עשוי לקבוע שגם המטבע השני ניתן לעניים, ולא רק הונח בצד?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נדרים דף ז. הדף עוסק בידות ובדיני נידוי, והפירוש אינו עוסק בו."
+      },
+      "revision": "dbe51174f912ff2ef42ca9d89ddcd7fee2528ae3f6fc59143b3b23547080ba6f",
+      "sources": [
+        {
+          "en": "Nedarim 7a",
+          "he": "נדרים ז׳ א",
+          "url": "https://www.sefaria.org/Nedarim_7a"
+        },
+        {
+          "en": "Nedarim 7b",
+          "he": "נדרים ז׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_7b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-8": {
+      "en": {
+        "discuss": "Why can an oath to study take effect if one is already obligated?",
+        "question": "If every Jew is already bound to study Torah, what new obligation can a person create by promising to rise early and study a particular chapter?",
+        "reading": "On Rav Gidel's teaching that one who says “I will rise early and study this chapter” has made a great vow, Ben Yehoyada asks why it is called great. By adding “I will rise early”, he enlarged the vow. He does not fulfill it by studying the chapter later in the day; he must also rise early, as he said."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יכולה שבועה ללמוד לחול אף שכבר מושבע?",
+        "question": "אם אדם כבר חייב בתלמוד תורה, איזה חיוב חדש הוא יכול לקבל על עצמו כשאומר ״אשכים ואשנה פרק זה״?",
+        "reading": "על דברי רב גידל ״האומר אשכים ואשנה פרק זה — נדר גדול נדר״ שואל הבן יהוידע מדוע נקרא ״גדול״. כיון שהוסיף ״אשכים״, גידל את הנדר בהוספה זו, ואינו יוצא ידי חובתו בלימוד הפרק מאוחר באותו יום, אלא צריך גם להשכים כפי שאמר."
+      },
+      "revision": "40f33666566022c6bdaa928e41659adad2245ede8b0bdf8c860d3bf93990d3f3",
+      "sources": [
+        {
+          "en": "Nedarim 8a",
+          "he": "נדרים ח׳ א",
+          "url": "https://www.sefaria.org/Nedarim_8a"
+        },
+        {
+          "en": "Nedarim 8b",
+          "he": "נדרים ח׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_8b"
+        }
+      ]
+    },
+    "cycle-15-nedarim-9": {
+      "en": {
+        "discuss": "How does Shmuel explain that “like the vows of the wicked” is a vow?",
+        "question": "What did the shepherd from the south see in his reflection that persuaded Shimon HaTzaddik to eat this nazir’s guilt-offering?",
+        "reading": "Shimon HaTzaddik describes the nazir as having beautiful eyes and a handsome appearance. Ben Yehoyada explains that this sets up the question “why destroy your beautiful hair”, since a man who looked so well cared-for would not want to lose it. Alternatively, it describes inner beauty: eyes that turned away from evil and saw with wisdom, which is why he came from the South, the place of the wise."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מסביר שמואל ש״כנדרי רשעים״ הוא נדר?",
+        "question": "מה ראה הרועה מן הדרום בבבואתו, וכיצד שכנע סיפורו את שמעון הצדיק לאכול מאשמו של נזיר זה?",
+        "reading": "שמעון הצדיק מתאר את הנזיר כ״יפה עינים וטוב רואי״. הבן יהוידע מבאר שזה מכין את השאלה ״מה ראית להשחית את שערך הנאה״, שכן מי שמעדן גופו כל כך לא ירצה להשחיתו. או שהכוונה ליופי פנימי: עינים יפות מראות ברע וטובות ראות בחכמה, ולכן בא מן הדרום, מקום החכמים."
+      },
+      "revision": "46d164099d56faeb1215c1fcc47005a0692748f88c6c7f695787ecdf206a6bb6",
+      "sources": [
+        {
+          "en": "Nedarim 9a",
+          "he": "נדרים ט׳ א",
+          "url": "https://www.sefaria.org/Nedarim_9a"
+        },
+        {
+          "en": "Nedarim 9b",
+          "he": "נדרים ט׳ ב",
+          "url": "https://www.sefaria.org/Nedarim_9b"
         }
       ]
     },
