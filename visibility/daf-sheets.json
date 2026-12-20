@@ -22,7 +22,6 @@
     "cycle-14-keritot-4": "2026-12-12",
     "cycle-14-keritot-5": "2026-12-12",
     "cycle-14-keritot-6": "2026-12-12",
-    "cycle-14-temurah-14": "2026-12-12",
     "cycle-14-temurah-15": "2026-12-12",
     "cycle-14-temurah-16": "2026-12-12",
     "cycle-14-temurah-17": "2026-12-12",
@@ -6656,6 +6655,48 @@
           "en": "Temurah 13b",
           "he": "תמורה י״ג ב",
           "url": "https://www.sefaria.org/Temurah_13b"
+        }
+      ]
+    },
+    "cycle-14-temurah-14": {
+      "ben_yehoyada": {
+        "en": "Temurah 14b describes Rabbi Yochanan and Reish Lakish studying a written collection of aggadah. The Gemara invokes the need to keep Torah from being forgotten. In Gittin, Ben Yehoyada explains that writing down the Oral Torah became necessary as people’s ability to retain it declined. He reads the question in Tehillim, “Who is wise and will keep these things?”, as an allusion to the wise person who can still keep the rule about what may be written. In Chullin, he also finds an earlier expression of this concern in the instruction to record a precious aggadic insight. It might otherwise be forgotten and become impossible to recover. The two passages show how the risk of loss shapes the decision to put an oral teaching in writing.",
+        "he": "בתמורה יד ע״ב מסופר שרבי יוחנן וריש לקיש עיינו בספר אגדה, והגמרא תולה את ההיתר בחשש שתשתכח תורה מישראל. בגיטין מבאר בן יהוידע שהצורך לכתוב את התורה שבעל פה התעורר משנתמעטה חכמת הלב והיה קשה יותר לשמור את הלימוד בזיכרון. הוא מוצא בלשון הפסוק ״מי חכם וישמר אלה״ רמז לחכם המסוגל עדיין לעמוד בדרשה הקובעת מה ראוי לכתוב. בחולין הוא מוצא ביטוי מוקדם לאותו חשש בהוראה לכתוב חידוש יקר באגדה, שמא ישתכח ולא יימצא עוד. משתי הפסקאות עולה כיצד הסכנה שיאבד לימוד מסוים משפיעה על ההחלטה להעלותו על הכתב.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Gittin 60a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, גיטין ס׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Gittin%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L578"
+          },
+          {
+            "en": "Source: Ben Yehoyada, Chullin 60b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, חולין ס׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Chullin%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L509"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why do communal offerings override Shabbat?",
+        "question": "How do individual and communal offerings differ, when may libations be offered, and when may the Oral Torah be written?",
+        "reading": "Individual offerings make an exchange, come from males and females, and the owner is responsible for them and their libations; communal offerings do not exchange, come only from males, and are not his responsibility, except for libations after the offering. Communal offerings override Shabbat and impurity; Rabbi Meir notes the High Priest’s griddle cakes and bull of Yom Kippur, individual yet fixed in time."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קרבנות הציבור דוחים את השבת?",
+        "question": "במה נבדלים קרבנות יחיד מקרבנות ציבור, מתי מקריבים נסכים, ומתי מותר לכתוב תורה שבעל פה?",
+        "reading": "קרבנות היחיד עושים תמורה, נוהגים בזכרים ובנקבות, וחייבים באחריותם ובאחריות נסכיהם; קרבנות הציבור אינם עושים תמורה, נוהגים רק בזכרים, ואין חייבים באחריותם, אלא באחריות נסכיהם משקרב הזבח. קרבנות הציבור דוחים את השבת ואת הטומאה; רבי מאיר מעיר על חביתי כהן גדול ופר יום הכיפורים, קרבנות יחיד שזמנם קבוע."
+      },
+      "revision": "6965c76e2efbf0064db99f55a667197e1af04641af54413e2fabae44aca1817a",
+      "sources": [
+        {
+          "en": "Temurah 14a",
+          "he": "תמורה י״ד א",
+          "url": "https://www.sefaria.org/Temurah_14a"
+        },
+        {
+          "en": "Temurah 14b",
+          "he": "תמורה י״ד ב",
+          "url": "https://www.sefaria.org/Temurah_14b"
         }
       ]
     },
@@ -35919,6 +35960,32 @@
         }
       ]
     },
+    "cycle-15-nazir-39": {
+      "en": {
+        "discuss": "Why does it matter where hair grows from?",
+        "question": "When robbers have cut a nazir’s hair, why does the Gemara look at the white roots of a dyed beard to decide what remains of the hair he grew during his vow?",
+        "reading": "Ben Yehoyada sees a moral lesson in the question whether hair grows from below or above. He first asks why head hair grows from birth while the beard grows only with maturity. He cites the Midrash in which a philosopher asked Rabbi Hoshaya why circumcision was not given to Adam; Rabbi Hoshaya asked in return why the philosopher shaves his head but keeps his beard, and the philosopher answered that head hair grew with him in his years without understanding. Ben Yehoyada explains why the philosopher rejected the retort about eyes and limbs: those are essential to the body, while hair is excess, so hair that grew in childishness may be removed, but the beard, grown when the mind was mature, is cherished."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חשוב מהיכן השער גדל?",
+        "question": "כשליסטים גזזו את שערו של נזיר, מדוע נעזרת הגמרא בשורשים הלבנים של זקן צבוע כדי לברר מה נותר מן השיער שגדל בימי נזירותו?",
+        "reading": "הבן יהוידע רואה בשאלה אם השער גדל מלמטה או מלמעלה רמז למוסר. תחילה הוא שואל מדוע שער הראש גדל מן הלידה ושער הזקן רק בבגרות. הוא מביא את המדרש שבו שאל פילוסוף את רבי הושעיה מדוע לא ניתנה המילה לאדם הראשון, ורבי הושעיה שאלו מדוע הוא מגלח את ראשו ומניח את זקנו; והפילוסוף ענה ששער הראש גדל עמו בשטות. הבן יהוידע מבאר מדוע דחה הפילוסוף את התשובה על העיניים והאיברים: הם מעיקר הגוף, והשער הוא מותרות; לכן שער שגדל בשטות יש טעם להסירו, והזקן שגדל בשלמות הדעת חביב."
+      },
+      "revision": "e68cacd2562011fe78eb89ba6b28f8501a5937b570d5731296215e59b3cebc50",
+      "sources": [
+        {
+          "en": "Nazir 39a",
+          "he": "נזיר ל״ט א",
+          "url": "https://www.sefaria.org/Nazir_39a"
+        },
+        {
+          "en": "Nazir 39b",
+          "he": "נזיר ל״ט ב",
+          "url": "https://www.sefaria.org/Nazir_39b"
+        }
+      ]
+    },
     "cycle-15-nazir-4": {
       "en": {
         "discuss": "How can nezirus take effect on an oath to drink?",
@@ -35942,6 +36009,266 @@
           "en": "Nazir 4b",
           "he": "נזיר ד׳ ב",
           "url": "https://www.sefaria.org/Nazir_4b"
+        }
+      ]
+    },
+    "cycle-15-nazir-40": {
+      "en": {
+        "discuss": "How does Rebbi derive the razor for the final shaving?",
+        "question": "Why does removing all the hair with a depilatory still fall short of the prescribed shaving for a nazir, a metzora, or a Levite?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 40. The daf deals with the obligation to shave with a razor, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד לומד רבי תער לתגלחת האחרונה?",
+        "question": "מדוע הסרת כל השיער בסם אינה מקיימת את מצוות התגלחת של נזיר, מצורע או לוי?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף מ. הדף עוסק בחובת הגילוח בתער, והפירוש אינו עוסק בו."
+      },
+      "revision": "c8ac2bf2e8d641b870cf0f6d04b443811aea4650c9282b58b25a228618c1f32a",
+      "sources": [
+        {
+          "en": "Nazir 40a",
+          "he": "נזיר מ׳ א",
+          "url": "https://www.sefaria.org/Nazir_40a"
+        },
+        {
+          "en": "Nazir 40b",
+          "he": "נזיר מ׳ ב",
+          "url": "https://www.sefaria.org/Nazir_40b"
+        }
+      ]
+    },
+    "cycle-15-nazir-41": {
+      "en": {
+        "discuss": "What does Reish Lakish's principle teach?",
+        "question": "Before using a positive commandment to override a prohibition, why must the Gemara ask whether both can be fulfilled, and how does this affect the metzora’s use of a razor?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 41. The daf deals with a metzora who is also a nazir and the rule that a positive command overrides a prohibition, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמד כלל ריש לקיש?",
+        "question": "לפני שדוחים לאו מפני מצוות עשה, מדוע יש לברר אם אפשר לקיים את שניהם, וכיצד נוגע הדבר לשימוש בתער בתגלחת המצורע?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף מא. הדף עוסק בנזיר מצורע ובכלל עשה דוחה לא תעשה, והפירוש אינו עוסק בו."
+      },
+      "revision": "9079c53b3f6bcefe950cda54f198600193417cf16799bb9c1b3f86dcd755783e",
+      "sources": [
+        {
+          "en": "Nazir 41a",
+          "he": "נזיר מ״א א",
+          "url": "https://www.sefaria.org/Nazir_41a"
+        },
+        {
+          "en": "Nazir 41b",
+          "he": "נזיר מ״א ב",
+          "url": "https://www.sefaria.org/Nazir_41b"
+        }
+      ]
+    },
+    "cycle-15-nazir-42": {
+      "en": {
+        "discuss": "How does Rav Acha derive that most is like all?",
+        "question": "A nazir leaves two hairs unshaved. If one falls out and he shaves the other, has he fulfilled the commandment simply because no hair remains?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 42. The daf deals with the nazir's hair care and repeated transgressions, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד לומד רב אחא שרובו ככולו?",
+        "question": "נזיר השאיר שתי שערות בתגלחתו, אחת נשרה ואת השנייה גילח. האם די בכך שלא נותר שיער כדי שיקיים את מצוות התגלחת?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף מב. הדף עוסק בטיפול הנזיר בשערו ובעבירות חוזרות, והפירוש אינו עוסק בו."
+      },
+      "revision": "553684cb82c4c817e1d811dac3a9df8c4804dec2c0364b922f0aeb253013202f",
+      "sources": [
+        {
+          "en": "Nazir 42a",
+          "he": "נזיר מ״ב א",
+          "url": "https://www.sefaria.org/Nazir_42a"
+        },
+        {
+          "en": "Nazir 42b",
+          "he": "נזיר מ״ב ב",
+          "url": "https://www.sefaria.org/Nazir_42b"
+        }
+      ]
+    },
+    "cycle-15-nazir-43": {
+      "en": {
+        "discuss": "How can defilement and entering occur together?",
+        "question": "Why does the case of a dying person test whether “to profane himself” and “at their death” mark the same boundary for a kohen?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 43. The daf deals with when a person conveys impurity and a Kohen's defilement for relatives, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד טומאה וביאה באות כאחת?",
+        "question": "כיצד המקרה של גוסס בוחן אם ״להחלו״ ו״במותם״ קובעים אותו גבול לאיסור החל על הכהן?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף מג. הדף עוסק בשאלה מתי אדם מטמא ובטומאת כהן לקרוביו, והפירוש אינו עוסק בו."
+      },
+      "revision": "d5fe973a83e43d1da15dc3a073afde53cff0bb793701a480240ce7148ebbf3d5",
+      "sources": [
+        {
+          "en": "Nazir 43a",
+          "he": "נזיר מ״ג א",
+          "url": "https://www.sefaria.org/Nazir_43a"
+        },
+        {
+          "en": "Nazir 43b",
+          "he": "נזיר מ״ג ב",
+          "url": "https://www.sefaria.org/Nazir_43b"
+        }
+      ]
+    },
+    "cycle-15-nazir-44": {
+      "en": {
+        "discuss": "How is wine stricter than impurity and shaving?",
+        "question": "If a nazir drinks wine, shaves, or becomes impure through a corpse, which acts undo days he has already counted, and which require a new offering?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 44. The daf deals with the differences between the nazir's three prohibitions, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה יין חמור מטומאה ותגלחת?",
+        "question": "אם נזיר שתה יין, גילח את שערו או נטמא למת, אילו מעשים סותרים ימים שכבר מנה ואיזה מהם מחייב אותו בקרבן?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף מד. הדף עוסק בהבדלים בין שלושת איסורי הנזיר, והפירוש אינו עוסק בו."
+      },
+      "revision": "34b7826616de5f81cfd6f7f1e0c22c4261e22ac403b4a641fd58f68c21b9b7b4",
+      "sources": [
+        {
+          "en": "Nazir 44a",
+          "he": "נזיר מ״ד א",
+          "url": "https://www.sefaria.org/Nazir_44a"
+        },
+        {
+          "en": "Nazir 44b",
+          "he": "נזיר מ״ד ב",
+          "url": "https://www.sefaria.org/Nazir_44b"
+        }
+      ]
+    },
+    "cycle-15-nazir-45": {
+      "en": {
+        "discuss": "Why may one lacking atonement not enter?",
+        "question": "Why do the sages read “at the entrance of the Tent of Meeting” as pointing to the nazir’s peace-offering rather than as an instruction to shave at the entrance itself?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 45. The daf deals with the order of the nazir's concluding shaving, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מחוסר כפרה אינו נכנס?",
+        "question": "מדוע מפרשים חכמים את המילים ״פתח אהל מועד״ כרמז לשלמי הנזיר, ולא כהוראה לגלח את ראשו בפתח עצמו?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף מה. הדף עוסק בסדר תגלחת הטהרה של הנזיר, והפירוש אינו עוסק בו."
+      },
+      "revision": "97469562217bfb4b1ac3dca8a3461f7650c67e5755240a1ba249ab5525360671",
+      "sources": [
+        {
+          "en": "Nazir 45a",
+          "he": "נזיר מ״ה א",
+          "url": "https://www.sefaria.org/Nazir_45a"
+        },
+        {
+          "en": "Nazir 45b",
+          "he": "נזיר מ״ה ב",
+          "url": "https://www.sefaria.org/Nazir_45b"
+        }
+      ]
+    },
+    "cycle-15-nazir-46": {
+      "en": {
+        "discuss": "How do Rabbi Eliezer and the Sages read “afterward”?",
+        "question": "When the Torah says that “afterward” the nazir may drink wine, must he wait for every concluding rite, or can the sprinkling of one offering’s blood suffice?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 46. The daf deals with which rites must be completed to end nezirus, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד קוראים רבי אליעזר וחכמים ״ואחר״?",
+        "question": "כשהתורה אומרת ״ואחר ישתה הנזיר יין״, האם עליו לחכות עד שיושלמו כל המעשים או שדי בזריקת דמו של אחד הקרבנות?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף מו. הדף עוסק בשאלה אילו עבודות מעכבות את סיום הנזירות, והפירוש אינו עוסק בו."
+      },
+      "revision": "328ef5d71a7102d0c6ab60a9f48b6196fa0718b9a0754132d5d81f356dd8f6e3",
+      "sources": [
+        {
+          "en": "Nazir 46a",
+          "he": "נזיר מ״ו א",
+          "url": "https://www.sefaria.org/Nazir_46a"
+        },
+        {
+          "en": "Nazir 46b",
+          "he": "נזיר מ״ו ב",
+          "url": "https://www.sefaria.org/Nazir_46b"
+        }
+      ]
+    },
+    "cycle-15-nazir-47": {
+      "en": {
+        "discuss": "How does Rav reconcile Rabbi Eliezer's two rulings?",
+        "question": "A kohen gadol and a nazir find a body with no one to bury it. Why does Rabbi Eliezer assign the burial to the kohen gadol while the sages assign it to the nazir?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 47. The daf deals with a nazir and a Kohen Gadol who find a meis mitzvah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מיישב רב את שני דברי רבי אליעזר?",
+        "question": "כהן גדול ונזיר מצאו מת מצווה. מדוע רבי אליעזר מטיל את הקבורה על הכהן הגדול ואילו חכמים מטילים אותה על הנזיר?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף מז. הדף עוסק בנזיר ובכהן גדול שמצאו מת מצוה, והפירוש אינו עוסק בו."
+      },
+      "revision": "caeaf5002aec52ceba280194e327155a77125092efe7706d56da1c3a2da5c718",
+      "sources": [
+        {
+          "en": "Nazir 47a",
+          "he": "נזיר מ״ז א",
+          "url": "https://www.sefaria.org/Nazir_47a"
+        },
+        {
+          "en": "Nazir 47b",
+          "he": "נזיר מ״ז ב",
+          "url": "https://www.sefaria.org/Nazir_47b"
+        }
+      ]
+    },
+    "cycle-15-nazir-48": {
+      "en": {
+        "discuss": "What does Rebbi learn from “his mother”?",
+        "question": "How does Rabbi Akiva read “for his brother” to show that even a kohen gadol who is also a nazir must bury a met mitzvah?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 48. The daf deals with the verses about a nazir defiling for relatives, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה לומד רבי מ״אמו״?",
+        "question": "כיצד לומד רבי עקיבא מן המילים ״לאחיו״ שאפילו כהן גדול שהוא גם נזיר חייב להיטמא למת מצווה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף מח. הדף עוסק בפסוקים על טומאת נזיר לקרוביו, והפירוש אינו עוסק בו."
+      },
+      "revision": "12302749a4a135db2420c808a9761e53e28bb96c2594b3b6f9c3a6144a66e521",
+      "sources": [
+        {
+          "en": "Nazir 48a",
+          "he": "נזיר מ״ח א",
+          "url": "https://www.sefaria.org/Nazir_48a"
+        },
+        {
+          "en": "Nazir 48b",
+          "he": "נזיר מ״ח ב",
+          "url": "https://www.sefaria.org/Nazir_48b"
+        }
+      ]
+    },
+    "cycle-15-nazir-49": {
+      "en": {
+        "discuss": "Why are both father and mother mentioned?",
+        "question": "Why does the Mishnah distinguish between touching a barley-sized bone and merely being under the same roof with it when deciding whether a nazir must shave?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 49. The daf deals with which sources of impurity require a nazir to shave, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נזכרים גם אביו וגם אמו?",
+        "question": "מדוע מבחינה המשנה בין נגיעה בעצם כשעורה לבין שהייה עמה תחת קורת גג אחת לעניין חיוב הנזיר בתגלחת?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף מט. הדף עוסק במקורות הטומאה המחייבים את הנזיר לגלח, והפירוש אינו עוסק בו."
+      },
+      "revision": "6d2a15a59f469984174620230a97b47f10d47b174b619993fafb5b7952d970e2",
+      "sources": [
+        {
+          "en": "Nazir 49a",
+          "he": "נזיר מ״ט א",
+          "url": "https://www.sefaria.org/Nazir_49a"
+        },
+        {
+          "en": "Nazir 49b",
+          "he": "נזיר מ״ט ב",
+          "url": "https://www.sefaria.org/Nazir_49b"
         }
       ]
     },
@@ -35971,6 +36298,266 @@
         }
       ]
     },
+    "cycle-15-nazir-50": {
+      "en": {
+        "discuss": "Why did Rabbi Yosei feel he had to answer?",
+        "question": "When the source of fluid found on a corpse is uncertain, what can its congealing tell us about whether it counts as netzel for the laws of nazirite impurity?",
+        "reading": "When Rabbi Yehudah challenged Rabbi Meir's teaching, Rabbi Yosei said: “People will say, Meir lies dead, Yehudah is angry, Yosei is silent — what will become of the Torah?” Ben Yehoyada explains the logic. The students would not doubt Rabbi Meir because of the question, for they would say that had he been alive he would have answered it. Nor would they be swayed by Rabbi Yehudah's question, for they would say that in his anger the answer escaped him. But if Rabbi Yosei, who was not angry, stayed silent, they would conclude that Rabbi Meir's teaching had been refuted. That is why Rabbi Yosei had to speak."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הרגיש רבי יוסי שעליו להשיב?",
+        "question": "כשיש ספק מה טיבו של נוזל שנמצא על המת, מה מלמדת קרישתו על השאלה אם הוא נחשב נצל לעניין טומאת נזיר?",
+        "reading": "כשהקשה רבי יהודה על משנת רבי מאיר, אמר רבי יוסי: ״יאמרו מאיר שכב, יהודה כעס, יוסי שתק — תורה מה תהא עליה?״ הבן יהוידע מבאר: התלמידים לא יהרהרו אחר דברי רבי מאיר מחמת הקושיה, כי יאמרו שאילו היה בחיים היה מיישב. וגם לא יתפעלו מקושיית רבי יהודה, כי יאמרו שמחמת כעסו נעלם ממנו הישוב. אבל אם רבי יוסי, שלא כעס, שתק — יאמרו שודאי נסתרו דברי רבי מאיר. לכן היה רבי יוסי צריך לדבר."
+      },
+      "revision": "a48f7abfb0ca52c6c4fb9bc0cd6724fc57c21c3b1cf643132415707973bc6ffc",
+      "sources": [
+        {
+          "en": "Nazir 50a",
+          "he": "נזיר נ׳ א",
+          "url": "https://www.sefaria.org/Nazir_50a"
+        },
+        {
+          "en": "Nazir 50b",
+          "he": "נזיר נ׳ ב",
+          "url": "https://www.sefaria.org/Nazir_50b"
+        }
+      ]
+    },
+    "cycle-15-nazir-51": {
+      "en": {
+        "discuss": "Why do clothing or a wooden coffin prevent grave dust?",
+        "question": "Why can burial in a marble coffin yield the kind of grave dust called rekev, while clothing or a wooden coffin can prevent the dust from acquiring that status?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 51. The daf deals with the conditions under which a corpse produces grave dust that imparts impurity, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בגדים או ארון עץ מונעים רקב?",
+        "question": "מדוע בקבורה בארון שיש עשוי להיווצר רקב המטמא, ואילו בגדים או ארון עץ עלולים למנוע מן העפר להיחשב רקב?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף נא. הדף עוסק בתנאים שבהם מת עושה רקב המטמא, והפירוש אינו עוסק בו."
+      },
+      "revision": "7548ce33693cdf1e03029209c88a2addf444eb407dcaed1f75eafe1390d31939",
+      "sources": [
+        {
+          "en": "Nazir 51a",
+          "he": "נזיר נ״א א",
+          "url": "https://www.sefaria.org/Nazir_51a"
+        },
+        {
+          "en": "Nazir 51b",
+          "he": "נזיר נ״א ב",
+          "url": "https://www.sefaria.org/Nazir_51b"
+        }
+      ]
+    },
+    "cycle-15-nazir-52": {
+      "en": {
+        "discuss": "What is the measure for a lacking creeping creature?",
+        "question": "When the Mishnah names “the spine and the skull,” must both be present for a nazir to shave on account of their impurity, or can either one suffice?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 52. The daf deals with whether the spine and the skull impart impurity together or each alone, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהו השיעור לשרץ חסר?",
+        "question": "כשהמשנה מונה ״השדרה והגולגולת״, האם שתיהן צריכות להיות יחד כדי לחייב את הנזיר בתגלחת על טומאתן, או שדי באחת מהן?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף נב. הדף עוסק בשאלה אם השדרה והגולגולת מטמאות יחד או כל אחת לבדה, והפירוש אינו עוסק בו."
+      },
+      "revision": "6bd7b80030f9a281da08b6249a2520caf6678ab43243c1d8266d13640c479b6a",
+      "sources": [
+        {
+          "en": "Nazir 52a",
+          "he": "נזיר נ״ב א",
+          "url": "https://www.sefaria.org/Nazir_52a"
+        },
+        {
+          "en": "Nazir 52b",
+          "he": "נזיר נ״ב ב",
+          "url": "https://www.sefaria.org/Nazir_52b"
+        }
+      ]
+    },
+    "cycle-15-nazir-53": {
+      "en": {
+        "discuss": "Why does Shammai's stringency not prove the Rabbis' view?",
+        "question": "Why can a quarter-kav of bones or a quarter-log of blood matter for terumah and sacrificial food even when that quantity does not require a nazir to shave?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 53. The daf deals with the measures of bones and blood for which a nazir shaves, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חומרת שמאי אינה מוכיחה את שיטת רבנן?",
+        "question": "מדוע רובע קב עצמות או רביעית דם מטמאים לעניין תרומה וקודשים אף שאין בשיעור זה כדי לחייב נזיר בתגלחת?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף נג. הדף עוסק בשיעורי עצמות ודם שהנזיר מגלח עליהם, והפירוש אינו עוסק בו."
+      },
+      "revision": "a765fe5684c5a9f1b43049a79f5d0e3a3f40a413ff4f8d5c06bb8f05108684ec",
+      "sources": [
+        {
+          "en": "Nazir 53a",
+          "he": "נזיר נ״ג א",
+          "url": "https://www.sefaria.org/Nazir_53a"
+        },
+        {
+          "en": "Nazir 53b",
+          "he": "נזיר נ״ג ב",
+          "url": "https://www.sefaria.org/Nazir_53b"
+        }
+      ]
+    },
+    "cycle-15-nazir-54": {
+      "en": {
+        "discuss": "What does Rabbi Yochanan learn from the extra verse?",
+        "question": "If a nazir becomes impure through a vessel that touched a corpse, what happens to the days he has counted, and must he shave and bring an impurity offering?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 54. The daf deals with the lesser impurities that render a nazir impure without requiring him to shave, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה לומד רבי יוחנן מן הפסוק המיותר?",
+        "question": "אם נזיר נטמא מכלי שנגע במת, מה דין הימים שכבר מנה, והאם עליו לגלח ולהביא קרבן טומאה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף נד. הדף עוסק בטומאות הקלות המטמאות את הנזיר ואינן מחייבות אותו לגלח, והפירוש אינו עוסק בו."
+      },
+      "revision": "ad909b5375786060a132986946d4be1ff0bade1a11b01a28dd4a0d80f51c4087",
+      "sources": [
+        {
+          "en": "Nazir 54a",
+          "he": "נזיר נ״ד א",
+          "url": "https://www.sefaria.org/Nazir_54a"
+        },
+        {
+          "en": "Nazir 54b",
+          "he": "נזיר נ״ד ב",
+          "url": "https://www.sefaria.org/Nazir_54b"
+        }
+      ]
+    },
+    "cycle-15-nazir-55": {
+      "en": {
+        "discuss": "What explanations are given for the dispute on entering in a box?",
+        "question": "Why does entering the lands outside Israel in an enclosed carriage test both what the decree of impurity covers and whether a moving enclosure can shield its occupant?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 55. The daf deals with the impurity of the land of the nations and with tzaraas during nezirus, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "אילו ביאורים ניתנו למחלוקת בנכנס בתיבה?",
+        "question": "מדוע כניסה לארץ העמים בתוך שידה סגורה מעוררת הן את השאלה על מה נגזרה הטומאה והן את השאלה אם אוהל מיטלטל חוצץ בפני הטומאה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף נה. הדף עוסק בטומאת ארץ העמים ובצרעת בימי נזירות, והפירוש אינו עוסק בו."
+      },
+      "revision": "3b1d0b192ab45f1d0ea9323c3c92e8f258a94f3fdb7b99102df66f2c67c2121a",
+      "sources": [
+        {
+          "en": "Nazir 55a",
+          "he": "נזיר נ״ה א",
+          "url": "https://www.sefaria.org/Nazir_55a"
+        },
+        {
+          "en": "Nazir 55b",
+          "he": "נזיר נ״ה ב",
+          "url": "https://www.sefaria.org/Nazir_55b"
+        }
+      ]
+    },
+    "cycle-15-nazir-56": {
+      "en": {
+        "discuss": "How does the year-long nezirus refute Rav Chisda?",
+        "question": "Should liability for entering the Temple in a state of corpse impurity depend on whether that same impurity would require a nazir to shave?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 56. The daf deals with tzaraas during nezirus and with the chain of transmission of a halachah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד נזירות בת שנה מפריכה את רב חסדא?",
+        "question": "האם החיוב על כניסה למקדש בטומאת מת תלוי בשאלה אם זו טומאה שהנזיר מגלח עליה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף נו. הדף עוסק בצרעת בימי נזירות ובשלשלת המסירה של הלכה, והפירוש אינו עוסק בו."
+      },
+      "revision": "592b162b45988f375e54c4a1d8ee2e06097bdf236e73a7ee32b91083e62df387",
+      "sources": [
+        {
+          "en": "Nazir 56a",
+          "he": "נזיר נ״ו א",
+          "url": "https://www.sefaria.org/Nazir_56a"
+        },
+        {
+          "en": "Nazir 56b",
+          "he": "נזיר נ״ו ב",
+          "url": "https://www.sefaria.org/Nazir_56b"
+        }
+      ]
+    },
+    "cycle-15-nazir-57": {
+      "en": {
+        "discuss": "Why does one not derive a kal vachomer from a halachah?",
+        "question": "A witness saw one of two nazirites become impure but cannot say which. How can they bring the required offerings without claiming to know who needs which offering?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 57. The daf deals with two nezirim of whom one became impure and with the prohibition of rounding the head; the commentary's remark on the account of Rav Ada bar Ahavah and Rav Huna is placed in the edition at Nazir 50."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין דנין קל וחומר מהלכה?",
+        "question": "עד ראה שאחד משני נזירים נטמא ואינו יודע מי מהם. כיצד יכולים השניים להביא את הקרבנות הנדרשים בלי לקבוע מי חייב באיזה קרבן?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף נז. הדף עוסק בשני נזירים שאחד מהם נטמא ובאיסור הקפת הראש; הערת הפירוש על מעשה רב אדא בר אהבה ורב הונא מוצבת במהדורה בנזיר דף נ."
+      },
+      "revision": "dbd676fbab182a78760a08c7cfed651642687c215a23519676d8ed7d7c5a58e3",
+      "sources": [
+        {
+          "en": "Nazir 57a",
+          "he": "נזיר נ״ז א",
+          "url": "https://www.sefaria.org/Nazir_57a"
+        },
+        {
+          "en": "Nazir 57b",
+          "he": "נזיר נ״ז ב",
+          "url": "https://www.sefaria.org/Nazir_57b"
+        }
+      ]
+    },
+    "cycle-15-nazir-58": {
+      "en": {
+        "discuss": "What does “his head” teach about the metzora and the nazir?",
+        "question": "When a nazir must shave as part of purification from tzara’at, what does the Torah’s express mention of “his head” teach about the conflict between the two commandments?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 58. The daf deals with the principle that a positive command overrides a prohibition and with removing body hair, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמד ״ראשו״ על המצורע והנזיר?",
+        "question": "כשנזיר חייב להתגלח כחלק מטהרתו מצרעת, מה מלמד האזכור המפורש של ״ראשו״ על היחס בין מצוות התגלחת לאיסור התער של הנזיר?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף נח. הדף עוסק בכלל ״יבוא עשה וידחה לא תעשה״ ובהעברת שיער הגוף, והפירוש אינו עוסק בו."
+      },
+      "revision": "9d765f2f8980dd3cd436f1ec51cacf967d04dd6b24e9b460505db20f33aa79f3",
+      "sources": [
+        {
+          "en": "Nazir 58a",
+          "he": "נזיר נ״ח א",
+          "url": "https://www.sefaria.org/Nazir_58a"
+        },
+        {
+          "en": "Nazir 58b",
+          "he": "נזיר נ״ח ב",
+          "url": "https://www.sefaria.org/Nazir_58b"
+        }
+      ]
+    },
+    "cycle-15-nazir-59": {
+      "en": {
+        "discuss": "How does the first Tanna understand “a man shall not wear”?",
+        "question": "If one of two nazirites dies before they discover which of them became impure, how does Ben Zoma let the survivor complete his vow without finding a stranger willing to become a nazir?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 59. The daf deals with the prohibition of a man wearing a woman's garment and with a doubtful impurity when one of two nezirim died, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מבין תנא קמא את ״לא ילבש גבר״?",
+        "question": "אם אחד משני נזירים מת לפני שהתברר מי מהם נטמא, כיצד מאפשר בן זומא לנזיר שנותר להשלים את נזירותו בלי למצוא אדם אחר שיקבל עליו נזירות?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף נט. הדף עוסק באיסור ״לא ילבש גבר שמלת אשה״ ובספק טומאה כשמת אחד משני נזירים, והפירוש אינו עוסק בו."
+      },
+      "revision": "75ef3197b76212e557b8c9a4f875829a37c88cf6eb4a0bd8f6e75c075049556b",
+      "sources": [
+        {
+          "en": "Nazir 59a",
+          "he": "נזיר נ״ט א",
+          "url": "https://www.sefaria.org/Nazir_59a"
+        },
+        {
+          "en": "Nazir 59b",
+          "he": "נזיר נ״ט ב",
+          "url": "https://www.sefaria.org/Nazir_59b"
+        }
+      ]
+    },
     "cycle-15-nazir-6": {
       "en": {
         "discuss": "How does the thirtieth day count for two nezirus periods?",
@@ -35994,6 +36581,188 @@
           "en": "Nazir 6b",
           "he": "נזיר ו׳ ב",
           "url": "https://www.sefaria.org/Nazir_6b"
+        }
+      ]
+    },
+    "cycle-15-nazir-60": {
+      "en": {
+        "discuss": "Why does a year-long nezirus take four years?",
+        "question": "If a nazir finishes his term just when he needs the first shaving of purification from tzara’at, why can one shaving not serve both purposes?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 60. The daf deals with a nazir in doubt both of corpse impurity and of tzaraas, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נזירות בת שנה נמשכת ארבע שנים?",
+        "question": "אם נזיר סיים את ימי נזירותו בשעה שהוא זקוק לתגלחת הראשונה של טהרת המצורע, מדוע אין תגלחת אחת עולה לו לשתי המצוות?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף ס. הדף עוסק בנזיר המסופק גם בטומאת מת וגם בצרעת, והפירוש אינו עוסק בו."
+      },
+      "revision": "6948554e3351aab6cd9fe4c2af83213f9dd0c7e2d10efa76a2524344896bde45",
+      "sources": [
+        {
+          "en": "Nazir 60a",
+          "he": "נזיר ס׳ א",
+          "url": "https://www.sefaria.org/Nazir_60a"
+        },
+        {
+          "en": "Nazir 60b",
+          "he": "נזיר ס׳ ב",
+          "url": "https://www.sefaria.org/Nazir_60b"
+        }
+      ]
+    },
+    "cycle-15-nazir-61": {
+      "en": {
+        "discuss": "How does Rava prove the shavings are a mitzvah?",
+        "question": "How does the Mishnah distinguish a slave’s acceptance of naziriteship from his master’s power to prevent him from observing its restrictions?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 61. The daf deals with who is able to take a nazirite vow, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מוכיח רבא שהתגלחות הן מצוה?",
+        "question": "כיצד מבחינה המשנה בין יכולתו של עבד לקבל עליו נזירות לבין כוחו של רבו לכפות עליו לעבור על איסוריה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף סא. הדף עוסק בשאלה מי יכול לקבל נזירות, והפירוש אינו עוסק בו."
+      },
+      "revision": "e0e002b309407c3297baeed6f1e13699e5c343aac4b6d5eb40072022f4338e68",
+      "sources": [
+        {
+          "en": "Nazir 61a",
+          "he": "נזיר ס״א א",
+          "url": "https://www.sefaria.org/Nazir_61a"
+        },
+        {
+          "en": "Nazir 61b",
+          "he": "נזיר ס״א ב",
+          "url": "https://www.sefaria.org/Nazir_61b"
+        }
+      ]
+    },
+    "cycle-15-nazir-62": {
+      "en": {
+        "discuss": "What does “man” add in valuations for each view?",
+        "question": "Why must a freed slave complete the naziriteship his master prevented him from observing, while a wife whose husband annulled her vow need not resume it?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 62. The daf deals with the nezirus of a slave and the power of a master over it, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מוסיף ״איש״ בערכין לכל שיטה?",
+        "question": "מדוע עבד שהשתחרר צריך להשלים את הנזירות שרבו מנע ממנו לקיים, ואילו אישה שבעלה הפר את נדרה אינה צריכה לחזור ולמנות?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף סב. הדף עוסק בנזירות העבד ובכוח האדון עליה, והפירוש אינו עוסק בו."
+      },
+      "revision": "28473f6cc19389e9a9af8aca36c745cf4864055f82771d2c5771c1eec46b1835",
+      "sources": [
+        {
+          "en": "Nazir 62a",
+          "he": "נזיר ס״ב א",
+          "url": "https://www.sefaria.org/Nazir_62a"
+        },
+        {
+          "en": "Nazir 62b",
+          "he": "נזיר ס״ב ב",
+          "url": "https://www.sefaria.org/Nazir_62b"
+        }
+      ]
+    },
+    "cycle-15-nazir-63": {
+      "en": {
+        "discuss": "Why does the reason for going down into the cave matter?",
+        "question": "A corpse is discovered beneath the floor of a flooded cave after a nazir has shaved. Why does his status depend on whether he entered the water to cool off or to purify himself from corpse impurity?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 63. The daf deals with impurity from a hidden, unknown corpse, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חשובה הסיבה לירידה למערה?",
+        "question": "לאחר שנזיר גילח נמצא מת משוקע בקרקע מערה שיש בה מים. מדוע דינו תלוי בשאלה אם ירד למים כדי להצטנן או כדי להיטהר מטומאת מת?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף סג. הדף עוסק בטומאה ממת טמון שאינו ידוע, והפירוש אינו עוסק בו."
+      },
+      "revision": "a7d084dfd66b137dc9d61ff85d0c1d542d13073f16adeb4bc61efc34fb85e017",
+      "sources": [
+        {
+          "en": "Nazir 63a",
+          "he": "נזיר ס״ג א",
+          "url": "https://www.sefaria.org/Nazir_63a"
+        },
+        {
+          "en": "Nazir 63b",
+          "he": "נזיר ס״ג ב",
+          "url": "https://www.sefaria.org/Nazir_63b"
+        }
+      ]
+    },
+    "cycle-15-nazir-64": {
+      "en": {
+        "discuss": "How do the first Tanna and Rabbi Shimon read the verses on floating?",
+        "question": "When a dead sheretz is floating and someone is unsure whether he touched it, why does Rabbi Shimon distinguish between water in a vessel and water on the ground?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 64. The daf deals with floating impurity and with impurity of the deep on the seventh day of purification, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד קוראים תנא קמא ורבי שמעון את הפסוקים בצפה?",
+        "question": "כששרץ מת צף על פני המים ואדם מסופק אם נגע בו, מדוע מבחין רבי שמעון בין מים שבכלי למים שבקרקע?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף סד. הדף עוסק בטומאה צפה ובטומאת התהום ביום השביעי לטהרה, והפירוש אינו עוסק בו."
+      },
+      "revision": "05d4aeb7127ae55da95ea01ad8565fcfd35587679d05051821570ae2ba8087ad",
+      "sources": [
+        {
+          "en": "Nazir 64a",
+          "he": "נזיר ס״ד א",
+          "url": "https://www.sefaria.org/Nazir_64a"
+        },
+        {
+          "en": "Nazir 64b",
+          "he": "נזיר ס״ד ב",
+          "url": "https://www.sefaria.org/Nazir_64b"
+        }
+      ]
+    },
+    "cycle-15-nazir-65": {
+      "en": {
+        "discuss": "Why does finding three graves require a further search?",
+        "question": "When three bodies are found buried at the spacing described in the Mishnah, why must the search extend another twenty cubits, and what finding would extend it again?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Nazir 65. The daf deals with establishing a cemetery when graves are found and with presumptions in doubtful impurity, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מציאת שלשה קברים מחייבת בדיקה נוספת?",
+        "question": "כאשר נמצאים שלושה מתים קבורים במרחקים המתוארים במשנה, מדוע צריך לבדוק עוד עשרים אמה, ואיזה ממצא יחייב להמשיך את הבדיקה עוד עשרים אמה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על נזיר דף סה. הדף עוסק בקביעת שכונת קברות כשנמצאים קברים ובחזקות בספקות טומאה, והפירוש אינו עוסק בו."
+      },
+      "revision": "87871fa0cf1d96ea953b80f4c8c72b9d288c8bc79856fd83861a4d7f6d53cc8d",
+      "sources": [
+        {
+          "en": "Nazir 65a",
+          "he": "נזיר ס״ה א",
+          "url": "https://www.sefaria.org/Nazir_65a"
+        },
+        {
+          "en": "Nazir 65b",
+          "he": "נזיר ס״ה ב",
+          "url": "https://www.sefaria.org/Nazir_65b"
+        }
+      ]
+    },
+    "cycle-15-nazir-66": {
+      "en": {
+        "discuss": "How does Rava define the zav's doubt?",
+        "question": "When Hannah says that no “morah” shall come upon Shmuel’s head, why does Rabbi Nehorai hear a reference to a nazir’s razor, and how does Rabbi Yosei understand the word?",
+        "reading": "On Rav's advice to his son, “Grab and bless”, Ben Yehoyada brings his father's explanation, which links it to the closing teaching that Torah scholars increase peace. Rav did not mean that a guest should snatch the cup from other guests, which would be poor manners. He meant a host with several honored guests of equal standing: handing the cup of blessing to one of them would arouse envy in the others, so the host should take the cup and bless himself. No one envies someone who is not his equal, and so peace is kept. On the view that the one who answers amen is greater than the one who blesses, Ben Yehoyada reads the verse “a man of faithfulness is greater than one of blessings” (Proverbs 28:20) as a hint: the one who answers amen surpasses the one who blesses."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מגדיר רבא את ספק הזב?",
+        "question": "כשחנה אומרת על שמואל ״ומורה לא יעלה על ראשו״, מדוע רבי נהוראי מבין שמדובר בתער של נזיר, וכיצד מפרש רבי יוסי את המילה ״מורה״?",
+        "reading": "על עצת רב לבנו ״חטוף ובריך״ מביא הבן יהוידע את פירוש אביו, הקושר אותה למאמר הסיום ״תלמידי חכמים מרבים שלום בעולם״. רב לא התכוון שאורח יחטוף את הכוס משאר האורחים, שאין זה דרך ארץ. כוונתו לבעל הבית שיש לו אורחים נכבדים השווים זה לזה: אם ימסור את כוס הברכה לאחד מהם, יקנאו האחרים, ולכן יחטוף בעל הבית את הכוס ויברך בעצמו. אין אדם מתקנא אלא בחבירו הדומה לו, וכך נשמר השלום. ולמאן דאמר ״גדול העונה אמן יותר מן המברך״, מפרש הבן יהוידע ברמז את הכתוב ״איש אמונות רב ברכות״ (משלי כח, כ): העונה אמן רב מבעל הברכות."
+      },
+      "revision": "06c646e997f3df6ef1badff4279076ed2531ae6e9f61a51333636dd21164a657",
+      "sources": [
+        {
+          "en": "Nazir 66a",
+          "he": "נזיר ס״ו א",
+          "url": "https://www.sefaria.org/Nazir_66a"
+        },
+        {
+          "en": "Nazir 66b",
+          "he": "נזיר ס״ו ב",
+          "url": "https://www.sefaria.org/Nazir_66b"
         }
       ]
     },
@@ -53202,6 +53971,916 @@
           "en": "Shevuot 9b",
           "he": "שבועות ט׳ ב",
           "url": "https://www.sefaria.org/Shevuot_9b"
+        }
+      ]
+    },
+    "cycle-15-sotah-10": {
+      "en": {
+        "discuss": "What were the five “made in a likeness of the above”?",
+        "question": "Why does Tamar send Yehudah his pledges and ask him to recognize them, even though naming him publicly could save her life?",
+        "reading": "On the dispute whether Avraham's eshel was an orchard or an inn, Ben Yehoyada says both are true. The orchard was a gathering place of students, like a study hall, which is called a vineyard; the inn was for travelers. On “did you eat of mine? You ate of the God of the world!” he finds the words hidden in אשל itself: the lamed joined to the shin forms של, “of”, and the alef with the lamed forms אל, “God”."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מי הם החמשה שנבראו מעין דוגמא של מעלה?",
+        "question": "מדוע תמר שולחת ליהודה את הערבונות ומבקשת ממנו ״הכר נא״, אף שהיא יכולה להציל את נפשה אם תנקוב בשמו ברבים?",
+        "reading": "על המחלוקת אם ״אשל״ של אברהם היה פרדס או פונדק אומר הבן יהוידע שאלו ואלו דברי אלקים חיים. הפרדס היה מקום ועד של תלמידים, כמו בית המדרש הנקרא כרם, והפונדק היה לאורחים. ועל ״וכי משלי אכלתם? משל אלקי עולם אכלתם!״ הוא מוצא את הדברים רמוזים במילה ״אשל״ עצמה: הלמ״ד עם השי״ן הם ״של״, והאל״ף עם הלמ״ד הם ״אל״."
+      },
+      "revision": "41d8761590c3a5de53316ea4a07ecb15f4c03276b6d1229015b956158d6a84a2",
+      "sources": [
+        {
+          "en": "Sotah 10a",
+          "he": "סוטה י׳ א",
+          "url": "https://www.sefaria.org/Sotah_10a"
+        },
+        {
+          "en": "Sotah 10b",
+          "he": "סוטה י׳ ב",
+          "url": "https://www.sefaria.org/Sotah_10b"
+        }
+      ]
+    },
+    "cycle-15-sotah-11": {
+      "en": {
+        "discuss": "Why was Miriam's reward greater than her deed?",
+        "question": "How does the account of the righteous women who sustained their families in Egypt explain who first recognized God at the sea?",
+        "reading": "On “taskmasters (שרי מסים) — something that sets (משים)”, Ben Yehoyada reads it like “assessment” in the Talmud. On the first day the Egyptians calculated how many bricks each person produced, and from then on demanded that amount from him every day. On “they were like thorns (קוצים) in their eyes”, he notes that עין (130) together with גלגל (66), the eye's pupil, equals קוץ (196): their very eye became a thorn."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שכר מרים גדול ממעשיה?",
+        "question": "כיצד הסיפור על הנשים הצדקניות שקיימו את משפחותיהן במצרים מסביר מי הכיר את הקב״ה תחילה על הים?",
+        "reading": "על ״שרי מסים — דבר שמשים״ קורא הבן יהוידע זאת כלשון ״שומה״ בתלמוד. ביום הראשון חישבו המצרים כמה לבנים יצאו מידו של כל אחד, ומאז דרשו ממנו כל יום לפי אותו חשבון. ועל ״מלמד שהיו דומין בעיניהם כקוצים״ הוא מציין ש״עין״ (130) עם ״גלגל״ (66) שבתוך העין עולים כמספר ״קוץ״ (196): עינם עצמה נעשתה קוץ."
+      },
+      "revision": "5ea6cf3516e1a4d44898f3c5b457dd30bf52f4b91809e7bc3ff65aec833d98d8",
+      "sources": [
+        {
+          "en": "Sotah 11a",
+          "he": "סוטה י״א א",
+          "url": "https://www.sefaria.org/Sotah_11a"
+        },
+        {
+          "en": "Sotah 11b",
+          "he": "סוטה י״א ב",
+          "url": "https://www.sefaria.org/Sotah_11b"
+        }
+      ]
+    },
+    "cycle-15-sotah-12": {
+      "en": {
+        "discuss": "How did Miriam persuade Amram?",
+        "question": "Why does Miriam tell Amram that his decision to separate from his wife is harsher than Pharaoh's decree against the newborn boys?",
+        "reading": "On “he went according to his daughter's counsel”, Ben Yehoyada hears it in the words מבית לוי, “from the house of Levi”, read as מלי ביתו, “the words of his household”. He asks why Amram did not reach Miriam's reasoning himself. He answers that Amram intended to separate only for some months, so that the Egyptians would hear of it and not bother enforcing their decree; afterwards he and all Israel would quietly reunite. Miriam argued that even a temporary decree of this kind was harsher than Pharaoh's."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד שכנעה מרים את עמרם?",
+        "question": "מדוע מרים אומרת לעמרם שהחלטתו לפרוש מאשתו קשה מגזרת פרעה על הבנים הנולדים?",
+        "reading": "על ״שהלך בעצת בתו״ שומע הבן יהוידע זאת בתיבות ״מבית לוי״, שהן אותיות ״מלי ביתו״. הוא שואל מדוע עמרם לא הגיע בעצמו לטעמה של מרים. הוא משיב שעמרם לא חשב לפרוש לעולם, אלא לכמה חדשים, כדי שישמעו המצרים ולא ישימו לב לקיום גזרתם; ואחר כך יחזרו הוא וכל ישראל בצנעה. ומרים טענה שאף גזירה לפי שעה כזו קשה מגזירת פרעה."
+      },
+      "revision": "8f1a1bc133e82102e3733efa1d3ba9f5fd8239c2657b981e8ac241b94c2072fc",
+      "sources": [
+        {
+          "en": "Sotah 12a",
+          "he": "סוטה י״ב א",
+          "url": "https://www.sefaria.org/Sotah_12a"
+        },
+        {
+          "en": "Sotah 12b",
+          "he": "סוטה י״ב ב",
+          "url": "https://www.sefaria.org/Sotah_12b"
+        }
+      ]
+    },
+    "cycle-15-sotah-13": {
+      "en": {
+        "discuss": "Why did the Egyptians change their place in the procession?",
+        "question": "When Israel carried Yosef's coffin alongside the Ark in the wilderness, how did they explain why the two belonged together?",
+        "reading": "On “come and see how beloved the mitzvos were to Moshe”, Ben Yehoyada explains the word “come”. A person may say, “if I had a hundred thousand gold coins I would do such and such mitzvos.” That is untrue, said by one who does not know how strongly wealth grips a person. “Come” to that situation, where great wealth lies before you and you must choose between it and the mitzvah — only then will you know the worth of the praise that Moshe set aside the wealth of Egypt for the sake of the mitzvah."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שינו המצרים את מקומם בהלויה?",
+        "question": "כשהוליכו ישראל במדבר את ארונו של יוסף לצד ארון הברית, כיצד הסבירו מדוע ראוי ששני הארונות ילכו יחד?",
+        "reading": "על ״בוא וראה כמה חביבות מצות על משה רבינו״ מבאר הבן יהוידע את המילה ״בוא״. יש אדם האומר ״אילו היו לי מאה אלף זהובים הייתי עושה מצות כך וכך״, וזה שקר — הוא אומר כן משום שאינו יודע עד כמה אוחזת חמדת הממון באדם. ״בוא״ לידי מדה זו, שממון רב לפניך ועליך לבחור בינו לבין המצוה, ואז תדע ערך השבח שמשה רבינו דחה את ממון מצרים מפני אהבת המצוה."
+      },
+      "revision": "7bf505947aeb48007206c3c18031f6af008026669136964b491fba0bcff4d222",
+      "sources": [
+        {
+          "en": "Sotah 13a",
+          "he": "סוטה י״ג א",
+          "url": "https://www.sefaria.org/Sotah_13a"
+        },
+        {
+          "en": "Sotah 13b",
+          "he": "סוטה י״ג ב",
+          "url": "https://www.sefaria.org/Sotah_13b"
+        }
+      ]
+    },
+    "cycle-15-sotah-14": {
+      "en": {
+        "discuss": "What does it mean to walk after God's attributes?",
+        "question": "How does the Gemara understand the command to walk after God through acts such as visiting the sick and burying the dead?",
+        "reading": "On the wicked kingdom that sent to ask where Moshe was buried, Ben Yehoyada explains their purpose. They planned to destroy the Temple and exile Israel, and feared that Israel would go to Moshe's grave to pray, and that his merit would protect them. So they wanted to know whether his grave could be found, to post guards there. On “walk after the Lord your God”, he cites Pesach Einayim: a person should not try to resemble God in the first two attributes, “Lord” and “God”, but in those that follow — “merciful”, “gracious” and the rest. These are the ways a person can walk after."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה פירוש להלך אחר מדותיו של הקדוש ברוך הוא?",
+        "question": "כיצד הגמרא מפרשת את הציווי ״אחרי ה׳ אלהיכם תלכו״ באמצעות מעשים כמו ביקור חולים וקבורת מתים?",
+        "reading": "על מלכות הרשעה ששלחה לשאול היכן משה קבור מבאר הבן יהוידע את מטרתם. מחשבתם היתה להחריב את בית המקדש ולהגלות את ישראל, וחששו שישראל ילכו לקברו של משה ויתפללו שם, וזכותו תגן עליהם. לכן רצו לדעת אם אפשר למצוא את קברו, כדי להעמיד שם שומרים. ועל ״אחרי ה׳ אלקיכם תלכו״ הוא מביא את ה״פתח עינים״: אדם לא יתפוס את שתי המידות הראשונות, ״ה׳״ ו״אל״, להידמות לו בהן, אלא את המידות שאחריהן — ״רחום״, ״חנון״ וכו׳. בהן יכול האדם ללכת ״אחרי״."
+      },
+      "revision": "52a101b63bf56ce91877e8aba69f914ecb99ef44b63429af18b75de7410f30f2",
+      "sources": [
+        {
+          "en": "Sotah 14a",
+          "he": "סוטה י״ד א",
+          "url": "https://www.sefaria.org/Sotah_14a"
+        },
+        {
+          "en": "Sotah 14b",
+          "he": "סוטה י״ד ב",
+          "url": "https://www.sefaria.org/Sotah_14b"
+        }
+      ]
+    },
+    "cycle-15-sotah-15": {
+      "en": {
+        "discuss": "Why may the sinner's offering not have oil and frankincense?",
+        "question": "Why does Rabban Gamliel ask what a poor woman could have fed the man when explaining why the sotah brings barley?",
+        "reading": "On Rabban Gamliel's words to the Sages, “Scribes, let me expound it like a chomer”, Ben Yehoyada asks what “let me” means — who was stopping him? He explains that before giving his own exposition, Rabban Gamliel had questioned Rabbi Meir's: “that works for a wealthy woman, but what of a poor one?” He feared they would raise a similar objection against his own: “that works if she was guilty, but what if she is pure?” So he asked them to let him teach his exposition without countering him in that way. Even if it has some point of difficulty, it is a fine and weighty teaching, and better than Rabbi Meir's, which did not tie the reason to the deed itself."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין במנחת חוטא שמן ולבונה?",
+        "question": "מדוע רבן גמליאל שואל במה הייתה אישה ענייה יכולה להאכיל את האיש, כשהוא דן בטעם לכך שמנחת הסוטה באה מן השעורים?",
+        "reading": "על דברי רבן גמליאל לחכמים ״סופרים, הניחו לי ואדרשנה כמין חומר״ שואל הבן יהוידע מה פירוש ״הניחו לי״ — וכי מי מנעו מלדרוש? הוא מבאר שלפני שאמר את דרשתו, הקשה רבן גמליאל על דרשת רבי מאיר: ״תינח עשירה, ענייה מאי איכא למימר?״ הוא חשש שיקשו כדוגמתה גם על דרשתו: ״תינח אם היא טמאה, אם היא טהורה מאי איכא למימר?״ לכן ביקש שיניחו לו לדרוש בלא שיסתרו אותו בדרך זו. אף אם יש בדרשתו צד קושיא, היא דרשה נאה וחשובה, ועדיפה מדרשת רבי מאיר שלא תלה את הטעם בגוף המעשה."
+      },
+      "revision": "deebb6dd4de27943ecb4273d93fb802b1577529c63f3d6618afab9e6e14a2dbd",
+      "sources": [
+        {
+          "en": "Sotah 15a",
+          "he": "סוטה ט״ו א",
+          "url": "https://www.sefaria.org/Sotah_15a"
+        },
+        {
+          "en": "Sotah 15b",
+          "he": "סוטה ט״ו ב",
+          "url": "https://www.sefaria.org/Sotah_15b"
+        }
+      ]
+    },
+    "cycle-15-sotah-16": {
+      "en": {
+        "discuss": "What does “halachah overrides the verse” mean?",
+        "question": "How does Rabbi Shimon use the ashes of the red heifer to explain his ruling when the priest puts the dust in the vessel before the water?",
+        "reading": "On “three things must be visible: the dust of the sotah, the ash of the red heifer and the spittle of the yevamah”, Ben Yehoyada asks why seeing the tzitzis is not listed, though the verse says “you shall see it and remember”. He answers that in these three the seeing is the essence of the mitzvah itself. With tzitzis, the mitzvah is the wearing and wrapping, and seeing them is only an enhancement: one who did not see them still fulfilled the mitzvah by wearing them. That is why the Baraisa says these three “need” to be seen."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה פירוש ״הלכה עוקבת מקרא״?",
+        "question": "כיצד רבי שמעון לומד מאפר הפרה האדומה את דינה של השקאת סוטה כשהכהן נותן את העפר בכלי לפני המים?",
+        "reading": "על ״שלשה צריכין שיראו: עפר סוטה ואפר פרה ורוק יבמה״ שואל הבן יהוידע מדוע לא נמנתה ראיית הציצית, והרי נאמר ״וראיתם אותו וזכרתם״. הוא משיב שבשלושה אלו הראייה היא גוף המצוה. בציצית גוף המצוה הוא הלבישה והעיטוף, וראיית הציציות היא חיבוב מצוה בלבד: מי שלא ראה קיים את המצוה בלבישה. לכן אמרה הברייתא שאלו השלושה ״צריכין״ שיראו."
+      },
+      "revision": "47173cc83be859c06c0eb2c708f52a52ab62c5b52695159bde99d9bd58b74847",
+      "sources": [
+        {
+          "en": "Sotah 16a",
+          "he": "סוטה ט״ז א",
+          "url": "https://www.sefaria.org/Sotah_16a"
+        },
+        {
+          "en": "Sotah 16b",
+          "he": "סוטה ט״ז ב",
+          "url": "https://www.sefaria.org/Sotah_16b"
+        }
+      ]
+    },
+    "cycle-15-sotah-17": {
+      "en": {
+        "discuss": "Which verses are written in the scroll according to each Tanna?",
+        "question": "How does Rabbi Akiva read the Hebrew words for man and woman to explain when the Divine Presence dwells between husband and wife?",
+        "reading": "On Rabbi Akiva's teaching that “a husband and wife who are worthy — the Shechinah is between them”, Ben Yehoyada finds it in the letters. The yud in איש, written out in full, is 20; the shin in אשה, written out, is 360. Together with the letters themselves they come close to the value of שכינה (385). The Shechinah is found precisely “between them” — in what each contributes to the other."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "אילו פסוקים נכתבים במגילה לכל תנא?",
+        "question": "כיצד רבי עקיבא דורש את האותיות שבמילים ״איש״ ו״אשה״ כדי להסביר מתי השכינה שרויה בין בני הזוג?",
+        "reading": "על דרשת רבי עקיבא ״איש ואשה זכו — שכינה ביניהם״ מוצא הבן יהוידע רמז באותיות. היו״ד שבתוך ״איש״ במילואה עשרים, והשי״ן שבתוך ״אשה״ במילואה ש״ס. יחד עם האותיות הם עולים קרוב למספר ״שכינה״ (385). השכינה נמצאת דוקא ״ביניהם״ — במה שכל אחד מוסיף לשני."
+      },
+      "revision": "9df35a38e71bcd7fc699e4073db3bc5c59e5166f99567cf9db933193edd6f3f0",
+      "sources": [
+        {
+          "en": "Sotah 17a",
+          "he": "סוטה י״ז א",
+          "url": "https://www.sefaria.org/Sotah_17a"
+        },
+        {
+          "en": "Sotah 17b",
+          "he": "סוטה י״ז ב",
+          "url": "https://www.sefaria.org/Sotah_17b"
+        }
+      ]
+    },
+    "cycle-15-sotah-18": {
+      "en": {
+        "discuss": "Why are two oaths required?",
+        "question": "Which periods can the woman's twofold “amen” include in her oath, and how does Rabbi Meir extend it to future conduct?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Sotah 18. The daf deals with the laws of the scroll, the oath and the woman's answer of “amen”, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נדרשות שתי שבועות?",
+        "question": "אילו תקופות אפשר לכלול בשבועת האישה מכוח תשובתה ״אמן אמן״, וכיצד רבי מאיר מרחיב את השבועה גם לעתיד?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על סוטה דף יח. הדף עוסק בדיני המגילה, השבועה ועניית ״אמן״ של האשה, והפירוש אינו עוסק בו."
+      },
+      "revision": "764c493062db758de879f174d6bdd6d6b7a8c0770342979d8d25496340127a5b",
+      "sources": [
+        {
+          "en": "Sotah 18a",
+          "he": "סוטה י״ח א",
+          "url": "https://www.sefaria.org/Sotah_18a"
+        },
+        {
+          "en": "Sotah 18b",
+          "he": "סוטה י״ח ב",
+          "url": "https://www.sefaria.org/Sotah_18b"
+        }
+      ]
+    },
+    "cycle-15-sotah-19": {
+      "en": {
+        "discuss": "How do the kohen and the woman wave the offering together?",
+        "question": "Which comes first, drinking the waters or offering the handful of the meal offering, and how does Rabbi Shimon read the verses differently from the Sages?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Sotah 19. The daf deals with the waving and offering of the sotah's meal-offering and the order of the drinking, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מניפים הכהן והאשה את המנחה יחד?",
+        "question": "מה קודם, שתיית המים או הקטרת קומץ המנחה, וכיצד רבי שמעון קורא את הפסוקים אחרת מחכמים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על סוטה דף יט. הדף עוסק בתנופת מנחת הסוטה ובהקרבתה ובסדר ההשקאה, והפירוש אינו עוסק בו."
+      },
+      "revision": "bd71edb9c44d8056c77418548ba6d783ade4b2a15593448a9c973512d83e7cad",
+      "sources": [
+        {
+          "en": "Sotah 19a",
+          "he": "סוטה י״ט א",
+          "url": "https://www.sefaria.org/Sotah_19a"
+        },
+        {
+          "en": "Sotah 19b",
+          "he": "סוטה י״ט ב",
+          "url": "https://www.sefaria.org/Sotah_19b"
+        }
+      ]
+    },
+    "cycle-15-sotah-2": {
+      "en": {
+        "discuss": "What evidence does each stage of the sotah process require?",
+        "question": "Once two witnesses have heard a husband warn his wife, who must have seen her seclusion for the court to require her to drink, according to Rabbi Eliezer and Rabbi Yehoshua?",
+        "reading": "On the teaching that pairing a couple is as hard as splitting the Red Sea, “a first match and a second match”, Ben Yehoyada brings the Arizal's reading. “Second” does not mean a second wife in the plain sense, for many second marriages are better than first ones. It refers to a soul that returns to the world to repair something. Her true partner comes to him only after great effort, because accusers on high try to prevent it. The difficulty is like that of the sea, whose guardian at first refused to split."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "איזו עדות דורש כל שלב בדין סוטה?",
+        "question": "לאחר ששני עדים שמעו את הבעל מקנא לאשתו, מי צריך לראות את הסתירה כדי שבית הדין ישקה אותה, לדעת רבי אליעזר ולדעת רבי יהושע?",
+        "reading": "על המאמר ״קשין לזווגן כקריעת ים סוף״ ועל ״זיווג ראשון וזיווג שני״ מביא הבן יהוידע את דברי האר״י. ״זיווג שני״ אינו אשה שניה כפשוטו, שהרי יש זיווגים שניים טובים מן הראשונים. הכוונה לנשמה החוזרת לעולם לתקן דבר. בת זוגו האמיתית באה אליו רק אחר טורח גדול, משום שיש מקטרגים למעלה המבקשים למנוע אותה ממנו. הקושי דומה לקושי של ים סוף, ששרו של הים סירב בתחילה שייקרע."
+      },
+      "revision": "e97658d253ef7b03a11d96175b500d9fe61dca067cb7c8e1db25896d00dff932",
+      "sources": [
+        {
+          "en": "Sotah 2a",
+          "he": "סוטה ב׳ א",
+          "url": "https://www.sefaria.org/Sotah_2a"
+        },
+        {
+          "en": "Sotah 2b",
+          "he": "סוטה ב׳ ב",
+          "url": "https://www.sefaria.org/Sotah_2b"
+        }
+      ]
+    },
+    "cycle-15-sotah-20": {
+      "en": {
+        "discuss": "Until what point may the woman refuse to drink?",
+        "question": "Does the ban on indelible ink apply even to the sotah passage in a Torah scroll, and how does that depend on which scroll the priest may erase?",
+        "reading": "On the Mishnah's teaching that merit may suspend the effect of the waters for one year, two years or three years, Ben Yehoyada offers a reason for each length. A mitzvah practiced by day only suspends one year — twelve months for the twelve hours of the day. A mitzvah that applies by night and by day, like reading the Megillah, suspends two years — twenty-four months for twenty-four hours. A mitzvah that spans a day, a night and a day, like the fast of Yom Kippur, which effectively begins with eating on the ninth, suspends three years."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "עד איזו נקודה יכולה האשה לסרב לשתות?",
+        "question": "האם האיסור להטיל קנקנתום בדיו חל גם על פרשת סוטה שבספר תורה, וכיצד הדבר תלוי בשאלה מאיזו מגילה רשאי הכהן למחוק?",
+        "reading": "על דברי המשנה שיש זכות תולה שנה אחת, שתי שנים או שלוש שנים, נותן הבן יהוידע טעם לכל אורך. מצוה הנוהגת ביום בלבד תולה שנה אחת — י״ב חודש כנגד י״ב שעות היום. מצוה הנוהגת בלילה וביום, כמקרא מגילה, תולה שתי שנים — כ״ד חודש כנגד כ״ד שעות. ומצוה הנוהגת יום ולילה ויום, כתענית יום הכיפורים שמתחילה למעשה באכילת התשיעי, תולה שלוש שנים."
+      },
+      "revision": "23e0ade12672f6e0fa5c9b5c6a4516525c136951134e5bd8359b62ef951c3550",
+      "sources": [
+        {
+          "en": "Sotah 20a",
+          "he": "סוטה כ׳ א",
+          "url": "https://www.sefaria.org/Sotah_20a"
+        },
+        {
+          "en": "Sotah 20b",
+          "he": "סוטה כ׳ ב",
+          "url": "https://www.sefaria.org/Sotah_20b"
+        }
+      ]
+    },
+    "cycle-15-sotah-21": {
+      "en": {
+        "discuss": "Which merit can suspend the effect of the waters?",
+        "question": "What does the image of a mitzvah as a lamp and Torah as light teach about how long each protects a person?",
+        "reading": "On “a crossroads — this is a Torah scholar with fear of sin”, Ben Yehoyada explains that this fear of sin is the awe of God's exaltedness, which comes after a person is filled with Torah study. He keeps away from sin not out of fear of punishment or hope of reward, but because of the greatness of the One who commanded him. One who attains this awe is separated from the forces of the evil inclination, which cannot come near him. That is the meaning of “crossroads”: a parting of paths."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "איזו זכות יכולה לתלות את פעולת המים?",
+        "question": "מה מלמד הדימוי של מצווה לנר ושל תורה לאור על משך ההגנה שכל אחת מהן מעניקה לאדם?",
+        "reading": "על ״פרשת דרכים — זה תלמיד חכם ויראת חטא״ מבאר הבן יהוידע שיראת חטא זו היא יראת הרוממות, הבאה לאדם אחר שנתמלא בלימוד התורה. הוא פורש מן החטא לא מפחד עונש ולא כדי לקבל שכר, אלא מפני גדולתו ורוממותו של המצוה. הזוכה ליראה זו נבדלים ממנו כוחות היצר הרע, ואינם יכולים לקרב אליו. זהו ״פרשת דרכים״ — פרישת הדרכים."
+      },
+      "revision": "cf9682656781ad109d70366e0a6c4dd372d3f14c7a7401de190dbbe3453aecc6",
+      "sources": [
+        {
+          "en": "Sotah 21a",
+          "he": "סוטה כ״א א",
+          "url": "https://www.sefaria.org/Sotah_21a"
+        },
+        {
+          "en": "Sotah 21b",
+          "he": "סוטה כ״א ב",
+          "url": "https://www.sefaria.org/Sotah_21b"
+        }
+      ]
+    },
+    "cycle-15-sotah-22": {
+      "en": {
+        "discuss": "Why is serving scholars essential beyond learning texts?",
+        "question": "What did Rabbi Yochanan learn about reward from the widow who walked to his synagogue even though she had one in her own neighborhood?",
+        "reading": "On “who is an am ha'aretz? One who does not recite Shema morning and evening with its blessings”, Ben Yehoyada explains that this is one who does not say it at its time, and so not with its blessings. He is then only reading from the Torah, not testifying to God's unity. Only one who recites it as an obligation gives testimony, and one who does not testify each day is called an am ha'aretz."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שימוש תלמידי חכמים חיוני מעבר ללימוד הטקסטים?",
+        "question": "מה למד רבי יוחנן על שכר פסיעות מן האלמנה שבאה לבית הכנסת שלו אף שהיה בית כנסת בשכונתה?",
+        "reading": "על ״איזהו עם הארץ? כל שאינו קורא קריאת שמע שחרית וערבית בברכותיה״ מבאר הבן יהוידע שמדובר במי שאינו קורא אותה בזמנה, ולכן גם לא בברכותיה. נמצא שהוא קורא בתורה בלבד ואינו מעיד על אחדותו יתברך. רק הקורא אותה בתורת חובה, קוראה בתורת עדות; ומי שאינו מעיד בכל יום נקרא עם הארץ."
+      },
+      "revision": "508a3b3081f6c507ff0821bbe8d74ee83b7c962381b62c82ba4eed8209a31f43",
+      "sources": [
+        {
+          "en": "Sotah 22a",
+          "he": "סוטה כ״ב א",
+          "url": "https://www.sefaria.org/Sotah_22a"
+        },
+        {
+          "en": "Sotah 22b",
+          "he": "סוטה כ״ב ב",
+          "url": "https://www.sefaria.org/Sotah_22b"
+        }
+      ]
+    },
+    "cycle-15-sotah-23": {
+      "en": {
+        "discuss": "Why are the meal-offerings of kohanim's wives burned?",
+        "question": "When the sotah is married to a kohen, how do her share and her husband's share in the meal offering determine what happens to the handful and the remainder?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Sotah 23. The daf deals with the differences between kohen and kohenes and between men and women in several laws, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מנחות נשי כהנים נשרפות?",
+        "question": "כשהסוטה נשואה לכהן, כיצד חלקה וחלק בעלה במנחה קובעים מה ייעשה בקומץ ובשיריים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על סוטה דף כג. הדף עוסק בהבדלים בין כהן לכהנת ובין איש לאשה בכמה דינים, והפירוש אינו עוסק בו."
+      },
+      "revision": "ae98dfe445b42d08e48a2d11fc38526d22d54f7f24b61500d10eca6cb26449fd",
+      "sources": [
+        {
+          "en": "Sotah 23a",
+          "he": "סוטה כ״ג א",
+          "url": "https://www.sefaria.org/Sotah_23a"
+        },
+        {
+          "en": "Sotah 23b",
+          "he": "סוטה כ״ג ב",
+          "url": "https://www.sefaria.org/Sotah_23b"
+        }
+      ]
+    },
+    "cycle-15-sotah-24": {
+      "en": {
+        "discuss": "Which women neither drink nor collect their kesubah?",
+        "question": "If a husband is in prison and the court warns his wife on his behalf, what can that warning establish about her ketubah and about drinking the waters?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Sotah 24. The daf deals with which women drink the waters and which collect their kesubah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "אילו נשים לא שותות ולא נוטלות כתובה?",
+        "question": "כשבית דין מקנא לאישה שבעלה חבוש בבית האסורים, מה כוחו של קינוי זה לעניין כתובתה ולעניין שתיית המים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על סוטה דף כד. הדף עוסק בשאלה אילו נשים שותות את המים ואילו נוטלות כתובה, והפירוש אינו עוסק בו."
+      },
+      "revision": "575a0aea88f61c372102acc632fe2683617682455bdb814724f702279f1d511f",
+      "sources": [
+        {
+          "en": "Sotah 24a",
+          "he": "סוטה כ״ד א",
+          "url": "https://www.sefaria.org/Sotah_24a"
+        },
+        {
+          "en": "Sotah 24b",
+          "he": "סוטה כ״ד ב",
+          "url": "https://www.sefaria.org/Sotah_24b"
+        }
+      ]
+    },
+    "cycle-15-sotah-25": {
+      "en": {
+        "discuss": "Does a woman who violates the standards of conduct lose her kesubah without a warning?",
+        "question": "What difference does it make whether a husband withdraws his warning before his wife secludes herself or afterward?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Sotah 25. The daf deals with the loss of the kesubah and whether a husband may cancel his warning, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם עוברת על דת מפסידה כתובתה בלא התראה?",
+        "question": "מה ההבדל בין בעל שמחל על קינויו לפני שנסתרה אשתו לבין בעל שמחל עליו לאחר הסתירה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על סוטה דף כה. הדף עוסק בהפסד הכתובה ובשאלה אם הבעל יכול לבטל את קינויו, והפירוש אינו עוסק בו."
+      },
+      "revision": "e94376e3a68438dc7c6f6dac7c4420a1cac0a6a5c44ac65769432281a561cda7",
+      "sources": [
+        {
+          "en": "Sotah 25a",
+          "he": "סוטה כ״ה א",
+          "url": "https://www.sefaria.org/Sotah_25a"
+        },
+        {
+          "en": "Sotah 25b",
+          "he": "סוטה כ״ה ב",
+          "url": "https://www.sefaria.org/Sotah_25b"
+        }
+      ]
+    },
+    "cycle-15-sotah-26": {
+      "en": {
+        "discuss": "How do Rabbi Akiva and Rabbi Yishmael read “she shall bear seed”?",
+        "question": "How does Rabbi Yishmael's objection to Rabbi Akiva shape their readings of the promise “she shall bear seed” to a woman who is cleared?",
+        "reading": "On Rabbi Yishmael's objection to Rabbi Akiva, “if so, all childless women would seclude themselves and be blessed with children”, Tosafos asks why Rabbi Akiva did not answer with a parallel: then every woman who gives birth with difficulty would do the same to gain an easier birth. Ben Yehoyada answers that the benefits in such cases are uncertain. A woman would not accept certain disgrace, and cause God's Name to be erased, for a benefit that may not come. But a woman who has been childless for many years is nearly certain she will not conceive, and she also fears her husband taking another wife. For her the promised blessing would seem worth any price, so Rabbi Yishmael's objection stands only for her."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד קוראים רבי עקיבא ורבי ישמעאל את ״ונזרעה זרע״?",
+        "question": "כיצד קושייתו של רבי ישמעאל על רבי עקיבא מחדדת את המחלוקת בפירוש ההבטחה ״ונזרעה זרע״ לאישה שנמצאה טהורה?",
+        "reading": "על השגת רבי ישמעאל על רבי עקיבא ״אם כן יסתרו כל העקרות ויפקדו״ הקשו התוספות: מדוע לא השיב רבי עקיבא במקביל, שאם כן יסתרו כל היולדות בצער כדי ללדת בריווח? משיב הבן יהוידע שהתועלת במקרים כאלו אינה ודאית. אשה לא תקבל על עצמה ביזיון ודאי, ותגרום למחיקת השם, בשביל תועלת שאולי לא תבוא. אבל אשה ששהתה שנים רבות בלא ילדים כמעט ודאי שלא תתעבר, וגם חוששת שבעלה ישא אשה אחרת. אצלה הברכה המובטחת נראית שווה כל מחיר, ולכן השגת רבי ישמעאל עומדת רק לגביה."
+      },
+      "revision": "bd4166affc843de28ad6601c22089ef6168c63756cb36889d9e196a0f28675aa",
+      "sources": [
+        {
+          "en": "Sotah 26a",
+          "he": "סוטה כ״ו א",
+          "url": "https://www.sefaria.org/Sotah_26a"
+        },
+        {
+          "en": "Sotah 26b",
+          "he": "סוטה כ״ו ב",
+          "url": "https://www.sefaria.org/Sotah_26b"
+        }
+      ]
+    },
+    "cycle-15-sotah-27": {
+      "en": {
+        "discuss": "Why may the court warn but not make her drink?",
+        "question": "How does Rabbi Akiva infer from the repeated words “the waters shall enter” that the waters also test the man with whom the woman secluded herself?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Sotah 27. The daf deals with the court's warning and with the expositions taught on the day Rabbi Elazar ben Azaryah was appointed, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בית דין מקנה אך אינו משקה?",
+        "question": "כיצד רבי עקיבא לומד מן החזרה על המילה ״ובאו״ שהמים בודקים גם את האיש שעמו נסתרה האישה?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על סוטה דף כז. הדף עוסק בקינוי בית דין ובדרשות שנדרשו ביום שמינו את רבי אלעזר בן עזריה, והפירוש אינו עוסק בו."
+      },
+      "revision": "5e0e51a9c352367da1455dacaf2cc0e371ba5921fe5e22914700f1e4efd90e8b",
+      "sources": [
+        {
+          "en": "Sotah 27a",
+          "he": "סוטה כ״ז א",
+          "url": "https://www.sefaria.org/Sotah_27a"
+        },
+        {
+          "en": "Sotah 27b",
+          "he": "סוטה כ״ז ב",
+          "url": "https://www.sefaria.org/Sotah_27b"
+        }
+      ]
+    },
+    "cycle-15-sotah-28": {
+      "en": {
+        "discuss": "Whom besides her do the waters test, and from where?",
+        "question": "When the Sages learn the law of doubtful impurity from the sotah, why do both the place of the possible contact and the ability to answer questions matter?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Sotah 28. The daf deals with the expositions of “impure” and the law of doubtful impurity derived from the sotah, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "את מי עוד בודקים המים, ומנין?",
+        "question": "כשלומדים מסוטה את דין ספק טומאה, מדוע הדין תלוי גם ברשות שבה אירע ספק המגע וגם בשאלה אם יש בו דעת להישאל?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על סוטה דף כח. הדף עוסק בדרשות ״נטמאה״ ובדין ספק טומאה הנלמד מסוטה, והפירוש אינו עוסק בו."
+      },
+      "revision": "b31c1b79f7c54f2c0717258f29479fab0f814f0a1b5954daa696e8adfc027530",
+      "sources": [
+        {
+          "en": "Sotah 28a",
+          "he": "סוטה כ״ח א",
+          "url": "https://www.sefaria.org/Sotah_28a"
+        },
+        {
+          "en": "Sotah 28b",
+          "he": "סוטה כ״ח ב",
+          "url": "https://www.sefaria.org/Sotah_28b"
+        }
+      ]
+    },
+    "cycle-15-sotah-29": {
+      "en": {
+        "discuss": "Why does Rabbi Akiva need a verse for priesthood?",
+        "question": "How does Rabbi Yosei distinguish the proof that sacred food can acquire third-degree impurity from the proof that it can be disqualified in the fourth degree?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Sotah 29. The daf deals with degrees of impurity for teruma and holy things and how they are derived, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צריך רבי עקיבא פסוק לכהונה?",
+        "question": "כיצד מבחין רבי יוסי בין המקור לכך שיש שלישי לטומאה בקודש לבין המקור לכך שרביעי בקודש פסול?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על סוטה דף כט. הדף עוסק בדרגות הטומאה בתרומה ובקודש ובדרך לימודן, והפירוש אינו עוסק בו."
+      },
+      "revision": "3fa8bb5191886fa3896970a853ff1e64e7ba12fc930bea111877126194d4c9c1",
+      "sources": [
+        {
+          "en": "Sotah 29a",
+          "he": "סוטה כ״ט א",
+          "url": "https://www.sefaria.org/Sotah_29a"
+        },
+        {
+          "en": "Sotah 29b",
+          "he": "סוטה כ״ט ב",
+          "url": "https://www.sefaria.org/Sotah_29b"
+        }
+      ]
+    },
+    "cycle-15-sotah-3": {
+      "en": {
+        "discuss": "Why is one witness believed for impurity?",
+        "question": "Why does Rabbi Yishmael read “he shall warn his wife” as permission, while Rabbi Akiva reads the same words as an obligation?",
+        "reading": "On “a person sins in secret and the Holy One proclaims it in public”, Ben Yehoyada offers a hint in numbers. One who transgresses the words of the Torah (תורה = 611) subtracts them from “secret” (סתר = 660), and what remains is 49, the value of “revealed” (גלוי). The secret becomes revealed. On “a person sins only if a spirit of folly (שטות) enters him”, he notes that the word joins the main letters of שטן (Satan) with the main letters of מות (death). The one drawn to sin attaches himself to both, for the wicked are called dead and the righteous alive."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עד אחד נאמן בטומאה?",
+        "question": "מדוע רבי ישמעאל קורא את המילים ״וקנא את אשתו״ כרשות, ואילו רבי עקיבא לומד מהן חובה?",
+        "reading": "על ״אדם עובר עבירה בסתר והקדוש ברוך הוא מכריז עליו בגלוי״ מביא הבן יהוידע רמז במספרים. העובר על דברי תורה (תורה = 611) מחסר אותם מן ״סתר״ (660), ונשאר 49, מספר ״גלוי״. הסתר נעשה גלוי. על ״אין אדם עובר עבירה אלא אם כן נכנס בו רוח שטות״ הוא מציין שהמילה מצרפת את רוב אותיות ״שטן״ (שט) עם רוב אותיות ״מות״ (ות). הנפתה לעבירה נדבק בשניהם, שהרשע נקרא מת והצדיק נקרא חי."
+      },
+      "revision": "4e64db1ce4f5dc07772c8c4df7db3765780a299ec4c7bb8d088a1921b0401577",
+      "sources": [
+        {
+          "en": "Sotah 3a",
+          "he": "סוטה ג׳ א",
+          "url": "https://www.sefaria.org/Sotah_3a"
+        },
+        {
+          "en": "Sotah 3b",
+          "he": "סוטה ג׳ ב",
+          "url": "https://www.sefaria.org/Sotah_3b"
+        }
+      ]
+    },
+    "cycle-15-sotah-30": {
+      "en": {
+        "discuss": "Which Tannaim hold a second degree does not create a third in ordinary food?",
+        "question": "When Moshe began the Song at the Sea, did Israel repeat his opening words as a refrain, echo each line, or sing the whole song with him?",
+        "reading": "On “on that day Rabbi Akiva expounded ‘then Moshe sang’”, Ben Yehoyada asks why the teaching is tied to that particular day. On that day Yehudah the Ammonite convert was permitted to enter the congregation. The Sages reasoned that the return of Ammon, like the return of Israel, refers to the future. This implies they held that mitzvos will not be annulled in the future — otherwise there would be no reason to tell us of Ammon's return. Before, “lemor” in the verse had been read as “they will sing it also in the World to Come”. Now that it was clear the mitzvos continue then, that reading was unnecessary, since obviously the song would be sung then too. So that day Rabbi Akiva had to give “lemor” a new meaning: that Israel responded to Moshe's song."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "אילו תנאים סוברים שאין שני עושה שלישי בחולין?",
+        "question": "כשפתח משה בשירת הים, האם חזרו ישראל על מילות הפתיחה כפזמון, חזרו אחריו על כל פסוק, או שרו עמו את השירה כולה?",
+        "reading": "על ״בו ביום דרש רבי עקיבא ׳אז ישיר׳״ שואל הבן יהוידע מה שייכות יש לדרשה זו לאותו יום. באותו יום הותר יהודה גר עמוני לבוא בקהל. החכמים למדו ששיבת בני עמון, כשיבת ישראל, היא לעתיד לבוא. מכאן שסברו שאין מצות בטילות לעתיד לבוא — שאם לא כן, מה צורך להודיענו על שיבת עמון? קודם לכן דרשו ״לאמר״ שבפסוק — ״לאמר לעולם הבא״. עתה שהוכח שהמצות אינן בטלות, אין צורך בדרשה זו, שפשיטא שיאמרו את השירה גם אז. לכן הוצרך רבי עקיבא בו ביום לדרוש ״לאמר״ בדרך חדשה: שהיו ישראל עונין שירה אחרי משה."
+      },
+      "revision": "f6e1fe7af704e426c93d26e45bb9b3975358660d15899b62a0570b453c696a86",
+      "sources": [
+        {
+          "en": "Sotah 30a",
+          "he": "סוטה ל׳ א",
+          "url": "https://www.sefaria.org/Sotah_30a"
+        },
+        {
+          "en": "Sotah 30b",
+          "he": "סוטה ל׳ ב",
+          "url": "https://www.sefaria.org/Sotah_30b"
+        }
+      ]
+    },
+    "cycle-15-sotah-31": {
+      "en": {
+        "discuss": "How does the Gemara show both meanings of “lo”?",
+        "question": "How does Rabbi Meir use the description of Avraham as God-fearing to argue that Iyov, too, served God out of love?",
+        "reading": "On “in all their affliction lo tzar” — written with alef (“not”) and read with vav (“to Him”) — the Gemara concludes that both meanings are intended. Ben Yehoyada draws strength for the redemption from each. Read with alef, the verse means God does not punish Israel as fully as their deeds would warrant, but has mercy; so we must not despair of redemption because of our many sins. Read with vav, it means that wherever Israel was exiled the Shechinah is with them, and “He too is afflicted”. Therefore, even if we are not worthy, He will redeem us."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מראה הגמרא את שתי המשמעויות של ״לא״?",
+        "question": "כיצד רבי מאיר לומד מן הכינוי ״ירא אלהים״ שנאמר באברהם שגם איוב עבד את הקב״ה מאהבה?",
+        "reading": "על ״בכל צרתם לא צר״ — שנכתב באל״ף ונקרא בוא״ו — מסיקה הגמרא ששתי המשמעויות נכונות. הבן יהוידע שואב מכל אחת חיזוק לגאולה. ״לא״ באל״ף פירושו שהקדוש ברוך הוא אינו נפרע מישראל כפי הראוי למעשיהם, אלא מרחם עליהם; לכן אל נתייאש מן הגאולה מחמת ריבוי עונותינו. ״לו״ בוא״ו פירושו שבכל מקום שגלו ישראל שכינה עמהם, ו״לו צר״ כביכול. לכן אף על פי שאין אנו ראויים, יגאלנו."
+      },
+      "revision": "618529124f17acd812cf49311fcc1805223286e6b4d54b2725d99bd9b5696fe4",
+      "sources": [
+        {
+          "en": "Sotah 31a",
+          "he": "סוטה ל״א א",
+          "url": "https://www.sefaria.org/Sotah_31a"
+        },
+        {
+          "en": "Sotah 31b",
+          "he": "סוטה ל״א ב",
+          "url": "https://www.sefaria.org/Sotah_31b"
+        }
+      ]
+    },
+    "cycle-15-sotah-32": {
+      "en": {
+        "discuss": "Which declarations must be said in Hebrew, and why?",
+        "question": "What does the shared place for slaughtering a sin offering and a burnt offering help explain about the practice of saying the Amidah quietly?",
+        "reading": "On Rabbi Shimon bar Yochai's teaching that “a person says his praise in a low voice and his shame in a loud voice”, the Iyun Yaakov asks why the confession of tithes (praise) is listed before the first-fruits declaration (shame), though first-fruits comes first in the Torah. Ben Yehoyada answers that it is fitting to begin with what is good. His son Rabbi Yaakov adds that saying praise quietly is an essential requirement, to prevent pride, while the other is only good advice; the essential rule comes first. On why shame would be said aloud at all, he explains that recalling the wickedness of others whom God did not destroy pleads for mercy for oneself. In the first-fruits declaration, “an Aramean sought to destroy my father” recalls Lavan's wickedness and highlights the righteousness of the tribes who did not follow his ways. The accusers on high do not notice the defense hidden in such words of shame, and even welcome them, so they may be said aloud. Praise must be said softly, so that they do not notice it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "אילו אמירות חייבות להיאמר בלשון הקודש, ומדוע?",
+        "question": "כיצד העובדה שהחטאת והעולה נשחטות באותו מקום מסייעת להסביר מדוע תיקנו לומר את תפילת העמידה בלחש?",
+        "reading": "על דברי רבי שמעון בר יוחאי ״אדם אומר שבחו בקול נמוך וגנותו בקול רם״ הקשה ה״עיון יעקב״ מדוע הקדים וידוי מעשר (שבח) למקרא ביכורים (גנות), והרי מקרא ביכורים קודם בתורה. משיב הבן יהוידע שראוי להתחיל בכי טוב. ובנו רבי יעקב מוסיף ששבחו בקול נמוך הוא לעיכובא, כדי שלא יתגאה, ואילו השני הוא עצה טובה; ודבר שהוא לעיכובא הוקדם. ומדוע תיאמר גנות בקול רם? הוא מבאר שהזכרת רשעת אחרים שהקדוש ברוך הוא לא כילה אותם היא סנגוריא לעצמו. במקרא ביכורים ״ארמי אובד אבי״ מזכיר את רשעת לבן ומגדיל את צדקת השבטים שלא הלכו בדרכיו. המקטרגים אינם מרגישים בסנגוריא החבויה בדברי גנות אלה, ואף שמחים בהם, ולכן אומרם בקול רם. אבל שבח יש לומר בלחש, כדי שלא ירגישו בו המקטרגים."
+      },
+      "revision": "49725dd39f7c15d09b2bd9d5579dd06e7ad651acfae8ad8c6cb28880c622aac6",
+      "sources": [
+        {
+          "en": "Sotah 32a",
+          "he": "סוטה ל״ב א",
+          "url": "https://www.sefaria.org/Sotah_32a"
+        },
+        {
+          "en": "Sotah 32b",
+          "he": "סוטה ל״ב ב",
+          "url": "https://www.sefaria.org/Sotah_32b"
+        }
+      ]
+    },
+    "cycle-15-sotah-33": {
+      "en": {
+        "discuss": "Why may prayer be said in any language?",
+        "question": "How does the Gemara reconcile permission to pray in any language with Rav Yehudah's caution about an individual asking for what they need in Aramaic?",
+        "reading": "On “whoever asks for his needs in Aramaic, the ministering angels do not attend to him, for they do not recognize Aramaic”, Ben Yehoyada explains that certain angels are appointed to carry prayers upward and protect them from accusers. A prayer in Aramaic does not receive that protection. But the prayer of a great person needs no such escort, because accusers do not touch it. For him it makes no difference whether he prays in Aramaic or Hebrew, and so Rabbi Shimon bar Yochai said several prayers in Aramaic."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע תפלה נאמרת בכל לשון?",
+        "question": "כיצד מיישבת הגמרא את ההיתר להתפלל בכל לשון עם דברי רב יהודה על יחיד השואל את צרכיו בלשון ארמית?",
+        "reading": "על ״כל השואל צרכיו בלשון ארמי, אין מלאכי השרת נזקקין לו, לפי שאין מלאכי השרת מכירין בלשון ארמי״ מבאר הבן יהוידע שיש מלאכי השרת הממונים על התפלות להעלותן ולהצילן מיד המקטרגים. תפלה בלשון ארמי אינה זוכה לשמירה זו. אבל תפלת אדם גדול אינה צריכה שמירה, כי אין המקטרגים פוגעים בה. אצלו אין הפרש בין ארמית ללשון הקודש, ולכן התפלל רשב״י כמה תפלות בלשון ארמי."
+      },
+      "revision": "8856e06d88138666ffec5c71af20b1ca33fda54f44048b706ce86e64c378e11e",
+      "sources": [
+        {
+          "en": "Sotah 33a",
+          "he": "סוטה ל״ג א",
+          "url": "https://www.sefaria.org/Sotah_33a"
+        },
+        {
+          "en": "Sotah 33b",
+          "he": "סוטה ל״ג ב",
+          "url": "https://www.sefaria.org/Sotah_33b"
+        }
+      ]
+    },
+    "cycle-15-sotah-34": {
+      "en": {
+        "discuss": "What happened to the waters of the Jordan?",
+        "question": "Why does the Torah switch to the singular when the spies reach Chevron, and what does that reveal about how Kalev sought protection from their counsel?",
+        "reading": "On “send for yourself” — “by your own understanding; does a person choose a bad portion for himself?” — Ben Yehoyada explains God's words to Moshe. I know their hearts consider the land dangerous. If so, they will not choose wise and righteous men, for the righteous are as dear to a person as himself; who would send them into danger? Since they intend that the mission fail, they will not send worthy men."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה קרה למי הירדן?",
+        "question": "מדוע התורה עוברת ללשון יחיד במילים ״ויבא עד חברון״, ומה הדבר מלמד על הדרך שבה ביקש כלב להינצל מעצת המרגלים?",
+        "reading": "על ״שלח לך — לדעתך; וכי אדם בורר חלק רע לעצמו?״ מבאר הבן יהוידע את דברי הקדוש ברוך הוא למשה. אני יודע שלבם חושב את ארץ כנען לסכנה. אם כן ודאי לא יבררו אנשים חכמים וצדיקים, שהצדיקים חשובים כגופם; ואיך יניחום בסכנה? מאחר שכוונתם שלא יצליחו, לא ישלחו אנשים כשרים."
+      },
+      "revision": "e40d32d24005423a92c39659c98dff7d98152e3dd82b7affbb65c25a4448ae33",
+      "sources": [
+        {
+          "en": "Sotah 34a",
+          "he": "סוטה ל״ד א",
+          "url": "https://www.sefaria.org/Sotah_34a"
+        },
+        {
+          "en": "Sotah 34b",
+          "he": "סוטה ל״ד ב",
+          "url": "https://www.sefaria.org/Sotah_34b"
+        }
+      ]
+    },
+    "cycle-15-sotah-35": {
+      "en": {
+        "discuss": "Why does slander need a grain of truth to endure?",
+        "question": "How does the account of the Ark carrying its bearers across the Jordan explain the Gemara's criticism of Uzza for reaching out to steady it?",
+        "reading": "On “any slander that has no truth at its beginning does not endure at its end”, Ben Yehoyada explains that a lie alone does not inflame the listener's heart. But when truth is mixed in, the alef of אמת joins the shin of שקר to form אש, fire, and the listener is set alight and believes. The truth the spies mixed into their lie was “all the people we saw in it are men of stature” — some were, but not all. On Kalev's hesitation, “if I speak, they will say something against me and silence me”, he asks what they could say against a messenger of all Israel. Since Kalev had gone to Chevron alone, they would claim the giants there bribed him to praise the land, so that Israel would come and be killed."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לשון הרע צריכה מעט אמת כדי להתקיים?",
+        "question": "כיצד הסיפור על הארון שנשא את נושאיו בירדן מסביר את ביקורת הגמרא על עוזא ששלח את ידו לאחוז בארון?",
+        "reading": "על ״כל לשון הרע שאין בו דבר אמת בתחלתו, אין מתקיים בסופו״ מבאר הבן יהוידע שהשקר לבדו אינו מלהיב את לב השומע. אבל כשמתערב בו דבר אמת, מצטרפת אל״ף של ״אמת״ עם שי״ן של ״שקר״ ונעשה צירוף ״אש״, ולב השומע מתלהב ומאמין. דבר האמת שערבו המרגלים היה ״וכל העם אשר ראינו בתוכה אנשי מדות״ — היו כאלה, אבל לא כל העם. ועל חששו של כלב ״אי משתעינא אמרי בי מילתא וחסמין לי״ הוא שואל מה יש להם לומר על שליח כל ישראל. מאחר שהלך לחברון לבדו, היו אומרים שבני ענק נתנו לו שוחד לדבר טוב על הארץ, כדי שיבואו ישראל לשם ויהרגום."
+      },
+      "revision": "5814b97c84ffb8de1b63bc5fe4213778c55615b8f91fae6f7edefa2bba96fc01",
+      "sources": [
+        {
+          "en": "Sotah 35a",
+          "he": "סוטה ל״ה א",
+          "url": "https://www.sefaria.org/Sotah_35a"
+        },
+        {
+          "en": "Sotah 35b",
+          "he": "סוטה ל״ה ב",
+          "url": "https://www.sefaria.org/Sotah_35b"
+        }
+      ]
+    },
+    "cycle-15-sotah-36": {
+      "en": {
+        "discuss": "Why did a miracle not accompany the return in Ezra's day?",
+        "question": "When Yosef sees his father's image in the window, why does the prospect of his name being left off the ephod stones matter to his decision?",
+        "reading": "On “Yosef, who sanctified God's Name in private, had a letter of the Holy One's Name added to him” (יהוסף), Ben Yehoyada notes Yosef's advantage over Yehudah. Yosef received the added heh by God's explicit word, while Yehudah was named by his mother at birth, according to custom; though it surely came from Heaven, the distinction is not visible. Yosef, who sanctified the Name himself, earned the first heh, which corresponds to the hidden world, since he sanctified it in private. Yehudah, whose descendants sanctified the Name publicly at the sea, earned the final heh."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לא נעשה נס בביאה שניה בימי עזרא?",
+        "question": "כשדמות דיוקנו של אביו נראית ליוסף בחלון, כיצד האפשרות ששמו ייעדר מאבני האפוד משפיעה על החלטתו?",
+        "reading": "על ״יוסף שקידש שם שמים בסתר, הוסיפו לו אות אחת משמו של הקדוש ברוך הוא״ (יהוסף) מציין הבן יהוידע את יתרונו של יוסף על יהודה. יוסף קיבל את תוספת הה״א על פי דיבורו יתברך בפירוש, ואילו יהודה נקרא בשמו בידי אמו בשעת לידתו כמנהג העולם; אף שודאי היה מן השמים, אין המעלה ניכרת. יוסף, שקידש את השם בעצמו, זכה לה״א ראשונה, שהיא עלמא דאתכסיא, שהרי קידש בסתר. ויהודה, שזרעו קידשו את השם בפרהסיא על הים, זכה לה״א אחרונה."
+      },
+      "revision": "66192c67074feceeb210cd587655dd060f2eed8215bf245d14b580589a11e848",
+      "sources": [
+        {
+          "en": "Sotah 36a",
+          "he": "סוטה ל״ו א",
+          "url": "https://www.sefaria.org/Sotah_36a"
+        },
+        {
+          "en": "Sotah 36b",
+          "he": "סוטה ל״ו ב",
+          "url": "https://www.sefaria.org/Sotah_36b"
+        }
+      ]
+    },
+    "cycle-15-sotah-4": {
+      "en": {
+        "discuss": "Why does the Baraisa list so many measures?",
+        "question": "What are the Sages measuring when they describe the minimum time for seclusion in terms of mixing a cup of wine or drinking it?",
+        "reading": "On “whoever treats washing the hands lightly is uprooted from the world”, Ben Yehoyada draws on the Arizal: the purpose of washing is to raise the hands away from the place of the forces of impurity toward the place of holiness. One who does not “uproot” his hands from there is uprooted from the world, measure for measure."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הברייתא מונה שיעורים רבים כל כך?",
+        "question": "מה מבקשים חכמים למדוד כשהם קובעים את שיעור הסתירה לפי הזמן הדרוש למזיגת כוס יין או לשתייתה?",
+        "reading": "על ״כל המזלזל בנטילת ידים נעקר מן העולם״ מביא הבן יהוידע מדברי האר״י: ענין נטילת ידים הוא לעקור את הידים ממקום הקליפה ולהעלותן למקום הקודש. מי שאינו ״עוקר״ את ידיו משם — נעקר מן העולם, מדה כנגד מדה."
+      },
+      "revision": "7cf0bfe61fa7cb78a4e4b3947fa09c89a942d1751a286df469e9cb09b48337ec",
+      "sources": [
+        {
+          "en": "Sotah 4a",
+          "he": "סוטה ד׳ א",
+          "url": "https://www.sefaria.org/Sotah_4a"
+        },
+        {
+          "en": "Sotah 4b",
+          "he": "סוטה ד׳ ב",
+          "url": "https://www.sefaria.org/Sotah_4b"
+        }
+      ]
+    },
+    "cycle-15-sotah-5": {
+      "en": {
+        "discuss": "What is the source of the prohibition of arrogance?",
+        "question": "How does God's choice to descend upon Mount Sinai help decide whether He raises the humble to Himself or dwells with them where they are?",
+        "reading": "On “an arrogant person deserves to be cut down like an asheirah”, Ben Yehoyada cites Rabbi Chaim Vital that pride comes from the element of fire, and reads אשרה as אש ירה — fire that is thrown. On “an arrogant person is eventually diminished”, he notes that the alef of אדם, made of a vav between two yuds (26), hints at God's Name. When the Holy One says of the arrogant, “I and he cannot dwell together”, the alef departs and only דם — blood — remains."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהו המקור לאיסור גסות הרוח?",
+        "question": "מה מלמדת ירידתו של הקב״ה על הר סיני על המחלוקת אם הוא מגביה אליו את השפל או שוכן עמו במקומו?",
+        "reading": "על ״כל אדם שיש בו גסות הרוח ראוי לגדעו כאשרה״ מביא הבן יהוידע את דברי רבי חיים ויטאל שהגאוה באה מיסוד האש, וקורא ״אשרה״ — ״אש ירה״. ועל ״כל אדם שיש בו גסות הרוח לסוף נפחת״ הוא מציין שאות א׳ של ״אדם״, העשויה וא״ו ושני יודי״ן (26), רומזת לשמו יתברך. כשהקדוש ברוך הוא אומר על הגאה ״אין אני והוא יכולים לדור״, מסתלקת האל״ף ונשאר ״דם״."
+      },
+      "revision": "982d817c20a0052ab5fa350b7ca420711af01bfc1f8c4623a5276d8875df8e45",
+      "sources": [
+        {
+          "en": "Sotah 5a",
+          "he": "סוטה ה׳ א",
+          "url": "https://www.sefaria.org/Sotah_5a"
+        },
+        {
+          "en": "Sotah 5b",
+          "he": "סוטה ה׳ ב",
+          "url": "https://www.sefaria.org/Sotah_5b"
+        }
+      ]
+    },
+    "cycle-15-sotah-6": {
+      "en": {
+        "discuss": "What is Rava's kal vachomer about levirate marriage?",
+        "question": "If the bitter waters have no immediate effect, how might witnesses overseas or a merit the woman has earned account for what we see?",
+        "reading": "Ben Yehoyada, the aggadic commentary of Rabbi Yosef Ḥayyim of Baghdad, has no entry on Sotah 6. The daf deals with whether the waters test a woman when there are witnesses elsewhere, and the commentary does not address it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהו הקל וחומר של רבא ביבום?",
+        "question": "אם אין למים המרים השפעה מיידית, כיצד עשויים עדים שבמדינת הים או זכות שיש לאישה להסביר את מה שאנו רואים?",
+        "reading": "בבן יהוידע, פירוש האגדות של רבי יוסף חיים מבגדאד, אין דיבור על סוטה דף ו. הדף עוסק בשאלה אם המים בודקים כשיש עדים במקום אחר, והפירוש אינו עוסק בו."
+      },
+      "revision": "f46a4d98dfbc57c8039af1eb14314e0b7e1d9655ca0024d44ab0e0b443eeb846",
+      "sources": [
+        {
+          "en": "Sotah 6a",
+          "he": "סוטה ו׳ א",
+          "url": "https://www.sefaria.org/Sotah_6a"
+        },
+        {
+          "en": "Sotah 6b",
+          "he": "סוטה ו׳ ב",
+          "url": "https://www.sefaria.org/Sotah_6b"
+        }
+      ]
+    },
+    "cycle-15-sotah-7": {
+      "en": {
+        "discuss": "Why do two scholars accompany the couple?",
+        "question": "Why does the Great Court tell the woman about Yehudah's admission in the case of Tamar before the scroll is erased?",
+        "reading": "On “they tell her things that she and her family are not worthy to hear”, Ben Yehoyada explains the phrase. The court tells her of Yehudah's and Reuven's confessions in their plain sense, as if those deeds had been done out of desire. In truth they were not real sins: they belonged to the hidden workings of the world. The court must present them plainly so that she too will confess. That is why these are things she is “not worthy to hear” — she hears them only in a form that does not reflect their true depth."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שני תלמידי חכמים מלווים את בני הזוג?",
+        "question": "מדוע בית הדין הגדול מספר לאישה על הודאת יהודה במעשה תמר לפני מחיקת המגילה?",
+        "reading": "על ״ואומר לפניה דברים שאינה כדאי לשומען היא וכל משפחת בית אביה״ מבאר הבן יהוידע את הלשון. בית הדין מספר לה על הודאת יהודה והודאת ראובן כפשוטן, כאילו נעשו בשאט נפש. באמת לא היה בידם עון ממש, אלא הדברים הם מכבשונו של עולם. בית הדין מוכרח להציגם כפשוטם כדי שגם היא תודה. לכן הם ״דברים שאינה כדאי לשומען״ — היא שומעת אותם רק בצורה שאינה משקפת את עומקם האמיתי."
+      },
+      "revision": "df29fa6af5c83337f95999eab8c331960334cfe0b7976e1097dca40868a988df",
+      "sources": [
+        {
+          "en": "Sotah 7a",
+          "he": "סוטה ז׳ א",
+          "url": "https://www.sefaria.org/Sotah_7a"
+        },
+        {
+          "en": "Sotah 7b",
+          "he": "סוטה ז׳ ב",
+          "url": "https://www.sefaria.org/Sotah_7b"
+        }
+      ]
+    },
+    "cycle-15-sotah-8": {
+      "en": {
+        "discuss": "Why do they bring her up and down at the gate?",
+        "question": "Why do the Sages and Rabbi Yehudah differ over whether two women may drink at the same time when one of them is visibly trembling?",
+        "reading": "On “the evil inclination rules only over what the eyes see”, Ben Yehoyada notes that sight comes from the black of the eye, not the white. Blackness is a name for the evil inclination, as the Sages read “youth (שחרות) is vanity”. This hints that the inclination has power where there is seeing. The value of ראיה (sight, 216) equals גבורה (strength, 216): a person's main strength lies in the struggle over what he looks at."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מעלין ומורידין אותה בשער?",
+        "question": "מדוע נחלקו חכמים ורבי יהודה בשאלה אם אפשר להשקות שתי סוטות כאחת כשאחת מהן רותתת?",
+        "reading": "על ״אין יצר הרע שולט אלא במה שעיניו רואות״ מציין הבן יהוידע שחוש הראייה יוצא מן השחור שבעין ולא מן הלבן. השחרות היא כינוי ליצר הרע, כדרשת חז״ל ״השחרות הבל״. בכך נרמז שבמקום שיש ראייה יש יצר הרע. ומספר ״ראיה״ (216) כמספר ״גבורה״ (216): עיקר גבורת האדם היא במלחמת היצר במה שעיניו רואות."
+      },
+      "revision": "dd1cc57dcc8cfe027832ff00c6486f6c46af658b8d3aea3a012f76ea850734d0",
+      "sources": [
+        {
+          "en": "Sotah 8a",
+          "he": "סוטה ח׳ א",
+          "url": "https://www.sefaria.org/Sotah_8a"
+        },
+        {
+          "en": "Sotah 8b",
+          "he": "סוטה ח׳ ב",
+          "url": "https://www.sefaria.org/Sotah_8b"
+        }
+      ]
+    },
+    "cycle-15-sotah-9": {
+      "en": {
+        "discuss": "How does measure for measure apply to the sotah?",
+        "question": "Miriam waited a short time for the infant Moshe. Why does the Mishnah call Israel's seven-day wait for her a reward measure for measure?",
+        "reading": "On “whoever sets his eyes on what is not his — what he seeks is not given him, and what he has is taken from him”, Ben Yehoyada explains measure for measure in the letters. Such a person twisted the seeing of his eye (עין), looking backward instead of straight. So the letters of עין are twisted into עני, poor, and he is left lacking."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד חל מדה כנגד מדה בסוטה?",
+        "question": "מרים המתינה זמן קצר למשה התינוק. מדוע המשנה רואה בשבעת הימים שהמתינו לה ישראל שכר מידה כנגד מידה?",
+        "reading": "על ״כל הנותן עיניו במה שאינו שלו, מה שמבקש אין נותנין לו, ומה שבידו נוטלין הימנו״ מבאר הבן יהוידע את המדה כנגד מדה באותיות. אדם כזה עיקם את ראיית עינו והפך אותה לאחור במקום לראות בישרות. לכן מתהפכות אותיות ״עין״ לצירוף ״עני״, ונשאר חסר."
+      },
+      "revision": "d971f768e5b0e33f087194fb941a421223786d856b7c49d0a3c6c092c2ae860d",
+      "sources": [
+        {
+          "en": "Sotah 9a",
+          "he": "סוטה ט׳ א",
+          "url": "https://www.sefaria.org/Sotah_9a"
+        },
+        {
+          "en": "Sotah 9b",
+          "he": "סוטה ט׳ ב",
+          "url": "https://www.sefaria.org/Sotah_9b"
         }
       ]
     },
