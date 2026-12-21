@@ -22,7 +22,6 @@
     "cycle-14-keritot-4": "2026-12-12",
     "cycle-14-keritot-5": "2026-12-12",
     "cycle-14-keritot-6": "2026-12-12",
-    "cycle-14-temurah-15": "2026-12-12",
     "cycle-14-temurah-16": "2026-12-12",
     "cycle-14-temurah-17": "2026-12-12",
     "cycle-14-temurah-18": "2026-12-12",
@@ -6697,6 +6696,48 @@
           "en": "Temurah 14b",
           "he": "תמורה י״ד ב",
           "url": "https://www.sefaria.org/Temurah_14b"
+        }
+      ]
+    },
+    "cycle-14-temurah-15": {
+      "ben_yehoyada": {
+        "en": "Temurah 15b explains the name eshkolot as a description of a sage who has many qualities gathered in him. Ben Yehoyada applies this image in two other sugyot, explicitly pointing back to Temurah. In Bava Metzia he suggests that the three crops damaged when Rabbi Eliezer wept recall three of his virtues: Torah, humility and fear of sin. In Sanhedrin he sees a comparable image in the choice myrtle with leaves in groups of three. There he names Torah, fear of Heaven and acts of kindness. The two applications give the Gemara’s phrase a concrete meaning. The scholar’s stature can be seen in how Torah learning is joined to the qualities by which he lives.",
+        "he": "בתמורה טו ע״ב נדרשת המילה ״אשכולות״ על חכם שכמה מעלות כלולות בו. בן יהוידע משתמש בדימוי זה בשתי סוגיות אחרות ומפנה בהן לתמורה. בבבא מציעא הוא מציע ששלושת מיני היבול שלקו כשזלגו עיניו של רבי אליעזר דמעות רומזים לשלוש ממעלותיו: תורה, ענווה ויראת חטא. בסנהדרין הוא מוצא דימוי דומה בהדס המשובח, שעליו גדלים בשלשות. שם הוא מונה תורה, יראה וגמילות חסדים. שני היישומים נותנים ממשות ללשון הגמרא. גדלותו של החכם ניכרת בחיבור שבין לימוד התורה למידות שבהן הוא נוהג.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Bava Metzia 59b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, בבא מציעא נ״ט ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Bava%20Metzia%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L512"
+          },
+          {
+            "en": "Source: Ben Yehoyada, Sanhedrin 93a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, סנהדרין צ״ג ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sanhedrin%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L1054"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does a community not die?",
+        "question": "What happens to a sin offering whose owners are atoned or have died, and why is a communal offering different?",
+        "reading": "Shmuel reigned ten years alone, one with Shaul, Shaul two alone, and David thirty-seven, making forty from when they asked for a king."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין הציבור מתים?",
+        "question": "מה דינה של חטאת שכפרו בעליה או שמתו בעליה, ומדוע חטאת ציבור שונה?",
+        "reading": "עשר שנים מלך שמואל בעצמו, שנה אחת שמלכו שאול ושמואל, ושתיים שמלך שאול בעצמו, ושלושים ושבע שמלך דוד, ומכאן ארבעים שנה ששאלו להם מלך."
+      },
+      "revision": "36e6807e2b8046da5de7a8538dfa87e537a1305f4a12ae8a2796cc49b25fd4ef",
+      "sources": [
+        {
+          "en": "Temurah 15a",
+          "he": "תמורה ט״ו א",
+          "url": "https://www.sefaria.org/Temurah_15a"
+        },
+        {
+          "en": "Temurah 15b",
+          "he": "תמורה ט״ו ב",
+          "url": "https://www.sefaria.org/Temurah_15b"
         }
       ]
     },
@@ -65564,6 +65605,266 @@
         }
       ]
     },
+    "cycle-15-zevachim-100": {
+      "en": {
+        "discuss": "Why does Abaye distinguish between death before midday and after midday on Passover eve?",
+        "question": "When death strikes on Passover eve, does the mourner’s status prevent him from bringing and eating his paschal offering?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 100. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אביי מבחין בין מיתה קודם חצות לאחר חצות בערב פסח?",
+        "question": "כאשר המוות פוגע בערב פסח, האם מעמד האונן מונע ממנו להביא ולאכול את פסחו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ק׳. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "6efef20613f51a12a5da3b4db065f8668c176d9eb86d6b353ffbc813a99ea4c9",
+      "sources": [
+        {
+          "en": "Zevachim 100a",
+          "he": "זבחים ק׳ א",
+          "url": "https://www.sefaria.org/Zevachim_100a"
+        },
+        {
+          "en": "Zevachim 100b",
+          "he": "זבחים ק׳ ב",
+          "url": "https://www.sefaria.org/Zevachim_100b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-101": {
+      "en": {
+        "discuss": "How do Rabbi Neḥemya and the Sages reconstruct the dialogue between Moses and Aaron?",
+        "question": "Why did Aaron and his sons not eat the goat of the sin offering on the day Nadav and Avihu died, and what does this teach about mourning and sacred food?",
+        "reading": "On Rav’s statement that Moses was a High Priest who shared in “the sacred things of Heaven,” Ben Yehoyada sees a hint of two great illuminations Moses attained: one of value 184, linked to the Name filled with yods, the secret of wisdom, and one of value 161, the filling of Ehyeh with yods, the secret of understanding. Together they equal 345, the numerical value of Moshe, and these two are what the Gemara calls “the sacred things of Heaven.” On “and Pinḥas the priest heard,” he explains that Scripture placed the title “priest” on Pinḥas himself, as if he were the first of a priestly line like Aaron, so that his descendants trace their lineage to him as its head. And in his commentary to Sanhedrin 82b he reads Pinḥas’s words to Zimri, “I too have come to do my need,” as meaning that he came to merit the priesthood through this act, since Pinḥas became a priest only when he killed Zimri; unlike Yehu’s deceptive words, which later bound him."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבי נחמיה וחכמים משחזרים את הדו־שיח בין משה לאהרן?",
+        "question": "מדוע לא אכלו אהרן ובניו את שעיר החטאת ביום שמתו נדב ואביהוא, ומה זה מלמד על אנינות ואכילת קדשים?",
+        "reading": "על דברי רב שמשה כהן גדול היה וחולק ב״קדשי שמים״, בן יהוידע רואה רמז לשתי הארות גדולות שהשיג משה: הארת קפ״ד, ריבוע שם הוי״ה במילוי יודי״ן, סוד החכמה; והארת קס״א, מילוי אהי״ה ביודי״ן, סוד הבינה. שתיהן יחד עולות שמ״ה כמניין ״משה״, ואותן קורא הגמרא ״קדשי שמים״. על ״וישמע פינחס הכהן״ הוא מבאר שהכתוב הניח תואר ״הכהן״ על פנחס עצמו, כאילו הוא ראשון לכהונה כאהרן הכהן, ולכן ראוי שיתייחס זרעו אחריו כי הוא הראש. ובפירושו לסנהדרין פ״ב ב הוא קורא את דברי פנחס לזמרי ״גם אני באתי לעשות צרכי״ כאילו בא לזכות בכך בכהונה, שלא נתכהן פנחס עד שהרג את זמרי; ואין זה דומה לדברי יהוא שאמר ״יהוא יעבדנו הרבה״, שברית כרותה לשפתים."
+      },
+      "revision": "50cc03723035a9deb2d01205cd49ddc554c292c960bf51cb5dc93d3f190a3105",
+      "sources": [
+        {
+          "en": "Zevachim 101a",
+          "he": "זבחים ק״א א",
+          "url": "https://www.sefaria.org/Zevachim_101a"
+        },
+        {
+          "en": "Zevachim 101b",
+          "he": "זבחים ק״א ב",
+          "url": "https://www.sefaria.org/Zevachim_101b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-102": {
+      "en": {
+        "discuss": "Why does God Himself quarantine Miriam, and what does that say about Moses’s status?",
+        "question": "What was Moses’s status in the Tabernacle, and who among the priests shares in the sacred meat?",
+        "reading": "On the baraita that Elisheva’s “yavam was a king,” Ben Yehoyada asks why it calls Moses her yavam, levir, rather than her husband’s brother, when Aaron had sons and there was no question of levirate marriage. He answers that the Sages read “and the Lord was very angry with Aaron to destroy him” as a decree that all Aaron’s seed would perish; Moses’s prayer annulled half of it, so that Elazar and Itamar survived and only Nadav and Avihu died. Without that prayer Aaron would have been left childless, and Moses, who outlived him, would have had to take Elisheva in levirate marriage; the title “her yavam” hints at what Moses’s prayer accomplished for her sons. As for the version “say, also a king,” he asks why the baraita does not then count six joys, since Moses was both priest and king, and answers that a king’s authority precedes the High Priest’s, as David called Zadok the High Priest “the servants of your master”; the priestly office is absorbed into the royal one. In his commentary to Sukkah 28a he notes that Rabban Yoḥanan ben Zakkai’s praise for never thinking Torah in unclean places is great, since for one immersed in Torah day and night it is almost unavoidable, as our Gemara says of Rabbi Elazar son of Rabbi Shimon, who thought Torah in the privy against his will."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הקדוש ברוך הוא עצמו מסגיר את מרים, ומה הדבר אומר על מעמד משה?",
+        "question": "מה היה מעמדו של משה במשכן, ומי מבין הכהנים חולק בבשר הקדשים?",
+        "reading": "על הברייתא שאלישבע ״יבמה מלך״, בן יהוידע שואל מדוע נקרא משה ״יבמה״ ולא ״אחי בעלה״, והרי היו לאהרן בנים ואין כאן ענין יבום. ותשובתו: רבותינו דרשו ״ובאהרן התאנף ה׳ מאד להשמידו״ שנגזרה כליה על כל זרעו, ובתפילת משה בטלה חצי הגזרה, שנשארו אלעזר ואיתמר ומתו רק נדב ואביהוא. לולי תפילתו היה אהרן נשאר בלא זרע, ומשה, שנפטר אחריו, היה צריך לייבם את אלישבע; התואר ״יבמה״ רומז למה שפעלה תפילת משה לבניה. ועל הלשון ״אימא אף מלך״ הוא שואל מדוע לא נמנו שש שמחות, שהרי במשה יש שתיים, ומשיב: מלך קודם לכהן גדול, כמו שאמר דוד לצדוק הכהן הגדול ״עבדי אדניכם״, ושררת כהן גדול בטלה לגבי שררת מלכות. ובפירושו לסוכה כ״ח א הוא מציין שגדול שבחו של רבן יוחנן בן זכאי שלא הרהר בדברי תורה במבואות המטונפות, שכן לאדם הדבוק בתורה יומם ולילה הדבר כמעט בלתי נמנע, כמו שאמרו כאן על רבי אלעזר ברבי שמעון שהרהר בבית הכסא באונס."
+      },
+      "revision": "9d71b2ac165a50b57fd37f66d9c78d60283ab3dbd1b7e64298ccececc7ae630a",
+      "sources": [
+        {
+          "en": "Zevachim 102a",
+          "he": "זבחים ק״ב א",
+          "url": "https://www.sefaria.org/Zevachim_102a"
+        },
+        {
+          "en": "Zevachim 102b",
+          "he": "זבחים ק״ב ב",
+          "url": "https://www.sefaria.org/Zevachim_102b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-103": {
+      "en": {
+        "discuss": "Why do priests receive the hide only when the altar acquired the flesh?",
+        "question": "Who receives the hide of an offering, and how is the hide tied to the fate of the flesh?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 103. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הכהנים זוכים בעור רק כשהמזבח זכה בבשר?",
+        "question": "מי מקבל את עור הקרבן, וכיצד העור קשור לגורל הבשר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ק״ג. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "64baa2acd8f231ee21f76d13cb26a26c7228c827798f84ca2e16d10b4c8f50f2",
+      "sources": [
+        {
+          "en": "Zevachim 103a",
+          "he": "זבחים ק״ג א",
+          "url": "https://www.sefaria.org/Zevachim_103a"
+        },
+        {
+          "en": "Zevachim 103b",
+          "he": "זבחים ק״ג ב",
+          "url": "https://www.sefaria.org/Zevachim_103b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-104": {
+      "en": {
+        "discuss": "How do Rabbi and Rabbi Elazar son of Rabbi Shimon differ on the hide?",
+        "question": "Can the hide be “accepted” independently of the flesh, and where and when are the burned bulls and goats rendered impure-making?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 104. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה נבדלים רבי ורבי אלעזר ברבי שמעון בעור?",
+        "question": "האם העור יכול ״להתרצות״ בנפרד מן הבשר, והיכן ומתי הפרים והשעירים הנשרפים מטמאים בגדים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ק״ד. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "b332a56fcaa6c279cf97c6f2268ada32c9508507ea5255a72a9407090e0dffcc",
+      "sources": [
+        {
+          "en": "Zevachim 104a",
+          "he": "זבחים ק״ד א",
+          "url": "https://www.sefaria.org/Zevachim_104a"
+        },
+        {
+          "en": "Zevachim 104b",
+          "he": "זבחים ק״ד ב",
+          "url": "https://www.sefaria.org/Zevachim_104b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-105": {
+      "en": {
+        "discuss": "Why are the cases of the bull partly outside left unresolved?",
+        "question": "At what point do the burned bulls and similar offerings begin to impart impurity, and to what?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 105. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נשארים בתיקו מקרי הפר שמקצתו בחוץ?",
+        "question": "מאיזו נקודה מתחילים הפרים הנשרפים וכיוצא בהם לטמא, ומה הם מטמאים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ק״ה. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "3368fd6c6c19bd41be567c21bb76392b3fde9b5448263e2b9ac9a3febdad54ca",
+      "sources": [
+        {
+          "en": "Zevachim 105a",
+          "he": "זבחים ק״ה א",
+          "url": "https://www.sefaria.org/Zevachim_105a"
+        },
+        {
+          "en": "Zevachim 105b",
+          "he": "זבחים ק״ה ב",
+          "url": "https://www.sefaria.org/Zevachim_105b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-106": {
+      "en": {
+        "discuss": "Where were the bulls burned according to the Rabbis and Rabbi Yosei HaGelili?",
+        "question": "What is the source of the prohibition against slaughtering an offering outside the Temple, and can a prohibition be derived by reasoning alone?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 106. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "היכן נשרפו הפרים לפי חכמים ורבי יוסי הגלילי?",
+        "question": "מהו מקור האזהרה על שחיטת קדשים בחוץ, והאם ניתן ללמוד אזהרה מסברא בלבד?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ק״ו. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "55345e857a1da3186c99c5b86ffb7510c8070dfe3a47e10ce02ec7f5c3f49321",
+      "sources": [
+        {
+          "en": "Zevachim 106a",
+          "he": "זבחים ק״ו א",
+          "url": "https://www.sefaria.org/Zevachim_106a"
+        },
+        {
+          "en": "Zevachim 106b",
+          "he": "זבחים ק״ו ב",
+          "url": "https://www.sefaria.org/Zevachim_106b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-107": {
+      "en": {
+        "discuss": "Why is Rabbi Yoḥanan’s verbal analogy difficult in light of the thirty-six excisions?",
+        "question": "Which acts performed outside the Temple carry liability, and does that liability persist after the destruction?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 107. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הגזירה השוה של רבי יוחנן קשה לאור שלשים ושש כריתות?",
+        "question": "אילו מעשים הנעשים מחוץ למקדש מחייבים, והאם החיוב נמשך אחר החורבן?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ק״ז. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "2d8c738528f0b90ff9dc66a4ab55ff0d31378b7cb05e79c4d5df27e2158c2255",
+      "sources": [
+        {
+          "en": "Zevachim 107a",
+          "he": "זבחים ק״ז א",
+          "url": "https://www.sefaria.org/Zevachim_107a"
+        },
+        {
+          "en": "Zevachim 107b",
+          "he": "זבחים ק״ז ב",
+          "url": "https://www.sefaria.org/Zevachim_107b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-108": {
+      "en": {
+        "discuss": "Why is Rava’s dilemma about salt left unresolved for both Rabbi Yoḥanan and Reish Lakish?",
+        "question": "In what ways is slaughtering outside more severe than offering outside, and in what ways the reverse?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 108. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בעיית רבא במלח נשארת בתיקו גם לרבי יוחנן וגם לריש לקיש?",
+        "question": "במה שחיטה בחוץ חמורה מהעלאה בחוץ, ובמה להפך?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ק״ח. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "cf64e93e7a29331990db36083f9ff2059b43f44c77b7b601aa6899a5f54e4521",
+      "sources": [
+        {
+          "en": "Zevachim 108a",
+          "he": "זבחים ק״ח א",
+          "url": "https://www.sefaria.org/Zevachim_108a"
+        },
+        {
+          "en": "Zevachim 108b",
+          "he": "זבחים ק״ח ב",
+          "url": "https://www.sefaria.org/Zevachim_108b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-109": {
+      "en": {
+        "discuss": "How do “sacrifice,” “the entrance of the Tent of Meeting” and “to do” extend liability?",
+        "question": "Which offerings, and how much of them, make one liable when offered outside the Temple?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 109. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד ״זבח״, ״פתח אהל מועד״ ו״לעשות״ מרחיבים את החיוב?",
+        "question": "אילו קרבנות, ובאיזה שיעור, מחייבים את המעלה אותם בחוץ?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ק״ט. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "4e39c691abe6b857e3c8ff6219bbbd9d99410d43979921ba1b4250312b0397ee",
+      "sources": [
+        {
+          "en": "Zevachim 109a",
+          "he": "זבחים ק״ט א",
+          "url": "https://www.sefaria.org/Zevachim_109a"
+        },
+        {
+          "en": "Zevachim 109b",
+          "he": "זבחים ק״ט ב",
+          "url": "https://www.sefaria.org/Zevachim_109b"
+        }
+      ]
+    },
     "cycle-15-zevachim-11": {
       "en": {
         "discuss": "Why do arguments from reason repeatedly fail at the guilt offering?",
@@ -65587,6 +65888,84 @@
           "en": "Zevachim 11b",
           "he": "זבחים י״א ב",
           "url": "https://www.sefaria.org/Zevachim_11b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-110": {
+      "en": {
+        "discuss": "Why does Rava hold that four log drawn from six designated for a bull make one liable?",
+        "question": "When does an incomplete or mixed offering still make one liable for offering it outside?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 110. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לדעת רבא ארבעה לוגין שנמשכו מששה שנקבעו לפר מחייבים?",
+        "question": "מתי קרבן חסר או מעורב עדיין מחייב את המקריבו בחוץ?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ק״י. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "584d9afc7823ae2e97c5978fda3ba3cfee1196eecad80475f07033de29c2779b",
+      "sources": [
+        {
+          "en": "Zevachim 110a",
+          "he": "זבחים ק״י א",
+          "url": "https://www.sefaria.org/Zevachim_110a"
+        },
+        {
+          "en": "Zevachim 110b",
+          "he": "זבחים ק״י ב",
+          "url": "https://www.sefaria.org/Zevachim_110b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-111": {
+      "en": {
+        "discuss": "How do Rabbi Yishmael and Rabbi Akiva read “when you come” differently?",
+        "question": "Why does the very act that prepares a bird inside become the act that exempts it outside?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 111. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבי ישמעאל ורבי עקיבא דורשים ״כי תבאו״ באופן שונה?",
+        "question": "מדוע המעשה שמכשיר את העוף בפנים הוא המעשה הפוטר אותו בחוץ?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים קי״א. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "ee8672ab148181670554360da386f8e493e2158b0ca8775baa876e5542a65d6b",
+      "sources": [
+        {
+          "en": "Zevachim 111a",
+          "he": "זבחים קי״א א",
+          "url": "https://www.sefaria.org/Zevachim_111a"
+        },
+        {
+          "en": "Zevachim 111b",
+          "he": "זבחים קי״א ב",
+          "url": "https://www.sefaria.org/Zevachim_111b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-112": {
+      "en": {
+        "discuss": "Why must the two-cup clause follow a different Tanna than the one-cup clause?",
+        "question": "Which offerings and acts carry no liability outside, and how did the permission for private altars change over Israel’s history?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 112. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דין שתי הכוסות צריך להיות כתנא אחר מדין הכוס האחד?",
+        "question": "אילו קרבנות ועבודות אינם מחייבים בחוץ, וכיצד השתנה היתר הבמות לאורך תולדות ישראל?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים קי״ב. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "04c8d19cb6bbaa04aa8b2df5b7b6fb2e8805a8ff9eace1e93fe998624318654e",
+      "sources": [
+        {
+          "en": "Zevachim 112a",
+          "he": "זבחים קי״ב א",
+          "url": "https://www.sefaria.org/Zevachim_112a"
+        },
+        {
+          "en": "Zevachim 112b",
+          "he": "זבחים קי״ב ב",
+          "url": "https://www.sefaria.org/Zevachim_112b"
         }
       ]
     },
@@ -66682,6 +67061,266 @@
         }
       ]
     },
+    "cycle-15-zevachim-50": {
+      "en": {
+        "discuss": "Why could none of the three offerings be derived from the other two for the north?",
+        "question": "Which hermeneutic methods may build on a law that was itself derived, and which chains of derivation remain undecided?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 50. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אף אחד משלושת הקרבנות לא היה נלמד לצפון מן השניים האחרים?",
+        "question": "אילו מדות רשאיות לבנות על דין שנלמד בעצמו, ואילו שרשראות לימוד נשארות בתיקו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים נ׳. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "d88834442b17b006afd4b45e12a156168be7037661f7eb0c8334c8cf49dacdc9",
+      "sources": [
+        {
+          "en": "Zevachim 50a",
+          "he": "זבחים נ׳ א",
+          "url": "https://www.sefaria.org/Zevachim_50a"
+        },
+        {
+          "en": "Zevachim 50b",
+          "he": "זבחים נ׳ ב",
+          "url": "https://www.sefaria.org/Zevachim_50b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-51": {
+      "en": {
+        "discuss": "How does Rabbi Yosei’s principle of sufficiency limit Rabbi Meir’s kal vachomer?",
+        "question": "Can a law derived from a paradigm become the source of further laws, and why is the remaining blood poured specifically on the western base of the outer altar?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 51. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד עקרון ״דיו״ של רבי יוסי מגביל את הקל וחומר של רבי מאיר?",
+        "question": "האם דין הנלמד מבנין אב יכול להיות מקור לדינים נוספים, ומדוע השירים נשפכים דווקא על יסוד מערבי של המזבח החיצון?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים נ״א. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "4d2ec26db3041ba31643383a1077d788a013f7cf36705b900bc689133027306f",
+      "sources": [
+        {
+          "en": "Zevachim 51a",
+          "he": "זבחים נ״א א",
+          "url": "https://www.sefaria.org/Zevachim_51a"
+        },
+        {
+          "en": "Zevachim 51b",
+          "he": "זבחים נ״א ב",
+          "url": "https://www.sefaria.org/Zevachim_51b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-52": {
+      "en": {
+        "discuss": "Why does “the altar of burnt offering” teach the upper surface of the base?",
+        "question": "Is pouring the remaining blood on the base an essential part of the offering, or only a mitzva whose omission does not disqualify?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 52. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ״מזבח העולה״ מלמד על שיפולו של יסוד?",
+        "question": "האם שפיכת השירים על היסוד היא חלק מעכב בקרבן, או רק מצוה שאין חסרונה פוסל?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים נ״ב. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "1b4e2e31fc4fda90e94964d556462369e62bd0f757d5aa51e292796f16263398",
+      "sources": [
+        {
+          "en": "Zevachim 52a",
+          "he": "זבחים נ״ב א",
+          "url": "https://www.sefaria.org/Zevachim_52a"
+        },
+        {
+          "en": "Zevachim 52b",
+          "he": "זבחים נ״ב ב",
+          "url": "https://www.sefaria.org/Zevachim_52b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-53": {
+      "en": {
+        "discuss": "Why did the Sages set midnight as the deadline for eating sin offerings?",
+        "question": "Where exactly on the altar is each kind of blood placed, and why did the altar lack a base at one of its corners?",
+        "reading": "Ben Yehoyada reads the Gemara’s phrase “because it was not in the portion of the one who tears” as a key to Benjamin’s role. Benjamin is called the “tearer” because his portion held the Holy of Holies, the “Talpiyot,” the hill toward which every mouth turns in prayer; his stone in the breastplate, yashpeh, hints at yesh peh, “there is a mouth.” Why should a strip of Judah’s land enter Benjamin’s? The tribal dividers were prophets who knew that Abraham had named the place “the Lord will see,” yir’eh, whose letters spell aryeh, the lion: the one likened to a lion, Judah, must have a share at the altar, where the heavenly fire crouched like a lion. Jacob hinted at this: “from the prey, my son, you have risen,” you prevailed over Benjamin who wished to absorb the strip. And why would righteous Benjamin long to take what was not his? He did not want it for himself; he hoped the Temple would be built higher, at Ein Etam within his own land, so that the altar would be far from Judah’s strip. For this longing he merited to become the host of the Divine Presence."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קבעו חכמים חצות כזמן אכילת החטאות?",
+        "question": "היכן בדיוק על המזבח ניתן כל סוג של דם, ומדוע חסר למזבח יסוד באחת מקרנותיו?",
+        "reading": "בן יהוידע קורא את לשון הגמרא ״לפי שלא היתה בחלקו של טורף״ כמפתח לתפקידו של בנימין. בנימין נקרא ״טורף״ משום שבחלקו היה בית קודש הקדשים, ״תלפיות״, תל שכל פיות פונים אליו בתפילה; ואבנו בחושן, ישפה, רומזת ״יש פה״. מדוע נכנסה רצועה מחלק יהודה בחלק בנימין? מחלקי הארץ היו נביאים, וידעו שאברהם קרא למקום ״ה׳ יראה״, ו״יראה״ בהפוך אתוון ״אריה״: מי שנמשל לאריה, יהודה, צריך שיהיה לו חלק במזבח, ששם אש של מעלה רבוצה כאריה. יעקב רמז לכך: ״מטרף בני עלית״, נצחת את בנימין שרצה לבלוע את הרצועה. ומדוע בנימין הצדיק השתוקק ליטול דבר שאינו שלו? לא רצה אותה לעצמו, אלא קיווה שבית המקדש ייבנה במקום גבוה, בעין עיטם שבחלקו, כך שהמזבח יהיה רחוק מרצועת יהודה. ובשכר השתוקקות זו זכה ונעשה אושפיזכן לשכינה."
+      },
+      "revision": "19e33cd002b8d1146428bec72fdfb839d1bc6faa6852c32bca5db2d2a70d8166",
+      "sources": [
+        {
+          "en": "Zevachim 53a",
+          "he": "זבחים נ״ג א",
+          "url": "https://www.sefaria.org/Zevachim_53a"
+        },
+        {
+          "en": "Zevachim 53b",
+          "he": "זבחים נ״ג ב",
+          "url": "https://www.sefaria.org/Zevachim_53b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-54": {
+      "en": {
+        "discuss": "How does the condition “airspace of Benjamin, land of Judah” resolve the objection?",
+        "question": "Where exactly did the altar lack a base, and how was the place of the Temple discovered from Scripture?",
+        "reading": "Ben Yehoyada first reads the doubled language “you shall arise and go up” as two ascents: from other lands to the Land of Israel, and from the Land to Jerusalem. He then asks why Doeg was jealous of this particular ruling, when David was always right in halakha. His answer: appointing a king and building the Temple were joint commandments on entering the Land. The place of the Temple had not been revealed to any prophet and had to be found in Scripture; Samuel and all the Sages could not find it, and David alone did. Like Pharaoh telling Joseph that since the interpretation was hidden from all the wise men of Egypt and revealed only to him, none is as wise as he, this proved that the kingship, bound up with the Temple, belonged to David. A second reason: the midrash reads “Benjamin is a wolf that tears” either as Saul seizing a kingship not his own, or, with Rabbi Pinḥas, as the altar seizing offerings. Once David placed the Temple in Jerusalem, the altar stood on Judah’s strip, not in Benjamin’s land, so the verse must refer to Saul’s kingship; when Saul lost it, its rightful owner would take it. Seeing this, Doeg sought to disqualify David through his descent from Ruth the Moabite."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד התנאי ״אויר בנימין וקרקע יהודה״ מיישב את הקושיה?",
+        "question": "היכן בדיוק חסר למזבח יסוד, וכיצד נתגלה מקום המקדש מן הכתובים?",
+        "reading": "בן יהוידע קורא תחילה את הלשון הכפולה ״וקמת ועלית״ כשתי עליות: משאר ארצות לארץ ישראל, ומארץ ישראל לירושלים. אחר כך הוא שואל מדוע נתקנא דואג דווקא בדבר זה, והלא דוד תמיד כיוון להלכה. תשובתו: מינוי מלך ובניין בית המקדש הן מצוות צמודות שנצטוו בכניסתם לארץ. מקום המקדש לא נאמר לנביא בפירוש והיה צריך להתברר מן הכתובים; שמואל וכל חכמי הדור לא השיגוהו, ודוד לבדו השיגו. כדברי פרעה ליוסף, שמאחר שהפתרון נתעלם מחכמי מצרים ונגלה רק לו אין נבון וחכם כמוהו, כך הוכח שהמלוכה, הצמודה לבניין המקדש, ראויה לדוד. טעם נוסף: המדרש דורש ״בנימין זאב יטרף״ או על שאול שחטף מלוכה שאינה שלו, או כרבי פנחס על המזבח החוטף את הקרבנות. משקבע דוד את המקדש בירושלים, עמד המזבח ברצועת יהודה ולא בחלק בנימין, ולכן הכתוב מוכרח לדבר במלכות שאול; ומשנטרד שאול ממנה, יבוא מי ששלו היא ויקחנה. דואג ראה זאת וביקש לפסול את דוד מצד יחוסו מרות המואביה."
+      },
+      "revision": "493ebc0c92cb1ce7f73b9772da400918e3e6acd43cffb30880eac7e338f0315d",
+      "sources": [
+        {
+          "en": "Zevachim 54a",
+          "he": "זבחים נ״ד א",
+          "url": "https://www.sefaria.org/Zevachim_54a"
+        },
+        {
+          "en": "Zevachim 54b",
+          "he": "זבחים נ״ד ב",
+          "url": "https://www.sefaria.org/Zevachim_54b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-55": {
+      "en": {
+        "discuss": "Why does Rava reject Rabba bar Rav Ḥanan’s juxtaposition?",
+        "question": "How do the Sages derive where offerings of different sanctity are slaughtered and eaten, and why must the doors of the Sanctuary be open?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 55. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבא דוחה את ההיקש של רבה בר רב חנן?",
+        "question": "כיצד לומדים חכמים היכן נשחטים ונאכלים קרבנות בדרגות קדושה שונות, ומדוע צריכים דלתות ההיכל להיות פתוחות?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים נ״ה. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "8e98c8498e44741200967eb8f99058a7a3535af12383eb622b1489a0132a1322",
+      "sources": [
+        {
+          "en": "Zevachim 55a",
+          "he": "זבחים נ״ה א",
+          "url": "https://www.sefaria.org/Zevachim_55a"
+        },
+        {
+          "en": "Zevachim 55b",
+          "he": "זבחים נ״ה ב",
+          "url": "https://www.sefaria.org/Zevachim_55b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-56": {
+      "en": {
+        "discuss": "What does the measurement of 187 by 135 cubits include and exclude?",
+        "question": "Where exactly do the boundaries of the sacred courtyard run in space and time?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 56. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה כוללת וממעטת מידת מאה שמונים ושבע על מאה שלשים וחמש?",
+        "question": "היכן בדיוק עוברים גבולות הקדושה של העזרה במקום ובזמן?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים נ״ו. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "4cfa1256320297e3dee6a909d66e4a634b54c7d30c55af27d9e816fff743e6ae",
+      "sources": [
+        {
+          "en": "Zevachim 56a",
+          "he": "זבחים נ״ו א",
+          "url": "https://www.sefaria.org/Zevachim_56a"
+        },
+        {
+          "en": "Zevachim 56b",
+          "he": "זבחים נ״ו ב",
+          "url": "https://www.sefaria.org/Zevachim_56b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-57": {
+      "en": {
+        "discuss": "Why do two or three verses that come as one not teach?",
+        "question": "Should the firstborn be compared to the peace offering or to the priestly gifts of sin and guilt offerings, and which verse decides?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 57. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שני כתובים או שלשה הבאים כאחד אין מלמדין?",
+        "question": "האם יש להשוות את הבכור לשלמים או למתנות הכהונה של חטאת ואשם, ואיזה פסוק מכריע?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים נ״ז. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "ee7a20ad184b71a7d76a77572acda1b19bfe7fe7ac33b29566c8a19b0dcf293f",
+      "sources": [
+        {
+          "en": "Zevachim 57a",
+          "he": "זבחים נ״ז א",
+          "url": "https://www.sefaria.org/Zevachim_57a"
+        },
+        {
+          "en": "Zevachim 57b",
+          "he": "זבחים נ״ז ב",
+          "url": "https://www.sefaria.org/Zevachim_57b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-58": {
+      "en": {
+        "discuss": "How does one verse support both Rabbi Yosei and Rabbi Yosei son of Rabbi Yehuda?",
+        "question": "Does the altar itself count as “north” for slaughtering the most sacred offerings, and what does that reveal about where it stood in the courtyard?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 58. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד פסוק אחד תומך גם ברבי יוסי וגם ברבי יוסי ברבי יהודה?",
+        "question": "האם המזבח עצמו נחשב ״צפון״ לשחיטת קדשי קדשים, ומה זה מגלה על מקומו בעזרה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים נ״ח. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "ac7d6e782ced0b52316e706afeaa19779d24fcc5f27e4337f2aa682afa8c97e8",
+      "sources": [
+        {
+          "en": "Zevachim 58a",
+          "he": "זבחים נ״ח א",
+          "url": "https://www.sefaria.org/Zevachim_58a"
+        },
+        {
+          "en": "Zevachim 58b",
+          "he": "זבחים נ״ח ב",
+          "url": "https://www.sefaria.org/Zevachim_58b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-59": {
+      "en": {
+        "discuss": "Why must the north be vacant, and how do Rabbi Yosei HaGelili and Rabbi Eliezer ben Yaakov differ?",
+        "question": "What makes an altar fit to receive offerings: its completeness, its location, or its size?",
+        "reading": "On the Gemara’s reading of “upon it” as “when it is whole and not when it is lacking,” Ben Yehoyada finds the number hidden in the word itself. He reads ʿalav as ʿal yod-vav, where ʿal means “adjacent to,” as in “and adjacent to him the tribe of Manasseh.” The letters adjacent to yod and vav are kaf and zayin, whose value is twenty-seven. In the days of Solomon the altar measured twenty-eight by twenty-eight including the cubit of the base, so that apart from the base it was twenty-seven. “Upon it” therefore means upon the altar when it is whole in its twenty-seven full cubits, and not when it is lacking."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הצפון צריך להיות פנוי, ובמה נבדלים רבי יוסי הגלילי ורבי אליעזר בן יעקב?",
+        "question": "מה עושה מזבח ראוי לקבל קרבנות: שלמותו, מקומו או גודלו?",
+        "reading": "על דרשת הגמרא ״עליו״, כשהוא שלם ולא כשהוא חסר, בן יהוידע מוצא את המספר הטמון במילה עצמה. הוא קורא ״עליו״ כ״על יו״, ו״על״ פירושו סמוך, כמו ״ועליו מטה מנשה״. האותיות הסמוכות ליו״ד ולוי״ו הן כ״ף וזי״ן, שמניינן עשרים ושבע. בימי שלמה המלך היה המזבח עשרים ושמונה על עשרים ושמונה עם אמת היסוד, נמצא מלבד היסוד עשרים ושבע. ״עליו״ פירושו אפוא על המזבח כשהוא שלם בעשרים ושבע אמות שלמות, ולא כשהוא חסר."
+      },
+      "revision": "3d66d4ac499809a78cf5edacbe4ae994d1ebc77e53a1bc658903e33733bb3d68",
+      "sources": [
+        {
+          "en": "Zevachim 59a",
+          "he": "זבחים נ״ט א",
+          "url": "https://www.sefaria.org/Zevachim_59a"
+        },
+        {
+          "en": "Zevachim 59b",
+          "he": "זבחים נ״ט ב",
+          "url": "https://www.sefaria.org/Zevachim_59b"
+        }
+      ]
+    },
     "cycle-15-zevachim-6": {
       "en": {
         "discuss": "Why does the rule that two heirs cannot substitute not prove whether heirs own the offering?",
@@ -66705,6 +67344,266 @@
           "en": "Zevachim 6b",
           "he": "זבחים ו׳ ב",
           "url": "https://www.sefaria.org/Zevachim_6b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-60": {
+      "en": {
+        "discuss": "How do Rabbi Yehuda and Rabbi Yosei each explain “sanctified” and “too small”?",
+        "question": "Does the sanctity of the altar and the Temple persist when the altar is damaged or the Temple destroyed?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 60. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מסבירים רבי יהודה ורבי יוסי ״קדש״ ו״קטן מהכיל״?",
+        "question": "האם קדושת המזבח והמקדש נמשכת כאשר המזבח נפגם או המקדש חרב?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ס׳. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "2c1a52df3df92750e72788cd4c5dd6c19457f7438700c6ddfe5fe775a99c19e6",
+      "sources": [
+        {
+          "en": "Zevachim 60a",
+          "he": "זבחים ס׳ א",
+          "url": "https://www.sefaria.org/Zevachim_60a"
+        },
+        {
+          "en": "Zevachim 60b",
+          "he": "זבחים ס׳ ב",
+          "url": "https://www.sefaria.org/Zevachim_60b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-61": {
+      "en": {
+        "discuss": "How does “then the Tent of Meeting shall travel” preserve the sanctity of offerings during the journeys?",
+        "question": "What remains of the altar’s sanctity when the Tabernacle travels or the Temple changes, and what did the heavenly fire contribute?",
+        "reading": "On the answer that in the First Temple “the heavenly fire assisted them,” Ben Yehoyada notes that the altar of the First Temple, twenty-eight by twenty-eight cubits, was sufficient for the multitudes only because the fire from heaven helped consume the offerings. He reads in this the verse “Your right hand, O Lord, glorious in power,” ba-koaḥ: koaḥ, כ״ח, is twenty-eight, so that when the altar measured twenty-eight cubits, God’s right hand was glorious in its power. In his commentary on Yoma 21a he adds that when the Gemara here says Manasseh removed the fire, it does not mean the fire itself vanished; rather its active power was withdrawn, as Yoma says of the Second Temple: the fire was present, but it did not assist."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד ״ונסע אהל מועד״ שומר על קדושת הקדשים בשעת המסעות?",
+        "question": "מה נשאר מקדושת המזבח כשהמשכן נוסע או כשהמקדש משתנה, ומה תרמה אש השמים?",
+        "reading": "על התשובה שבבית ראשון ״אש של שמים מסייעתם״, בן יהוידע מציין שהמזבח בבית ראשון, עשרים ושמונה על עשרים ושמונה, הספיק להמונים רק מפני שאש השמים סייעה לאכול את הקרבנות. בזה הוא מבאר ״ימינך ה׳ נאדרי בכח״: ״כח״ הוא עשרים ושמונה, כלומר בזמן שהיה המזבח כ״ח אמה, ימינך ה׳ נאדרי. ובפירושו ליומא כ״א א הוא מוסיף שמה שנאמר כאן שמנשה סילק את האש, אין הכוונה שנסתלק גוף האש, אלא נסתלק כח הפעולה שלה, כדאמרינן שם בבית שני: מהוה הוו, סיועי הוא דלא מסייעא."
+      },
+      "revision": "4389e3ae44575583d0470e1363706ba0616ed9f58b8413bcc97f8d0fa9cf5a88",
+      "sources": [
+        {
+          "en": "Zevachim 61a",
+          "he": "זבחים ס״א א",
+          "url": "https://www.sefaria.org/Zevachim_61a"
+        },
+        {
+          "en": "Zevachim 61b",
+          "he": "זבחים ס״א ב",
+          "url": "https://www.sefaria.org/Zevachim_61b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-62": {
+      "en": {
+        "discuss": "How did the exiles know the altar’s size and its place?",
+        "question": "How did the returning exiles rebuild the altar without the original, and which of its features are essential?",
+        "reading": "When Rabbi Tarfon said “Abraham took another wife, named Yoḥani,” his sister’s sons replied “Keturah is written,” and he called them “children of Keturah.” Ben Yehoyada asks what their fault was, since Keturah is indeed written. Following Rashi’s reading of it as a rebuke, he explains with a parable of one who mocked a yawning man, “I feared you would swallow me,” and was told, “I am a Jew; I do not swallow pork.” Rabbi Tarfon was not reading the verse but citing a tradition; they treated him as one who misread Scripture, so he answered their slight in kind. Ben Yehoyada then offers a reading in praise: the Sages say Keturah is Hagar, so called because her deeds were fragrant as incense, ketoret, after her strength was sweetened. Keturah is thus an epithet of praise, not her proper name, and the nephews understood that “Yoḥani,” from ḥen, grace, was another such epithet. Seeing that they grasped his intent, he called them “children of Keturah” in praise: children of my sister, bound to me, for sons resemble their mother’s brothers."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד ידעו עולי הגולה את מידת המזבח ואת מקומו?",
+        "question": "כיצד בנו עולי הגולה את המזבח מחדש בלא המקור, ואילו מתכונותיו מעכבות?",
+        "reading": "כשאמר רבי טרפון ״ויוסף אברהם ויקח אשה ושמה יוחני״, אמרו לו בני אחותו ״קטורה כתיב״, וקרא עליהם ״בני קטורה״. בן יהוידע שואל מה פשעו, והרי באמת ״קטורה״ כתיב. לפי פירוש רש״י שזה לגנאי, הוא מבאר במשל אדם שגיהק ולא הניח ידו על פיו, וחברו גינהו ״יראתי פן תבלעני״, והשיב לו ״יהודי אני ואסור לי לבלוע בשר חזיר״. רבי טרפון לא קרא בכתוב אלא מסר קבלה; הם חשבוהו כמי שטעה בקריאת התורה, ולכן השיב להם כמעין גנותם. אחר כך הוא מציע פירוש לשבח: רבותינו אמרו קטורה זו הגר, ונקראת כך שנאים מעשיה כקטורת לאחר שנתמתקה הגבורה שלה. ״קטורה״ הוא אפוא כינוי של שבח ולא שם העצם, ובני אחותו הבינו ש״יוחני״, לשון חן, הוא כינוי שבח נוסף. כיון שראה שכיוונו לדעתו, קרא עליהם ״בני קטורה״ לשבח: בני אחותי הקשורה בי, שרוב בנים דומין לאחי האם."
+      },
+      "revision": "f52739a1a8a077e587075266b6378cad147b4a0f3befb79715c275e51228968e",
+      "sources": [
+        {
+          "en": "Zevachim 62a",
+          "he": "זבחים ס״ב א",
+          "url": "https://www.sefaria.org/Zevachim_62a"
+        },
+        {
+          "en": "Zevachim 62b",
+          "he": "זבחים ס״ב ב",
+          "url": "https://www.sefaria.org/Zevachim_62b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-63": {
+      "en": {
+        "discuss": "Why does “from there” render the entire courtyard valid for the handful?",
+        "question": "Why may some rites be done anywhere in the courtyard or even in the Sanctuary, while others are tied to a particular corner of the altar?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 63. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ״משם״ מכשיר את כל העזרה לקמיצה?",
+        "question": "מדוע עבודות אחדות כשרות בכל מקום בעזרה ואף בהיכל, ואחרות קשורות לקרן מסוימת של המזבח?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ס״ג. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "3483f942731b5962b34ac77d3485d686d0f2bee75684dba4a939522276c42893",
+      "sources": [
+        {
+          "en": "Zevachim 63a",
+          "he": "זבחים ס״ג א",
+          "url": "https://www.sefaria.org/Zevachim_63a"
+        },
+        {
+          "en": "Zevachim 63b",
+          "he": "זבחים ס״ג ב",
+          "url": "https://www.sefaria.org/Zevachim_63b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-64": {
+      "en": {
+        "discuss": "What are the three rites below and the three above at the southwest corner?",
+        "question": "Why are the bird offerings performed at particular places and in such a precise manner?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 64. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהן שלוש העבודות שלמטה ושלוש שלמעלה בקרן מערבית דרומית?",
+        "question": "מדוע קרבנות העוף נעשים במקומות מסוימים ובאופן מדויק כל כך?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ס״ד. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "c80212b1cf24b00225e8bcf9d9c4c700d32693fd36bfa34bd6c5028e97f85034",
+      "sources": [
+        {
+          "en": "Zevachim 64a",
+          "he": "זבחים ס״ד א",
+          "url": "https://www.sefaria.org/Zevachim_64a"
+        },
+        {
+          "en": "Zevachim 64b",
+          "he": "זבחים ס״ד ב",
+          "url": "https://www.sefaria.org/Zevachim_64b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-65": {
+      "en": {
+        "discuss": "What is Rabbi Yehuda’s principle for mixed intentions of time and place?",
+        "question": "How does each word of the verses on the bird burnt offering shape its rite, and why must the bird sin offering not be severed?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 65. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהו כלל רבי יהודה במחשבות מעורבות של זמן ומקום?",
+        "question": "כיצד כל מילה בפסוקי עולת העוף מעצבת את עבודתה, ומדוע אסור להבדיל את חטאת העוף?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ס״ה. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "bb27a9cf352e3f771bd422b135c2aa4047e0f3cf4f4367c876a4e3c226613e46",
+      "sources": [
+        {
+          "en": "Zevachim 65a",
+          "he": "זבחים ס״ה א",
+          "url": "https://www.sefaria.org/Zevachim_65a"
+        },
+        {
+          "en": "Zevachim 65b",
+          "he": "זבחים ס״ה ב",
+          "url": "https://www.sefaria.org/Zevachim_65b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-66": {
+      "en": {
+        "discuss": "How does Rabbi Elazar son of Rabbi Shimon read “he shall not sever,” and why is the pit different?",
+        "question": "What happens when a bird offering is performed in the place, manner or intention of the other kind of bird offering?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 66. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבי אלעזר ברבי שמעון קורא ״לא יבדיל״, ומדוע בור שונה?",
+        "question": "מה קורה כשקרבן עוף נעשה במקום, במעשה או בכוונה של סוג העוף האחר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ס״ו. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "597846164ecf0db4bb0bcc60885e2507d3169eb08cbfa53bd15bbb191dd98f00",
+      "sources": [
+        {
+          "en": "Zevachim 66a",
+          "he": "זבחים ס״ו א",
+          "url": "https://www.sefaria.org/Zevachim_66a"
+        },
+        {
+          "en": "Zevachim 66b",
+          "he": "זבחים ס״ו ב",
+          "url": "https://www.sefaria.org/Zevachim_66b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-67": {
+      "en": {
+        "discuss": "How does each of Rabbi Yehoshua’s answers add another dimension of change?",
+        "question": "Can a bird burnt offering, offered below as a sin offering, actually turn into a sin offering, and what does this mean for misuse?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 67. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד כל תשובה של רבי יהושע מוסיפה ממד שינוי נוסף?",
+        "question": "האם עולת העוף שנעשתה למטה כמעשה חטאת יכולה להיהפך בפועל לחטאת, ומה משמעות הדבר למעילה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ס״ז. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "e5a5411e7f5fb4bdec6ea7d1e0231fdadd1277ca1965aefd0a313fa3a0a790d2",
+      "sources": [
+        {
+          "en": "Zevachim 67a",
+          "he": "זבחים ס״ז א",
+          "url": "https://www.sefaria.org/Zevachim_67a"
+        },
+        {
+          "en": "Zevachim 67b",
+          "he": "זבחים ס״ז ב",
+          "url": "https://www.sefaria.org/Zevachim_67b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-68": {
+      "en": {
+        "discuss": "How do the cases from Kinnim limit Rabbi Yehoshua’s transformation of the burnt offering?",
+        "question": "When does a flawed pinching still count as a sacred act that prevents the bird from becoming a carcass?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 68. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מקרי קינים מגבילים את היפוך העולה של רבי יהושע?",
+        "question": "מתי מליקה פגומה עדיין נחשבת למעשה קדוש המונע מן העוף להיעשות נבלה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ס״ח. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "051b4c63d5bf2defb332f7d58d907448b396f4473f4902d3ea2af38987d2163a",
+      "sources": [
+        {
+          "en": "Zevachim 68a",
+          "he": "זבחים ס״ח א",
+          "url": "https://www.sefaria.org/Zevachim_68a"
+        },
+        {
+          "en": "Zevachim 68b",
+          "he": "זבחים ס״ח ב",
+          "url": "https://www.sefaria.org/Zevachim_68b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-69": {
+      "en": {
+        "discuss": "Why does a non-priest’s handful come down from the altar while his pinching does not?",
+        "question": "What makes a pinching or a slaughter able to save a bird from the impurity of a carcass?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 69. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קמיצת זר יורדת מן המזבח ואילו מליקתו אינה יורדת?",
+        "question": "מה עושה מליקה או שחיטה מסוגלת להציל עוף מטומאת נבלה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ס״ט. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "1a729811f8993527fa4d67d44e8fb7a709bbdd75c80923e480d872f8ef0ba441",
+      "sources": [
+        {
+          "en": "Zevachim 69a",
+          "he": "זבחים ס״ט א",
+          "url": "https://www.sefaria.org/Zevachim_69a"
+        },
+        {
+          "en": "Zevachim 69b",
+          "he": "זבחים ס״ט ב",
+          "url": "https://www.sefaria.org/Zevachim_69b"
         }
       ]
     },
@@ -66734,6 +67633,266 @@
         }
       ]
     },
+    "cycle-15-zevachim-70": {
+      "en": {
+        "discuss": "How does Rava explain the necessity of both “carcass” and “tereifa” in the verse of fat?",
+        "question": "How does each word in the verses on carcass, tereifa and fat find its own role?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 70. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבא מסביר את הצורך גם ב״נבלה״ וגם ב״טרפה״ בפסוק החלב?",
+        "question": "כיצד כל מילה בפסוקי נבלה, טרפה וחלב מוצאת את תפקידה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ע׳. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "aa14ae23068f3d7b979ac8eba9f82b07fd22b8a05244fe994e1949f7d5113ccf",
+      "sources": [
+        {
+          "en": "Zevachim 70a",
+          "he": "זבחים ע׳ א",
+          "url": "https://www.sefaria.org/Zevachim_70a"
+        },
+        {
+          "en": "Zevachim 70b",
+          "he": "זבחים ע׳ ב",
+          "url": "https://www.sefaria.org/Zevachim_70b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-71": {
+      "en": {
+        "discuss": "Why can mixtures with animals forbidden only for the altar be remedied, while those with sin offerings left to die cannot?",
+        "question": "What can be done when a consecrated animal becomes indistinguishable among animals that may not be offered?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 71. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לתערובות עם בהמות האסורות רק למזבח יש תקנה, ולתערובות עם חטאות המתות אין?",
+        "question": "מה ניתן לעשות כאשר בהמה מוקדשת אינה ניתנת עוד להבחנה בין בהמות שאסור להקריבן?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ע״א. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "1af61fd700e7663bbc6696ddd2cef2133a667ba4ad7250656ea38f9da6058fca",
+      "sources": [
+        {
+          "en": "Zevachim 71a",
+          "he": "זבחים ע״א א",
+          "url": "https://www.sefaria.org/Zevachim_71a"
+        },
+        {
+          "en": "Zevachim 71b",
+          "he": "זבחים ע״א ב",
+          "url": "https://www.sefaria.org/Zevachim_71b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-72": {
+      "en": {
+        "discuss": "Why are both the mishnah on offerings and the mishnah on libation wine needed?",
+        "question": "Why does a single forbidden animal forbid an entire mixture instead of being nullified by the majority?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 72. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נדרשות גם משנת הזבחים וגם משנת יין נסך?",
+        "question": "מדוע בהמה אסורה אחת אוסרת את כל התערובת במקום להתבטל ברוב?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ע״ב. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "f7195971a15b0977c0972197271c4037669f5fee415b7faf3ad6f6e3dbae64e7",
+      "sources": [
+        {
+          "en": "Zevachim 72a",
+          "he": "זבחים ע״ב א",
+          "url": "https://www.sefaria.org/Zevachim_72a"
+        },
+        {
+          "en": "Zevachim 72b",
+          "he": "זבחים ע״ב ב",
+          "url": "https://www.sefaria.org/Zevachim_72b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-73": {
+      "en": {
+        "discuss": "How does the litra of dried figs explain the strictness of our mishnah?",
+        "question": "Why can one not simply take one animal from the mixture and offer it, assuming it comes from the permitted majority?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 73. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד ליטרא קציעות מסביר את חומרת משנתנו?",
+        "question": "מדוע אי אפשר פשוט ליטול בהמה אחת מן התערובת ולהקריבה, בהנחה שהיא מן הרוב המותר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ע״ג. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "fbc709df4de81b8bb8228be8a72923b018f54663736ae32e69e5001752d8ca31",
+      "sources": [
+        {
+          "en": "Zevachim 73a",
+          "he": "זבחים ע״ג א",
+          "url": "https://www.sefaria.org/Zevachim_73a"
+        },
+        {
+          "en": "Zevachim 73b",
+          "he": "זבחים ע״ג ב",
+          "url": "https://www.sefaria.org/Zevachim_73b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-74": {
+      "en": {
+        "discuss": "Why does Rav permit the remaining rings when one falls into the sea?",
+        "question": "When one item of a forbidden mixture is lost, may we assume it was the forbidden one?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 74. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רב מתיר את הטבעות הנותרות כשאחת נפלה לים?",
+        "question": "כאשר פריט אחד מתערובת אסורה אבד, האם מותר להניח שהוא האסור?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ע״ד. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "04439a672ffbd5ef7888f5dc61936a466208c063551cf5cc31e5f7d8cec275b9",
+      "sources": [
+        {
+          "en": "Zevachim 74a",
+          "he": "זבחים ע״ד א",
+          "url": "https://www.sefaria.org/Zevachim_74a"
+        },
+        {
+          "en": "Zevachim 74b",
+          "he": "זבחים ע״ד ב",
+          "url": "https://www.sefaria.org/Zevachim_74b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-75": {
+      "en": {
+        "discuss": "How does Rava’s reading of the baraita protect Rav Yosef’s view?",
+        "question": "When offerings of different strictness are mixed, may one treat them all by the stricter rule, even if that shortens the time for eating?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 75. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד קריאת רבא בברייתא מגינה על שיטת רב יוסף?",
+        "question": "כאשר נתערבו קרבנות בדרגות חומרה שונות, האם מותר לנהוג בכולם כחמור שבהם, אף אם הדבר מקצר את זמן האכילה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ע״ה. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "4b6aa7cfc552efdc732c8f55860e1325a327806fef98429d18773da607b652e0",
+      "sources": [
+        {
+          "en": "Zevachim 75a",
+          "he": "זבחים ע״ה א",
+          "url": "https://www.sefaria.org/Zevachim_75a"
+        },
+        {
+          "en": "Zevachim 75b",
+          "he": "זבחים ע״ה ב",
+          "url": "https://www.sefaria.org/Zevachim_75b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-76": {
+      "en": {
+        "discuss": "Why is teruma of spices not a refutation of Rava?",
+        "question": "Does Rabbi Shimon permit bringing sacred items to unfitness ab initio, or only after the fact?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 76. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע תרומת תבלין אינה סותרת את רבא?",
+        "question": "האם רבי שמעון מתיר להביא קדשים לבית הפסול לכתחילה, או רק בדיעבד?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ע״ו. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "dd4e73c4860119fab29634430df8a9af816a75d2a2054e49ce079af7318efc27",
+      "sources": [
+        {
+          "en": "Zevachim 76a",
+          "he": "זבחים ע״ו א",
+          "url": "https://www.sefaria.org/Zevachim_76a"
+        },
+        {
+          "en": "Zevachim 76b",
+          "he": "זבחים ע״ו ב",
+          "url": "https://www.sefaria.org/Zevachim_76b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-77": {
+      "en": {
+        "discuss": "Why does Ravina reject the suggestion of a provisional guilt offering?",
+        "question": "May flesh that is not fit for the altar be burned on it as if it were wood, to save the fit limbs mixed with it?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 77. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבינא דוחה את ההצעה של אשם תלוי?",
+        "question": "האם מותר להקטיר על המזבח בשר שאינו ראוי לו כאילו היה עצים, כדי להציל את האברים הכשרים המעורבים בו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ע״ז. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "50fc2a9c88391ff14cce5259b6cbefa712bc17749bbf32f35820f50d887b49c0",
+      "sources": [
+        {
+          "en": "Zevachim 77a",
+          "he": "זבחים ע״ז א",
+          "url": "https://www.sefaria.org/Zevachim_77a"
+        },
+        {
+          "en": "Zevachim 77b",
+          "he": "זבחים ע״ז ב",
+          "url": "https://www.sefaria.org/Zevachim_77b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-78": {
+      "en": {
+        "discuss": "Why does blood falling into water differ from water falling into blood?",
+        "question": "By what standard is a mixture judged: by the order of falling, by flavor, by majority, or by appearance?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 78. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דם שנפל למים שונה ממים שנפלו לדם?",
+        "question": "באיזה קנה מידה נשפטת תערובת: לפי סדר הנפילה, לפי הטעם, לפי הרוב או לפי המראה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ע״ח. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "f3e31e49dba8e2b017344efb302d0413ee89ae9118d15b342d5296e6a5c1163b",
+      "sources": [
+        {
+          "en": "Zevachim 78a",
+          "he": "זבחים ע״ח א",
+          "url": "https://www.sefaria.org/Zevachim_78a"
+        },
+        {
+          "en": "Zevachim 78b",
+          "he": "זבחים ע״ח ב",
+          "url": "https://www.sefaria.org/Zevachim_78b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-79": {
+      "en": {
+        "discuss": "How does Abaye resolve the contradiction in Rabbi Yehuda’s view?",
+        "question": "Can different prohibitions or different mitzvot cancel one another out when combined?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 79. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד אביי מיישב את הסתירה בשיטת רבי יהודה?",
+        "question": "האם איסורים שונים או מצוות שונות יכולים לבטל זה את זה כשהם מעורבים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים ע״ט. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "51b8189785539a36110408ba689868df9b673a543861af112e2ac75321598451",
+      "sources": [
+        {
+          "en": "Zevachim 79a",
+          "he": "זבחים ע״ט א",
+          "url": "https://www.sefaria.org/Zevachim_79a"
+        },
+        {
+          "en": "Zevachim 79b",
+          "he": "זבחים ע״ט ב",
+          "url": "https://www.sefaria.org/Zevachim_79b"
+        }
+      ]
+    },
     "cycle-15-zevachim-8": {
       "en": {
         "discuss": "Why does the doubled wording “sin offering, his sin offering” prove too much according to Ravina?",
@@ -66760,6 +67919,266 @@
         }
       ]
     },
+    "cycle-15-zevachim-80": {
+      "en": {
+        "discuss": "Why does Rabbi Yehoshua consider “do not diminish” the lesser transgression?",
+        "question": "When blood needing one placement is mixed with blood needing four, is it better to risk adding or to risk diminishing?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 80. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי יהושע רואה ב״בל תגרע״ את העבירה הקלה?",
+        "question": "כאשר דם הטעון מתנה אחת נתערב בדם הטעון ארבע, האם עדיף להסתכן בהוספה או בגריעה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים פ׳. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "f3036bfddc42d170d05eaa13d2c97b436d75cb80b89e5d367f58f0e93bc8a8c1",
+      "sources": [
+        {
+          "en": "Zevachim 80a",
+          "he": "זבחים פ׳ א",
+          "url": "https://www.sefaria.org/Zevachim_80a"
+        },
+        {
+          "en": "Zevachim 80b",
+          "he": "זבחים פ׳ ב",
+          "url": "https://www.sefaria.org/Zevachim_80b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-81": {
+      "en": {
+        "discuss": "How does Rava distinguish between blended blood and separate cups?",
+        "question": "When different bloods are mixed, can one placement fulfill two different requirements at once?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 81. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבא מבחין בין דם בלול לכוסות נפרדות?",
+        "question": "כאשר דמים שונים נתערבו, האם מתנה אחת יכולה לקיים שתי דרישות שונות בבת אחת?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים פ״א. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "2e089769be62acc00a41f34afa3e93c400857bd11a963ce91c4d2ee1d1885fd9",
+      "sources": [
+        {
+          "en": "Zevachim 81a",
+          "he": "זבחים פ״א א",
+          "url": "https://www.sefaria.org/Zevachim_81a"
+        },
+        {
+          "en": "Zevachim 81b",
+          "he": "זבחים פ״א ב",
+          "url": "https://www.sefaria.org/Zevachim_81b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-82": {
+      "en": {
+        "discuss": "How does Shmuel’s parable of hot water support Rabbi Akiva, and why is it rejected?",
+        "question": "Which offerings are disqualified when their blood is brought into the Sanctuary, and does part of the blood affect the rest?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 82. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד משל החמין של שמואל תומך ברבי עקיבא, ומדוע נדחה?",
+        "question": "אילו קרבנות נפסלים כשדמם הוכנס להיכל, והאם חלק מן הדם משפיע על השאר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים פ״ב. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "33d834093b0a814ab32f7262b58ef690adb9178304f3dd3724f60968771a545b",
+      "sources": [
+        {
+          "en": "Zevachim 82a",
+          "he": "זבחים פ״ב א",
+          "url": "https://www.sefaria.org/Zevachim_82a"
+        },
+        {
+          "en": "Zevachim 82b",
+          "he": "זבחים פ״ב ב",
+          "url": "https://www.sefaria.org/Zevachim_82b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-83": {
+      "en": {
+        "discuss": "How do Rabbi Eliezer and Rabbi Shimon each derive “entered to atone”?",
+        "question": "Once a disqualified item has gone up on the altar, when must it stay there and when must it be taken down?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 83. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבי אליעזר ורבי שמעון לומדים כל אחד את ״נכנס לכפר״?",
+        "question": "משעלה דבר פסול על המזבח, מתי עליו להישאר שם ומתי יש להורידו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים פ״ג. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "d8a67cee1d749becdbb1c18f62496eb76336103e2c7c825b736cb1d14acc2ccf",
+      "sources": [
+        {
+          "en": "Zevachim 83a",
+          "he": "זבחים פ״ג א",
+          "url": "https://www.sefaria.org/Zevachim_83a"
+        },
+        {
+          "en": "Zevachim 83b",
+          "he": "זבחים פ״ג ב",
+          "url": "https://www.sefaria.org/Zevachim_83b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-84": {
+      "en": {
+        "discuss": "What novelty does Reish Lakish’s summary teach about libations brought the next day?",
+        "question": "Which flaws allow a disqualified offering to remain on the altar, and which require removing it?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 84. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "איזה חידוש מלמד סיכום ריש לקיש על נסכים הבאים למחר?",
+        "question": "אילו פגמים מתירים לקרבן פסול להישאר על המזבח, ואילו מחייבים להורידו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים פ״ד. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "d61ca24d975814b72cf2331ea0e9d0ce5ccfb328ea37884532cc22b94116cabf",
+      "sources": [
+        {
+          "en": "Zevachim 84a",
+          "he": "זבחים פ״ד א",
+          "url": "https://www.sefaria.org/Zevachim_84a"
+        },
+        {
+          "en": "Zevachim 84b",
+          "he": "זבחים פ״ד ב",
+          "url": "https://www.sefaria.org/Zevachim_84b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-85": {
+      "en": {
+        "discuss": "Why is Rabbi Yoḥanan’s ruling on night slaughter refuted?",
+        "question": "Once something has gone up on the altar, when has it become “the bread of the altar” that may not be removed?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 85. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נפרך פסק רבי יוחנן בשוחט בלילה?",
+        "question": "משעלה דבר על המזבח, מתי הוא נעשה ״לחמו של מזבח״ שאין להורידו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים פ״ה. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "331e0c8f79d019857a74569929fa6ce43eab888a3707e628c53d30bc7278b1fa",
+      "sources": [
+        {
+          "en": "Zevachim 85a",
+          "he": "זבחים פ״ה א",
+          "url": "https://www.sefaria.org/Zevachim_85a"
+        },
+        {
+          "en": "Zevachim 85b",
+          "he": "זבחים פ״ה ב",
+          "url": "https://www.sefaria.org/Zevachim_85b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-86": {
+      "en": {
+        "discuss": "How does Rabbi reconcile “the whole” with “the flesh and the blood”?",
+        "question": "When parts of a burnt offering separate or fall from the altar, must they be returned, and what changes at midnight?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 86. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבי מיישב בין ״את הכל״ לבין ״הבשר והדם״?",
+        "question": "כאשר חלקי עולה נפרדים או נופלים מעל המזבח, האם יש להחזירם, ומה משתנה בחצות?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים פ״ו. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "49d24eadfb5044c353cd1d3bd458d1e9fd44770c17d8dcb768fd3a6a972d1bc0",
+      "sources": [
+        {
+          "en": "Zevachim 86a",
+          "he": "זבחים פ״ו א",
+          "url": "https://www.sefaria.org/Zevachim_86a"
+        },
+        {
+          "en": "Zevachim 86b",
+          "he": "זבחים פ״ו ב",
+          "url": "https://www.sefaria.org/Zevachim_86b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-87": {
+      "en": {
+        "discuss": "How do Rabba and Rav Ḥisda differ, and why does the halakha follow Rav Yosef?",
+        "question": "When are limbs on the altar considered already consumed, and does the space above the altar share its sanctity?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 87. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה נחלקו רבה ורב חסדא, ומדוע הלכה כרב יוסף?",
+        "question": "מתי אברים שעל המזבח נחשבים כבר מעוכלים, והאם האויר שמעל המזבח שותף לקדושתו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים פ״ז. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "cbc88177dabd48da72a9e5c51c8b27d88dc52c3775c7ab15849481abccf5c689",
+      "sources": [
+        {
+          "en": "Zevachim 87a",
+          "he": "זבחים פ״ז א",
+          "url": "https://www.sefaria.org/Zevachim_87a"
+        },
+        {
+          "en": "Zevachim 87b",
+          "he": "זבחים פ״ז ב",
+          "url": "https://www.sefaria.org/Zevachim_87b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-88": {
+      "en": {
+        "discuss": "Why do vessels for liquids not sanctify dry goods, and why are basins an exception?",
+        "question": "What gives the Temple’s vessels and garments their power to sanctify and to atone?",
+        "reading": "Ben Yehoyada reads each garment’s name as a hint of its atonement. Ketonet, the tunic, atones for bloodshed: the murderer damages the central line of the divine structure, which bears four Names whose combined value, 426, equals tokh, “the middle,” hinted in ketonet as ten tokh. Mikhnasayim, the trousers, are kenes mayim, “gather the water,” repairing seed wasted in forbidden relations. Avnet, the belt, is av ṭen: the body is called ṭen, a basket, and the heart is the father of its limbs, so the belt atones for thoughts of the heart. Ḥoshen, the breastplate, is naḥ shin: when judgment is done below, the accuser, hinted in shin, three hundred like yetzer, rests above. Efod is du af, a twofold anger, for idolatry is sinned both in deed and in thought. Me’il, the robe, is ‘al mi: the slanderer damages the mouth, the gate of understanding called mi. Tzitz, the frontplate, counts one thousand like the letter alef, whose shape appears in the face, the nose as vav and the eyes as two yods, so it atones for brazenness of face. On Yoma 67a he adds that the trousers atone for public immorality and the scapegoat for private sins, or that the garments save from death while the goat saves from suffering."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כלי הלח אינם מקדשים את היבש, ומדוע המזרקות יוצאים מן הכלל?",
+        "question": "מה מעניק לכלי המקדש ולבגדיו את כוחם לקדש ולכפר?",
+        "reading": "בן יהוידע קורא את שם כל בגד כרמז לכפרתו. כתונת מכפרת על שפיכות דמים: השופך דמים פוגם בקו האמצעי, ובו ארבעה שמות, אהי״ה הוי״ה שד״י אדנ״י, שמניינם תכ״ו כמניין ״תוך״, וזה נרמז ב״כתונת״, ״תן תוך״. ״מכנסים״ אותיות ״כנס מים״, לכנוס ולתקן את הזרע שהושלך בביאה אסורה. ״אבנט״ אותיות ״אב טן״: הגוף נקרא טן, והלב אב לכל האברים, ולכן האבנט מכפר על הרהור הלב. ״חושן״ הוא ״נח ש׳״: בעשיית הדין למטה נח השטן, הרמוז בש׳ כמניין יצ״ר, ואינו מקטרג למעלה. ״אפוד״ אותיות ״דו אף״, שבעבודה זרה יש שניים, מעשה ומחשבה. ״מעיל״ הוא ״על מי״: בעל לשון הרע פוגם בפה, ששם שערי בינה הנקראת ״מי״. ״ציץ״ עולה אלף כמספר האות אל״ף, שצורתה בפנים, החוטם כו״ו ושתי העינים כשני יודי״ן, ולכן הציץ מכפר על עזות פנים. ובפירושו ליומא ס״ז א הוא מוסיף שהמכנסים מכפרים על גילוי עריות בפרהסיא והשעיר על שבצנעא, או שבגדי כהונה מצילים מן המיתה והשעיר מן הייסורין."
+      },
+      "revision": "e09cb54f5af9de611a2a5292afaf4fc304974211310f69d6b6d66cb67ab54a12",
+      "sources": [
+        {
+          "en": "Zevachim 88a",
+          "he": "זבחים פ״ח א",
+          "url": "https://www.sefaria.org/Zevachim_88a"
+        },
+        {
+          "en": "Zevachim 88b",
+          "he": "זבחים פ״ח ב",
+          "url": "https://www.sefaria.org/Zevachim_88b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-89": {
+      "en": {
+        "discuss": "How do Rabbi Ile’a and Abaye derive that the more frequent comes first?",
+        "question": "When several offerings are brought together, which comes first, and why?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 89. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבי אילעא ואביי לומדים שהתדיר קודם?",
+        "question": "כאשר כמה קרבנות באים יחד, איזה קודם, ומדוע?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים פ״ט. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "4c8cb368a73092da81f4a4482ca5cd8c0ba50e48097ac096079a6fa027c9c10e",
+      "sources": [
+        {
+          "en": "Zevachim 89a",
+          "he": "זבחים פ״ט א",
+          "url": "https://www.sefaria.org/Zevachim_89a"
+        },
+        {
+          "en": "Zevachim 89b",
+          "he": "זבחים פ״ט ב",
+          "url": "https://www.sefaria.org/Zevachim_89b"
+        }
+      ]
+    },
     "cycle-15-zevachim-9": {
       "en": {
         "discuss": "What principle limits the categories into which a Paschal offering can be converted?",
@@ -66783,6 +68202,266 @@
           "en": "Zevachim 9b",
           "he": "זבחים ט׳ ב",
           "url": "https://www.sefaria.org/Zevachim_9b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-90": {
+      "en": {
+        "discuss": "Why does Rav Pappa limit the dispute of Rabbi Eliezer and Rabbi Akiva to portions still outside?",
+        "question": "How is precedence decided when the rules point in different directions?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 90. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רב פפא מגביל את מחלוקת רבי אליעזר ורבי עקיבא לאימורים שעדיין בחוץ?",
+        "question": "כיצד מכריעים בקדימה כשהכללים מצביעים לכיוונים שונים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים צ׳. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "0d3f3fdc14902c707cf50ac7361e69f939c854de70ea7ede5b1485a01789a643",
+      "sources": [
+        {
+          "en": "Zevachim 90a",
+          "he": "זבחים צ׳ א",
+          "url": "https://www.sefaria.org/Zevachim_90a"
+        },
+        {
+          "en": "Zevachim 90b",
+          "he": "זבחים צ׳ ב",
+          "url": "https://www.sefaria.org/Zevachim_90b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-91": {
+      "en": {
+        "discuss": "Why do the examples of additional offerings, kiddush and prayer fail to decide between frequent and sacred?",
+        "question": "When frequency and sanctity compete, which decides the order, and what if the order has already been broken?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 91. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דוגמאות המוספים, הקידוש והתפילה אינן מכריעות בין תדיר למקודש?",
+        "question": "כאשר תדירות וקדושה מתחרות, מה מכריע את הסדר, ומה אם הסדר כבר הופר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים צ״א. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "cab47f61bfc4298aed2d429c3ee36f6fd7cc9ecfe91e23c633b5264ba821bc1c",
+      "sources": [
+        {
+          "en": "Zevachim 91a",
+          "he": "זבחים צ״א א",
+          "url": "https://www.sefaria.org/Zevachim_91a"
+        },
+        {
+          "en": "Zevachim 91b",
+          "he": "זבחים צ״א ב",
+          "url": "https://www.sefaria.org/Zevachim_91b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-92": {
+      "en": {
+        "discuss": "Why is partial extinguishing of the altar’s fire not prohibited in Shmuel’s view?",
+        "question": "Which sin-offering blood obliges one to launder a spattered garment, and why?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 92. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כיבוי במקצת של אש המזבח אינו אסור לשיטת שמואל?",
+        "question": "איזה דם חטאת מחייב כיבוס בגד שנתז עליו, ומדוע?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים צ״ב. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "7186d37f2361894ba1b4b83269a81cf815254bfdd3ff16edd9e68ce08cf38159",
+      "sources": [
+        {
+          "en": "Zevachim 92a",
+          "he": "זבחים צ״ב א",
+          "url": "https://www.sefaria.org/Zevachim_92a"
+        },
+        {
+          "en": "Zevachim 92b",
+          "he": "זבחים צ״ב ב",
+          "url": "https://www.sefaria.org/Zevachim_92b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-93": {
+      "en": {
+        "discuss": "How do Rabba and Abaye explain Rabbi Akiva’s view on passing over impurity?",
+        "question": "What makes blood “fit for sprinkling” in the sense that obliges laundering?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 93. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבה ואביי מסבירים את שיטת רבי עקיבא בהעברה על גבי טומאה?",
+        "question": "מה עושה דם ל״ראוי להזאה״ במובן המחייב כיבוס?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים צ״ג. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "c99f9982213ee99ec26454d663de7d815ec473c25c9cdeca42de0a739550c1c0",
+      "sources": [
+        {
+          "en": "Zevachim 93a",
+          "he": "זבחים צ״ג א",
+          "url": "https://www.sefaria.org/Zevachim_93a"
+        },
+        {
+          "en": "Zevachim 93b",
+          "he": "זבחים צ״ג ב",
+          "url": "https://www.sefaria.org/Zevachim_93b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-94": {
+      "en": {
+        "discuss": "What practical differences separate Rabbi Yehuda’s and Rabbi Elazar’s criteria?",
+        "question": "What exactly is “laundering,” and why must it take place in the holy precinct?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 94. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "אילו נפקא מינות מפרידות בין הקריטריונים של רבי יהודה ורבי אלעזר?",
+        "question": "מהו בדיוק ״כיבוס״, ומדוע הוא חייב להיעשות במקום קדוש?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים צ״ד. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "42cdaa1343a4d6e429f000c1bfb65a6df0f1f886fc8597c28a33a6318471cf19",
+      "sources": [
+        {
+          "en": "Zevachim 94a",
+          "he": "זבחים צ״ד א",
+          "url": "https://www.sefaria.org/Zevachim_94a"
+        },
+        {
+          "en": "Zevachim 94b",
+          "he": "זבחים צ״ד ב",
+          "url": "https://www.sefaria.org/Zevachim_94b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-95": {
+      "en": {
+        "discuss": "Why may the High Priest’s robe not be torn, and how is it laundered?",
+        "question": "What does a vessel retain from what was cooked in it, and how is it removed?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 95. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין לקרוע את מעיל הכהן הגדול, וכיצד מכבסים אותו?",
+        "question": "מה שומר כלי ממה שבושל בו, וכיצד מסירים זאת?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים צ״ה. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "2d3f8e2b6b056644c52303fc9b88fdf6ab578a03ded1ad65a9522ac6bd037fae",
+      "sources": [
+        {
+          "en": "Zevachim 95a",
+          "he": "זבחים צ״ה א",
+          "url": "https://www.sefaria.org/Zevachim_95a"
+        },
+        {
+          "en": "Zevachim 95b",
+          "he": "זבחים צ״ה ב",
+          "url": "https://www.sefaria.org/Zevachim_95b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-96": {
+      "en": {
+        "discuss": "Why are Temple pots broken rather than refired?",
+        "question": "Must the whole vessel be purged when only part of it absorbed, and does the duty extend to lesser offerings and teruma?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 96. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קדירות המקדש נשברות ולא מוחזרות לכבשן?",
+        "question": "האם יש למרק את כל הכלי כשרק מקצתו בלע, והאם החובה חלה על קדשים קלים ועל תרומה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים צ״ו. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "8dc3db24f6462ee6ec8984a354ac5680bdd9d907ae0fb92d57a98873c13b0f55",
+      "sources": [
+        {
+          "en": "Zevachim 96a",
+          "he": "זבחים צ״ו א",
+          "url": "https://www.sefaria.org/Zevachim_96a"
+        },
+        {
+          "en": "Zevachim 96b",
+          "he": "זבחים צ״ו ב",
+          "url": "https://www.sefaria.org/Zevachim_96b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-97": {
+      "en": {
+        "discuss": "Why does Rabbi Tarfon treat the whole festival as one morning, and how is his rule limited?",
+        "question": "How does sanctity pass from one food or vessel to another, and when must its traces be removed?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 97. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי טרפון רואה את כל הרגל כבוקר אחד, וכיצד מוגבל דינו?",
+        "question": "כיצד עוברת קדושה ממאכל או מכלי לאחר, ומתי יש להסיר את שרידיה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים צ״ז. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "6c65d2c37dc34302e58f1b3deaef1572ef8bf77015e8a3083853aff6ac476847",
+      "sources": [
+        {
+          "en": "Zevachim 97a",
+          "he": "זבחים צ״ז א",
+          "url": "https://www.sefaria.org/Zevachim_97a"
+        },
+        {
+          "en": "Zevachim 97b",
+          "he": "זבחים צ״ז ב",
+          "url": "https://www.sefaria.org/Zevachim_97b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-98": {
+      "en": {
+        "discuss": "What does “one derives the possible from the impossible” mean for the guilt offering?",
+        "question": "Which features of one offering are extended to all offerings, and which priests have a share in their meat?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 98. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה פירוש ״דנין אפשר משאי אפשר״ לגבי האשם?",
+        "question": "אילו תכונות של קרבן אחד מורחבות לכל הקרבנות, ואילו כהנים חולקים בבשרם?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים צ״ח. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "d285f445838dfbfc1af2d244cf55c49c98bfcac1bb780ea54de4d071af3dc451",
+      "sources": [
+        {
+          "en": "Zevachim 98a",
+          "he": "זבחים צ״ח א",
+          "url": "https://www.sefaria.org/Zevachim_98a"
+        },
+        {
+          "en": "Zevachim 98b",
+          "he": "זבחים צ״ח ב",
+          "url": "https://www.sefaria.org/Zevachim_98b"
+        }
+      ]
+    },
+    "cycle-15-zevachim-99": {
+      "en": {
+        "discuss": "Why does “shall eat it” mean “shall share it,” and why is the blemished priest included?",
+        "question": "Is a priest’s share in the meat based on fitness to perform the service or on fitness to eat?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Zevachim 99. His commentary on this tractate, as preserved in the Senlake edition, covers only 7b, 18b, 41b, 53b, 54b, 59a, 61b, 62b, 88b, 101a–102a, 113b, 115b–116b, 118b–119a."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ״יאכלנה״ פירושו ״יחלקנה״, ומדוע בעל מום מרובה?",
+        "question": "האם חלקו של הכהן בבשר תלוי בראויות לעבודה או בראויות לאכילה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין דברים על זבחים צ״ט. חיבורו על המסכת, כפי שנשתמר במהדורת סנלייק, עוסק רק בדפים ז׳ ע״ב, י״ח ע״ב, מ״א ע״ב, נ״ג ע״ב, נ״ד ע״ב, נ״ט ע״א, ס״א ע״ב, ס״ב ע״ב, פ״ח ע״ב, ק״א ע״א–ק״ב ע״א, קי״ג ע״ב, קט״ו ע״ב–קט״ז ע״ב, קי״ח ע״ב–קי״ט ע״א."
+      },
+      "revision": "e3e0259884a6c79fac73300ca09e6cc57decc61256aacf77b7a66a4e3dbc0a31",
+      "sources": [
+        {
+          "en": "Zevachim 99a",
+          "he": "זבחים צ״ט א",
+          "url": "https://www.sefaria.org/Zevachim_99a"
+        },
+        {
+          "en": "Zevachim 99b",
+          "he": "זבחים צ״ט ב",
+          "url": "https://www.sefaria.org/Zevachim_99b"
         }
       ]
     }
