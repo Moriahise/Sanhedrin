@@ -22,7 +22,6 @@
     "cycle-14-keritot-4": "2026-12-12",
     "cycle-14-keritot-5": "2026-12-12",
     "cycle-14-keritot-6": "2026-12-12",
-    "cycle-14-temurah-17": "2026-12-12",
     "cycle-14-temurah-18": "2026-12-12",
     "cycle-14-temurah-19": "2026-12-12",
     "cycle-14-temurah-20": "2026-12-12",
@@ -6779,6 +6778,32 @@
           "en": "Temurah 16b",
           "he": "תמורה ט״ז ב",
           "url": "https://www.sefaria.org/Temurah_16b"
+        }
+      ]
+    },
+    "cycle-14-temurah-17": {
+      "en": {
+        "discuss": "Why should an unintentional exchange take effect?",
+        "question": "Why is an unintentional exchange like an intentional one, why can some animals not be consecrated, and what is the status of offspring of offerings?",
+        "reading": "Rabbi Yose son of Rabbi Yehuda says the unintentional is like the intentional in exchange, from “it shall be holy.” Ḥizkiya explains one who thought exchanging is permitted; Reish Lakish and Rabbi Yoḥanan, one who meant to say a burnt offering and said peace offering, or black and white; Rabbi Yoḥanan, one who said “let this go out and that come in”; Rav Sheshet, one who intended to exchange willingly and did so unwillingly. Later authorities discuss a momentary distraction."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע תמורה בשוגג חלה?",
+        "question": "מדוע בתמורה שוגג כמזיד, מדוע בהמות מסוימות אינן קדושות, ומה דינם של ולדות קדשים?",
+        "reading": "רבי יוסי ברבי יהודה אומר עשה שוגג כמזיד בתמורה, מ\"יהיה קדש\". חזקיה מסביר כסבור שמותר להמיר; ריש לקיש ורבי יוחנן, כסבור לומר תמורת עולה ואמר תמורת שלמים, או שחור ולבן; רבי יוחנן, באומר תצא זו ותיכנס זו; רב ששת, באומר אמיר מדעתי והמיר שלא מדעתו. פוסקים מאוחרים דנים במי שהיסח דעתו לרגע."
+      },
+      "revision": "e210ff1ca552e1e617dfb9f7167c705264820b10e8e8405f8d04739f9be555b1",
+      "sources": [
+        {
+          "en": "Temurah 17a",
+          "he": "תמורה י״ז א",
+          "url": "https://www.sefaria.org/Temurah_17a"
+        },
+        {
+          "en": "Temurah 17b",
+          "he": "תמורה י״ז ב",
+          "url": "https://www.sefaria.org/Temurah_17b"
         }
       ]
     },
@@ -23437,6 +23462,266 @@
         }
       ]
     },
+    "cycle-15-chullin-100": {
+      "en": {
+        "discuss": "Why is a piece fit for guests too significant to be nullified?",
+        "question": "What makes a forbidden item too significant to be nullified, and can the prohibition of the nerve fall on an animal that is already forbidden?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 100 in the Senlake edition. The nearest dapim on which he comments are Chullin 95 and Chullin 101."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חתיכה הראויה להתכבד חשובה מכדי שתתבטל?",
+        "question": "מה עושה דבר אסור חשוב מכדי שיתבטל, והאם איסור גיד הנשה חל על בהמה שכבר אסורה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ק׳ במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין צ״ה וחולין ק״א."
+      },
+      "revision": "e65366311c8f46979f60813a2ece67696ca679ad3ef0dc65ed749b8d4f9f379c",
+      "sources": [
+        {
+          "en": "Chullin 100a",
+          "he": "חולין ק׳ א",
+          "url": "https://www.sefaria.org/Chullin_100a"
+        },
+        {
+          "en": "Chullin 100b",
+          "he": "חולין ק׳ ב",
+          "url": "https://www.sefaria.org/Chullin_100b"
+        }
+      ]
+    },
+    "cycle-15-chullin-101": {
+      "en": {
+        "discuss": "Why does Rabbi Shimon exempt entirely?",
+        "question": "When does a second prohibition take hold on food already forbidden, and when was the nerve itself first forbidden?",
+        "reading": "Ben Yehoyada asks why Rava proves the early use of \"children of Israel\" from Genesis 46:5 and not from the earlier Genesis 42:5. He answers that the name alone proves nothing, since Jacob bore both names and his sons may be called after either. But in 46:5 the wording is superfluous: the verse already opened with Jacob, so it could have said \"his sons carried him\". Instead it says \"the children of Israel carried Jacob their father\", naming Jacob at the start and end and Israel in the middle. This teaches that they already had the status of Israel, the very name tied to the nerve prohibition."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי שמעון פוטר לגמרי?",
+        "question": "מתי חל איסור שני על מאכל שכבר אסור, ומתי נאסר הגיד לראשונה?",
+        "reading": "בן יהוידע שואל מדוע הביא רבא ראיה מ\"וַיִּשְׂאוּ בְנֵי יִשְׂרָאֵל\" (בראשית מו, ה) ולא מהפסוק הקודם \"וַיָּבֹאוּ בְּנֵי יִשְׂרָאֵל לִשְׁבֹּר\" (בראשית מב, ה). ומשיב שמעצם הכינוי אין ראיה, שהרי יעקב נקרא בשני השמות ובניו נקראים פעמים בזה ופעמים בזה. אבל במו, ה הלשון יתירה: הפסוק פתח ביעקב, והיה לו לומר \"וישאו בניו אותו\", ולמה אמר \"בְנֵי יִשְׂרָאֵל אֶת יַעֲקֹב אֲבִיהֶם\"? בתחילתו ובסופו יעקב ובאמצעו ישראל — ללמד שבאותו זמן היה להם דין ישראל, השם שבו תלוי איסור גיד הנשה."
+      },
+      "revision": "30e019126594b98718293ce2770580b1f83aa7e4728733734da9844e0bdda1b5",
+      "sources": [
+        {
+          "en": "Chullin 101a",
+          "he": "חולין ק״א א",
+          "url": "https://www.sefaria.org/Chullin_101a"
+        },
+        {
+          "en": "Chullin 101b",
+          "he": "חולין ק״א ב",
+          "url": "https://www.sefaria.org/Chullin_101b"
+        }
+      ]
+    },
+    "cycle-15-chullin-102": {
+      "en": {
+        "discuss": "Why do the Rabbis tie the law of limbs to permitted flesh?",
+        "question": "To which creatures and to whom does the prohibition of a limb from the living apply, and what amount and intention make one liable?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 102 in the Senlake edition. The nearest dapim on which he comments are Chullin 101 and Chullin 105."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חכמים תולים את דין האבר בבשר המותר?",
+        "question": "על אילו בעלי חיים ועל מי חל איסור אבר מן החי, ואיזה שיעור ואיזו מחשבה מחייבים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ק״ב במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״א וחולין ק״ה."
+      },
+      "revision": "1167642fc6326fcf73b290f85437e4f656768258c3a966bfd65fb981da8a57fc",
+      "sources": [
+        {
+          "en": "Chullin 102a",
+          "he": "חולין ק״ב א",
+          "url": "https://www.sefaria.org/Chullin_102a"
+        },
+        {
+          "en": "Chullin 102b",
+          "he": "חולין ק״ב ב",
+          "url": "https://www.sefaria.org/Chullin_102b"
+        }
+      ]
+    },
+    "cycle-15-chullin-103": {
+      "en": {
+        "discuss": "Does a living animal stand to be cut into limbs?",
+        "question": "When several prohibitions meet in one bite, how many take hold, and does liability follow the throat or the stomach?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 103 in the Senlake edition. The nearest dapim on which he comments are Chullin 101 and Chullin 105."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם בהמה חיה עומדת לאברים?",
+        "question": "כשכמה איסורים נפגשים בנגיסה אחת — כמה מהם חלים, והאם החיוב הולך אחר בית הבליעה או אחר המעיים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ק״ג במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״א וחולין ק״ה."
+      },
+      "revision": "443f10987e547c7755ebb98a922222904f7ea2cf5a5fc034745d8aee73b0f747",
+      "sources": [
+        {
+          "en": "Chullin 103a",
+          "he": "חולין ק״ג א",
+          "url": "https://www.sefaria.org/Chullin_103a"
+        },
+        {
+          "en": "Chullin 103b",
+          "he": "חולין ק״ג ב",
+          "url": "https://www.sefaria.org/Chullin_103b"
+        }
+      ]
+    },
+    "cycle-15-chullin-104": {
+      "en": {
+        "discuss": "Why does Rabbi Akiva treat bird meat in milk as rabbinic?",
+        "question": "Is bird meat in milk forbidden by the Torah, and how far do the Sages fence off meat and cheese at the table?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 104 in the Senlake edition. The nearest dapim on which he comments are Chullin 101 and Chullin 105."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי עקיבא רואה בעוף בחלב איסור דרבנן?",
+        "question": "האם בשר עוף בחלב אסור מן התורה, ועד כמה גדרו חכמים בין בשר לגבינה על השולחן?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ק״ד במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״א וחולין ק״ה."
+      },
+      "revision": "348d4e6e61e052a5a76ffcfce2e946ca03570bdaaedb896a02d6c93711fbbbbd",
+      "sources": [
+        {
+          "en": "Chullin 104a",
+          "he": "חולין ק״ד א",
+          "url": "https://www.sefaria.org/Chullin_104a"
+        },
+        {
+          "en": "Chullin 104b",
+          "he": "חולין ק״ד ב",
+          "url": "https://www.sefaria.org/Chullin_104b"
+        }
+      ]
+    },
+    "cycle-15-chullin-105": {
+      "en": {
+        "discuss": "Why is meat between the teeth still considered meat?",
+        "question": "How long must one wait between meat and cheese, and what lies behind the customs of the table that the Sages preserved?",
+        "reading": "Ben Yehoyada sees Mar Ukva's phrase extended to Shmuel's patrols because guarding money is itself divine service: one who protects what God gave him honors the Giver, as Jacob risked himself for small jars. Daily patrols also keep workers from the temptation to steal. Homiletically, \"property\" means the soul's possessions of Torah and mitzvot: examining them daily repairs what is lacking, so the \"istera\" of soul-blood one would lose by fasting is found instead. On taking from the table while another drinks, he finds practical differences between the reasons: anger would not apply to a son or servant at the host's table, but the danger spirit applies to food in every case. The poverty angel's double \"woe\" mourns losing both the man and his household, and witchcraft has no power to harm those careful in the three things, though it may work for good."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בשר שבין השיניים עדיין נחשב בשר?",
+        "question": "כמה צריך להמתין בין בשר לגבינה, ומה עומד מאחורי מנהגי השולחן ששמרו חכמים?",
+        "reading": "בן יהוידע רואה בהרחבת \"חלא בר חמרא\" לסיור הנכסים של שמואל עבודת שמים: החס על ממונו מכבד את השם יתברך שנתן לו שפע, כיעקב שסיכן עצמו על פכים קטנים. סיור יומי גם מסיר מכשול מן האריסים שלא יגנבו. ברמז — \"נכסיו\" הם נכסי הנפש, תורה ומצוות: המפקח עליהם בכל יום ומשלים את החסר מוצא את \"האיסתרא\" — שיעור דם הנפש שהיה מתמעט בתענית. בנוטל מן השולחן כשחברו שותה הוא מוצא נפקא מינה בין הטעמים: כעס אינו שייך בבנו או עבדו הסמוך על שולחנו, אך רוח צרדא שייכת במאכל בכל גוונא. \"ווי ווי\" של שר העניות — על אבדן בעל הבית ובני ביתו גם יחד, ואין כשפים שולטים לרעה בנזהר בשלושה דברים, אף שיכולים לפעול לטובה."
+      },
+      "revision": "f946469369c4caee130007f88a038a0d0bcc8b10dc7c52c0c2d1f0997bacdb0e",
+      "sources": [
+        {
+          "en": "Chullin 105a",
+          "he": "חולין ק״ה א",
+          "url": "https://www.sefaria.org/Chullin_105a"
+        },
+        {
+          "en": "Chullin 105b",
+          "he": "חולין ק״ה ב",
+          "url": "https://www.sefaria.org/Chullin_105b"
+        }
+      ]
+    },
+    "cycle-15-chullin-106": {
+      "en": {
+        "discuss": "Why did the Sages tell such severe stories about washing?",
+        "question": "Why did the Sages institute handwashing before bread, and how far does the obligation reach in water, measure and time?",
+        "reading": "Ben Yehoyada reconciles Rav Dimi and Ravin: on final waters there was one incident, in which the host first divorced his wife and then, still enraged, killed her; on first waters there were two incidents, one with pig and one with carcass meat. He asks how a Jewish shopkeeper handled pig, answering that the shop belonged to a gentile, or, following Maharam Schiff and the Beit Yosef, that it was a time of persecution when Jews hid their identity. Then how did not washing reveal a gentile? Perhaps the customer had scratched himself and still refused to wash even for cleanliness; and the customer, who had whispered a week earlier that he was Jewish, assumed he was remembered. The mnemonic works because the letters of Dimi precede those of Ravin. Finally he questions what Rabbi Abba added: pig is stricter only if one prohibition falls on another; otherwise carcass meat, with its added positive command, is stricter, and the matter needs study."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סיפרו חכמים מעשים חמורים כאלה על נטילה?",
+        "question": "מדוע תיקנו חכמים נטילת ידיים לפני הפת, ועד היכן מגיעה החובה במים, בשיעור ובזמן?",
+        "reading": "בן יהוידע מיישב בין רב דימי לרבין: באחרונים מעשה אחד היה — תחילה גירשה ואחר כך לא שככה חמתו והרגה; בראשונים שני מעשים — פעם בשר חזיר ופעם בשר נבלה. והקשה איך עסק יהודי בבשר חזיר, ומשיב שהחנות של גוי היתה, או, כמהר\"ם שיף בשם מרן, שעת שמד היתה והיהודים מתנכרים. ואם כן מנא ידע שהוא גוי מפני שלא נטל? כגון שחיכך בבשרו ולא רצה ליטול אף משום נקיות; והיהודי, שלחש לו שבוע קודם שהוא יהודי, סבר שהכירו. הסימן מוכרח, שד\"י של דמי קודמים לר\"ן של רבין. ולבסוף מקשה מה חידש רבי אבא: בשר חזיר חמור רק למאן דאמר איסור חל על איסור; ואם לאו — נבלה חמורה יותר, שיש בה גם עשה, וצריך עיון."
+      },
+      "revision": "e98a0e2f1b454e337f810913ebdd799d70cd638a5f6a9280d9ca525bfbb9cf32",
+      "sources": [
+        {
+          "en": "Chullin 106a",
+          "he": "חולין ק״ו א",
+          "url": "https://www.sefaria.org/Chullin_106a"
+        },
+        {
+          "en": "Chullin 106b",
+          "he": "חולין ק״ו ב",
+          "url": "https://www.sefaria.org/Chullin_106b"
+        }
+      ]
+    },
+    "cycle-15-chullin-107": {
+      "en": {
+        "discuss": "Why must washing water come from human force?",
+        "question": "Which water, vessel and act make a valid washing, and who must wash when one person feeds another?",
+        "reading": "Ben Yehoyada asks why Shmuel's father did not protest the teacher's blow at once, but first asked why the boy had not washed. He answers that the father wished to test whether Shmuel knew the law or had simply treated washing lightly. Had the boy neglected it out of disregard, the blow would have been deserved even though by law one who feeds need not wash, since by his own understanding he was slighting the mitzva. Only once it was clear that Shmuel knew washing was unnecessary did the father rebuke the teacher."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מי הנטילה צריכים לבוא מכוח גברא?",
+        "question": "אילו מים, כלי ומעשה עושים נטילה כשרה, ומי צריך ליטול כשאחד מאכיל את חברו?",
+        "reading": "בן יהוידע שואל מדוע לא מחה אביו של שמואל מיד על ההכאה, אלא שאל תחילה \"אמאי לא משית\". ומשיב שרצה לבדוק אם ידע שמואל את הדין או זלזל בנטילת ידיים; שאילו זלזל — ראוי היה להכאה, אף שעל פי הדין המאכיל אינו צריך ליטול, שהרי לפי ידיעתו זלזל במצוה. רק משנתברר שידע שמואל שאין צורך בנטילה, אמר \"לא מסתייה דלא גמיר, מימחא נמי מחי\"."
+      },
+      "revision": "5b2d20633b25b2d537e67f8bbf852c9cf09e7168cffb1445f624b499845bb26f",
+      "sources": [
+        {
+          "en": "Chullin 107a",
+          "he": "חולין ק״ז א",
+          "url": "https://www.sefaria.org/Chullin_107a"
+        },
+        {
+          "en": "Chullin 107b",
+          "he": "חולין ק״ז ב",
+          "url": "https://www.sefaria.org/Chullin_107b"
+        }
+      ]
+    },
+    "cycle-15-chullin-108": {
+      "en": {
+        "discuss": "Is meat and milk a novelty or a model for all mixtures?",
+        "question": "When milk falls on meat in a pot, does it forbid only that piece or spread to the whole pot, and can the absorbed milk ever be undone?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 108 in the Senlake edition. The nearest dapim on which he comments are Chullin 107 and Chullin 109."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם בשר בחלב חידוש או דגם לכל התערובות?",
+        "question": "כשחלב נופל על בשר בקדירה — האם הוא אוסר רק את החתיכה או מתפשט לכל הקדירה, והאם אפשר לבטל את החלב הבלוע?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ק״ח במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ז וחולין ק״ט."
+      },
+      "revision": "b3c5f5ff790edf2c6c1784f53a99051c96dbf8a8e03d39191943103015f05248",
+      "sources": [
+        {
+          "en": "Chullin 108a",
+          "he": "חולין ק״ח א",
+          "url": "https://www.sefaria.org/Chullin_108a"
+        },
+        {
+          "en": "Chullin 108b",
+          "he": "חולין ק״ח ב",
+          "url": "https://www.sefaria.org/Chullin_108b"
+        }
+      ]
+    },
+    "cycle-15-chullin-109": {
+      "en": {
+        "discuss": "Why is the calf's stomach milk forbidden but not the udder's?",
+        "question": "Why is milk in the udder not treated as milk, and does every Torah prohibition leave a permitted counterpart?",
+        "reading": "Ben Yehoyada explains Yalta's choices. She does not count shaatnez permitted in tzitzit, since she lists only bodily pleasures that apply to men and women alike. The Midrash on Psalms adds the sciatic nerve permitted in birds, slaughter not required for fish, and a wife's sister after the wife's death; Yalta omits the nerve because it has no flavor, slaughter because it brings no pleasure, and the sister because she would not speak of her own death and her husband marrying her sister. She says \"I want to eat meat in milk\" rather than asking, so Rav Naḥman cannot answer with bird meat, which the Sages forbade. Rav Naḥman answers by deed, having the udder roasted with only a slight tear, so she would taste milk mixed with meat; following Rabbeinu Tam, a full tear and smearing are needed only for a pot with other meat."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חלב הקיבה אסור וחלב הכחל אינו אסור?",
+        "question": "מדוע חלב שבכחל אינו נחשב חלב, והאם לכל איסור שבתורה יש היתר דומה?",
+        "reading": "בן יהוידע מבאר את בחירותיה של ילתא. לא מנתה כלאים בציצית, שמנתה רק הנאות הגוף השייכות באנשים ובנשים. בילקוט תהלים מובאים גם גיד הנשה שהותר בעוף, שחיטה שלא נדרשה בדגים, ואחות אשה לאחר מיתה; ילתא השמיטה את הגיד שאין בו טעם, את השחיטה שאין בה הנאה, ואת האחות שלא רצתה לצייר את מיתתה ונישואי רב נחמן לאחותה. אמרה \"בעינא למיכל בשרא בחלבא\" ולא שאלה, כדי שלא ישיב לה בבשר עוף שאסרוהו חכמים. רב נחמן השיב במעשה, וצלו לה כחל בקריעה קצת, שתטעם חלב מעורב בבשר; כרבינו תם — קריעה שתי וערב וטיחה נדרשות רק לקדירה עם בשר."
+      },
+      "revision": "1ca92ac4c80c6b889a6d554cb69dca787ae805d9bfee7fc3232d268a6613f8a9",
+      "sources": [
+        {
+          "en": "Chullin 109a",
+          "he": "חולין ק״ט א",
+          "url": "https://www.sefaria.org/Chullin_109a"
+        },
+        {
+          "en": "Chullin 109b",
+          "he": "חולין ק״ט ב",
+          "url": "https://www.sefaria.org/Chullin_109b"
+        }
+      ]
+    },
     "cycle-15-chullin-11": {
       "en": {
         "discuss": "What distinguishes a majority “before us” from one that is not, and why does only the latter need a source?",
@@ -23460,6 +23745,266 @@
           "en": "Chullin 11b",
           "he": "חולין י״א ב",
           "url": "https://www.sefaria.org/Chullin_11b"
+        }
+      ]
+    },
+    "cycle-15-chullin-110": {
+      "en": {
+        "discuss": "Was Rav right to fence an open valley?",
+        "question": "When a local custom is stricter than the law, who is bound by it, and how should a traveler and a teacher act?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 110 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם צדק רב לגדור בקעה?",
+        "question": "כשמנהג מקום מחמיר מן הדין — מי מחויב בו, וכיצד ינהגו אורח ומורה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ק״י במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "d8ed1522df5748c9909732d32a5560be195f6953fa58eb539f6f5722560a456a",
+      "sources": [
+        {
+          "en": "Chullin 110a",
+          "he": "חולין ק״י א",
+          "url": "https://www.sefaria.org/Chullin_110a"
+        },
+        {
+          "en": "Chullin 110b",
+          "he": "חולין ק״י ב",
+          "url": "https://www.sefaria.org/Chullin_110b"
+        }
+      ]
+    },
+    "cycle-15-chullin-111": {
+      "en": {
+        "discuss": "Is blood absorbed less readily than fat?",
+        "question": "When does flavor pass from forbidden food into a vessel and onward, and when is that second-hand flavor too weak to forbid?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 111 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם דם נבלע פחות מחלב?",
+        "question": "מתי עובר טעם מן האיסור לכלי ומשם הלאה, ומתי הטעם שבא בעקיפין חלש מכדי לאסור?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קי״א במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "b92932408c1a65f40b5988462a091531e13e991d4dfff77f6b7b281aaf09a139",
+      "sources": [
+        {
+          "en": "Chullin 111a",
+          "he": "חולין קי״א א",
+          "url": "https://www.sefaria.org/Chullin_111a"
+        },
+        {
+          "en": "Chullin 111b",
+          "he": "חולין קי״א ב",
+          "url": "https://www.sefaria.org/Chullin_111b"
+        }
+      ]
+    },
+    "cycle-15-chullin-112": {
+      "en": {
+        "discuss": "Why does a radish absorb but a cucumber not?",
+        "question": "Which foods absorb forbidden flavor through sharpness, salting or roasting, and what makes a trace of milk or blood significant?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 112 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צנון בולע וקישות לא?",
+        "question": "אילו מאכלים בולעים טעם אסור דרך חריפות, מליחה או צלייה, ומה עושה עקבת חלב או דם משמעותית?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קי״ב במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "bf0755428f53f69845331029380e4cac0f154e8fa220a130d8c91d21c6cf7fdf",
+      "sources": [
+        {
+          "en": "Chullin 112a",
+          "he": "חולין קי״ב א",
+          "url": "https://www.sefaria.org/Chullin_112a"
+        },
+        {
+          "en": "Chullin 112b",
+          "he": "חולין קי״ב ב",
+          "url": "https://www.sefaria.org/Chullin_112b"
+        }
+      ]
+    },
+    "cycle-15-chullin-113": {
+      "en": {
+        "discuss": "Why must meat be rinsed both before and after salting?",
+        "question": "What exactly does the Torah's thrice-repeated \"kid in its mother's milk\" include and exclude, and how is blood properly drawn from meat?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 113 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יש להדיח בשר לפני המליחה ואחריה?",
+        "question": "מה בדיוק כולל ומוציא הכתוב \"גדי בחלב אמו\" שנאמר שלוש פעמים, וכיצד מוציאים כראוי דם מן הבשר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קי״ג במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "b083f7046bcf9522c6ba2af15e294de7913ed1e516c548e92fc2aaf5dcc57fc5",
+      "sources": [
+        {
+          "en": "Chullin 113a",
+          "he": "חולין קי״ג א",
+          "url": "https://www.sefaria.org/Chullin_113a"
+        },
+        {
+          "en": "Chullin 113b",
+          "he": "חולין קי״ג ב",
+          "url": "https://www.sefaria.org/Chullin_113b"
+        }
+      ]
+    },
+    "cycle-15-chullin-114": {
+      "en": {
+        "discuss": "Can a prohibition of cooking fall on forbidden fat?",
+        "question": "Which milk falls under \"its mother's milk\", and how does a prohibition stated as cooking come to forbid eating and benefit?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 114 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם איסור בישול חל על חלב?",
+        "question": "איזה חלב נכלל ב\"חלב אמו\", וכיצד איסור שנאמר בלשון בישול אוסר גם אכילה והנאה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קי״ד במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "bd32587a8aeb099a04d0da6776eeb2605e52bd6ecf431cd10d628772ebbaa521",
+      "sources": [
+        {
+          "en": "Chullin 114a",
+          "he": "חולין קי״ד א",
+          "url": "https://www.sefaria.org/Chullin_114a"
+        },
+        {
+          "en": "Chullin 114b",
+          "he": "חולין קי״ד ב",
+          "url": "https://www.sefaria.org/Chullin_114b"
+        }
+      ]
+    },
+    "cycle-15-chullin-115": {
+      "en": {
+        "discuss": "Why are the products of Shabbat violation permitted?",
+        "question": "Why is the product of most forbidden acts permitted, and from where do the Sages derive that meat cooked in milk is forbidden to eat and to benefit from?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 115 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מעשה שבת מותר?",
+        "question": "מדוע תוצר רוב המעשים האסורים מותר, ומניין למדו חכמים שבשר בחלב אסור באכילה ובהנאה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קט״ו במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "b370a4b8fdd344490505a115b5495cafb38f00a9b26b33939e6265910277def0",
+      "sources": [
+        {
+          "en": "Chullin 115a",
+          "he": "חולין קט״ו א",
+          "url": "https://www.sefaria.org/Chullin_115a"
+        },
+        {
+          "en": "Chullin 115b",
+          "he": "חולין קט״ו ב",
+          "url": "https://www.sefaria.org/Chullin_115b"
+        }
+      ]
+    },
+    "cycle-15-chullin-116": {
+      "en": {
+        "discuss": "How can one analogy teach opposite conclusions?",
+        "question": "How binding is a local master's ruling on visitors, and is the milk found in an animal's stomach treated as milk, as meat, or as neither?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 116 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד גזירה שווה אחת מלמדת מסקנות הפוכות?",
+        "question": "עד כמה מחייבת הוראת רב מקומי את הבאים לשם, והאם חלב שבקיבת בהמה נחשב חלב, בשר או לא זה ולא זה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קט״ז במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "8ed4d68b04acb706352a2937d8483ca82abfbc0bafc6eb1873af109be2496344",
+      "sources": [
+        {
+          "en": "Chullin 116a",
+          "he": "חולין קט״ז א",
+          "url": "https://www.sefaria.org/Chullin_116a"
+        },
+        {
+          "en": "Chullin 116b",
+          "he": "חולין קט״ז ב",
+          "url": "https://www.sefaria.org/Chullin_116b"
+        }
+      ]
+    },
+    "cycle-15-chullin-117": {
+      "en": {
+        "discuss": "In what ways is fat graver than blood, and blood than fat?",
+        "question": "Why does sacred fat carry the law of misuse while sacred blood does not, and how does a protective cover join to food for impurity?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 117 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "במה חלב חמור מדם, ודם מחלב?",
+        "question": "מדוע יש מעילה בחלב קדשים ואין מעילה בדם, וכיצד שומר מצטרף לאוכל לטומאה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קי״ז במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "318cec5aaf29c8cbd2e9ef4d16a47e9fbe90ad672e946fda900b3bb13e7c87b7",
+      "sources": [
+        {
+          "en": "Chullin 117a",
+          "he": "חולין קי״ז א",
+          "url": "https://www.sefaria.org/Chullin_117a"
+        },
+        {
+          "en": "Chullin 117b",
+          "he": "חולין קי״ז ב",
+          "url": "https://www.sefaria.org/Chullin_117b"
+        }
+      ]
+    },
+    "cycle-15-chullin-118": {
+      "en": {
+        "discuss": "Why does a handle transmit but not join?",
+        "question": "How does a part one holds or a shell that guards food share in that food's impurity, and from which verses is each role derived?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 118 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יד מטמאה ואינה מצטרפת?",
+        "question": "כיצד חלק שאוחזים בו או קליפה ששומרת על האוכל שותפים בטומאתו, ומאיזה פסוק נלמד כל תפקיד?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קי״ח במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "815eb4b7ad9cd5a63354b14d222f81b302b501eea9ab60b932dc88c1ff76b372",
+      "sources": [
+        {
+          "en": "Chullin 118a",
+          "he": "חולין קי״ח א",
+          "url": "https://www.sefaria.org/Chullin_118a"
+        },
+        {
+          "en": "Chullin 118b",
+          "he": "חולין קי״ח ב",
+          "url": "https://www.sefaria.org/Chullin_118b"
+        }
+      ]
+    },
+    "cycle-15-chullin-119": {
+      "en": {
+        "discuss": "Why does the femur's marrow make it protection?",
+        "question": "How little food can a handle or a covering serve and still transmit impurity, and when does a part truly function as a handle?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 119 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המוח שבקולית עושה אותה שומר?",
+        "question": "כמה מעט אוכל יכולים יד או שומר לשמש ועדיין להעביר טומאה, ומתי חלק באמת מתפקד כיד?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קי״ט במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "08600fc5935476e60b990e61a65df2b31c105a8a1d99a910ef1b8f7de364938c",
+      "sources": [
+        {
+          "en": "Chullin 119a",
+          "he": "חולין קי״ט א",
+          "url": "https://www.sefaria.org/Chullin_119a"
+        },
+        {
+          "en": "Chullin 119b",
+          "he": "חולין קי״ט ב",
+          "url": "https://www.sefaria.org/Chullin_119b"
         }
       ]
     },
@@ -23489,6 +24034,266 @@
         }
       ]
     },
+    "cycle-15-chullin-120": {
+      "en": {
+        "discuss": "Why do liquid and solid not join for impurity?",
+        "question": "When a forbidden food is turned into liquid, is drinking it like eating, and how far does the rule that juice follows its fruit extend?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 120 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע משקה ואוכל אינם מצטרפים לטומאה?",
+        "question": "כשמאכל אסור הופך למשקה — האם שתייתו כאכילה, ועד היכן מגיע הכלל שהיוצא מן הפרי כמוהו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ק״כ במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "527ea5f2468531421d920e426f09139ba17c8db5fc5938b28f604d20fe3ac335",
+      "sources": [
+        {
+          "en": "Chullin 120a",
+          "he": "חולין ק״כ א",
+          "url": "https://www.sefaria.org/Chullin_120a"
+        },
+        {
+          "en": "Chullin 120b",
+          "he": "חולין ק״כ ב",
+          "url": "https://www.sefaria.org/Chullin_120b"
+        }
+      ]
+    },
+    "cycle-15-chullin-121": {
+      "en": {
+        "discuss": "How can residue join without defiling alone?",
+        "question": "Is an animal that twitches after slaughter alive or dead, and how does intention decide what counts as food for impurity?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 121 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד אלל מצטרף ואינו מטמא לעצמו?",
+        "question": "האם בהמה המפרכסת אחרי שחיטה חיה או מתה, וכיצד המחשבה קובעת מה נחשב אוכל לטומאה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קכ״א במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "849ce2f87f0f283fb0c0522d09f9426877bd4bfa1926c90421845cced94a83b2",
+      "sources": [
+        {
+          "en": "Chullin 121a",
+          "he": "חולין קכ״א א",
+          "url": "https://www.sefaria.org/Chullin_121a"
+        },
+        {
+          "en": "Chullin 121b",
+          "he": "חולין קכ״א ב",
+          "url": "https://www.sefaria.org/Chullin_121b"
+        }
+      ]
+    },
+    "cycle-15-chullin-122": {
+      "en": {
+        "discuss": "Why did the Sages decree impurity on human skin?",
+        "question": "When is an animal's skin treated as its flesh for impurity, and what ends that status?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 122 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גזרו חכמים טומאה על עור האדם?",
+        "question": "מתי עור בעל חיים נחשב כבשרו לטומאה, ומה מפקיע מעמד זה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קכ״ב במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "1cbbc1a009288188ba20736ba52f50d7c2cd3db588f6b6a0d9f0483ba1325681",
+      "sources": [
+        {
+          "en": "Chullin 122a",
+          "he": "חולין קכ״ב א",
+          "url": "https://www.sefaria.org/Chullin_122a"
+        },
+        {
+          "en": "Chullin 122b",
+          "he": "חולין קכ״ב ב",
+          "url": "https://www.sefaria.org/Chullin_122b"
+        }
+      ]
+    },
+    "cycle-15-chullin-123": {
+      "en": {
+        "discuss": "Why need one not turn back for a synagogue behind him?",
+        "question": "At what point does a hide being removed, or a garment being torn, cease to be part of its whole for impurity?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 123 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין צריך לחזור לבית כנסת שמאחוריו?",
+        "question": "באיזו נקודה עור שמופשט או בגד שנקרע חדלים להיות חלק מן השלם לעניין טומאה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קכ״ג במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "4ab7e5c290b9449d18b290cbfcf25a3ce06f7edf7a7526174a3fa91cb94d00e5",
+      "sources": [
+        {
+          "en": "Chullin 123a",
+          "he": "חולין קכ״ג א",
+          "url": "https://www.sefaria.org/Chullin_123a"
+        },
+        {
+          "en": "Chullin 123b",
+          "he": "חולין קכ״ג ב",
+          "url": "https://www.sefaria.org/Chullin_123b"
+        }
+      ]
+    },
+    "cycle-15-chullin-124": {
+      "en": {
+        "discuss": "Why is an oven divided into three rather than two?",
+        "question": "When do separate small pieces of impure flesh, or broken pieces of a vessel, combine into a measure that defiles?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 124 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מחלקים תנור לשלושה ולא לשניים?",
+        "question": "מתי חתיכות קטנות נפרדות של בשר טמא, או שברי כלי, מצטרפים לשיעור המטמא?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קכ״ד במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "3977555b90b46fc05ac9c37489d89b27d5050afef0133c305b4b4996aad4734c",
+      "sources": [
+        {
+          "en": "Chullin 124a",
+          "he": "חולין קכ״ד א",
+          "url": "https://www.sefaria.org/Chullin_124a"
+        },
+        {
+          "en": "Chullin 124b",
+          "he": "חולין קכ״ד ב",
+          "url": "https://www.sefaria.org/Chullin_124b"
+        }
+      ]
+    },
+    "cycle-15-chullin-125": {
+      "en": {
+        "discuss": "Does marrow heal the flesh outside the bone?",
+        "question": "Can impurity sealed inside a bone pass through it, and when is overlying impurity counted as touching it?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 125 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם מוח מעלה ארוכה לבשר שמבחוץ?",
+        "question": "האם טומאה הכלואה בתוך עצם עוברת דרכה, ומתי האהלה על טומאה נחשבת נגיעה בה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קכ״ה במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "c0c6d200908033ff20ef3d292bec9e95f88cf644a69fc90f382772c6ebbd861a",
+      "sources": [
+        {
+          "en": "Chullin 125a",
+          "he": "חולין קכ״ה א",
+          "url": "https://www.sefaria.org/Chullin_125a"
+        },
+        {
+          "en": "Chullin 125b",
+          "he": "חולין קכ״ה ב",
+          "url": "https://www.sefaria.org/Chullin_125b"
+        }
+      ]
+    },
+    "cycle-15-chullin-126": {
+      "en": {
+        "discuss": "Does hidden impurity break through and rise?",
+        "question": "Does impurity hidden inside a body break through and spread, and how much of a creature must be formed to defile?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 126 in the Senlake edition. The nearest dapim on which he comments are Chullin 109 and Chullin 127."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם טומאה רצוצה בוקעת ועולה?",
+        "question": "האם טומאה בלועה בתוך גוף בוקעת ומתפשטת, וכמה מבריה צריך להיגמר כדי שתטמא?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קכ״ו במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ק״ט וחולין קכ״ז."
+      },
+      "revision": "598332f3ae4ec35a2e7ed5c43ce7a31f32016dd375beaee9eb87a9e1604de134",
+      "sources": [
+        {
+          "en": "Chullin 126a",
+          "he": "חולין קכ״ו א",
+          "url": "https://www.sefaria.org/Chullin_126a"
+        },
+        {
+          "en": "Chullin 126b",
+          "he": "חולין קכ״ו ב",
+          "url": "https://www.sefaria.org/Chullin_126b"
+        }
+      ]
+    },
+    "cycle-15-chullin-127": {
+      "en": {
+        "discuss": "Why does the sea mouse not defile?",
+        "question": "How does the Torah define a creature by its place and form, and when is a part still attached to the whole counted as detached?",
+        "reading": "Ben Yehoyada cites Ta'am HaMelekh in the name of the kabbalists: pure species draw their life from the divine name Y-H, impure ones from the letters V-H; whatever is pure on land is impure in the sea and the reverse, so every kind praises Y-H in one realm. Only the weasel, impure on land with no pure counterpart in the sea, cannot; hence in Perek Shira it says \"Let every soul praise Y-H\", meaning everyone but me. He adds that the name holda contains \"ḥeled V-H\", covered and held by V-H. On the sayings about Neresh he reads a hint: a wicked soul that \"kisses\" you comes to steal sparks of holiness from your Torah and mitzvot; Nehar Pekod, the husk destined to be removed, accompanies you to rob your \"fine cloak\" of Torah and mitzvot; and Pumbedita, \"pum bedita\", the lying mouth of the evil inclination, leads you to bad company, so change your lodging."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עכבר הים אינו מטמא?",
+        "question": "כיצד התורה מגדירה בריה לפי מקומה וצורתה, ומתי חלק המחובר לשלם נחשב כתלוש?",
+        "reading": "בן יהוידע מביא מספר טעם המלך בשם המקובלים: כל מין טהור חיותו משם י־ה, וכל מין טמא מאותיות ו\"ה; וכל שביבשה טהור — בים טמא, ולהפך, ולכן כל מין מהלל את שם י־ה באחד המקומות. רק החולדה, טמאה ביבשה ואין כנגדה טהור בים, אינה יכולה; ולכן בפרק שירה היא אומרת \"כל הנשמה תהלל י־ה\" — כולם חוץ ממני. ומוסיף ש\"חולדה\" אותיות \"חלד ו\"ה\" — מכוסה ואחוזה בו\"ה. ובמימרות על נרש הוא רואה רמז: נשמת רשע ש\"נשקך\" באה לגנוב ניצוצי קדושה מתורתך ומצוותיך; נהר פקוד — הקליפה העתידה להיפקד — מלווה אותך לגזול את \"גלימא שפירא\" של תורה ומצוות; ופומבדיתא — \"פום בדיתא\", פה כוזב של היצר — מושך לחבורת רשעים, לכן שני אושפיזך."
+      },
+      "revision": "53b6149000149850b84b433eae03553ab404b9aa590e002bbfb10b9851056a23",
+      "sources": [
+        {
+          "en": "Chullin 127a",
+          "he": "חולין קכ״ז א",
+          "url": "https://www.sefaria.org/Chullin_127a"
+        },
+        {
+          "en": "Chullin 127b",
+          "he": "חולין קכ״ז ב",
+          "url": "https://www.sefaria.org/Chullin_127b"
+        }
+      ]
+    },
+    "cycle-15-chullin-128": {
+      "en": {
+        "discuss": "When is a small part one with the whole?",
+        "question": "What makes the blood of slaughter render a hanging limb susceptible, and from where does the Torah teach that a limb from a living animal defiles?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 128 in the Senlake edition. The nearest dapim on which he comments are Chullin 127 and Chullin 133."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מתי חלק קטן אחד עם השלם?",
+        "question": "מה גורם לדם השחיטה להכשיר אבר מדולדל, ומניין שאבר מן החי מטמא?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קכ״ח במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין קכ״ז וחולין קל״ג."
+      },
+      "revision": "2cbbad980d5bd6dbfae3a10381a07b5ebf43931061b478dc7f07752faacd57e3",
+      "sources": [
+        {
+          "en": "Chullin 128a",
+          "he": "חולין קכ״ח א",
+          "url": "https://www.sefaria.org/Chullin_128a"
+        },
+        {
+          "en": "Chullin 128b",
+          "he": "חולין קכ״ח ב",
+          "url": "https://www.sefaria.org/Chullin_128b"
+        }
+      ]
+    },
+    "cycle-15-chullin-129": {
+      "en": {
+        "discuss": "When does food stop being food?",
+        "question": "When does an edible item lose the status of food for impurity, and how does a limb from a living person differ from one from a corpse?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 129 in the Senlake edition. The nearest dapim on which he comments are Chullin 127 and Chullin 133."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מתי אוכל חדל להיות אוכל?",
+        "question": "מתי דבר מאכל מאבד מעמד של אוכל לעניין טומאה, ובמה שונה אבר מן החי באדם מאבר מן המת?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קכ״ט במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין קכ״ז וחולין קל״ג."
+      },
+      "revision": "d0200287a247c0e87fb4e3b980ce7373f78b23e1087c737e734ad103d618115a",
+      "sources": [
+        {
+          "en": "Chullin 129a",
+          "he": "חולין קכ״ט א",
+          "url": "https://www.sefaria.org/Chullin_129a"
+        },
+        {
+          "en": "Chullin 129b",
+          "he": "חולין קכ״ט ב",
+          "url": "https://www.sefaria.org/Chullin_129b"
+        }
+      ]
+    },
     "cycle-15-chullin-13": {
       "en": {
         "discuss": "Why does Rabbi Yoḥanan treat a minor’s action and thought so differently?",
@@ -23512,6 +24317,240 @@
           "en": "Chullin 13b",
           "he": "חולין י״ג ב",
           "url": "https://www.sefaria.org/Chullin_13b"
+        }
+      ]
+    },
+    "cycle-15-chullin-130": {
+      "en": {
+        "discuss": "Why do offerings not give the foreleg, jaw and maw?",
+        "question": "From which animals must the priestly gifts be given, and what can the priest demand if they were destroyed before he received them?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 130 in the Senlake edition. The nearest dapim on which he comments are Chullin 127 and Chullin 133."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין מוקדשים חייבים בזרוע, לחיים וקיבה?",
+        "question": "מאילו בהמות חייבים במתנות כהונה, ומה יכול הכהן לתבוע אם הושמדו לפני שקיבלן?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ק״ל במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין קכ״ז וחולין קל״ג."
+      },
+      "revision": "5ddd23ed6f13921baad5841efb701459c1a38636088db911ed966d662a223eb7",
+      "sources": [
+        {
+          "en": "Chullin 130a",
+          "he": "חולין ק״ל א",
+          "url": "https://www.sefaria.org/Chullin_130a"
+        },
+        {
+          "en": "Chullin 130b",
+          "he": "חולין ק״ל ב",
+          "url": "https://www.sefaria.org/Chullin_130b"
+        }
+      ]
+    },
+    "cycle-15-chullin-131": {
+      "en": {
+        "discuss": "Why is one who benefits from the loss of a gift not exempt?",
+        "question": "Who is obligated to give the priestly gifts, who may receive them, and can a court compel their giving?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 131 in the Senlake edition. The nearest dapim on which he comments are Chullin 127 and Chullin 133."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מי שנהנה מהפסד מתנה אינו פטור?",
+        "question": "מי חייב לתת מתנות כהונה, מי רשאי לקבלן, והאם בית דין כופה על נתינתן?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קל״א במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין קכ״ז וחולין קל״ג."
+      },
+      "revision": "097f72e2c686289b549286e66acfb7a7590fdae2be2503b74b07cd63ed28d1b8",
+      "sources": [
+        {
+          "en": "Chullin 131a",
+          "he": "חולין קל״א א",
+          "url": "https://www.sefaria.org/Chullin_131a"
+        },
+        {
+          "en": "Chullin 131b",
+          "he": "חולין קל״א ב",
+          "url": "https://www.sefaria.org/Chullin_131b"
+        }
+      ]
+    },
+    "cycle-15-chullin-132": {
+      "en": {
+        "discuss": "Why did Sages eat gifts through their wives?",
+        "question": "Who is bound to give the foreleg, jaw and maw, who may receive them, and how are they to be honored once given?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 132 in the Senlake edition. The nearest dapim on which he comments are Chullin 127 and Chullin 133."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אכלו חכמים מתנות משום נשותיהם?",
+        "question": "מי חייב לתת זרוע, לחיים וקיבה, מי רשאי לקבלן, וכיצד יש לכבדן משניתנו?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קל״ב במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין קכ״ז וחולין קל״ג."
+      },
+      "revision": "14163f6684880dc00193db9069566b4e689d3a8e5cedf80874213f566da63294",
+      "sources": [
+        {
+          "en": "Chullin 132a",
+          "he": "חולין קל״ב א",
+          "url": "https://www.sefaria.org/Chullin_132a"
+        },
+        {
+          "en": "Chullin 132b",
+          "he": "חולין קל״ב ב",
+          "url": "https://www.sefaria.org/Chullin_132b"
+        }
+      ]
+    },
+    "cycle-15-chullin-133": {
+      "en": {
+        "discuss": "Is seizing a gift fondness or contempt?",
+        "question": "How should a priest receive his gifts, and when does giving, whether of meat or of Torah, become harmful rather than good?",
+        "reading": "Ben Yehoyada notes that the Gemara says the teacher of an unworthy student \"falls\" into Gehenna rather than being judged there: he is cast there briefly to see the harm done by those he raised in Torah, and is scorched because he gave the Torah, called the fire of God, to the unworthy. He reads sarid, \"survivor\", as sar yad, \"prince of the hand\": a scholar is a prince in Torah, but study is not the essence, deeds are, and deeds belong to the hand with its seventeen joints, the numerical value of tov, \"good\". He explains the Markulis image: Torah is called stone, as in \"tablets of stone\"; one who teaches the wicked thinks he is stoning the husk with words of Torah, but strengthens it, just as stoning Markulis is its worship. And \"doing good to one who does not acknowledge it\" means one who credits the giver's generosity or his own strength rather than divine providence, a denial akin to idolatry."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם חטיפת מתנה היא חיבה או ביזיון?",
+        "question": "כיצד ראוי לכהן לקבל את מתנותיו, ומתי נתינה — של בשר או של תורה — הופכת מטובה לנזק?",
+        "reading": "בן יהוידע מעיר שנאמר \"נופל\" בגיהנם ולא נידון: מפילים אותו שם לפי שעה, שיראה את הרעה שעשו גדוליו שגידל בתורה, ונכווה באש תחת אשר לימד תורה, הנקראת אש ה', לשאינו הגון. \"שריד\" — \"שר יד\": תלמיד חכם שר בתורה, אך לא המדרש עיקר אלא המעשה, והמעשה מתייחס ליד שיש בה י\"ז פרקים כמניין טו\"ב. ומבאר את מרקוליס: התורה נקראת אבן, \"לוחות אבן\"; המלמד רשע חושב שסוקל את הקליפה בדברי תורה, אך מגביר את כוחה, כזריקת אבן למרקוליס שזו עבודתה. ו\"עושה טובה למי שאינו יודעה\" — התולה אותה בנדיבות הנותן או בכוחו ועוצם ידו ולא בהשגחה, וזו כפירה הדומה לעבודה זרה."
+      },
+      "revision": "b346d21311e59aa776e43fe68b16d7df57b18081fcc889f5d3c07e0fdc8ee469",
+      "sources": [
+        {
+          "en": "Chullin 133a",
+          "he": "חולין קל״ג א",
+          "url": "https://www.sefaria.org/Chullin_133a"
+        },
+        {
+          "en": "Chullin 133b",
+          "he": "חולין קל״ג ב",
+          "url": "https://www.sefaria.org/Chullin_133b"
+        }
+      ]
+    },
+    "cycle-15-chullin-134": {
+      "en": {
+        "discuss": "Why does \"except\" retain but \"on condition\" not?",
+        "question": "When is a doubtful obligation to the priest or the poor waived, and why do these three parts of the animal belong to the priest?",
+        "reading": "Ben Yehoyada reads \"do justice from your own and give him\" three ways: giving from tithe money is not truly yours, so give from the added fifth, which is; or appease the poor with words, which are yours, since the money is only a deposit with you; or, like \"the generous eye gives of his bread\", give from your own meal, as Rabbi Akiva's daughter did. On \"the foreleg corresponds to the hand\", he notes that all priests, including Pinehas's forebears, received the gifts as divine grace, but Pinehas earned them through his own deed and self-sacrifice. Therefore, although the law says \"they shall give\" and not that the priest take, Pinehas by right could have taken them himself."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע \"חוץ\" משייר ו\"על מנת\" אינו?",
+        "question": "מתי חיוב מסופק לכהן או לעני נדחה, ומדוע שלושה חלקים אלה של הבהמה שייכים לכהן?",
+        "reading": "בן יהוידע מפרש \"צדק משלך ותן לו\" בשלוש דרכים: הנותן מחלק המעשר — אין זה משלו, אלא יתן חומש שהוא משלו; או יפייסו בדברים, שהם שלו, שהמעות פיקדון בידו; או כ\"טוב עין הוא יבורך כי נתן מלחמו לדל\" — מסעודתו שלו, כמעשה בתו של רבי עקיבא. וב\"הזרוע כנגד היד\" הוא מעיר שכל הכהנים, ואף אבותיו של פנחס, זכו במתנות בצדקה מאת ה', אך פנחס זכה בהן במעשיו ובמסירות נפשו. לכן אף שנאמר \"ונתן\" ולא שיטול מעצמו, פנחס בדין היה רשאי ליטול מעצמו."
+      },
+      "revision": "7dc567c38e0946e97aadba9b85b066cb0b2c0c57b4c4e084aa7c74bb871e9a5b",
+      "sources": [
+        {
+          "en": "Chullin 134a",
+          "he": "חולין קל״ד א",
+          "url": "https://www.sefaria.org/Chullin_134a"
+        },
+        {
+          "en": "Chullin 134b",
+          "he": "חולין קל״ד ב",
+          "url": "https://www.sefaria.org/Chullin_134b"
+        }
+      ]
+    },
+    "cycle-15-chullin-135": {
+      "en": {
+        "discuss": "Why is the first shearing given only from a flock?",
+        "question": "Whose sheep owe the first shearing to the priest, and what does \"your\" in the Torah's commands teach about partners?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 135 in the Senlake edition. The nearest dapim on which he comments are Chullin 134 and Chullin 137."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ראשית הגז ניתנת רק מצאן מרובה?",
+        "question": "צאן של מי חייבת בראשית הגז לכהן, ומה מלמד \"שלך\" שבציווי התורה על שותפים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קל״ה במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין קל״ד וחולין קל״ז."
+      },
+      "revision": "27f5d301718ecc3846376177eb754d7397f1de5a6a2ed8919303b63e3c56a2d6",
+      "sources": [
+        {
+          "en": "Chullin 135a",
+          "he": "חולין קל״ה א",
+          "url": "https://www.sefaria.org/Chullin_135a"
+        },
+        {
+          "en": "Chullin 135b",
+          "he": "חולין קל״ה ב",
+          "url": "https://www.sefaria.org/Chullin_135b"
+        }
+      ]
+    },
+    "cycle-15-chullin-136": {
+      "en": {
+        "discuss": "Why is the mezuza placed on the right?",
+        "question": "How far is the first shearing compared to teruma, and whose lenient rulings did later practice adopt?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 136 in the Senlake edition. The nearest dapim on which he comments are Chullin 134 and Chullin 137."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המזוזה בימין?",
+        "question": "עד כמה ראשית הגז מוקשת לתרומה, ואת הקולות של מי אימץ המנהג המאוחר?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קל״ו במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין קל״ד וחולין קל״ז."
+      },
+      "revision": "17b16d19871d7a74b40860aac48f7d3578c38b99e7717ca662b77afda5b2d7a6",
+      "sources": [
+        {
+          "en": "Chullin 136a",
+          "he": "חולין קל״ו א",
+          "url": "https://www.sefaria.org/Chullin_136a"
+        },
+        {
+          "en": "Chullin 136b",
+          "he": "חולין קל״ו ב",
+          "url": "https://www.sefaria.org/Chullin_136b"
+        }
+      ]
+    },
+    "cycle-15-chullin-137": {
+      "en": {
+        "discuss": "Why must the wool be fit for priestly garments?",
+        "question": "Why does the first shearing apply only to sheep and from what number, and how should the Sages' language be learned?",
+        "reading": "Ben Yehoyada answers the Bekhor Shor, who noted that the Sages too say reḥelim. The masculine form denotes separate animals, the feminine reḥelot denotes animals together. Elsewhere the Sages simply name the species, so reḥelim fits; but here the five must be together before shearing, since sheep acquired and sheared one at a time do not combine even if all the fleece is still on hand. So the Sages say reḥelot, while the Torah does not attend to such nuance, as in \"two hundred reḥelim\" sent together. On \"Abba Arikha\", he asks why Rabbi Yoḥanan objected to \"the tall\", which is praise, as with Moses and Saul. He answers that \"Abba\" alone is an honorific, father of Israel, as Rav Huna called his teacher; but joined to \"tall\", which describes the body, \"Abba\" becomes the bare personal name, and that is what offended Rabbi Yoḥanan."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הצמר צריך להיות ראוי לבגדי כהונה?",
+        "question": "מדוע ראשית הגז נוהגת רק ברחלים ומאיזה מספר, וכיצד יש ללמוד את לשון חכמים?",
+        "reading": "בן יהוידע משיב לבכור שור, שהעיר שגם בלשון חכמים נאמר \"רחלים\". לשון זכר מורה על נפרדים, ו\"רחלות\" על חיבור. במקומות אחרים חכמים מזכירים את שם המין, ולכן \"רחלים\"; אך כאן צריך שיהיו החמש יחד לפני הגיזה, שאם קנה וגזז אחת אחת אינן מצטרפות אף שכל הגיזות לפניו. לכן חכמים אמרו \"רחלות\", והתורה אינה מקפידה בכך, כ\"רחלים מאתים\" שנשלחו יחד. וב\"אבא אריכא\" הוא שואל מדוע הקפיד רבי יוחנן על \"אריכא\", שהוא שבח כבמשה ובשאול. ומשיב ש\"אבא\" לבדו כינוי כבוד — אב לישראל, כפי שקרא רב הונא לרבו; אך בצירוף \"אריכא\", המתאר את הגוף, \"אבא\" נעשה שם העצם, ועל כך הקפיד."
+      },
+      "revision": "e8cf38556461130e50d586f752da0e9e016bbac158c8cbb942d12aad3759384d",
+      "sources": [
+        {
+          "en": "Chullin 137a",
+          "he": "חולין קל״ז א",
+          "url": "https://www.sefaria.org/Chullin_137a"
+        },
+        {
+          "en": "Chullin 137b",
+          "he": "חולין קל״ז ב",
+          "url": "https://www.sefaria.org/Chullin_137b"
+        }
+      ]
+    },
+    "cycle-15-chullin-138": {
+      "en": {
+        "discuss": "Why is the belt the measure of the shearing?",
+        "question": "What makes wool fit for the priest and a bird subject to sending away, and when does ownership create the obligation?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 138 in the Senlake edition. The nearest dapim on which he comments are Chullin 137 and Chullin 139."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע האבנט הוא שיעור הגז?",
+        "question": "מה עושה צמר ראוי לכהן וצפור חייבת בשילוח, ומתי הבעלות יוצרת את החיוב?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין קל״ח במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין קל״ז וחולין קל״ט."
+      },
+      "revision": "0688ba08f727b3dafae960f4585ae92998730a4438879e61c682b7bf1f46a3bd",
+      "sources": [
+        {
+          "en": "Chullin 138a",
+          "he": "חולין קל״ח א",
+          "url": "https://www.sefaria.org/Chullin_138a"
+        },
+        {
+          "en": "Chullin 138b",
+          "he": "חולין קל״ח ב",
+          "url": "https://www.sefaria.org/Chullin_138b"
         }
       ]
     },
@@ -25283,6 +26322,110 @@
         }
       ]
     },
+    "cycle-15-chullin-76": {
+      "en": {
+        "discuss": "Why do Ulla and Rav Yehuda disagree about which joint is meant?",
+        "question": "Where exactly on the leg does an injury become fatal, and how much covering must a broken bone keep for the animal and the limb to remain permitted?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 76 in the Senlake edition. The nearest dapim on which he comments are Chullin 65 and Chullin 77."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עולא ורב יהודה חלוקים באיזו ארכובה מדובר?",
+        "question": "היכן בדיוק ברגל פגיעה נעשית קטלנית, וכמה כיסוי צריך להישאר לעצם שבורה כדי שהבהמה והאבר יישארו מותרים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ע״ו במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ס״ה וחולין ע״ז."
+      },
+      "revision": "843bee610faeab67ac05d2400dacba3de5acc0f444b86c1e52e729c908266b59",
+      "sources": [
+        {
+          "en": "Chullin 76a",
+          "he": "חולין ע״ו א",
+          "url": "https://www.sefaria.org/Chullin_76a"
+        },
+        {
+          "en": "Chullin 76b",
+          "he": "חולין ע״ו ב",
+          "url": "https://www.sefaria.org/Chullin_76b"
+        }
+      ]
+    },
+    "cycle-15-chullin-77": {
+      "en": {
+        "discuss": "Why did Rabbi Yoḥanan’s retraction matter for soft sinews?",
+        "question": "When the evidence of an injury or a birth is incomplete, how do the Sages decide between leniency for Israel’s property and concern for hidden prohibition?",
+        "reading": "Ben Yehoyada reads “a tree that sheds its fruit — paint it red and load it with stones” as a hint. The tree is the person, “for man is the tree of the field,” and above all his tongue; shedding its fruit is speaking slander, by which his Torah and good deeds pass to the one he spoke of, as in the story in Sefer Ḥasidim of the pious man who sent a gift of figs to one who had disparaged him, “in exchange for the gift of your merits.” The remedy: “paint it” — beautify it with Torah, for “a healing tongue is a tree of life”; “load it with stones” — prayers, called stones, as the Zohar reads “whole stones shall you build,” wholehearted prayers."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חזרת רבי יוחנן חשובה לגידים רכים?",
+        "question": "כאשר הראיה לפגיעה או ללידה אינה שלמה, כיצד מכריעים חכמים בין קולא לממון ישראל לבין חשש לאיסור נסתר?",
+        "reading": "הבן יהוידע מפרש ״אילן שמשיר פירותיו סוקרו בסיקרא וטוענו באבנים״ ברמז. האילן הוא האדם, ״כי האדם עץ השדה״, ובעיקר לשונו; משיר פירותיו — מדבר לשון הרע, ועל ידי כך לוקחים ממנו תורה ומצוות ונותנים למי שסיפר עליו, כמעשה בספר חסידים בחסיד ששלח כלכלת תאנים למי שביזהו, ״תמורת הדורון שקיבלתי ממך״. התקנה: ״סוקרו״ — מייפהו בתורה, ש״מרפא לשון עץ חיים״; ״טוענו באבנים״ — התפילות הנקראות אבנים, כמו שאמרו בזוהר על ״אבנים שלמות תבנה״ — תפילות שלמות."
+      },
+      "revision": "a069d1de353637d29f0f5f17bb035106cc398b0d62b321fec650d6e678db7ac4",
+      "sources": [
+        {
+          "en": "Chullin 77a",
+          "he": "חולין ע״ז א",
+          "url": "https://www.sefaria.org/Chullin_77a"
+        },
+        {
+          "en": "Chullin 77b",
+          "he": "חולין ע״ז ב",
+          "url": "https://www.sefaria.org/Chullin_77b"
+        }
+      ]
+    },
+    "cycle-15-chullin-78": {
+      "en": {
+        "discuss": "Why must one in distress announce it publicly?",
+        "question": "Why must a person in distress make it known, and how far does the prohibition of slaughtering an animal and its offspring reach — to sacrifices, to mixed breeds, to fathers?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 78 in the Senlake edition. The nearest dapim on which he comments are Chullin 77 and Chullin 84."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מי שבצרה צריך להודיע לרבים?",
+        "question": "מדוע אדם בצרה צריך לפרסם אותה, ועד היכן מגיע איסור אותו ואת בנו — לקדשים, לכלאיים, לאבות?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ע״ח במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ע״ז וחולין פ״ד."
+      },
+      "revision": "65d2db21428c5049ba1a0b5905e4c28cf2ae3f9c4da4564ac15841f0d55004f0",
+      "sources": [
+        {
+          "en": "Chullin 78a",
+          "he": "חולין ע״ח א",
+          "url": "https://www.sefaria.org/Chullin_78a"
+        },
+        {
+          "en": "Chullin 78b",
+          "he": "חולין ע״ח ב",
+          "url": "https://www.sefaria.org/Chullin_78b"
+        }
+      ]
+    },
+    "cycle-15-chullin-79": {
+      "en": {
+        "discuss": "Why does Shmuel’s ruling like Ḥananya fit his view on mules?",
+        "question": "Does an animal’s father determine its species and legal status, and how do the Sages handle a creature whose classification remains in doubt?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 79 in the Senlake edition. The nearest dapim on which he comments are Chullin 77 and Chullin 84."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע פסק שמואל כחנניה מתאים לשיטתו בפרדות?",
+        "question": "האם האב קובע את מין הבהמה ומעמדה ההלכתי, וכיצד חכמים נוהגים בבריה שסיווגה נשאר בספק?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ע״ט במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ע״ז וחולין פ״ד."
+      },
+      "revision": "eeb9d61473dade27af0d282dd5d61b81b0f28db383b877304af88ab67e3a3904",
+      "sources": [
+        {
+          "en": "Chullin 79a",
+          "he": "חולין ע״ט א",
+          "url": "https://www.sefaria.org/Chullin_79a"
+        },
+        {
+          "en": "Chullin 79b",
+          "he": "חולין ע״ט ב",
+          "url": "https://www.sefaria.org/Chullin_79b"
+        }
+      ]
+    },
     "cycle-15-chullin-8": {
       "en": {
         "discuss": "Why does a sharp blade allow the cut to precede the heat, while a blunt blow leaves the order uncertain?",
@@ -25309,6 +26452,266 @@
         }
       ]
     },
+    "cycle-15-chullin-80": {
+      "en": {
+        "discuss": "Why does doubt about paternity prevent lashes?",
+        "question": "How does the law treat an animal that is only partly of a species, and when does an act of slaughter that cannot permit the animal still count as slaughter?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 80 in the Senlake edition. The nearest dapim on which he comments are Chullin 77 and Chullin 84."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ספק בזרע האב מונע מלקות?",
+        "question": "כיצד ההלכה מתייחסת לבהמה שהיא רק מקצתה ממין מסוים, ומתי שחיטה שאינה מתירה את הבהמה עדיין נחשבת שחיטה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין פ׳ במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ע״ז וחולין פ״ד."
+      },
+      "revision": "d674821cc93bfca106a57312391230c43125daaecb26c84323d15e3e3cf65fc0",
+      "sources": [
+        {
+          "en": "Chullin 80a",
+          "he": "חולין פ׳ א",
+          "url": "https://www.sefaria.org/Chullin_80a"
+        },
+        {
+          "en": "Chullin 80b",
+          "he": "חולין פ׳ ב",
+          "url": "https://www.sefaria.org/Chullin_80b"
+        }
+      ]
+    },
+    "cycle-15-chullin-81": {
+      "en": {
+        "discuss": "Why does a prohibition transmuted into a positive commandment carry no lashes?",
+        "question": "Can one be punished for slaughtering a mother and its offspring when the act of slaughter itself does not permit the animal to be eaten?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 81 in the Senlake edition. The nearest dapim on which he comments are Chullin 77 and Chullin 84."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לאו הניתק לעשה אין לוקין עליו?",
+        "question": "האם אפשר להיענש על שחיטת אותו ואת בנו כאשר השחיטה עצמה אינה מתירה את הבהמה לאכילה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין פ״א במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ע״ז וחולין פ״ד."
+      },
+      "revision": "3472638e8de4cd6d63879530cdd892c61ab29810deb1a76e08736e0d69d1d276",
+      "sources": [
+        {
+          "en": "Chullin 81a",
+          "he": "חולין פ״א א",
+          "url": "https://www.sefaria.org/Chullin_81a"
+        },
+        {
+          "en": "Chullin 81b",
+          "he": "חולין פ״א ב",
+          "url": "https://www.sefaria.org/Chullin_81b"
+        }
+      ]
+    },
+    "cycle-15-chullin-82": {
+      "en": {
+        "discuss": "Why might the red heifer’s slaughter count as fit for Rabbi Shimon?",
+        "question": "When one act or several acts violate “it and its offspring,” how are the violations counted, and who has priority when two people own the animals?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 82 in the Senlake edition. The nearest dapim on which he comments are Chullin 77 and Chullin 84."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שחיטת פרה אדומה עשויה להיחשב ראויה לרבי שמעון?",
+        "question": "כאשר מעשה אחד או כמה מעשים עוברים על אותו ואת בנו, כיצד נמנות העבירות, ומי קודם כששני אנשים בעלי הבהמות?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין פ״ב במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ע״ז וחולין פ״ד."
+      },
+      "revision": "e78b193768e955c78279afc30ff3e6183eb568c8fa5a19e20c202d6258a5a2a0",
+      "sources": [
+        {
+          "en": "Chullin 82a",
+          "he": "חולין פ״ב א",
+          "url": "https://www.sefaria.org/Chullin_82a"
+        },
+        {
+          "en": "Chullin 82b",
+          "he": "חולין פ״ב ב",
+          "url": "https://www.sefaria.org/Chullin_82b"
+        }
+      ]
+    },
+    "cycle-15-chullin-83": {
+      "en": {
+        "discuss": "Why must the seller, not the buyer, give notice on the four occasions?",
+        "question": "How do the laws of “it and its offspring” work in a busy market, and what are the boundaries of the mitzva to cover the blood?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 83 in the Senlake edition. The nearest dapim on which he comments are Chullin 77 and Chullin 84."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המוכר ולא הלוקח צריך להודיע בארבעה פרקים?",
+        "question": "כיצד פועלים דיני אותו ואת בנו בשוק עמוס, ומה הם גבולות מצוות כיסוי הדם?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין פ״ג במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ע״ז וחולין פ״ד."
+      },
+      "revision": "d13c2881f335a080c23156b93b7b289becbda60e44a19238682e53a33722e082",
+      "sources": [
+        {
+          "en": "Chullin 83a",
+          "he": "חולין פ״ג א",
+          "url": "https://www.sefaria.org/Chullin_83a"
+        },
+        {
+          "en": "Chullin 83b",
+          "he": "חולין פ״ג ב",
+          "url": "https://www.sefaria.org/Chullin_83b"
+        }
+      ]
+    },
+    "cycle-15-chullin-84": {
+      "en": {
+        "discuss": "Why is a domestic animal’s blood compared to water?",
+        "question": "How does the Torah balance a person’s appetite and means, and why does the mitzva of covering the blood depend on the kind of animal and its status?",
+        "reading": "Ben Yehoyada notes that Rav calls Rabbi Elazar ben Azaria “the elder” not only because zaken means “one who acquired wisdom,” but to recall the miracle that at eighteen, when made Nasi, his beard turned white — “I am like a man of seventy.” “Sell a field and buy goats” hints that mitzvot others can perform yield to Torah study: the field is the mitzvot, the “field of holy apples,” and the goats are words of Torah, “the Merciful One’s hidden things,” in which much lies concealed. “Your bread before your household’s” hints at the Shabbat hamotzi — first his own slice, for the yod of the Name, then his wife’s — and at the old custom of serving the master first. Rav Avira cited sometimes Rabbi Ami and sometimes Rabbi Asi because Rabbi Ami was the greater but Rabbi Asi was his teacher, so he could not order their names together. “Honor his wife and children more than he has” cannot mean borrowing, for “the wicked borrows and does not repay”; rather he should eat more modestly — meat two nights, fish two, vegetables two — and spend the savings on their clothes, or give her the finer portion; and since “they depend on him, and he on Him who spoke and the world came to be,” he emulates the Creator, who moved from strict judgment in thought to mercy in speech."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע דם בהמה מושווה למים?",
+        "question": "כיצד התורה מאזנת בין תאוות האדם לאמצעיו, ומדוע מצוות כיסוי הדם תלויה בסוג הבהמה ובמעמדה?",
+        "reading": "הבן יהוידע מציין שרב קורא לרבי אלעזר בן עזריה ״זקן״ לא רק משום שזקן הוא ״זה קנה חכמה״, אלא להזכיר את הנס שבן שמונה עשרה, כשמינוהו לנשיא, נתחוורו שערות זקנו — ״הרי אני כבן שבעים שנה״. ״לעולם ימכור אדם שדה ויקח עתודים״ רומז שמצוות שאפשר לעשותן על ידי אחרים נדחות מפני תלמוד תורה: השדה הוא המצוות, ״חקל תפוחין קדישין״, והעתודים הם דברי תורה, ״כבשי דרחמנא״, שבהם צפונים עניינים רבים. ״לחמך קודם ללחם ביתך״ רומז לבציעת המוציא בשבת — תחילה פרוסתו, כנגד יו״ד של הוי״ה, ואחר כך פרוסת אשתו — ולמנהג הקדמונים להגיש תחילה לבעל הבית. רב עוירא אמר פעם משמיה דרבי אמי ופעם משמיה דרבי אסי, שרבי אמי היה גדול, אך רבי אסי היה רבו, ולא יכול היה לסדר את שמותיהם יחד. ״ויכבד אשתו ובניו יותר ממה שיש לו״ אינו בהלוואה, ש״לוה רשע ולא ישלם״; אלא יקמץ באכילתו — שני לילות בשר, שניים דגים, שניים ירק — ובחיסכון יכבדם בבגדים, או ייתן לה את המנה המשובחת; ו״הם תלויים בו והוא תלוי במי שאמר והיה העולם״ — הוא מתדמה לבורא, שעבר ממידת הדין במחשבה לרחמים באמירה."
+      },
+      "revision": "3406cacfddd3466751519ef9f94d467114d0c64e8fa8d426aaaa704d8c782560",
+      "sources": [
+        {
+          "en": "Chullin 84a",
+          "he": "חולין פ״ד א",
+          "url": "https://www.sefaria.org/Chullin_84a"
+        },
+        {
+          "en": "Chullin 84b",
+          "he": "חולין פ״ד ב",
+          "url": "https://www.sefaria.org/Chullin_84b"
+        }
+      ]
+    },
+    "cycle-15-chullin-85": {
+      "en": {
+        "discuss": "Why does a tumtum’s shofar show that doubt can override a Festival?",
+        "question": "Does an act of slaughter that does not permit the animal still count as slaughter for covering the blood, and how can one obtain blood for a need without the duty to cover it?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 85 in the Senlake edition. The nearest dapim on which he comments are Chullin 84 and Chullin 86."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שופר הטומטום מראה שספק דוחה יום טוב?",
+        "question": "האם שחיטה שאינה מתירה את הבהמה נחשבת שחיטה לעניין כיסוי הדם, וכיצד אפשר להשיג דם לצורך בלי חובת כיסוי?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין פ״ה במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין פ״ד וחולין פ״ו."
+      },
+      "revision": "fa88def5d23a32885a35973564ef56b2d2f900f96eab343628d47e4d0a92da35",
+      "sources": [
+        {
+          "en": "Chullin 85a",
+          "he": "חולין פ״ה א",
+          "url": "https://www.sefaria.org/Chullin_85a"
+        },
+        {
+          "en": "Chullin 85b",
+          "he": "חולין פ״ה ב",
+          "url": "https://www.sefaria.org/Chullin_85b"
+        }
+      ]
+    },
+    "cycle-15-chullin-86": {
+      "en": {
+        "discuss": "Why does the merit of the righteous not protect themselves?",
+        "question": "When the righteous sustain the world, why do they themselves have little, and how does the law treat slaughter whose validity is uncertain?",
+        "reading": "Ben Yehoyada asks why the Divine Voice says of Ḥanina ben Dosa, “a kav of carobs is enough for him,” rather than simply “his food is a kav of carobs.” He answers that the phrasing teaches that Ḥanina did not feel deprived by so little, as if he lacked what others had; “enough for him” means he was content and glad with that small and humble portion, without desire for finer food."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע זכות הצדיקים אינה מועילה לעצמם?",
+        "question": "כאשר הצדיקים מקיימים את העולם, מדוע להם עצמם יש מעט, וכיצד ההלכה מתייחסת לשחיטה שכשרותה מסופקת?",
+        "reading": "הבן יהוידע שואל מדוע אומרת בת הקול על חנינא בן דוסא ״די לו בקב חרובין״, ולא פשוט ״מזונו קב חרובין״. ומשיב שהלשון באה ללמד שחנינא לא הצטער על המעט, כאילו הוא חסר ממה שיש לאחרים; ״די לו״ — שהיה שמח במועט ובגרוע ואינו מתאווה למאכל חשוב יותר."
+      },
+      "revision": "d617e1b6b2b7548c92018c1889411d24417c13e97fe430c6ffb3fcac7d94d1f8",
+      "sources": [
+        {
+          "en": "Chullin 86a",
+          "he": "חולין פ״ו א",
+          "url": "https://www.sefaria.org/Chullin_86a"
+        },
+        {
+          "en": "Chullin 86b",
+          "he": "חולין פ״ו ב",
+          "url": "https://www.sefaria.org/Chullin_86b"
+        }
+      ]
+    },
+    "cycle-15-chullin-87": {
+      "en": {
+        "discuss": "Why must the blood be covered with the hand and not the foot?",
+        "question": "Who bears the duty to cover the blood, what is a mitzva worth, and when does a mixture still count as blood?",
+        "reading": "Ben Yehoyada asks why the fine for snatching another’s mitzva is ten gold coins. The blessing “Blessed are You, Lord our God, King of the universe” has twenty-five letters, hinted in “your pious ones shall bless You” read as “bless with 25”; since every holy thing includes ten, they make 250, the value of the unification נר; and a gold dinar is twenty-five silver, so ten gold equals 250 silver. If the fine is for the mitzva, its five aspects — deed, speech, intention, thought and heart — each sweeten five gevurot with five ḥasadim, fifty, and five times fifty is again 250. Rabbi offered the heretic to drink the cup over which he would bless or take forty gold coins: ten for each of the four blessings of Grace; or by the divine names of Shabbat Grace, totaling thirty-nine letters, “near forty”; or ten features of the cup times four blessings. Forty gold equals a thousand silver, matching husband and wife, so the master leaves some of the cup for his wife. The family name bar Luyanus hints “Levi anus” — he stayed with the heretics only under duress, as his good tidings to Rabbi show."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע צריך לכסות ביד ולא ברגל?",
+        "question": "על מי מוטלת חובת כיסוי הדם, כמה שווה מצווה, ומתי תערובת עדיין נחשבת דם?",
+        "reading": "הבן יהוידע שואל מדוע קנס החוטף מצווה הוא עשרה זהובים. הברכה ״ברוך אתה ה׳ אלוקינו מלך העולם״ — כ״ה אותיות, ברמז ״וחסידיך יברכוכה״ — ״יברכו כ״ה״; וכל דבר שבקדושה כלול מעשר, והרי ר״ן, כמניין יחוד ״נר״; ודינר זהב הוא כ״ה דינרי כסף, ועשרה זהובים — ר״ן כסף. ואם הקנס על המצווה, חמש בחינותיה — מעשה, דיבור, כוונה, מחשבה ורעותא דליבא — כל אחת ממתקת חמש גבורות בחמשה חסדים, חמישים, וחמש פעמים חמישים — שוב ר״ן. רבי הציע למין לשתות כוס של ברכה או ליטול ארבעים זהובים: עשרה לכל אחת מארבע ברכות המזון; או כשמות ע״ב ס״ג מ״ה ב״ן שבברכת המזון של שבת, ט״ל אותיות, ״סמוך לארבעים״; או עשרה דברים שנאמרו בכוס כפול ארבע ברכות. ארבעים זהובים הם אלף כסף, כנגד איש ואשה, ולכן בעל הבית משייר מן הכוס לאשתו. שם המשפחה ״בר לויאנוס״ רומז ״לוי אנוס״ — שנלווה לצדוקים רק באונס, כפי שמראה בשורתו הטובה לרבי."
+      },
+      "revision": "fe5abf3add948ad7eb0dfed82da02521d9f57bb1db9432e0988fc090daa5b814",
+      "sources": [
+        {
+          "en": "Chullin 87a",
+          "he": "חולין פ״ז א",
+          "url": "https://www.sefaria.org/Chullin_87a"
+        },
+        {
+          "en": "Chullin 87b",
+          "he": "חולין פ״ז ב",
+          "url": "https://www.sefaria.org/Chullin_87b"
+        }
+      ]
+    },
+    "cycle-15-chullin-88": {
+      "en": {
+        "discuss": "Why did the Sages decree impurity on a zav’s liquids but not a corpse’s?",
+        "question": "What qualifies as “earth” for covering the blood, and how does Abraham’s humility shape mitzvot given to his descendants?",
+        "reading": "Ben Yehoyada explains that one traveling in the desert crushes a gold dinar into fine pieces resembling earth. Since no one would abandon gold for a bird, he drips the blood into a box, covers it with the gold, takes it along, and replaces the gold with earth when he reaches soil. One might slaughter in the desert to roast with flint fire, or because he needs only the blood, or because the bird is dying, or because he caught game. Gold is used rather than salty ground because Scripture calls gold “earth.” The desert and ship cases come from two tanna’im, each answering an actual question; the cloak burned is a worn one, so nothing is wasted. On Abraham’s “I am dust and ashes,” he asks why the heifer’s ashes are listed before the sota’s dust — they are more needed — and why one humble statement earned two mitzvot: anokhi denotes body and soul together; Abraham was humble in both, dust in bodily matters and ashes in spiritual ones, so his children received a spiritual mitzva, purification by ashes, and a bodily one, the sota’s dust that restores a wife to her husband."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גזרו חכמים טומאה על משקי הזב ולא על משקי המת?",
+        "question": "מה נחשב ״עפר״ לכיסוי הדם, וכיצד ענוות אברהם מעצבת מצוות שניתנו לצאצאיו?",
+        "reading": "הבן יהוידע מסביר שהמהלך במדבר שוחק דינר זהב לשברים דקים כדוגמת עפר. וכיון שאיש לא יאבד זהב בשביל עוף, הוא מטיף את הדם לתוך קופה, מכסהו בזהב, נושא אותו עמו, ובמקום עפר מחליף את הזהב בעפר. אפשר שישחוט במדבר כדי לצלות באש מאבנים, או שצריך לדם בלבד, או שהעוף מסוכן, או שצד ציד. משתמשים בזהב ולא בארץ מליחה משום שבלשון המקרא זהב נקרא עפר. מקרי המדבר והספינה באו משני תנאים, כל אחד משיב לשאלה שנשאל בפועל; והטלית הנשרפת היא בלויה, שאין בה בל תשחית. ב״ואנכי עפר ואפר״ הוא שואל מדוע הוקדם אפר פרה לעפר סוטה — שהוא נחוץ יותר — ומדוע אמירה אחת של ענווה זיכתה בשתי מצוות: ״אנכי״ כולל גוף ונפש; אברהם היה עניו בשניהם — עפר בגשמיות ואפר ברוחניות — ולכן זכו בניו למצווה רוחנית, טהרת אפר פרה, ולמצווה גופנית, עפר סוטה המתיר אשה לבעלה."
+      },
+      "revision": "c4fc3973c09615dc99bcc6385036058116d07c6290406a03333a1bb444d975c6",
+      "sources": [
+        {
+          "en": "Chullin 88a",
+          "he": "חולין פ״ח א",
+          "url": "https://www.sefaria.org/Chullin_88a"
+        },
+        {
+          "en": "Chullin 88b",
+          "he": "חולין פ״ח ב",
+          "url": "https://www.sefaria.org/Chullin_88b"
+        }
+      ]
+    },
+    "cycle-15-chullin-89": {
+      "en": {
+        "discuss": "Why did Abraham’s refusal earn tekhelet and tefillin?",
+        "question": "How does refraining from what is not one’s own lead to holiness, and how far does the prohibition of the sciatic nerve reach?",
+        "reading": "Ben Yehoyada notes that tekhelet is linked through four likenesses — sea, sky, sapphire, the Throne — and so goes on four corners; their initials spell ארי״ך, “long” and healing. “Even the completely righteous cannot return consumed theft” refers to a son whose father stole: out of piety and honor he should repay, but finds it hard since nothing remains, as Abraham learned from “only what the young men ate.” Make your ear like a funnel, broad at one end and narrow at the other, for Rabbi Eliezer son of Rabbi Yosei HaGelili’s aggadot are short in words and broad in meaning; his reading that God “desires” (ḥashak) Israel hints at the vowels of Netzaḥ, Hod and Yesod, the lower, humble sefirot from which Israel draws. Moses and Aaron said “what are we”: removing מה from מעלה leaves על, a yoke — they bore their rank as a burden, “on nothing,” belima. Restraining oneself in a quarrel is praiseworthy when one could answer back — a fertile meriva rather than a barren riv — and the filled letters of מה equal פה, closing one’s mouth. Rabbi Abbahu adds that true humility is not suppressed anger but sincerely regarding oneself as deserving worse. Silence is called a craft because, like a craft, it profits without capital: one gains the merits of those who insult him. Yet one should not be silent where Torah would be neglected, and should judge others favorably, setting in one’s heart — Shet — that all acquisition — Kayin — is vanity — Hevel."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סירובו של אברהם זיכה בתכלת ובתפילין?",
+        "question": "כיצד ההימנעות ממה שאינו שלך מובילה לקדושה, ועד היכן מגיע איסור גיד הנשה?",
+        "reading": "הבן יהוידע מציין שהתכלת קשורה בארבעה דמיונות — ים, רקיע, אבן ספיר, כסא הכבוד — ולכן היא בארבע כנפות; ראשי התיבות ארי״ך — לשון ארוכה ומרפא. ״קשה גזל הנאכל שאפילו צדיקים גמורים אינם יכולים להחזירו״ — בבן שאביו גזל: מחסידות וכבוד אב עליו לשלם, אך קשה לו כיון שלא נשאר דבר, כפי שלמד אברהם מ״רק אשר אכלו הנערים״. ״עשה אזנך כאפרכסת״ — רחבה מצד אחד וצרה מצד אחר, שאגדות רבי אליעזר בנו של רבי יוסי הגלילי קצרות בכמותן ורחבות באיכותן; ודרשתו ״חשק ה׳ בכם״ רומזת לניקוד נצח הוד יסוד — חיריק, קיבוץ, שורוק — הספירות התחתונות והענוות שמהן יונקים ישראל. משה ואהרן אמרו ״ונחנו מה״: מסירים ״מה״ מ״מעלה״ ונשאר ״על״ — עול; הם נשאו את מעלתם כעול, ״על בלי מה״. הבולם עצמו בשעת מריבה ראוי לשבח כשיכול היה להשיב — ״מריבה״ המולידה ולא ״ריב״ עקר — ומילוי ״מה״ עולה ״פה״, שבולם את פיו. רבי אבהו מוסיף שענווה אמיתית אינה כבישת כעס אלא שמשים עצמו כאינו, שראוי לחרפה גדולה מזו. השתיקה נקראת ״אומנות״ שכמו אומנות היא מרוויחה בלי קרן: זוכה בזכויות המחרפים. אך לא ישתוק במקום ביטול תורה, ויכריע את חברו לכף זכות, וישית על לבו — שת — שכל קניין — קין — הבל."
+      },
+      "revision": "1f61a80d07d133171ae0eb8decf815734cdff7872c7e9a4d070a000853e17022",
+      "sources": [
+        {
+          "en": "Chullin 89a",
+          "he": "חולין פ״ט א",
+          "url": "https://www.sefaria.org/Chullin_89a"
+        },
+        {
+          "en": "Chullin 89b",
+          "he": "חולין פ״ט ב",
+          "url": "https://www.sefaria.org/Chullin_89b"
+        }
+      ]
+    },
     "cycle-15-chullin-9": {
       "en": {
         "discuss": "Why is past success in slaughtering not enough without knowledge of the laws?",
@@ -25332,6 +26735,266 @@
           "en": "Chullin 9b",
           "he": "חולין ט׳ ב",
           "url": "https://www.sefaria.org/Chullin_9b"
+        }
+      ]
+    },
+    "cycle-15-chullin-90": {
+      "en": {
+        "discuss": "How can the sciatic nerve prohibition take effect on an offering?",
+        "question": "How can two prohibitions take effect on one sinew, and when are the Sages’ striking descriptions meant literally?",
+        "reading": "Ben Yehoyada asks what compelled Scripture and the Sages to use exaggerated language. He answers that every verse and saying has an esoteric meaning in which the words are exact; only the plain sense, like a parable, sounds exaggerated. He reads havai as “bring the yod”: of the four levels of interpretation hinted in the four letters of the Name, the secret level is the yod, and adding it reveals the statement’s truth. On the Curtain woven by eighty-two maidens, he asks why not by young boys, who are also pure: to teach women modesty by a fortiori — if the holy place is veiled with a curtain, how much more should they guard modesty. Eighty-two equals alumah, a bound sheaf, hinting that Israel’s atonement depends on unity, and lavan, white, for through this holy place Israel’s sins are whitened."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד איסור גיד הנשה חל על קרבן?",
+        "question": "כיצד שני איסורים יכולים לחול על גיד אחד, ומתי תיאורי החכמים הבולטים נאמרו כפשוטם?",
+        "reading": "הבן יהוידע שואל מה הכריח את המקרא ואת החכמים לדבר בלשון הבאי. ומשיב שלכל מקרא ולכל מאמר חז״ל יש סוד, ולפי הסוד הלשון מדויקת; רק הפשט, כמשל, נשמע כהבאי. והוא דורש ״הבאי״ — ״הבא יו״ד״: מארבעה חלקי פרד״ס הרמוזים בארבע אותיות השם, חלק הסוד רמוז ביו״ד, וכשמביאים אותו נודעת אמיתות הדברים. על הפרוכת שנעשתה בידי שמונים ושתיים ריבות הוא שואל מדוע לא על ידי זכרים קטנים, שהם טהורים: ללמד את הנשים צניעות בקל וחומר — אם מקום הקודש מוצנע בפרוכת, כל שכן שהן צריכות להיזהר בצניעות. ושמונים ושתיים עולה ״אלומה״ — רמז שכפרת ישראל תלויה באחדות, ו״לבן״ — שעל ידי קדושת המקום מתלבנים עוונות ישראל."
+      },
+      "revision": "edf39f023d3e001a2eb349ae0195c68364379fe64ca9bc38bf740aa1c6a17abf",
+      "sources": [
+        {
+          "en": "Chullin 90a",
+          "he": "חולין צ׳ א",
+          "url": "https://www.sefaria.org/Chullin_90a"
+        },
+        {
+          "en": "Chullin 90b",
+          "he": "חולין צ׳ ב",
+          "url": "https://www.sefaria.org/Chullin_90b"
+        }
+      ]
+    },
+    "cycle-15-chullin-91": {
+      "en": {
+        "discuss": "Why does Rabbi Yehuda limit the prohibition to the right thigh?",
+        "question": "What does Jacob’s night struggle teach about vulnerability, protection and the honor of the righteous, and why is Israel’s praise dearer than the angels’?",
+        "reading": "Ben Yehoyada sees in the angel appearing as a Torah scholar a hint that Jacob merits even this world, Esau’s portion, because the world endures through scholars, like one who rescues from the sea. The Rabbis’ “he came from behind” fits impurity standing behind holiness; the letters after יעקב spell a value equal to קין, for Jacob was Hevel and Esau Kayin, who sought to kill him again. The dust that rose to the Throne is a deep secret: there is a holy dust and an impure one; each rose to its root, up to the world of Beriah, the limit of impurity’s hold, and Israel prevailed; אבק equals חסד א־ל, and both the gift (מנחה) and the camp (מחנה) Jacob prepared equal it. The nerve “sent to Jacob” came because of marrying two sisters, the accusation from Rachel’s side — הנשה equals נד אשה — yet the prohibition “fell on Israel,” Leah’s children too. The small pitchers are the unsweetened letters פ״ך, which Jacob returned to sweeten. The righteous value their money because they avoid even trivial theft, and teach their households so. Jacob went out alone because on the night of the fifteenth of Nisan the full moon counts as company, until a cloud covered it."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי יהודה מגביל את האיסור לירך הימנית?",
+        "question": "מה מלמד מאבקו הלילי של יעקב על פגיעות, שמירה וכבוד הצדיקים, ומדוע שבחם של ישראל חביב משל המלאכים?",
+        "reading": "הבן יהוידע רואה בכך שהמלאך נדמה לו כתלמיד חכם רמז שיעקב זוכה גם בעולם הזה, חלקו של עשו, משום שהעולם מתקיים בתלמידי חכמים, כמציל מזוטו של ים. ״מאחוריה אתא״ של רבנן מתאים לקליפה העומדת אחורי הקדושה; האותיות שאחרי ״יעקב״ עולות כמניין ״קין״, שיעקב היה הבל ועשו קין, שביקש להרגו שוב. האבק שעלה עד כסא הכבוד הוא סוד עמוק: יש אבק קדוש ויש אבק של סטרא אחרא; כל אחד עלה לשורשו, עד עולם הבריאה, תכלית אחיזת הקליפות, וגבר ישראל; ״אבק״ עולה ״חסד א־ל״, וכן ״מנחה״ ו״מחנה״ שהכין יעקב. הגיד ״שלח ה׳ ביעקב״ בא בשל נשיאת שתי אחיות, והקטרוג מצד רחל — ״הנשה״ עולה ״נד אשה״ — ובכל זאת ״נפל בישראל״, אף בבני לאה. הפכים הקטנים הם אותיות פ״ך שלא נמתקו, ויעקב חזר להמתיקן. הצדיקים מחבבים ממונם שנזהרים אף מגזל מועט ומלמדים כך את בני ביתם. יעקב יצא יחידי משום שבליל ט״ו בניסן הלבנה המלאה נחשבת כחבר, עד שענן כיסה אותה."
+      },
+      "revision": "0e026b577163da3bb47aa687eed241e91d47e89a2af134f2dcb65122a63bad45",
+      "sources": [
+        {
+          "en": "Chullin 91a",
+          "he": "חולין צ״א א",
+          "url": "https://www.sefaria.org/Chullin_91a"
+        },
+        {
+          "en": "Chullin 91b",
+          "he": "חולין צ״א ב",
+          "url": "https://www.sefaria.org/Chullin_91b"
+        }
+      ]
+    },
+    "cycle-15-chullin-92": {
+      "en": {
+        "discuss": "What does the image of clusters praying for leaves teach?",
+        "question": "Who truly sustains the world, and how far does the prohibition of the sciatic nerve extend into its fibers and fat?",
+        "reading": "Ben Yehoyada explains that it was the angel who wept, since “let me go” is a plea and “he wept and supplicated” go together. Rava names the Exilarch before the Nasi because, living in Babylonia, he honored him. The butler’s three branches as proud princes are those complete in wisdom, wealth and rule. As the vine is soft and must lean on supports, the world rests on three pillars — Torah, service and kindness — the patriarchs, while the matriarchs are rooted in the Shekhina. Read as Torah, the vine gives food and drink, and gefen hints at “three faces” — secret, plain meaning and debate; Moses and Aaron taught the men, Miriam the women, and the Sanhedrin sat in a circle like a flower. Mekhira, “sale,” contains makka, plague, with ר״י, 210: God acquired Israel with each plague after 210 years. The righteous are called silver because the letters of kesef ascend, as the righteous grow wiser with age, and barley because they make themselves humble. Thirty are in the Land, which receives the full Name yod-heh, equal to thirty, and fifteen outside — together טול, “take and go” said to the scapegoat. Most are found among the plain people under the synagogue gallery, not among the famous."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמד דימוי האשכולות המתפללים על העלים?",
+        "question": "מי באמת מקיים את העולם, ועד היכן מגיע איסור גיד הנשה לקנוקנות ולשומן?",
+        "reading": "הבן יהוידע מסביר שהמלאך הוא שבכה, ש״שלחני״ הוא לשון תחנונים, ו״בכה ויתחנן לו״ נאמרו יחד. רבא הקדים את ראש הגולה לנשיא, שהיה בבבל וחלק לו כבוד. שלושת השריגים כ״שלושה שרי גאים״ — שלמים בחכמה, בעושר ובממשלה. כגפן הרכה הצריכה סמוכות, העולם נשען על שלושה עמודים — תורה, עבודה וגמילות חסדים — הם האבות, והאמהות מושרשות בשכינה. כשהגפן היא תורה, יש בה מאכל ומשקה, ו״גפן״ — ״ג׳ פן״: סוד, פשט ופלפול; משה ואהרן לימדו את הזכרים ומרים את הנקבות, והסנהדרין יושבים בעיגול כפרח. ״מכירה״ כוללת ״מכה״ עם ר״י: הקב״ה קנה את ישראל בכל מכה לאחר ר״י שנה. הצדיקים נקראים ״כסף״ שאותיות כסף עולות, כשהצדיקים מוסיפים חכמה בזקנתם, ו״שעורים״ — שעושים עצמם ענווים. שלושים בארץ, המקבלת שם י״ה במילואו העולה שלושים, וחמשה עשר בחוץ לארץ — יחד ״טול״, שאמרו לשעיר ״טול וצא״. רובם נמצאים בין הפשוטים שתחת האפתא בבית הכנסת, ולא בין המפורסמים."
+      },
+      "revision": "63f5548428b833d0ce1c8fdfb32604a709fd5e75ed02f5d0fdfc6387e8800b23",
+      "sources": [
+        {
+          "en": "Chullin 92a",
+          "he": "חולין צ״ב א",
+          "url": "https://www.sefaria.org/Chullin_92a"
+        },
+        {
+          "en": "Chullin 92b",
+          "he": "חולין צ״ב ב",
+          "url": "https://www.sefaria.org/Chullin_92b"
+        }
+      ]
+    },
+    "cycle-15-chullin-93": {
+      "en": {
+        "discuss": "Why is fat under the loins forbidden though covered after slaughter?",
+        "question": "How precisely must forbidden fat and blood be removed, and when may one rely on the butcher who removes them?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 93 in the Senlake edition. The nearest dapim on which he comments are Chullin 92 and Chullin 94."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חלב שתחת המתניים אסור אף שמכוסה לאחר השחיטה?",
+        "question": "עד כמה בדיוק צריך להסיר חלב ודם אסורים, ומתי אפשר לסמוך על הטבח המסיר אותם?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין צ״ג במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין צ״ב וחולין צ״ד."
+      },
+      "revision": "767c3ebcff88daad18748be843894950a754e1c444b9cec42d7b30fde03b9a55",
+      "sources": [
+        {
+          "en": "Chullin 93a",
+          "he": "חולין צ״ג א",
+          "url": "https://www.sefaria.org/Chullin_93a"
+        },
+        {
+          "en": "Chullin 93b",
+          "he": "חולין צ״ג ב",
+          "url": "https://www.sefaria.org/Chullin_93b"
+        }
+      ]
+    },
+    "cycle-15-chullin-94": {
+      "en": {
+        "discuss": "Why is deceiving even a gentile forbidden?",
+        "question": "Where is the line between legitimate courtesy and deception, and when is a misunderstanding one’s own responsibility rather than another’s fault?",
+        "reading": "Ben Yehoyada asks why the baraita says “do not press” another to eat when he knows he will not, implying a single invitation is fine, whereas telling someone to anoint himself from an empty jug is forbidden even once. With the jug the deception is spoken outright, for there is no oil at all; with the invitation the deception lies hidden in the heart, a guess that the other will refuse, which might be wrong — so only pressing repeatedly is forbidden. The man who invited guests on the barrel of wine topped with oil invited them for anointing, as was customary, and the sender was his partner in vineyards with both vines and olives, which explains the mistake. Rabbi Eliezer ben Ya’akov’s teaching is “small but clean,” so he summarized the tragic incident briefly, while agreeing with its details. In Mar Zutra’s case, Rava and Rav Safra must have turned back with him to Meḥoza, so silence would have misled him — which is why Rav Safra spoke."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גניבת דעת אסורה אף כלפי גוי?",
+        "question": "היכן עובר הגבול בין נימוס לגיטימי לגניבת דעת, ומתי אי־הבנה היא אחריות האדם עצמו ולא אשמת אחר?",
+        "reading": "הבן יהוידע שואל מדוע הברייתא אומרת ״אל יסרהב״ אדם בחברו לסעוד אצלו כשיודע שאינו סועד, משמע שפעם אחת מותר, ואילו ״סוך שמן מפך ריקן״ אסור אפילו פעם אחת. בפך הגניבת דעת מפורשת בפיו, שאין שמן כלל; בהזמנה הגניבת דעת צפונה בלב, השערה שהלה יסרב, ושמא טועה — ולכן רק הסרהבה החוזרת אסורה. מי שזימן אורחים על חבית יין ששמן צף עליה זימנם לסיכה, כמנהגם, והשולח היה שותפו בכרמים שיש בהם גפנים וזיתים, ומכאן הטעות. משנת רבי אליעזר בן יעקב קב ונקי, ולכן קיצר במעשה הקשה, אף שהוא מודה בפרטיו. במעשה מר זוטרא, רבא ורב ספרא ודאי חזרו עמו למחוזא, ולכן שתיקה הייתה מטעה אותו — ומשום כך דיבר רב ספרא."
+      },
+      "revision": "d80a736e440daf99f0d0fd33769add5abc1bcceb61cd869ec3a973071881359d",
+      "sources": [
+        {
+          "en": "Chullin 94a",
+          "he": "חולין צ״ד א",
+          "url": "https://www.sefaria.org/Chullin_94a"
+        },
+        {
+          "en": "Chullin 94b",
+          "he": "חולין צ״ד ב",
+          "url": "https://www.sefaria.org/Chullin_94b"
+        }
+      ]
+    },
+    "cycle-15-chullin-95": {
+      "en": {
+        "discuss": "Why did Rabbi permit meat in gentile shops despite the butcher’s claim?",
+        "question": "When an object leaves one’s sight, what allows one to trust that it is the same, and where is the line between permitted signs and forbidden divination?",
+        "reading": "Ben Yehoyada explains that Rav “checked by the ferry” only silently, relying on it in his heart without declaring good or bad; at Rav Ḥanan’s door he said aloud “a good day awaits,” which is why the Gemara calls it divination. Shmuel’s remark, “does he know nothing of me? I am his teacher,” was not pride but for the sake of Heaven, so that Rabbi Yoḥanan would send him his doubts as he had done with Rav. The “thirteen camels” of doubts on tereifot cannot be literal loads; gamlei means boards or pages, as Rashi explains gamla elsewhere as a plank. On the order “house, child and wife” as signs, he explains that each is listed by how naturally it signals business success: a house is part of one’s property, a child is a new fruit like profit, while a wife is not one’s fruit but joined in marriage."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע התיר רבי בשר בחנויות גויים למרות טענת הטבח?",
+        "question": "כאשר חפץ נעלם מן העין, מה מאפשר לסמוך שהוא אותו חפץ, והיכן עובר הגבול בין סימן מותר לניחוש אסור?",
+        "reading": "הבן יהוידע מסביר שרב ״בדיק במברא״ רק בלבו, בלי לומר בפיו טוב או רע; בשער רב חנן אמר בפירוש ״יומא טבא לנו״, ולכן הגמרא קוראת לזה ניחוש. דברי שמואל ״לא ידע לי מידי, דרביה אנא״ לא נאמרו מגאווה אלא לשם שמים, כדי שרבי יוחנן ישלח לו את ספקותיו כפי שעשה עם רב. ״תליסר גמלי ספיקי טריפתא״ אינם משא גמלים כפשוטו; ״גמלי״ הם לוחות או דפים, כפי שרש״י מפרש ״גמלא״ במקום אחר כלוח. על הסדר ״בית, תינוק ואשה״ כסימנים, הוא מסביר שכל אחד נמנה לפי מידת הסבירות שיסמן הצלחה במשא ומתן: הבית הוא מנכסיו, התינוק הוא פרי חדש כריווח, ואילו האשה אינה פריו אלא נתחברה עמו בנישואין."
+      },
+      "revision": "80e07e54a75ac1849df441dfabc7fae00328ccc615d3f6f17abe1a8ead2cb98d",
+      "sources": [
+        {
+          "en": "Chullin 95a",
+          "he": "חולין צ״ה א",
+          "url": "https://www.sefaria.org/Chullin_95a"
+        },
+        {
+          "en": "Chullin 95b",
+          "he": "חולין צ״ה ב",
+          "url": "https://www.sefaria.org/Chullin_95b"
+        }
+      ]
+    },
+    "cycle-15-chullin-96": {
+      "en": {
+        "discuss": "Why is visual recognition stronger than identifying marks?",
+        "question": "How much of the sciatic nerve must be removed, how much eating makes one liable, and when does its flavor forbid the whole thigh?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 96 in the Senlake edition. The nearest dapim on which he comments are Chullin 95 and Chullin 101."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע טביעת עין חזקה מסימנים?",
+        "question": "כמה מגיד הנשה צריך להסיר, כמה אכילה מחייבת, ומתי טעמו אוסר את כל הירך?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין צ״ו במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין צ״ה וחולין ק״א."
+      },
+      "revision": "c8198f3a3115af2728a0bd2495855a45090008f9cac972fa8eba56b98c24a4a5",
+      "sources": [
+        {
+          "en": "Chullin 96a",
+          "he": "חולין צ״ו א",
+          "url": "https://www.sefaria.org/Chullin_96a"
+        },
+        {
+          "en": "Chullin 96b",
+          "he": "חולין צ״ו ב",
+          "url": "https://www.sefaria.org/Chullin_96b"
+        }
+      ]
+    },
+    "cycle-15-chullin-97": {
+      "en": {
+        "discuss": "Why may a gentile cook decide what a Jew cannot taste?",
+        "question": "When a forbidden item is mixed into permitted food, who determines whether its flavor has spread, and against what is the sixty measured?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 97 in the Senlake edition. The nearest dapim on which he comments are Chullin 95 and Chullin 101."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קפילא נכרי מכריע במקום שישראל אינו יכול לטעום?",
+        "question": "כשדבר אסור מתערב בהיתר — מי קובע אם טעמו התפשט, וכנגד מה משערים בשישים?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין צ״ז במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין צ״ה וחולין ק״א."
+      },
+      "revision": "5379d9f1487d6dec39191902cf28ea888c2cd7fc19ed629dac31ee2c64baf113",
+      "sources": [
+        {
+          "en": "Chullin 97a",
+          "he": "חולין צ״ז א",
+          "url": "https://www.sefaria.org/Chullin_97a"
+        },
+        {
+          "en": "Chullin 97b",
+          "he": "חולין צ״ז ב",
+          "url": "https://www.sefaria.org/Chullin_97b"
+        }
+      ]
+    },
+    "cycle-15-chullin-98": {
+      "en": {
+        "discuss": "Why does a chick give flavor while a plain non-kosher egg does not?",
+        "question": "From where do the Sages derive that forbidden food is nullified in sixty or one hundred, and how strictly must the ratio be kept?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 98 in the Senlake edition. The nearest dapim on which he comments are Chullin 95 and Chullin 101."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אפרוח נותן טעם וביצה טמאה רגילה אינה נותנת?",
+        "question": "מניין למדו חכמים שאיסור בטל בשישים או במאה, ועד כמה יש להקפיד על השיעור?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין צ״ח במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין צ״ה וחולין ק״א."
+      },
+      "revision": "d2a8887d58daa7912e4fb8f4d6b28cd4ca2bee9dbb244d9306e75a83d3defaf5",
+      "sources": [
+        {
+          "en": "Chullin 98a",
+          "he": "חולין צ״ח א",
+          "url": "https://www.sefaria.org/Chullin_98a"
+        },
+        {
+          "en": "Chullin 98b",
+          "he": "חולין צ״ח ב",
+          "url": "https://www.sefaria.org/Chullin_98b"
+        }
+      ]
+    },
+    "cycle-15-chullin-99": {
+      "en": {
+        "discuss": "Why is the nazirite's ram a novelty that teaches only stringency?",
+        "question": "Is a measure of nullification fixed for every prohibition, and if nerves give no flavor, why does the mishna forbid a thigh cooked with its nerve?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 99 in the Senlake edition. The nearest dapim on which he comments are Chullin 95 and Chullin 101."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע איל נזיר הוא חידוש שמלמד רק לחומרא?",
+        "question": "האם שיעור הביטול קבוע לכל איסור, ואם אין בגידים בנותן טעם — מדוע אוסרת המשנה ירך שנתבשלה עם גידה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין צ״ט במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין צ״ה וחולין ק״א."
+      },
+      "revision": "675498a674e58d64d1dbc725c7871ee74a7dd360eb5ffcb70b8a329aba97958e",
+      "sources": [
+        {
+          "en": "Chullin 99a",
+          "he": "חולין צ״ט א",
+          "url": "https://www.sefaria.org/Chullin_99a"
+        },
+        {
+          "en": "Chullin 99b",
+          "he": "חולין צ״ט ב",
+          "url": "https://www.sefaria.org/Chullin_99b"
         }
       ]
     },
