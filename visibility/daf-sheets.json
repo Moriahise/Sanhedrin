@@ -22,7 +22,6 @@
     "cycle-14-keritot-4": "2026-12-12",
     "cycle-14-keritot-5": "2026-12-12",
     "cycle-14-keritot-6": "2026-12-12",
-    "cycle-14-temurah-16": "2026-12-12",
     "cycle-14-temurah-17": "2026-12-12",
     "cycle-14-temurah-18": "2026-12-12",
     "cycle-14-temurah-19": "2026-12-12",
@@ -6738,6 +6737,48 @@
           "en": "Temurah 15b",
           "he": "תמורה ט״ו ב",
           "url": "https://www.sefaria.org/Temurah_15b"
+        }
+      ]
+    },
+    "cycle-14-temurah-16": {
+      "ben_yehoyada": {
+        "en": "Commenting on Megillah 3a, Ben Yehoyada takes up Iyun Yaakov’s question about how the prophets restored the placement of the final letter forms when Temurah 16a bars a prophet from restoring forgotten halachot by revelation. His answer is that the letter forms could still be found in the tablets and in Moshe’s Torah scroll, which had been hidden in Yoshiyahu’s day. The prophets disclosed what an existing text contained. This was a matter that could in principle be checked. The daf also teaches that when a rebbe agrees to teach, both teacher and student gain understanding. Kollel Iyun Hadaf applies Ben Yehoyada’s explanation in Avodah Zarah 35b here: the teacher opens other people’s hearts to Torah, and Hashem opens the teacher’s heart to insights that had been hidden from him. The Kollel reads the loss of wisdom when the rebbe withholds Torah as the corresponding consequence.",
+        "he": "בפירושו למגילה ג ע״א דן בן יהוידע בקושיית העיון יעקב: כיצד החזירו הנביאים את השימוש בצורות הסופיות בסוף המילה לאחר שנשתכח, והרי בתמורה טז ע״א אין הנביא רשאי להשיב הלכות שנשתכחו בדרך נבואה. תשובתו היא שצורות האותיות עדיין היו כתובות בלוחות ובספר התורה של משה, שנגנזו בימי יאשיהו. הנביאים גילו אפוא מה היה כתוב בנוסח קיים שאפשר היה לבררו אילו נפתחה הגניזה. באותו עמוד מלמדת הגמרא שכאשר הרב נענה ללמד, עיני הרב והתלמיד כאחד מאירות. כולל עיון הדף מיישם כאן את דברי בן יהוידע בעבודה זרה לה ע״ב: הרב פותח את לבם של אחרים לתורה, והקב״ה פותח את לבו להבנות שהיו סתומות ממנו. הכולל מפרש גם את אובדן החכמה של הרב שנמנע מללמד על פי אותה מידה כנגד מידה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Megillah 3a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מגילה ג׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Megillah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L29"
+          },
+          {
+            "en": "Source: Ben Yehoyada, Avodah Zarah 35b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, עבודה זרה ל״ה ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Avodah%20Zarah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L401"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why may a prophet not innovate halakha?",
+        "question": "What was lost after Moshe’s death and how was it restored, and how did the five sin offerings that die come to be known?",
+        "reading": "Rav Yosef says the flaw after Yosef ben Yoezer was the dispute on semikha. Three thousand halakhot were forgotten in the mourning for Moshe; Yehoshua and later Pinḥas refused to ask, “it is not in heaven,” and Shmuel and Elazar said a prophet may not innovate. Rabbi Yitzḥak Nappaḥa says the sin offering whose owners died was among them."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין נביא רשאי לחדש דבר?",
+        "question": "מה נשתכח לאחר מות משה וכיצד הוחזר, וכיצד נודעו חמש החטאות המתות?",
+        "reading": "רב יוסף אומר שהדופי לאחר יוסף בן יועזר הוא מחלוקת הסמיכה. שלושת אלפים הלכות נשתכחו בימי אבלו של משה; יהושע ופנחס סירבו לשאול, \"לא בשמים היא\", ושמואל ואלעזר אמרו \"אלה המצוות\", שאין הנביא רשאי לחדש דבר. רבי יצחק נפחא אומר שאף חטאת שמתו בעליה נשתכחה."
+      },
+      "revision": "d722473d1d362469050899f192230fc36bb2309979b2316f66cef0c93e2a2e9d",
+      "sources": [
+        {
+          "en": "Temurah 16a",
+          "he": "תמורה ט״ז א",
+          "url": "https://www.sefaria.org/Temurah_16a"
+        },
+        {
+          "en": "Temurah 16b",
+          "he": "תמורה ט״ז ב",
+          "url": "https://www.sefaria.org/Temurah_16b"
         }
       ]
     },
@@ -23370,6 +23411,266 @@
         }
       ]
     },
+    "cycle-15-chullin-10": {
+      "en": {
+        "discuss": "Why is exposed water forbidden even when found as it was left, while purification water is not?",
+        "question": "When a knife is found notched after slaughter, which presumption decides — the animal’s prior prohibition or its new permitted state — and where does the Torah teach us to rely on presumption at all?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 10 in the Senlake edition. The nearest dapim on which he comments are Chullin 7 and Chullin 11."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מים מגולים אסורים גם כשנמצאו כפי שהונחו, ואילו מי חטאת אינם?",
+        "question": "כשסכין נמצאת פגומה אחרי השחיטה, איזו חזקה מכריעה — חזקת האיסור הקודמת של הבהמה או מצבה המותר החדש — והיכן התורה מלמדת לסמוך על חזקה בכלל?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין י׳ במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ז׳ וחולין י״א."
+      },
+      "revision": "a5b124734b8ed385fcb382a9e299049f34febfa5b254f300bb4ad919ad47f51d",
+      "sources": [
+        {
+          "en": "Chullin 10a",
+          "he": "חולין י׳ א",
+          "url": "https://www.sefaria.org/Chullin_10a"
+        },
+        {
+          "en": "Chullin 10b",
+          "he": "חולין י׳ ב",
+          "url": "https://www.sefaria.org/Chullin_10b"
+        }
+      ]
+    },
+    "cycle-15-chullin-11": {
+      "en": {
+        "discuss": "What distinguishes a majority “before us” from one that is not, and why does only the latter need a source?",
+        "question": "Why is it so hard to find a biblical source for following a majority that is not before us, and what does each proposed source assume about doubt and examination?",
+        "reading": "Ben Yehoyada records a teaching he heard from Rabbi Yehuda Ashkenazi of Damascus about Rav Mari’s proof from one who strikes his father. Rabbeinu Tam held that we follow the majority to impose death only where, without the majority, there would be no death penalty at all, but not to upgrade a lighter death penalty to a severer one. The difficulty: one who has relations with his father’s wife receives the severer penalty only because we assume, by majority, that this is his father. In Ashkenaz they posed four premises for students to build the answer themselves: a woman does not conceive twice; a betrothal on condition that she has no vows is void if she has vows; one who says “and I” after another’s vow is bound by it; and a father’s annulment uproots his daughter’s vow from its root. Ben Yehoyada supplied the answer: twins Reuben and Dinah share one father; Dinah vowed, Rachel said “and I,” Jacob annulled Dinah’s vow and then betrothed Rachel on condition she had no vows. Only if we follow the majority that Jacob is the father is the annulment valid, Rachel’s betrothal effective, and Reuben liable at all; without it, Rachel is unmarried and there is no death penalty, so Rabbeinu Tam’s rule stands. He urges heads of yeshivot to sharpen students with such constructions."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מבדיל בין רוב שלפנינו לרוב שאינו לפנינו, ומדוע רק השני צריך מקור?",
+        "question": "מדוע כל כך קשה למצוא מקור מקראי להליכה אחר רוב שאינו לפנינו, ומה מניח כל מקור מוצע לגבי ספק ובדיקה?",
+        "reading": "בן יהוידע מביא דבר ששמע מהרב רבי יהודה אשכנזי מדמשק על ראיית רב מרי ממכה אביו. רבינו תם סבר שהולכים אחר הרוב לחייב מיתה רק כשבלי הרוב לא היה חייב מיתה כלל, אבל לא כדי להחמיר ממיתה קלה למיתה חמורה. הקושיה: הבא על אשת אביו חייב מיתה חמורה רק משום שהולכים אחר הרוב שזה אביו. באשכנז היו מציגים לתלמידים ארבע הקדמות כדי שיבנו את התירוץ בעצמם: אין האשה מתעברת וחוזרת ומתעברת; המקדש על מנת שאין עליה נדרים ונמצאו עליה נדרים — אינה מקודשת; השומע נדר חברו ואמר ״ואני״ — חל עליו; והאב המפר לבתו עוקר את הנדר מעיקרו. בן יהוידע אמר את התירוץ: ראובן ודינה תאומים מאב אחד; דינה נדרה, רחל אמרה ״ואני״, יעקב הפר לדינה ואחר כך קידש את רחל על מנת שאין עליה נדרים. רק אם הולכים אחר הרוב שיעקב הוא האב, ההפרה חלה, קידושי רחל קידושין, וראובן חייב בכלל; בלי זה רחל פנויה ואין חיוב מיתה, וכלל רבינו תם עומד. הוא מעורר את ראשי הישיבות לחדד את התלמידים בדרכים כאלה."
+      },
+      "revision": "7042d88acbc240794fcd29329a15c08ca840ea94b27e8dc49323a61b9c45028b",
+      "sources": [
+        {
+          "en": "Chullin 11a",
+          "he": "חולין י״א א",
+          "url": "https://www.sefaria.org/Chullin_11a"
+        },
+        {
+          "en": "Chullin 11b",
+          "he": "חולין י״א ב",
+          "url": "https://www.sefaria.org/Chullin_11b"
+        }
+      ]
+    },
+    "cycle-15-chullin-2": {
+      "en": {
+        "discuss": "Why does Rav Ashi regard the second phrase, “their slaughter is valid,” as decisive proof about the first?",
+        "question": "Does the mishna’s “everyone slaughters” permit slaughter ab initio or only validate it after the fact, and how does Rabba bar Ulla’s reading resolve the tension?",
+        "reading": "Ben Yehoyada comments on the baraita about vows that the Gemara cites on 2a. In Rabbi Meir’s view, “better than both” means one who avoids the language of obligation altogether: he does not say “it is incumbent upon me” but “this is” consecrated, so no vow exists at all. In Rabbi Yehuda’s view the best person is one who vows and pays within the same breath, holding the object or money in hand. Ben Yehoyada explains why: such a person gains two mitzvot, the mitzva of the vow itself, by binding himself to charity, and the mitzva of paying it at once, whereas “this is” yields only the single act of consecration."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רב אשי רואה בביטוי השני, ״ושחיטתן כשרה״, ראיה מכרעת לגבי הביטוי הראשון?",
+        "question": "האם ״הכל שוחטין״ שבמשנה מתיר שחיטה לכתחילה או רק מכשיר אותה בדיעבד, וכיצד קריאתו של רבה בר עולא מיישבת את המתח?",
+        "reading": "בן יהוידע מפרש את הברייתא על נדרים שהגמרא מביאה בדף ב א. לדעת רבי מאיר, ״טוב מזה ומזה״ הוא מי שאינו מזכיר כלל לשון חיוב: אינו אומר ״הרי עלי״ אלא ״הרי זה״, ואין כאן נדר כלל. לדעת רבי יהודה הטוב ביותר הוא הנודר ומשלם תוך כדי דיבור, כשהחפץ או הכסף בידו. בן יהוידע מסביר מדוע: יש בידו שתי מצוות, מצות הנדר שחייב עצמו לצדקה, ומצות הפירעון שפרע מיד, ואילו ב״הרי זה״ אין בידו אלא מצוה אחת של הקדש."
+      },
+      "revision": "87d813a3120ba6b9364a233c038184155e724ed1b9ee39a2ece1509d85288fe0",
+      "sources": [
+        {
+          "en": "Chullin 2a",
+          "he": "חולין ב׳ א",
+          "url": "https://www.sefaria.org/Chullin_2a"
+        },
+        {
+          "en": "Chullin 2b",
+          "he": "חולין ב׳ ב",
+          "url": "https://www.sefaria.org/Chullin_2b"
+        }
+      ]
+    },
+    "cycle-15-chullin-3": {
+      "en": {
+        "discuss": "Why does the phrase “and any of them who slaughtered” become the test that every reading must pass?",
+        "question": "Why does each amora rebuild the mishna around a different slaughterer — an impure person, a Samaritan, a transgressor, or an untested expert — and what makes each reading vulnerable?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 3 in the Senlake edition. The nearest dapim on which he comments are Chullin 2 and Chullin 5."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הביטוי ״וכולן ששחטו״ נעשה המבחן שכל קריאה צריכה לעמוד בו?",
+        "question": "מדוע כל אמורא בונה את המשנה סביב שוחט אחר — טמא, כותי, מומר או מי שאינו ידוע כמומחה — ומה הופך כל קריאה לפגיעה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ג׳ במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ב׳ וחולין ה׳."
+      },
+      "revision": "3f66034a1e4cf43d43acc709d3b41743673bee1914d5331fd1a194bcce8e515f",
+      "sources": [
+        {
+          "en": "Chullin 3a",
+          "he": "חולין ג׳ א",
+          "url": "https://www.sefaria.org/Chullin_3a"
+        },
+        {
+          "en": "Chullin 3b",
+          "he": "חולין ג׳ ב",
+          "url": "https://www.sefaria.org/Chullin_3b"
+        }
+      ]
+    },
+    "cycle-15-chullin-4": {
+      "en": {
+        "discuss": "Why does the Samaritan’s own act of eating count as testimony about the slaughter?",
+        "question": "On what basis may one rely on the slaughter of someone outside full observance — a Samaritan, a transgressor for appetite, or one who worships idols?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 4 in the Senlake edition. The nearest dapim on which he comments are Chullin 2 and Chullin 5."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אכילת הכותי עצמו נחשבת כעדות על השחיטה?",
+        "question": "על איזה יסוד אפשר לסמוך על שחיטת מי שאינו שומר מצוות במלואן — כותי, מומר לתיאבון או מומר לעבודה זרה?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ד׳ במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ב׳ וחולין ה׳."
+      },
+      "revision": "f1346ffb46d5ed803e138518e215e79a1dec220d0f064096a0f9f994fa449114",
+      "sources": [
+        {
+          "en": "Chullin 4a",
+          "he": "חולין ד׳ א",
+          "url": "https://www.sefaria.org/Chullin_4a"
+        },
+        {
+          "en": "Chullin 4b",
+          "he": "חולין ד׳ ב",
+          "url": "https://www.sefaria.org/Chullin_4b"
+        }
+      ]
+    },
+    "cycle-15-chullin-5": {
+      "en": {
+        "discuss": "Why is the seating of Jehoshaphat and Ahab treated as evidence about what Jehoshaphat ate?",
+        "question": "Why does the Gemara refute Rav Anan, and how does the status of a transgressor for idolatry differ from that of a transgressor in one matter?",
+        "reading": "Ben Yehoyada adds a further reason why the Sanhedrin sat as half a circular threshing floor: beyond seeing one another, the shape reminded the judges to see the world as half guilty and half meritorious, so that they would judge truly and tip it toward merit. On Elijah’s ravens he explains that God sent an impure, unloved bird because the meat came from Ahab’s slaughterhouse, “a starling goes to a raven because it is its kind”; and that Elijah, hunted by Ahab and Jezebel, was fed daily from their own meat without their knowing, as Moses was raised by Pharaoh’s daughter. The slaughter was valid before Heaven, yet Elijah could eat it only by divine permission, and the raven, cruel even to its own young, was transformed to feed the righteous. On 5b he analyzes “from the animal”: comparing people to an animal can mean lack of knowledge, which is no fault in a beast, or kicking and damaging by choice, which is a fault; “man and animal” refers to the wise who humble themselves, bearing Torah study like an ox under the yoke."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אופן ישיבתם של יהושפט ואחאב משמש ראיה למה שאכל יהושפט?",
+        "question": "מדוע הגמרא מפריכה את רב ענן, וכיצד מעמדו של מומר לעבודה זרה שונה ממעמד מומר לדבר אחד?",
+        "reading": "בן יהוידע מוסיף טעם לכך שסנהדרין ישבה כחצי גורן עגולה: מלבד שיראו זה את זה, הצורה עוררה את הדיינים לראות את העולם חציו חייב וחציו זכאי, כדי שיעשו משפט אמת ויכריעו לזכות. על עורבי אליהו הוא מסביר שהקב״ה שלח עוף טמא ושנוא משום שהבשר בא מבי טבחי דאחאב, ״לא לחנם הלך זרזיר אצל עורב אלא שהוא מינו״; ושאליהו, שאחאב ואיזבל רדפו אחריו, ניזון בכל יום מבשרם בלי שידעו, כשם שמשה גודל בידי בת פרעה. השחיטה הייתה כשרה לפני שמיא, אך אליהו רשאי היה לאכול רק בהיתר הקב״ה, והעורב, האכזר אפילו על בניו, נהפך להביא מזון לצדיק. בדף ה ב הוא מנתח את ״מן הבהמה״: דימוי אדם לבהמה יכול לכוון לחסרון דעת, שאינו גריעותא בבהמה, או לדריסה ובעיטה בבחירה, שהיא גריעותא; ״אדם ובהמה״ מדבר בחכמים המשימים עצמם כבהמה, כשור לעול וכחמור למשוי בלימוד התורה."
+      },
+      "revision": "32ef8adfbff1938b5875ac24f146e774a659a2b1df6609dbedf3d82ae5da7c71",
+      "sources": [
+        {
+          "en": "Chullin 5a",
+          "he": "חולין ה׳ א",
+          "url": "https://www.sefaria.org/Chullin_5a"
+        },
+        {
+          "en": "Chullin 5b",
+          "he": "חולין ה׳ ב",
+          "url": "https://www.sefaria.org/Chullin_5b"
+        }
+      ]
+    },
+    "cycle-15-chullin-6": {
+      "en": {
+        "discuss": "How does Rabbi Meir’s concern for a minority shape the decree against all Samaritans?",
+        "question": "What led the Sages to treat the Samaritans as gentiles, and why did a decree made in one generation need to be renewed in another?",
+        "reading": "Ben Yehoyada notes that Rabbi Shimon ben Elazar did not refuse his errand; he reported the elder’s words as advice for a stringency, “if you are a man of appetite.” Rabbi Meir, however, forbade by law, and the Gemara explains that law: idolatry was found among a minority on Mount Gerizim, and Rabbi Meir takes a minority into account. Yet it was the elder’s words that roused him. Ben Yehoyada then asks why the Gemara does not take the verse’s plain sense as the elder did, as a call to restraint. His answer: Solomon himself drank much wine at his wedding to Pharaoh’s daughter, and he would not have transgressed his own counsel; hence the plain sense concerns a student before his teacher, in Torah study. This, he says, is why Rashi pointedly notes “it is a verse in Proverbs,” Solomon’s own book."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד חששו של רבי מאיר למיעוט מעצב את הגזירה על כל הכותים?",
+        "question": "מה הביא את החכמים להתייחס לכותים כגויים, ומדוע גזירה שנגזרה בדור אחד הוצרכה להתחדש בדור אחר?",
+        "reading": "בן יהוידע מעיר שרבי שמעון בן אלעזר לא סירב לשליחותו; הוא סיפר את דברי הסבא כעצה לחומרא, ״אם בעל נפש אתה״. אבל רבי מאיר אסר מדינא, והגמרא מסבירה את הדין: נמצאה עבודה זרה במיעוט בהר גריזים, ורבי מאיר חושש למיעוטא. ובכל זאת דברי הסבא הם שעוררו אותו. בן יהוידע שואל אחר כך מדוע הגמרא אינה מפרשת את פשט הפסוק כפי שפירש הסבא, כקריאה להתאפקות. תשובתו: שלמה עצמו שתה יין הרבה בחתונתו עם בת פרעה, ולא היה עובר על עצתו שלו; לכן הפשט הוא בתלמיד היושב לפני רבו, בענייני תלמוד תורה. ומכאן, לדבריו, מה שרש״י מציין במפורש ״פסוק הוא במשלי״, ספרו של שלמה."
+      },
+      "revision": "1e246a0f750144d5362541620aa69b935ac42295047e4834738f0f2e2ac84bef",
+      "sources": [
+        {
+          "en": "Chullin 6a",
+          "he": "חולין ו׳ א",
+          "url": "https://www.sefaria.org/Chullin_6a"
+        },
+        {
+          "en": "Chullin 6b",
+          "he": "חולין ו׳ ב",
+          "url": "https://www.sefaria.org/Chullin_6b"
+        }
+      ]
+    },
+    "cycle-15-chullin-7": {
+      "en": {
+        "discuss": "How does Rebbi use the copper serpent to justify changing long-standing practice in Beit She’an?",
+        "question": "When may a later scholar overturn the practice of earlier generations, and what makes a single testimony strong enough to change a whole region’s law?",
+        "reading": "Ben Yehoyada reads “their fathers left them room” as follows: the earlier kings did not neglect the copper serpent; the forces of the sitra aḥra hid the matter from their minds, and only in Hezekiah’s generation did that husk weaken enough for the sages to repair it. Rabbi Pineḥas spoke to the angel appointed over the river, addressing it by name because the letters of a name are its channels of flow. The river’s reply first mentions Rabbi Pineḥas’s mission because a human soul is rooted higher than an angel, yet the angel claims the advantage of certainty: a person may change his mind or die before the mitzva, while an angel’s task is sure. The threat “no water will ever pass through you” means the spiritual flow that descends from the souls of the righteous to the angels, which the angel would forfeit. On 7b he explains the donkey called “this poor one”: following the Arizal, it was a refined creature, above post-sin humanity, so it could not stumble on untithed food. Rebbi kept the white mules only because a king had sent them as a gift and royal honor forbade selling them, and “Israel are holy” means Rabbi Pineḥas did not avoid hosts out of concern for modesty in their homes."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבי משתמש בנחש הנחושת כדי להצדיק שינוי מנהג ותיק בבית שאן?",
+        "question": "מתי רשאי חכם מאוחר לשנות מנהג של דורות קודמים, ומה עושה עדות אחת חזקה דיה לשנות את דין אזור שלם?",
+        "reading": "בן יהוידע מפרש ״מקום הניחו לו אבותיו״: המלכים הקודמים לא התעצלו בנחש הנחושת; תגבורת הסטרא אחרא העלימה את הדבר מלבם, ורק בדורו של חזקיהו נחלשה הקליפה וזכו חכמי הדור לתקנו. רבי פנחס דיבר עם המלאך הממונה על הנהר וקראו בשמו, כי אותיות השם הן צינורות השפע שלו. תשובת הנהר מקדימה את מצות רבי פנחס משום שמחצב הנשמות גבוה ממחצב המלאכים, אך המלאך טוען ליתרון הוודאות: האדם עלול לחזור בו או למות לפני המצוה, ואילו שליחות המלאך בטוחה. האיום ״שלא יעברו בך מים לעולם״ מכוון לשפע הרוחני היורד ממחצב נשמות הצדיקים אל המלאכים, שהמלאך היה מפסיד. בדף ז ב הוא מסביר את החמור שנקרא ״ענייה זו״: על פי האר״י הוא היה מבורר ומתוקן, במדרגה שמעל האדם שלאחר החטא, ולכן לא יכול היה להיכשל בטבל. רבי החזיק את הכודנייתא החיוורתא רק משום שהמלך שלחם לו במנחה ומשום כבוד מלכות לא יכול היה למכרם, ו״ישראל קדושים הם״ פירושו שרבי פנחס לא נמנע מלהתארח מחשש צניעות בבית המארח."
+      },
+      "revision": "95b4b4a7a4642d1c05d49209b7899406ef3b484f82e383fdab3a0dae096b95b0",
+      "sources": [
+        {
+          "en": "Chullin 7a",
+          "he": "חולין ז׳ א",
+          "url": "https://www.sefaria.org/Chullin_7a"
+        },
+        {
+          "en": "Chullin 7b",
+          "he": "חולין ז׳ ב",
+          "url": "https://www.sefaria.org/Chullin_7b"
+        }
+      ]
+    },
+    "cycle-15-chullin-8": {
+      "en": {
+        "discuss": "Why does a sharp blade allow the cut to precede the heat, while a blunt blow leaves the order uncertain?",
+        "question": "What comes first — the cut or the heat — and how does the answer shape the laws of slaughter, leprosy, and the absorption of forbidden substances?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 8 in the Senlake edition. The nearest dapim on which he comments are Chullin 7 and Chullin 11."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חידוד מאפשר לחתך להקדים את החום, ואילו הכאה קהה משאירה את הסדר בספק?",
+        "question": "מה קודם — החתך או החום — וכיצד התשובה מעצבת את דיני השחיטה, הצרעת ובליעת האיסור?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ח׳ במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ז׳ וחולין י״א."
+      },
+      "revision": "41e12f05d71e39c0f427e044ea39cb116d2e14a7cacc6ce980ae25222ce8bd63",
+      "sources": [
+        {
+          "en": "Chullin 8a",
+          "he": "חולין ח׳ א",
+          "url": "https://www.sefaria.org/Chullin_8a"
+        },
+        {
+          "en": "Chullin 8b",
+          "he": "חולין ח׳ ב",
+          "url": "https://www.sefaria.org/Chullin_8b"
+        }
+      ]
+    },
+    "cycle-15-chullin-9": {
+      "en": {
+        "discuss": "Why is past success in slaughtering not enough without knowledge of the laws?",
+        "question": "How far can a presumption of permission carry a slaughtered animal through later doubts, and why are doubts of danger treated more strictly than doubts of prohibition?",
+        "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Chullin 9 in the Senlake edition. The nearest dapim on which he comments are Chullin 7 and Chullin 11."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הצלחה קודמת בשחיטה אינה מספיקה בלי ידיעת ההלכות?",
+        "question": "עד כמה חזקת היתר מחזיקה בהמה שחוטה מול ספקות מאוחרים, ומדוע ספק סכנה חמור מספק איסור?",
+        "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על חולין ט׳ במהדורת סנלייק. הדפים הקרובים שעליהם הוא מפרש הם חולין ז׳ וחולין י״א."
+      },
+      "revision": "2d1ec474560f1cb46d31046a1997bc2b2836f850d736da45c3ed9808bb4645cb",
+      "sources": [
+        {
+          "en": "Chullin 9a",
+          "he": "חולין ט׳ א",
+          "url": "https://www.sefaria.org/Chullin_9a"
+        },
+        {
+          "en": "Chullin 9b",
+          "he": "חולין ט׳ ב",
+          "url": "https://www.sefaria.org/Chullin_9b"
+        }
+      ]
+    },
     "cycle-15-eruvin-10": {
       "en": {
         "discuss": "Can a teacher forget his own teaching?",
@@ -35710,6 +36011,266 @@
         }
       ]
     },
+    "cycle-15-menachot-100": {
+      "en": {
+        "discuss": "How does Ben Yehoyada read the questions about Gehenna in light of Elisha Acher?",
+        "question": "How does God lead a person from the paths of death to the paths of life, and what is the reward of Torah?",
+        "reading": "On Gehenna, “whose opening is narrow so that its smoke gathers within,” Ben Yehoyada explains that the wicked are judged by smoke because they clung to the three husks, nachash, saraf, akrav, whose initials spell “ashan,” smoke; and Gehenna begins with gimel, whose spelled-out filling is “mil,” the smallest measure of travel, hinting at its narrow opening. “Lest you say it is narrow throughout,” so that the wicked shield one another, the verse says “deep and wide,” each with room for himself and the fire on all sides."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד בן יהוידע קורא את השאלות על גיהנום לאור אלישע אחר?",
+        "question": "כיצד ה׳ מסית את האדם מדרכי מיתה לדרכי חיים, ומהו שכר התורה?",
+        "reading": "על גיהנום \"שפיה צר כדי שיהא עשנה צבור בתוכה\", בן יהוידע מבאר שהרשעים נידונים בעשן על שדבקו בשלוש הקליפות, נחש שרף עקרב, שראשי תיבותיהן \"עשן\"; ו\"גיהנם\" פותחת בגימ״ל, שמילואה \"מיל\", השיעור הקטן שבמהלך האדם, לרמוז שפתחה צר. \"שמא תאמר כשם שפיה צר כך כולה צרה\", ויהיה כל אחד מגן על חברו, תלמוד לומר \"העמיק הרחיב\", שכל אחד במקום פנוי לעצמו והאש שולטת בו מכל צד."
+      },
+      "revision": "909eebb1e96a347dd647d196ae53803a669771b76393dee4bd9fbb8b64e2cacb",
+      "sources": [
+        {
+          "en": "Menachot 100a",
+          "he": "מנחות ק׳ א",
+          "url": "https://www.sefaria.org/Menachot_100a"
+        },
+        {
+          "en": "Menachot 100b",
+          "he": "מנחות ק׳ ב",
+          "url": "https://www.sefaria.org/Menachot_100b"
+        }
+      ]
+    },
+    "cycle-15-menachot-101": {
+      "en": {
+        "discuss": "Why is a blemished animal called “impure”?",
+        "question": "When may consecrated items be redeemed, and why are some items never released even when their sanctity is only monetary?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 101 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בעל מום נקרא \"טמא\"?",
+        "question": "מתי מותר לפדות הקדש, ומדוע דברים מסוימים אינם נפדים אף כשקדושתם קדושת דמים בלבד?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ק״א (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "4a48cbb49fd81d2e9d49b56a87e04411064688f73d77910168dc34101ed52780",
+      "sources": [
+        {
+          "en": "Menachot 101a",
+          "he": "מנחות ק״א א",
+          "url": "https://www.sefaria.org/Menachot_101a"
+        },
+        {
+          "en": "Menachot 101b",
+          "he": "מנחות ק״א ב",
+          "url": "https://www.sefaria.org/Menachot_101b"
+        }
+      ]
+    },
+    "cycle-15-menachot-102": {
+      "en": {
+        "discuss": "Why does “as if redeemed” differ from “as if sprinkled”?",
+        "question": "Is something that “stands to be done” treated as already done, and does it matter whether the question is misuse or impurity?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 102 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע \"כפדוי\" שונה מ\"כזרוק\"?",
+        "question": "האם דבר \"העומד להיעשות\" נחשב כעשוי, והאם משנה אם השאלה במעילה או בטומאה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ק״ב (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "df67adae8a4f48f1acad66da30b23e17f71588326880fae83197fd7fa3660e6b",
+      "sources": [
+        {
+          "en": "Menachot 102a",
+          "he": "מנחות ק״ב א",
+          "url": "https://www.sefaria.org/Menachot_102a"
+        },
+        {
+          "en": "Menachot 102b",
+          "he": "מנחות ק״ב ב",
+          "url": "https://www.sefaria.org/Menachot_102b"
+        }
+      ]
+    },
+    "cycle-15-menachot-103": {
+      "en": {
+        "discuss": "Why does the vow, not the setting aside, define the type?",
+        "question": "When a vow contains an impossible detail, does the first word bind or does the whole statement fall away?",
+        "reading": "On “your life shall hang in doubt before you”: this is one who buys grain from year to year. Ben Yehoyada finds this hinted in the verse: the letters that stand “opposite” [neged] the letters of “chayim” in the alphabet, tet, kaf, kaf, nun, spelled in full, total 725, the value of “de’agah shanah be-shanah,” “worry year after year”: one who worries this year whether he will have money next year to buy grain."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הנדר, ולא ההפרשה, מגדיר את הסוג?",
+        "question": "כאשר נדר כולל פרט שאינו אפשרי, האם המילה הראשונה מחייבת או שכל האמירה בטלה?",
+        "reading": "על \"והיו חייך תלואים לך מנגד\": זה הלוקח תבואה משנה לשנה. בן יהוידע מוצא זאת רמוז בפסוק: האותיות שהן \"נגד\" אותיות \"חיים\" באלפא ביתא, טי״ת כ״ף כ״ף נו״ן, במילואן עולות 725, כמניין \"דאגה שנה בשנה\": הדואג בשנה זו אם יהיו לו מעות לשנה הבאה לקנות תבואה."
+      },
+      "revision": "0bc97be17ca156478a3f501fe79e1e4160fb9e67e259290063d037d5075d26cf",
+      "sources": [
+        {
+          "en": "Menachot 103a",
+          "he": "מנחות ק״ג א",
+          "url": "https://www.sefaria.org/Menachot_103a"
+        },
+        {
+          "en": "Menachot 103b",
+          "he": "מנחות ק״ג ב",
+          "url": "https://www.sefaria.org/Menachot_103b"
+        }
+      ]
+    },
+    "cycle-15-menachot-104": {
+      "en": {
+        "discuss": "How does the aggada of the baker reappear in Rabbi Beivai?",
+        "question": "Why is the meal offering singled out with the word “soul,” and what does God’s request for simple fried dishes say about the value of a modest gift?",
+        "reading": "Following Rabbi Yitzchak’s teaching that the poor man’s meal offering is as if he offered his soul, Ben Yehoyada explains the five kinds of frying: the soul is composed of five levels, nefesh, ruach, neshamah, chayah, yechidah, so the poor man brings five kinds of preparation, intending to include all five parts of his soul in his offering. On the parable of the king who asks his poor friend for five fried dishes “so that I may enjoy from you,” he asks how frying makes the enjoyment greater."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד אגדת הפלטר חוזרת אצל רבי ביבי?",
+        "question": "מדוע המנחה מיוחדת במילה \"נפש\", ומה אומרת בקשת ה׳ למאכלי טיגון פשוטים על ערכה של מתנה צנועה?",
+        "reading": "לפי דרשת רבי יצחק שמנחת העני כאילו הקריב נפשו, בן יהוידע מבאר את חמשת מיני הטיגון: הנפש בלולה מחמישה חלקים, נפש, רוח, נשמה, חיה, יחידה, ולכן העני מביא חמישה מיני טיגון, כדי לכוון לכלול חמשת חלקי נפשו במנחתו. על משל המלך שאמר לאוהבו העני \"עשה לי חמישה מיני טיגון כדי שאהנה ממך\", הוא שואל כיצד הטיגון מגדיל את ההנאה."
+      },
+      "revision": "5cd86d792c3c452e97125a19da86dfbf1f0f5af1b519aadec5e84f39a56a416e",
+      "sources": [
+        {
+          "en": "Menachot 104a",
+          "he": "מנחות ק״ד א",
+          "url": "https://www.sefaria.org/Menachot_104a"
+        },
+        {
+          "en": "Menachot 104b",
+          "he": "מנחות ק״ד ב",
+          "url": "https://www.sefaria.org/Menachot_104b"
+        }
+      ]
+    },
+    "cycle-15-menachot-105": {
+      "en": {
+        "discuss": "Why is two the minimum of “tenths”?",
+        "question": "How does halakha interpret an unclear or forgotten vow, and when may one bring an offering with a stipulation?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 105 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שניים הם מיעוט \"עשרונים\"?",
+        "question": "כיצד ההלכה מפרשת נדר לא ברור או שנשכח, ומתי מותר להביא קרבן בתנאי?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ק״ה (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "c04f86d2c840925dd0dc44a6a4cf034a706ab4555da54b659523487c79cb1fdb",
+      "sources": [
+        {
+          "en": "Menachot 105a",
+          "he": "מנחות ק״ה א",
+          "url": "https://www.sefaria.org/Menachot_105a"
+        },
+        {
+          "en": "Menachot 105b",
+          "he": "מנחות ק״ה ב",
+          "url": "https://www.sefaria.org/Menachot_105b"
+        }
+      ]
+    },
+    "cycle-15-menachot-106": {
+      "en": {
+        "discuss": "Why does a handful from one type suffice for Rabbi Shimon?",
+        "question": "When one cannot remember the measure of his vow, should he bring one large offering or many small ones, and what principle decides?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 106 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קמיצה ממין אחד מספיקה לרבי שמעון?",
+        "question": "כאשר אדם אינו זוכר את שיעור נדרו, האם יביא מנחה גדולה אחת או רבות קטנות, ואיזה עיקרון מכריע?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ק״ו (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "b710f3f05e48804b366519828e97e2739edcd82b4c3a86c567e1e59fa96a93db",
+      "sources": [
+        {
+          "en": "Menachot 106a",
+          "he": "מנחות ק״ו א",
+          "url": "https://www.sefaria.org/Menachot_106a"
+        },
+        {
+          "en": "Menachot 106b",
+          "he": "מנחות ק״ו ב",
+          "url": "https://www.sefaria.org/Menachot_106b"
+        }
+      ]
+    },
+    "cycle-15-menachot-107": {
+      "en": {
+        "discuss": "Why is frankincense the only thing entirely on the altar?",
+        "question": "When a vow names a material without a measure, what minimum fulfills it, and how do the Sages determine that minimum?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 107 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הלבונה היא הדבר היחיד העולה כולו למזבח?",
+        "question": "כאשר נדר מזכיר חומר בלא שיעור, איזה מינימום מקיים אותו, וכיצד חכמים קובעים מינימום זה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ק״ז (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "d0a7fb7b9aafd78182f7c415ae937260a81d1bed82a1348845f84006f10d05b1",
+      "sources": [
+        {
+          "en": "Menachot 107a",
+          "he": "מנחות ק״ז א",
+          "url": "https://www.sefaria.org/Menachot_107a"
+        },
+        {
+          "en": "Menachot 107b",
+          "he": "מנחות ק״ז ב",
+          "url": "https://www.sefaria.org/Menachot_107b"
+        }
+      ]
+    },
+    "cycle-15-menachot-108": {
+      "en": {
+        "discuss": "What does each explanation of the six horns assume about Temple management?",
+        "question": "What happens to money left over from offerings, and when a designated animal becomes blemished, how freely may it be replaced?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 108 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מניח כל הסבר לשש השופרות על ניהול המקדש?",
+        "question": "מה נעשה במעות שנותרו מקרבנות, וכאשר בהמה מסוימת נפל בה מום, באיזו חירות אפשר להחליפה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ק״ח (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "a73e39d8d168098af82ce57f07e1857370b83c8495c56ce652c4aaca0a7ede0d",
+      "sources": [
+        {
+          "en": "Menachot 108a",
+          "he": "מנחות ק״ח א",
+          "url": "https://www.sefaria.org/Menachot_108a"
+        },
+        {
+          "en": "Menachot 108b",
+          "he": "מנחות ק״ח ב",
+          "url": "https://www.sefaria.org/Menachot_108b"
+        }
+      ]
+    },
+    "cycle-15-menachot-109": {
+      "en": {
+        "discuss": "Why is the document holder at a disadvantage?",
+        "question": "What is the status of worship outside Jerusalem, and what does the story of Onias reveal about the jealousy that comes with power?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 109 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יד בעל השטר על התחתונה?",
+        "question": "מהו מעמדה של עבודה מחוץ לירושלים, ומה מגלה מעשה חוניו על הקנאה הבאה עם שררה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ק״ט (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "0d02ebc7d5ef5d52c4b3fc7b116f0b3b8f0c0b65b6118abbeccc592b881531f5",
+      "sources": [
+        {
+          "en": "Menachot 109a",
+          "he": "מנחות ק״ט א",
+          "url": "https://www.sefaria.org/Menachot_109a"
+        },
+        {
+          "en": "Menachot 109b",
+          "he": "מנחות ק״ט ב",
+          "url": "https://www.sefaria.org/Menachot_109b"
+        }
+      ]
+    },
     "cycle-15-menachot-11": {
       "en": {
         "discuss": "Why does the mishnah need three different foreign items to teach a single rule?",
@@ -35733,6 +36294,27 @@
           "en": "Menachot 11b",
           "he": "מנחות י״א ב",
           "url": "https://www.sefaria.org/Menachot_11b"
+        }
+      ]
+    },
+    "cycle-15-menachot-110": {
+      "en": {
+        "discuss": "Why are the Babylonian exiles compared to sons?",
+        "question": "If a large offering and a small one are equally pleasing, what is it that God actually desires from the one who brings it?",
+        "reading": "On “bring My sons from afar,” the Babylonian exiles “whose minds are settled like sons,” Ben Yehoyada explains that “son” and “daughter” refer to youth: a daughter’s mind is troubled about her marriage, whether her father can provide a dowry, whether she will find favor, and later whether she will bear children, while a son has none of these worries. On “Elaha de-elaha,” he explains that between God and Israel there is no intermediary, so He is “the God of Israel”; for the nations He acts through their heavenly princes and is called “God of gods.” On the heavenly altar where Michael offers, he notes the link to the previous teaching: Torah scholars who study at night are as if serving, though there is no night service below; above there is no night."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע גלויות בבל נמשלו לבנים?",
+        "question": "אם קרבן גדול וקרבן קטן מרצים במידה שווה, מה באמת מבקש ה׳ מן המביא?",
+        "reading": "על \"הביאי בני מרחוק\", גלויות בבל \"שדעתן מיושבת עליהן כבנים\", בן יהוידע מבאר ש\"בן\" ו\"בת\" נאמרו על ימי קטנותם: הבת טרודה בעניין נישואיה, שמא לא ימצא אביה נדוניה, שמא לא תמצא חן, ואחר כך שמא לא תתעבר; והבן אין לו טרדות אלו. על \"אלהא דאלהא\" הוא מבאר שבין הקב״ה לישראל אין אמצעי, ולכן נקרא \"אלהי ישראל\"; ולאומות יש אמצעי, שריהם, ולכן נקרא \"אלהי האלהים\". ועל המזבח שלמעלה שמיכאל מקריב עליו, הוא מעיר על הקשר לדרשה הקודמת: תלמידי חכמים העוסקים בתורה בלילה כאילו עוסקים בעבודה, אף שאין עבודה בלילה למטה; למעלה אין לילה."
+      },
+      "revision": "e3a875b220a0981c4c9947abbf5b16d8210dad95781207e95edeabed436272cb",
+      "sources": [
+        {
+          "en": "Menachot 110a",
+          "he": "מנחות ק״י א",
+          "url": "https://www.sefaria.org/Menachot_110a"
         }
       ]
     },
@@ -37036,6 +37618,58 @@
         }
       ]
     },
+    "cycle-15-menachot-58": {
+      "en": {
+        "discuss": "Why can neither an individual nor the community donate the two loaves?",
+        "question": "What counts as “an offering” for the prohibition against burning leftovers, and how small an amount of leaven or honey brings liability?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 58 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לא יחיד ולא ציבור יכולים לנדב שתי הלחם?",
+        "question": "מה נחשב \"קרבן\" לעניין איסור הקטרת שיריים, וכמה מעט שאור או דבש מביא לידי חיוב?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף נ״ח (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "136a872a08bd62d0c8724a540cd2cc346869da9d9e8896a2f0f160d2bc14eb67",
+      "sources": [
+        {
+          "en": "Menachot 58a",
+          "he": "מנחות נ״ח א",
+          "url": "https://www.sefaria.org/Menachot_58a"
+        },
+        {
+          "en": "Menachot 58b",
+          "he": "מנחות נ״ח ב",
+          "url": "https://www.sefaria.org/Menachot_58b"
+        }
+      ]
+    },
+    "cycle-15-menachot-59": {
+      "en": {
+        "discuss": "What is the logic of the four categories of meal offerings?",
+        "question": "When one offering resembles another in many ways, does counting similarities decide which laws it shares, or does an explicit verse override the count?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 59 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהו ההיגיון של ארבעת סוגי המנחות?",
+        "question": "כאשר קרבן דומה לאחר בצדדים רבים, האם ספירת הדמיון מכריעה אילו דינים משותפים, או שפסוק מפורש גובר על הספירה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף נ״ט (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "c099db580e8bb547a0109211a2d878034a92afdc9dd1b2849a478b13a2fb77e3",
+      "sources": [
+        {
+          "en": "Menachot 59a",
+          "he": "מנחות נ״ט א",
+          "url": "https://www.sefaria.org/Menachot_59a"
+        },
+        {
+          "en": "Menachot 59b",
+          "he": "מנחות נ״ט ב",
+          "url": "https://www.sefaria.org/Menachot_59b"
+        }
+      ]
+    },
     "cycle-15-menachot-6": {
       "en": {
         "discuss": "Why does every attempted counterexample to the tereifa kal va-chomer fail, and why does the final refutation turn to whether the flaw is noticeable?",
@@ -37059,6 +37693,266 @@
           "en": "Menachot 6b",
           "he": "מנחות ו׳ ב",
           "url": "https://www.sefaria.org/Menachot_6b"
+        }
+      ]
+    },
+    "cycle-15-menachot-60": {
+      "en": {
+        "discuss": "Why does “an amplification after an amplification” lead to a restriction?",
+        "question": "Why does the sinner’s meal offering, unique in many ways, still require being brought near to the altar?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 60 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע \"ריבוי אחר ריבוי\" מוביל למיעוט?",
+        "question": "מדוע מנחת חוטא, הייחודית בצדדים רבים, טעונה בכל זאת הגשה למזבח?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ס׳ (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "cce394978752b755b34517bf9c3e57905178e02ceb3659a174484411e74bb802",
+      "sources": [
+        {
+          "en": "Menachot 60a",
+          "he": "מנחות ס׳ א",
+          "url": "https://www.sefaria.org/Menachot_60a"
+        },
+        {
+          "en": "Menachot 60b",
+          "he": "מנחות ס׳ ב",
+          "url": "https://www.sefaria.org/Menachot_60b"
+        }
+      ]
+    },
+    "cycle-15-menachot-61": {
+      "en": {
+        "discuss": "What criteria determine which meal offerings are brought near?",
+        "question": "Why must some offerings be waved, who performs the waving, and what does the gesture express?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 61 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "אילו גדרים קובעים אילו מנחות טעונות הגשה?",
+        "question": "מדוע קרבנות מסוימים טעונים תנופה, מי מניף, ומה מביעה התנועה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ס״א (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "8f57e17ccb514d2f09e62bc107def9e00bb1b8142330283b3d55aa1dd5f7a059",
+      "sources": [
+        {
+          "en": "Menachot 61a",
+          "he": "מנחות ס״א א",
+          "url": "https://www.sefaria.org/Menachot_61a"
+        },
+        {
+          "en": "Menachot 61b",
+          "he": "מנחות ס״א ב",
+          "url": "https://www.sefaria.org/Menachot_61b"
+        }
+      ]
+    },
+    "cycle-15-menachot-62": {
+      "en": {
+        "discuss": "Why does involving more priests express the King’s glory?",
+        "question": "What do the directions of the waving motion express, and how can an optional part of a mitzva still protect?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 62 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ריבוי כהנים מביע הדרת מלך?",
+        "question": "מה מביעים כיווני תנועת התנופה, וכיצד שיירי מצווה יכולים בכל זאת להגן?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ס״ב (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "15da4e1b846f53e10c7c7bd364b44b768c77bbe3b0090f8485b14216bec0bf8a",
+      "sources": [
+        {
+          "en": "Menachot 62a",
+          "he": "מנחות ס״ב א",
+          "url": "https://www.sefaria.org/Menachot_62a"
+        },
+        {
+          "en": "Menachot 62b",
+          "he": "מנחות ס״ב ב",
+          "url": "https://www.sefaria.org/Menachot_62b"
+        }
+      ]
+    },
+    "cycle-15-menachot-63": {
+      "en": {
+        "discuss": "Why can Rabbi Yosei HaGelili’s definitions not be derived from the names?",
+        "question": "When one vows a specific kind of meal offering, how precisely must the vessel and form match the words of the vow?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 63 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין ללמוד את הגדרות רבי יוסי הגלילי מן השמות?",
+        "question": "כאשר אדם נודר מנחה מסוג מסוים, עד כמה מדויק צריך הכלי והצורה להתאים ללשון הנדר?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ס״ג (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "f668215b7c6c0e5c5739da43cce95adf4d03acae8d860fa5526e522a356ecda4",
+      "sources": [
+        {
+          "en": "Menachot 63a",
+          "he": "מנחות ס״ג א",
+          "url": "https://www.sefaria.org/Menachot_63a"
+        },
+        {
+          "en": "Menachot 63b",
+          "he": "מנחות ס״ג ב",
+          "url": "https://www.sefaria.org/Menachot_63b"
+        }
+      ]
+    },
+    "cycle-15-menachot-64": {
+      "en": {
+        "discuss": "Why is each proposed parallel to Rabbi Yishmael rejected?",
+        "question": "When Shabbat may be overridden, must one minimize the labor, and is liability measured by intention or by result?",
+        "reading": "Ben Yehoyada explains that the “cheresh” was a mute who could hear but not speak, and that it came from Heaven that the place was revealed through him. The strife between Hyrcanus and Aristobulus, which ruined the fields, arose from evil speech, informing, and gossip, sins of the mouth; the mute’s appearance hinted that their repair was to become like mutes, speaking no gossip, and then the strife would end and the good would return."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כל הקבלה מוצעת לרבי ישמעאל נדחית?",
+        "question": "כאשר מותר לחלל שבת, האם יש לצמצם את המלאכה, והאם החיוב נמדד במחשבה או בתוצאה?",
+        "reading": "בן יהוידע מבאר ש\"חרשא\" היה אלם השומע ואינו מדבר, ומן השמים היה שיתגלה המקום על ידו. המחלוקת בין הורקנוס לאריסטובולוס, שבגללה נחרבו מקומות הזרעים, באה מלשון הרע, מסירות ורכילות, שהם חטא בפה; ולכן נגלה הדבר על ידי האלם, לרמוז שתיקונם שיהיו כאלמים שלא ידברו רכילות, ובזה תתבטל המחלוקת ויחזור הטוב לאיתנו."
+      },
+      "revision": "3833b099c204e91fb091cddabb9a9e0a7bff79975091dd534e722b88e138a101",
+      "sources": [
+        {
+          "en": "Menachot 64a",
+          "he": "מנחות ס״ד א",
+          "url": "https://www.sefaria.org/Menachot_64a"
+        },
+        {
+          "en": "Menachot 64b",
+          "he": "מנחות ס״ד ב",
+          "url": "https://www.sefaria.org/Menachot_64b"
+        }
+      ]
+    },
+    "cycle-15-menachot-65": {
+      "en": {
+        "discuss": "What did Mordekhai’s ability to “combine languages” add beyond knowing them?",
+        "question": "Why was the omer reaped with such public fanfare, and how did the Sages refute the Boethusian reading of “the morrow after the Sabbath”?",
+        "reading": "On Rabbi Yochanan’s list of qualities required for members of the Sanhedrin, Ben Yehoyada observes that the initials of the six qualities (seventy languages, sorcery, appearance, wisdom, age, stature) spell “sikhlam chazak,” “their intellect is strong”: only when all are combined does their understanding become stronger."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה הוסיפה יכולתו של מרדכי \"לבלול לשונות\" מעבר לידיעתן?",
+        "question": "מדוע נקצר העומר בפרסום רב כל כך, וכיצד הפריכו חכמים את קריאת הבייתוסים ב\"ממחרת השבת\"?",
+        "reading": "על רשימת המעלות שרבי יוחנן מונה בחברי הסנהדרין, בן יהוידע מעיר שראשי התיבות של שש המעלות (שבעים לשון, כשפים, מראה, חכמה, זקנה, קומה) הם \"שכלם חזק\": בצירוף כולן יהיה שכלם חזק יותר."
+      },
+      "revision": "7d98c441c8c3697012050d2d72560e28c49f0c3880d25546f9475299e5e085fb",
+      "sources": [
+        {
+          "en": "Menachot 65a",
+          "he": "מנחות ס״ה א",
+          "url": "https://www.sefaria.org/Menachot_65a"
+        },
+        {
+          "en": "Menachot 65b",
+          "he": "מנחות ס״ה ב",
+          "url": "https://www.sefaria.org/Menachot_65b"
+        }
+      ]
+    },
+    "cycle-15-menachot-66": {
+      "en": {
+        "discuss": "Why must the count begin at night if the offering is brought by day?",
+        "question": "Which proofs truly establish that the count begins after the first day of Passover, and why does it matter whether we count days, weeks, or both?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 66 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הספירה מתחילה בלילה אם ההקרבה ביום?",
+        "question": "אילו ראיות באמת מוכיחות שהספירה מתחילה אחרי יום טוב ראשון של פסח, ומה חשיבות הספירה בימים, בשבועות או בשניהם?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ס״ו (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "9c31f58e2226eb8361b0d2f2f2cf97b34f0683bb8063fdd8cba751c7d188b461",
+      "sources": [
+        {
+          "en": "Menachot 66a",
+          "he": "מנחות ס״ו א",
+          "url": "https://www.sefaria.org/Menachot_66a"
+        },
+        {
+          "en": "Menachot 66b",
+          "he": "מנחות ס״ו ב",
+          "url": "https://www.sefaria.org/Menachot_66b"
+        }
+      ]
+    },
+    "cycle-15-menachot-67": {
+      "en": {
+        "discuss": "Why does ownership at the moment of kneading determine the challa obligation?",
+        "question": "Does ownership at the moment an obligation arises determine whether produce or dough must be tithed or have challa taken?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 67 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הבעלות בשעת הגלגול קובעת את חובת החלה?",
+        "question": "האם הבעלות ברגע שבו חלה החובה קובעת אם יש לעשר או להפריש חלה מן התבואה או העיסה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ס״ז (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "864b7c85e5edb1942343ae4c46c21d2d043241c75f2afb4698e9c7d9d744d803",
+      "sources": [
+        {
+          "en": "Menachot 67a",
+          "he": "מנחות ס״ז א",
+          "url": "https://www.sefaria.org/Menachot_67a"
+        },
+        {
+          "en": "Menachot 67b",
+          "he": "מנחות ס״ז ב",
+          "url": "https://www.sefaria.org/Menachot_67b"
+        }
+      ]
+    },
+    "cycle-15-menachot-68": {
+      "en": {
+        "discuss": "How does keeping away from new grain differ from one’s relationship to chametz?",
+        "question": "What permits the new crop: the offering of the omer or the arrival of the day itself, and what changed when the Temple was destroyed?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 68 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד ההתרחקות מחדש שונה מן היחס לחמץ?",
+        "question": "מה מתיר את החדש: הקרבת העומר או הגעת היום עצמו, ומה השתנה משחרב בית המקדש?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ס״ח (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "1566cbd7f86ff12ab523e784c27776f8f65f38823f54f9e8035a8f8c79c079ae",
+      "sources": [
+        {
+          "en": "Menachot 68a",
+          "he": "מנחות ס״ח א",
+          "url": "https://www.sefaria.org/Menachot_68a"
+        },
+        {
+          "en": "Menachot 68b",
+          "he": "מנחות ס״ח ב",
+          "url": "https://www.sefaria.org/Menachot_68b"
+        }
+      ]
+    },
+    "cycle-15-menachot-69": {
+      "en": {
+        "discuss": "What principle underlies Rava bar Rav Chanan’s three questions?",
+        "question": "How does the Gemara classify grain that has passed through unusual circumstances, and what does each unresolved question teach about the categories of halakha?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 69 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "איזה עיקרון עומד ביסוד שלוש שאלות רבא בר רב חנן?",
+        "question": "כיצד הגמרא מסווגת דגן שעבר נסיבות חריגות, ומה מלמדת כל שאלה שנשארה בתיקו על קטגוריות ההלכה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ס״ט (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "9b4ac167ea2d8219eb8413f59e0deb39c2ef6ef7a038ea89239bc46d41c13827",
+      "sources": [
+        {
+          "en": "Menachot 69a",
+          "he": "מנחות ס״ט א",
+          "url": "https://www.sefaria.org/Menachot_69a"
+        },
+        {
+          "en": "Menachot 69b",
+          "he": "מנחות ס״ט ב",
+          "url": "https://www.sefaria.org/Menachot_69b"
         }
       ]
     },
@@ -37088,6 +37982,266 @@
         }
       ]
     },
+    "cycle-15-menachot-70": {
+      "en": {
+        "discuss": "Why does a seed that does not decompose raise a special question?",
+        "question": "What makes something “grain” in halakha, and when does replanting create a new entity?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 70 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע זרע שאינו כלה מעורר שאלה מיוחדת?",
+        "question": "מה הופך משהו ל\"דגן\" בהלכה, ומתי זריעה מחדש יוצרת ישות חדשה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ע׳ (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "ee6084fee57e2fa6837c4661d84c99583f99173d6e0d9d15e07bde2c2fbb2065",
+      "sources": [
+        {
+          "en": "Menachot 70a",
+          "he": "מנחות ע׳ א",
+          "url": "https://www.sefaria.org/Menachot_70a"
+        },
+        {
+          "en": "Menachot 70b",
+          "he": "מנחות ע׳ ב",
+          "url": "https://www.sefaria.org/Menachot_70b"
+        }
+      ]
+    },
+    "cycle-15-menachot-71": {
+      "en": {
+        "discuss": "Why are the first three proofs for rooted grain rejected?",
+        "question": "When may one reap before the omer, and what does the account of the people of Jericho show about the Sages’ approval and reproach?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 71 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע שלוש הראיות הראשונות לתבואה שהשרישה נדחות?",
+        "question": "מתי מותר לקצור לפני העומר, ומה מראה מעשה אנשי יריחו על הסכמת חכמים ותוכחתם?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ע״א (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "ac27d6144d503a0312d3b3233c51e2ffbc9ce4af234efa9da8692900111a48b0",
+      "sources": [
+        {
+          "en": "Menachot 71a",
+          "he": "מנחות ע״א א",
+          "url": "https://www.sefaria.org/Menachot_71a"
+        },
+        {
+          "en": "Menachot 71b",
+          "he": "מנחות ע״א ב",
+          "url": "https://www.sefaria.org/Menachot_71b"
+        }
+      ]
+    },
+    "cycle-15-menachot-72": {
+      "en": {
+        "discuss": "Why does reaping for a mitzva not violate the prohibition before the omer?",
+        "question": "If the omer may be reaped by day, why does its reaping at night override Shabbat, and what does this reveal about performing a mitzva at its proper time?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 72 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע קצירה לצורך מצווה אינה עוברת על האיסור קודם העומר?",
+        "question": "אם העומר כשר כשנקצר ביום, מדוע קצירתו בלילה דוחה שבת, ומה מגלה הדבר על עשיית מצווה בזמנה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ע״ב (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "e3297c60edf9d7a49ea24643576ae41f8615a3d9a346f1a23ab1eb38691f2cb8",
+      "sources": [
+        {
+          "en": "Menachot 72a",
+          "he": "מנחות ע״ב א",
+          "url": "https://www.sefaria.org/Menachot_72a"
+        },
+        {
+          "en": "Menachot 72b",
+          "he": "מנחות ע״ב ב",
+          "url": "https://www.sefaria.org/Menachot_72b"
+        }
+      ]
+    },
+    "cycle-15-menachot-73": {
+      "en": {
+        "discuss": "Why may priests not trade shares even between similar offerings?",
+        "question": "Why must priests share offerings equally without exchange, and what does a gentile intend when he brings an offering?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 73 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כהנים אינם מחליפים חלקים אף בין קרבנות דומים?",
+        "question": "מדוע כהנים חולקים קרבנות בשווה בלי להחליף, ומה כוונת הגוי כשהוא מביא קרבן?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ע״ג (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "6df7d1f0b97040e51dadd3d9e84cf534bb69435d4648f2282a9aad889bbf9611",
+      "sources": [
+        {
+          "en": "Menachot 73a",
+          "he": "מנחות ע״ג א",
+          "url": "https://www.sefaria.org/Menachot_73a"
+        },
+        {
+          "en": "Menachot 73b",
+          "he": "מנחות ע״ג ב",
+          "url": "https://www.sefaria.org/Menachot_73b"
+        }
+      ]
+    },
+    "cycle-15-menachot-74": {
+      "en": {
+        "discuss": "Why may a priest perform the rite of his own sin offering?",
+        "question": "When a priest brings a sinner’s meal offering, how is it like an Israelite’s and how is it different, and may anything consecrated be offered only to be wasted?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 74 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כהן רשאי לעבוד בקרבן חטאתו?",
+        "question": "כאשר כהן מביא מנחת חוטא, במה היא כמנחת ישראל ובמה שונה, והאם יש דבר קדוש שמקריבים אותו כדי שיתבזבז?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ע״ד (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "4f61571afa9b57aed19834bc7cf63081e54b638e4c04f016387bda714f750295",
+      "sources": [
+        {
+          "en": "Menachot 74a",
+          "he": "מנחות ע״ד א",
+          "url": "https://www.sefaria.org/Menachot_74a"
+        },
+        {
+          "en": "Menachot 74b",
+          "he": "מנחות ע״ד ב",
+          "url": "https://www.sefaria.org/Menachot_74b"
+        }
+      ]
+    },
+    "cycle-15-menachot-75": {
+      "en": {
+        "discuss": "Why does the amount of oil decide when it is mixed?",
+        "question": "How are oil and bread combined in the meal offerings, and what turns pieces of bread into “bread” for a blessing?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 75 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כמות השמן מכריעה מתי הוא נבלל?",
+        "question": "כיצד משולבים שמן ולחם במנחות, ומה הופך פתיתים ל\"לחם\" לעניין ברכה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ע״ה (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "470343c17378941d755cdcd2ec4e13c48b949a46146050090bef9785786c5841",
+      "sources": [
+        {
+          "en": "Menachot 75a",
+          "he": "מנחות ע״ה א",
+          "url": "https://www.sefaria.org/Menachot_75a"
+        },
+        {
+          "en": "Menachot 75b",
+          "he": "מנחות ע״ה ב",
+          "url": "https://www.sefaria.org/Menachot_75b"
+        }
+      ]
+    },
+    "cycle-15-menachot-76": {
+      "en": {
+        "discuss": "Why does Rabbi Yehuda prefer the thanks offering as paradigm despite fewer similarities?",
+        "question": "When the Torah fixes a number for some offerings, how do the Sages decide which number applies to the others?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 76 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי יהודה מעדיף את התודה כדוגמה אף שהדמיון קטן יותר?",
+        "question": "כאשר התורה קובעת מספר לקרבנות מסוימים, כיצד מכריעים חכמים איזה מספר חל על השאר?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ע״ו (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "82aba67aa220942b3a25b5bfa8514d550cc925bc068eb966c0031875eb7cc9c6",
+      "sources": [
+        {
+          "en": "Menachot 76a",
+          "he": "מנחות ע״ו א",
+          "url": "https://www.sefaria.org/Menachot_76a"
+        },
+        {
+          "en": "Menachot 76b",
+          "he": "מנחות ע״ו ב",
+          "url": "https://www.sefaria.org/Menachot_76b"
+        }
+      ]
+    },
+    "cycle-15-menachot-77": {
+      "en": {
+        "discuss": "Why must the bat be derived indirectly?",
+        "question": "Why may a community enlarge its measures only by a sixth, and how are the thanks loaves divided between priest and owner?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 77 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יש ללמוד את הבת בדרך עקיפה?",
+        "question": "מדוע ציבור רשאי להגדיל את מידותיו בשתות בלבד, וכיצד מתחלקים לחמי התודה בין הכהן לבעלים?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ע״ז (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "38a737452f452c2a0b1c3af1242265495f9111b875e945beb377dad1292e99c4",
+      "sources": [
+        {
+          "en": "Menachot 77a",
+          "he": "מנחות ע״ז א",
+          "url": "https://www.sefaria.org/Menachot_77a"
+        },
+        {
+          "en": "Menachot 77b",
+          "he": "מנחות ע״ז ב",
+          "url": "https://www.sefaria.org/Menachot_77b"
+        }
+      ]
+    },
+    "cycle-15-menachot-78": {
+      "en": {
+        "discuss": "Why can a single letter carry the measure of ten tenths?",
+        "question": "What must be true of the loaves at the moment the thanks offering is slaughtered for them to become holy?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 78 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אות אחת יכולה לשאת שיעור של עשרה עשרונים?",
+        "question": "מה צריך להיות נכון בלחם ברגע שחיטת התודה כדי שיתקדש?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ע״ח (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "68a2a73bfea40f939e0afb20997dcd8a0da035d3bf9d62c04ce1c12578de960b",
+      "sources": [
+        {
+          "en": "Menachot 78a",
+          "he": "מנחות ע״ח א",
+          "url": "https://www.sefaria.org/Menachot_78a"
+        },
+        {
+          "en": "Menachot 78b",
+          "he": "מנחות ע״ח ב",
+          "url": "https://www.sefaria.org/Menachot_78b"
+        }
+      ]
+    },
+    "cycle-15-menachot-79": {
+      "en": {
+        "discuss": "Why does Rabbi Yehoshua’s argument from “not for its sake” silence Rabbi Eliezer?",
+        "question": "When an offering is disqualified, by intention or by body, does it still consecrate what accompanies it, and what can still be saved?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 79 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע טענת רבי יהושע מ\"שלא לשמו\" משתיקה את רבי אליעזר?",
+        "question": "כאשר קרבן נפסל, במחשבה או בגופו, האם הוא עדיין מקדש את הנלווה אליו, ומה עוד אפשר להציל?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף ע״ט (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "07123d38c97772eb7a160dd22dfccd58e745c2f7a0e01138f914710815f3e6fc",
+      "sources": [
+        {
+          "en": "Menachot 79a",
+          "he": "מנחות ע״ט א",
+          "url": "https://www.sefaria.org/Menachot_79a"
+        },
+        {
+          "en": "Menachot 79b",
+          "he": "מנחות ע״ט ב",
+          "url": "https://www.sefaria.org/Menachot_79b"
+        }
+      ]
+    },
     "cycle-15-menachot-8": {
       "en": {
         "discuss": "What criterion does Rabbi Elazar use to decide which sources may teach the law of a meal offering?",
@@ -37114,6 +38268,266 @@
         }
       ]
     },
+    "cycle-15-menachot-80": {
+      "en": {
+        "discuss": "Why does the voluntary replacement count as “increasing thanks offerings”?",
+        "question": "When a thanks offering is lost and replaced, or gives birth, which animal carries the obligation of loaves?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 80 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חליפי נדבה נחשבים \"מרבה בתודות\"?",
+        "question": "כאשר תודה אבדה והופרשה אחרת תחתיה, או ילדה, איזו בהמה נושאת את חובת הלחם?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף פ׳ (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "71881fb3c388be9ca0f49833322322397ebc270ea8004a76102f2f8349af6999",
+      "sources": [
+        {
+          "en": "Menachot 80a",
+          "he": "מנחות פ׳ א",
+          "url": "https://www.sefaria.org/Menachot_80a"
+        },
+        {
+          "en": "Menachot 80b",
+          "he": "מנחות פ׳ ב",
+          "url": "https://www.sefaria.org/Menachot_80b"
+        }
+      ]
+    },
+    "cycle-15-menachot-81": {
+      "en": {
+        "discuss": "Why is creating a substitute ab initio forbidden?",
+        "question": "Why does every clever remedy for a mixed thanks offering fail, and how does the wording of a vow define what one must bring?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 81 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אסור להמיר לכתחילה?",
+        "question": "מדוע כל תקנה מחוכמת לתודה שנתערבה נכשלת, וכיצד לשון הנדר מגדירה מה חייב להביא?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף פ״א (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "18999807cc80c7c48d25d694df064ff9a7eaa4b36072f6bd0b0833378dea74ce",
+      "sources": [
+        {
+          "en": "Menachot 81a",
+          "he": "מנחות פ״א א",
+          "url": "https://www.sefaria.org/Menachot_81a"
+        },
+        {
+          "en": "Menachot 81b",
+          "he": "מנחות פ״א ב",
+          "url": "https://www.sefaria.org/Menachot_81b"
+        }
+      ]
+    },
+    "cycle-15-menachot-82": {
+      "en": {
+        "discuss": "Why must loaves not be of the same species as tithe?",
+        "question": "Why must obligatory offerings come from one’s own non-sacred money, and can the Paschal offering of Egypt teach the Paschal offering of later generations?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 82 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לחם התודה לא יהיה ממין מעשר?",
+        "question": "מדוע קרבנות חובה באים רק ממעות חולין, והאם פסח מצרים יכול ללמד על פסח דורות?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף פ״ב (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "c7dcf67d98aa298c3f689f43b0c2aee235ebec00a82c0aa8e7125d0d10ededf8",
+      "sources": [
+        {
+          "en": "Menachot 82a",
+          "he": "מנחות פ״ב א",
+          "url": "https://www.sefaria.org/Menachot_82a"
+        },
+        {
+          "en": "Menachot 82b",
+          "he": "מנחות פ״ב ב",
+          "url": "https://www.sefaria.org/Menachot_82b"
+        }
+      ]
+    },
+    "cycle-15-menachot-83": {
+      "en": {
+        "discuss": "What does each offering in the verse contribute?",
+        "question": "How does a single verse listing offerings become a source of shared laws, and what does each offering teach the others?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 83 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה כל קרבן בפסוק תורם?",
+        "question": "כיצד פסוק אחד המונה קרבנות הופך למקור דינים משותפים, ומה כל קרבן מלמד את חבריו?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף פ״ג (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "efba20e041e199b4c2d6b49c14e03315a0e125c56455b64a1123d3ce3dbb8237",
+      "sources": [
+        {
+          "en": "Menachot 83a",
+          "he": "מנחות פ״ג א",
+          "url": "https://www.sefaria.org/Menachot_83a"
+        },
+        {
+          "en": "Menachot 83b",
+          "he": "מנחות פ״ג ב",
+          "url": "https://www.sefaria.org/Menachot_83b"
+        }
+      ]
+    },
+    "cycle-15-menachot-84": {
+      "en": {
+        "discuss": "Why does Rabbi Yosei son of Rabbi Yehuda allow the omer from abroad?",
+        "question": "If Sabbatical produce is “for eating, not for burning,” how can the omer be brought in the Sabbatical Year, and what makes it “first”?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 84 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי יוסי ברבי יהודה מכשיר עומר מחוצה לארץ?",
+        "question": "אם פירות שביעית \"לאכלה ולא לשריפה\", כיצד מביאים עומר בשביעית, ומה הופך אותו ל\"ראשית\"?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף פ״ד (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "3daf7e1a2a75eb3e30042ef389368879703226774380fde79db7d91b4202b9ae",
+      "sources": [
+        {
+          "en": "Menachot 84a",
+          "he": "מנחות פ״ד א",
+          "url": "https://www.sefaria.org/Menachot_84a"
+        },
+        {
+          "en": "Menachot 84b",
+          "he": "מנחות פ״ד ב",
+          "url": "https://www.sefaria.org/Menachot_84b"
+        }
+      ]
+    },
+    "cycle-15-menachot-85": {
+      "en": {
+        "discuss": "What does Moses’ proverb teach about presenting truth to experts?",
+        "question": "How did the Temple ensure that only the finest grain reached the altar, and why does bringing your best to an expert matter?",
+        "reading": "On “and he dips his foot in oil,” the portion of Asher, Ben Yehoyada points to Jacob’s blessing “from Asher, his bread shall be rich [shemena]”: the letters of “shemena” rearranged spell “ha-shemen,” “the oil,” for from there his bread, his wealth, comes. He adds that the name Asher, spelled out in full letters, has the numerical value of “min shemen,” “from oil” (480): his happiness [osher] comes from oil."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמד פתגם משה על הצגת האמת בפני מומחים?",
+        "question": "כיצד הבטיח המקדש שרק הדגן המשובח ביותר יגיע למזבח, ומדוע חשוב להביא את המיטב אל המומחה?",
+        "reading": "על \"וטובל בשמן רגלו\", חלקו של אשר, בן יהוידע מצביע על ברכת יעקב \"מאשר שמנה לחמו\": \"שמנה\" בהיפוך אותיות הוא \"השמן\", שמשם לחמו, שממנו מתעשר. ועוד, \"אשר\" במילואו עולה בגימטריא \"מן שמן\" (480), כי אושרו הוא מן השמן."
+      },
+      "revision": "f0322c293113e8ce4a5ce22adf03aa505c128bddd3365017189a1e9b47283fd1",
+      "sources": [
+        {
+          "en": "Menachot 85a",
+          "he": "מנחות פ״ה א",
+          "url": "https://www.sefaria.org/Menachot_85a"
+        },
+        {
+          "en": "Menachot 85b",
+          "he": "מנחות פ״ה ב",
+          "url": "https://www.sefaria.org/Menachot_85b"
+        }
+      ]
+    },
+    "cycle-15-menachot-86": {
+      "en": {
+        "discuss": "What does “the rich are sparing” teach about wealth?",
+        "question": "If God needs neither light nor food, what is the purpose of the menorah and the table, and why does the finest oil go to the menorah?",
+        "reading": "From the fact that the table stood in the north and the menorah in the south, Rabbi Elazar learns that God needs neither food nor light. Ben Yehoyada asks how the positions prove this, and answers: the custom of a person dining is to sit with his table on his right, close before him, and to place the lamp he needs for light on his left, further away. Were food and light needed, Heaven forbid, the table would be in the south and the menorah in the north."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמד \"עתירי חסירי\" על עושר?",
+        "question": "אם ה׳ אינו צריך לא אור ולא מזון, מה תכלית המנורה והשולחן, ומדוע השמן המשובח הולך למנורה?",
+        "reading": "מכך שהשולחן בצפון והמנורה בדרום, רבי אלעזר לומד שה׳ אינו צריך לא לאכילה ולא לאורה. בן יהוידע שואל כיצד המקומות מוכיחים זאת, ומשיב: מנהגו של עולם שהמסב על שולחנו, שולחנו בצד ימין סמוך לפניו, והמנורה שצריך לאורה מניחה בצד שמאל רחוקה ממנו. אילו ח״ו היה צריך לאכילה ולאורה, היה השולחן בדרום והמנורה בצפון."
+      },
+      "revision": "2907ce7d146322ae915f1370b6bfa4431d1243d65e4d60bf7fad3a435f33fa6a",
+      "sources": [
+        {
+          "en": "Menachot 86a",
+          "he": "מנחות פ״ו א",
+          "url": "https://www.sefaria.org/Menachot_86a"
+        },
+        {
+          "en": "Menachot 86b",
+          "he": "מנחות פ״ו ב",
+          "url": "https://www.sefaria.org/Menachot_86b"
+        }
+      ]
+    },
+    "cycle-15-menachot-87": {
+      "en": {
+        "discuss": "Why may sun-sweetened wine be valid while other sweet wine is not?",
+        "question": "How did the Temple ensure the quality of its wine and animals, and what does the treasurer’s silent knock teach about the power of speech?",
+        "reading": "On Rabbi Yochanan’s saying that speech is good for spices but bad for wine, Ben Yehoyada explains that God gave wine this nature so that a person learns from it how speech works. He cites the Chida: one should not wonder how a person speaking down below makes an impression above, for wine sealed in a cask in a distant cellar stirs when grapes are trodden. Speech harms rather than helps wine to hint that one who becomes drunk on wine will be harmed in his speech, saying things that bring him evil."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע יין שהומתק בשמש כשר ויין מתוק אחר לא?",
+        "question": "כיצד הבטיח המקדש את איכות היין והבהמות, ומה מלמדת הקשת הגזבר בשתיקה על כוח הדיבור?",
+        "reading": "על דברי רבי יוחנן שהדיבור יפה לבשמים ורע ליין, בן יהוידע מבאר שה׳ עשה טבע זה ביין כדי שילמד ממנו האדם על פעולת הדיבור. הוא מביא את החיד״א: אל יפלא איך אדם מדבר כאן למטה ועושה רושם למעלה, הלא היין במרתף בחבית סתומה מתנועע בעת שדורכים את הענבים, אף שהוא רחוק. והדיבור פועל ביין לרעה ולא לטובה, לרמוז שאם ישתכר ביין יהיה רע לו בחלק הדיבור, שיוציא מפיו דברים שיהיה לו רעה בהם."
+      },
+      "revision": "ee77e9c8b3a46adaf3d99d9336c736fe045b930a327e94d096597dc231a3482f",
+      "sources": [
+        {
+          "en": "Menachot 87a",
+          "he": "מנחות פ״ז א",
+          "url": "https://www.sefaria.org/Menachot_87a"
+        },
+        {
+          "en": "Menachot 87b",
+          "he": "מנחות פ״ז ב",
+          "url": "https://www.sefaria.org/Menachot_87b"
+        }
+      ]
+    },
+    "cycle-15-menachot-88": {
+      "en": {
+        "discuss": "Why was each measure used only for its own quantity?",
+        "question": "Why did the Temple keep a separate measure for each quantity, and what does the menorah’s single piece of gold express?",
+        "reading": "On “the menorah comes from the talent [kikar], but its tongs, pans, and lamps do not,” Ben Yehoyada explains that the menorah symbolizes Torah, while its tongs and pans, its servants, symbolize the sciences that serve Torah: geometry, calculation, music, medicine, writing, and the like. The menorah comes from the kikar, also meaning “loaf,” to hint that Israel merits its bread in this world only through the merit of Torah, which is called bread, as “come, eat of my bread.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כל מידה שימשה רק לשיעורה?",
+        "question": "מדוע החזיק המקדש מידה נפרדת לכל שיעור, ומה מבטא גוש הזהב האחד של המנורה?",
+        "reading": "על \"מנורה באה מן הככר, ואין מלקחיה ומחתותיה ונרותיה באים מן הככר\", בן יהוידע מבאר שהמנורה רומזת לתורה, ומלקחיה ומחתותיה, שהם שמשיה, רומזים לחכמות המשמשות את התורה: הנדסה, תשבורת, ניגון, רפואה, כתיבה וכיוצא בהן. המנורה באה מן ה\"ככר\", שפירושו גם לחם, לרמוז שאין ישראל זוכים במזון בעולם הזה אלא בזכות התורה, הנקראת לחם, כ\"לכו לחמו בלחמי\"."
+      },
+      "revision": "21c70986166b8ed768f65da723a2973822ea39a2320e029fd9b8b3be7bb87d31",
+      "sources": [
+        {
+          "en": "Menachot 88a",
+          "he": "מנחות פ״ח א",
+          "url": "https://www.sefaria.org/Menachot_88a"
+        },
+        {
+          "en": "Menachot 88b",
+          "he": "מנחות פ״ח ב",
+          "url": "https://www.sefaria.org/Menachot_88b"
+        }
+      ]
+    },
+    "cycle-15-menachot-89": {
+      "en": {
+        "discuss": "Why does Rabbi Elazar ben Azarya reject Rabbi Akiva’s exegesis?",
+        "question": "How are the quantities of oil for offerings and for the menorah determined, and when may libations of different offerings be mixed?",
+        "reading": "On “there is no service valid from evening to morning except this one,” Ben Yehoyada explains that the menorah symbolizes Torah, and the main time for Torah study is at night, when the mind is clear and free of business, as “the night was created only for study.” Hence “from evening [erev] to morning [boker]”: the numerical difference between erev (272) and boker (302) is thirty, the value of lamed, the letter of learning."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע רבי אלעזר בן עזריה דוחה את דרשת רבי עקיבא?",
+        "question": "כיצד נקבעים שיעורי השמן לקרבנות ולמנורה, ומתי מותר לערב נסכים של קרבנות שונים?",
+        "reading": "על \"אין לך עבודה שכשרה מערב עד בוקר אלא זו בלבד\", בן יהוידע מבאר שהמנורה רומזת לתורה, ועיקר לימוד התורה בלילה, שדעתו של אדם צלולה ופנויה מעסקיו, כמו שאמרו \"לא איברי ליליא אלא לגירסא\". ולכן \"מערב עד בוקר\": ההפרש בין מספר \"ערב\" (272) למספר \"בוקר\" (302) הוא שלושים, מספר האות למ״ד, הרומזת ללימוד."
+      },
+      "revision": "c35a38bb6a0f210334607a6db348e8609e3e66ae00cb08456f813d1136eaedf1",
+      "sources": [
+        {
+          "en": "Menachot 89a",
+          "he": "מנחות פ״ט א",
+          "url": "https://www.sefaria.org/Menachot_89a"
+        },
+        {
+          "en": "Menachot 89b",
+          "he": "מנחות פ״ט ב",
+          "url": "https://www.sefaria.org/Menachot_89b"
+        }
+      ]
+    },
     "cycle-15-menachot-9": {
       "en": {
         "discuss": "Why may a servant serve but not eat in his master’s place, and how does this protect Rabbi Yochanan’s reasoning?",
@@ -37137,6 +38551,266 @@
           "en": "Menachot 9b",
           "he": "מנחות ט׳ ב",
           "url": "https://www.sefaria.org/Menachot_9b"
+        }
+      ]
+    },
+    "cycle-15-menachot-90": {
+      "en": {
+        "discuss": "Why does the leper’s guilt offering keep its libations even if slaughtered improperly?",
+        "question": "When does liquid that overflows a sacred measure become holy, and which offerings must be accompanied by libations?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 90 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אשם מצורע שומר על נסכיו אף כשנשחט שלא כראוי?",
+        "question": "מתי נוזל הגולש ממידת הקודש נעשה קדוש, ואילו קרבנות חייבים בנסכים?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף צ׳ (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "04dc5213e2f5b80d4f80e229422a665745a41ee6fef78275a15cc3b84e59cdb6",
+      "sources": [
+        {
+          "en": "Menachot 90a",
+          "he": "מנחות צ׳ א",
+          "url": "https://www.sefaria.org/Menachot_90a"
+        },
+        {
+          "en": "Menachot 90b",
+          "he": "מנחות צ׳ ב",
+          "url": "https://www.sefaria.org/Menachot_90b"
+        }
+      ]
+    },
+    "cycle-15-menachot-91": {
+      "en": {
+        "discuss": "How do Rabbi Yoshiya and Rabbi Yonatan read “or” differently?",
+        "question": "How does the Gemara account for every word of the libations passage, and what category of offering requires libations?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 91 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד רבי יאשיה ורבי יונתן קוראים \"או\" באופן שונה?",
+        "question": "כיצד הגמרא נותנת טעם לכל מילה בפרשת הנסכים, ואיזו קטגוריית קרבנות טעונה נסכים?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף צ״א (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "544ae6ef42f9dbdd87cf0187a3e7642f3927e34ef362256d763828d4c27d9eee",
+      "sources": [
+        {
+          "en": "Menachot 91a",
+          "he": "מנחות צ״א א",
+          "url": "https://www.sefaria.org/Menachot_91a"
+        },
+        {
+          "en": "Menachot 91b",
+          "he": "מנחות צ״א ב",
+          "url": "https://www.sefaria.org/Menachot_91b"
+        }
+      ]
+    },
+    "cycle-15-menachot-92": {
+      "en": {
+        "discuss": "How does the token system show the libations of a ewe?",
+        "question": "Why do only a few communal offerings require placing hands, and who counts as the “owner” who places them?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 92 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד שיטת החותמות מראה את נסכי הרחל?",
+        "question": "מדוע רק קרבנות ציבור מעטים טעונים סמיכה, ומי נחשב \"בעלים\" הסומך?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף צ״ב (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "c9d1d1416bef85e84d4c92e732e588e80e2a86352bf9033449f48f2ebfda9b28",
+      "sources": [
+        {
+          "en": "Menachot 92a",
+          "he": "מנחות צ״ב א",
+          "url": "https://www.sefaria.org/Menachot_92a"
+        },
+        {
+          "en": "Menachot 92b",
+          "he": "מנחות צ״ב ב",
+          "url": "https://www.sefaria.org/Menachot_92b"
+        }
+      ]
+    },
+    "cycle-15-menachot-93": {
+      "en": {
+        "discuss": "What does joint ownership mean for placing hands?",
+        "question": "What does placing one’s hands on an offering express, and why are some people excluded from doing so?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 93 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה משמעות בעלות משותפת לעניין סמיכה?",
+        "question": "מה מבטאת הסמיכה על הקרבן, ומדוע יש שאינם סומכים?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף צ״ג (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "8620dbb748a77d670feb50920ba539d5c7d7ea0e1e70f89a4f9ec337f55ade0d",
+      "sources": [
+        {
+          "en": "Menachot 93a",
+          "he": "מנחות צ״ג א",
+          "url": "https://www.sefaria.org/Menachot_93a"
+        },
+        {
+          "en": "Menachot 93b",
+          "he": "מנחות צ״ג ב",
+          "url": "https://www.sefaria.org/Menachot_93b"
+        }
+      ]
+    },
+    "cycle-15-menachot-94": {
+      "en": {
+        "discuss": "Why does placing hands require each owner personally?",
+        "question": "Why must every partner place hands but only one may wave, and what shape gave the shewbread its form?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 94 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע סמיכה דורשת כל אחד מן הבעלים בעצמו?",
+        "question": "מדוע כל שותף סומך אך רק אחד מניף, ואיזו צורה הייתה ללחם הפנים?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף צ״ד (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "1fa9fbe904b939c866fad78b411f6062b5125518c02bef555b8f8537d1476810",
+      "sources": [
+        {
+          "en": "Menachot 94a",
+          "he": "מנחות צ״ד א",
+          "url": "https://www.sefaria.org/Menachot_94a"
+        },
+        {
+          "en": "Menachot 94b",
+          "he": "מנחות צ״ד ב",
+          "url": "https://www.sefaria.org/Menachot_94b"
+        }
+      ]
+    },
+    "cycle-15-menachot-95": {
+      "en": {
+        "discuss": "How do the forked panels support Rabbi Yochanan?",
+        "question": "Did the holiness of the Tabernacle travel with it, and what does the shewbread’s status on the journey reveal about sacred space?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 95 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד הסניפין המפוצלים מסייעים לרבי יוחנן?",
+        "question": "האם קדושת המשכן נסעה עמו, ומה מגלה מעמד לחם הפנים במסע על המקום המקודש?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף צ״ה (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "8476d6635ccdeee38624877fed5e6ab2bd282b1d909eab2ea941e8edfde34425",
+      "sources": [
+        {
+          "en": "Menachot 95a",
+          "he": "מנחות צ״ה א",
+          "url": "https://www.sefaria.org/Menachot_95a"
+        },
+        {
+          "en": "Menachot 95b",
+          "he": "מנחות צ״ה ב",
+          "url": "https://www.sefaria.org/Menachot_95b"
+        }
+      ]
+    },
+    "cycle-15-menachot-96": {
+      "en": {
+        "discuss": "What is the logic of Rabbi Akiva’s principle?",
+        "question": "How was the shewbread arranged on the Table, and which preparations override Shabbat?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 96 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהו ההיגיון של כלל רבי עקיבא?",
+        "question": "כיצד סודר לחם הפנים על השולחן, ואילו הכנות דוחות שבת?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף צ״ו (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "d6d905b7a68511e8552c570c429dc133f4dd2a4f1f9f5478cb6b13aad0ab1108",
+      "sources": [
+        {
+          "en": "Menachot 96a",
+          "he": "מנחות צ״ו א",
+          "url": "https://www.sefaria.org/Menachot_96a"
+        },
+        {
+          "en": "Menachot 96b",
+          "he": "מנחות צ״ו ב",
+          "url": "https://www.sefaria.org/Menachot_96b"
+        }
+      ]
+    },
+    "cycle-15-menachot-97": {
+      "en": {
+        "discuss": "Why does a covered vessel take the status of its covering?",
+        "question": "How can a person’s table take the place of the altar, and what does the Table in the Temple teach about atonement?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 97 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כלי מצופה הולך אחר ציפויו?",
+        "question": "כיצד יכול שולחנו של אדם לבוא במקום המזבח, ומה מלמד השולחן במקדש על כפרה?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף צ״ז (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "16fb71d0cd1165e741e331b6d8b05e3924046267831570f8f58f7415332e3303",
+      "sources": [
+        {
+          "en": "Menachot 97a",
+          "he": "מנחות צ״ז א",
+          "url": "https://www.sefaria.org/Menachot_97a"
+        },
+        {
+          "en": "Menachot 97b",
+          "he": "מנחות צ״ז ב",
+          "url": "https://www.sefaria.org/Menachot_97b"
+        }
+      ]
+    },
+    "cycle-15-menachot-98": {
+      "en": {
+        "discuss": "How does the altar’s measurement locate the red line?",
+        "question": "Why did the Temple keep two measuring rods and a picture of Shushan, and what does each teach about honesty and gratitude?",
+        "reading": "Ben Yehoyada on Menachot contains no comment on daf 98 (Senlake edition 2019, Ben-Jehojada repository). No essence is given here rather than one invented."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "כיצד מידת המזבח קובעת את חוט הסיקרא?",
+        "question": "מדוע החזיק המקדש שתי אמות וצורת שושן הבירה, ומה כל אחד מלמד על יושר והכרת הטוב?",
+        "reading": "בספר בן יהוידע על מנחות אין ביאור על דף צ״ח (מהדורת Senlake 2019, מאגר Ben-Jehojada). לכן לא הובאה כאן תמצית, כדי שלא לבדות דבר."
+      },
+      "revision": "b72808554dd214a4d25e0cb5485170edea277a18b32eaaa136fc42003fd1728f",
+      "sources": [
+        {
+          "en": "Menachot 98a",
+          "he": "מנחות צ״ח א",
+          "url": "https://www.sefaria.org/Menachot_98a"
+        },
+        {
+          "en": "Menachot 98b",
+          "he": "מנחות צ״ח ב",
+          "url": "https://www.sefaria.org/Menachot_98b"
+        }
+      ]
+    },
+    "cycle-15-menachot-99": {
+      "en": {
+        "discuss": "What does “like a student before his teacher” teach?",
+        "question": "What do the broken tablets in the Ark teach about honoring a scholar who has forgotten, and what is the minimum of “day and night”?",
+        "reading": "On “we ascend in holiness and do not descend,” Ben Yehoyada notes that “kodesh” is written without a vav, and the full spelling of its letters, qof-dalet-shin, totals 576, the value of “le-ma’alot,” “for ascents”: the sacred is fit for elevation, not for descent. On “yishar kochacha that you broke,” he reads the extra word “asher” as praise, as in “be-oshri,” and sees in its aleph two yods which, combined with “shar,” form “yishar.” Following the Ari, he adds that when a person is ill, the light of wisdom, the yod, departs, so “eser” becomes “eres” and “yod” becomes “devai”; at the calf Israel became “ill,” and by breaking the tablets Moses restored the yod to straight order: “yod yashar,” “yishar kochacha.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה מלמד \"כתלמיד היושב לפני רבו\"?",
+        "question": "מה מלמדים שברי הלוחות בארון על כבוד תלמיד חכם ששכח, ומהו המינימום של \"יומם ולילה\"?",
+        "reading": "על \"מעלין בקודש ואין מורידין\", בן יהוידע מעיר ש\"קדש\" כתוב חסר וי״ו, ומילוי אותיותיו, קו״ף דל״ת שי״ן, עולה 576, כמניין \"למעלות\": ההקדש ראוי ומוכן למעלות ולא לירידות. על \"יישר כחך ששברת\" הוא דורש את המילה היתרה \"אשר\" לשון שבח, כ\"באשרי\", ורואה באל״ף שלה שני יודי״ן שבצירוף \"שר\" נעשים \"יישר\". ועל פי האר״י הוא מוסיף: כשהאדם חולה מסתלק ממנו אור החכמה, הוא היו״ד, ו\"עשר\" נהפך ל\"ערש\" ו\"יוד\" ל\"דוי\"; בעגל נעשו ישראל \"חולים\", ובשבירת הלוחות חזר משה וסידר את היו״ד בסדר ישר: \"יוד ישר\", \"יישר כחך\"."
+      },
+      "revision": "84a5256059154ad31539734ef1617059dcf4aaaaeacc096eaef9a233fd88379d",
+      "sources": [
+        {
+          "en": "Menachot 99a",
+          "he": "מנחות צ״ט א",
+          "url": "https://www.sefaria.org/Menachot_99a"
+        },
+        {
+          "en": "Menachot 99b",
+          "he": "מנחות צ״ט ב",
+          "url": "https://www.sefaria.org/Menachot_99b"
         }
       ]
     },
