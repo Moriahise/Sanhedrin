@@ -156,9 +156,9 @@
     }
   },
   "2026-W52": {
-    "daf_archive_missing": 235,
+    "daf_archive_missing": 171,
     "daf_editions": 2710,
-    "daf_permanent_editions": 2475,
+    "daf_permanent_editions": 2539,
     "daf_recent_archive_gaps": [],
     "daf_with_related_qa": 2168,
     "feed_entries": {
@@ -178,7 +178,7 @@
         "he": true
       }
     },
-    "sitemap_urls": 4983,
+    "sitemap_urls": 5111,
     "voluntary_reports_week_to_date": {
       "repeat_session_reports": 0,
       "session_reports": 0
