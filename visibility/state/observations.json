@@ -156,16 +156,16 @@
     }
   },
   "2026-W52": {
-    "daf_archive_missing": 43,
+    "daf_archive_missing": 39,
     "daf_editions": 2710,
-    "daf_permanent_editions": 2667,
+    "daf_permanent_editions": 2671,
     "daf_recent_archive_gaps": [],
     "daf_with_related_qa": 2168,
     "feed_entries": {
-      "en": 12,
-      "he": 12
+      "en": 14,
+      "he": 14
     },
-    "learning_pages": 28,
+    "learning_pages": 32,
     "observed_date_has_daf": true,
     "observed_on": "2026-12-23",
     "public_links": {
@@ -178,7 +178,7 @@
         "he": true
       }
     },
-    "sitemap_urls": 5367,
+    "sitemap_urls": 5379,
     "voluntary_reports_week_to_date": {
       "repeat_session_reports": 0,
       "session_reports": 0

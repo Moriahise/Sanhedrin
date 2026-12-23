@@ -30993,12 +30993,13 @@
         "question": "How did Hillel's prozbul address the refusal to lend as the Sabbatical year approached, and what gave the court authority to preserve the debt?",
         "reading": "On Ulla’s saying “shameless is the bride who strayed under her own wedding canopy,” Ben Yehoyada draws on the Arizal: at the golden calf, by saying “these, elleh, are your gods,” Israel damaged the letters elleh of the divine name Elohim, and by kissing the calf they damaged the letters mi as well, so the whole name was damaged. Its numerical value, eighty-six, is pe-vav, and these letters stand “within the canopy,” inside the word ḥuppa. The bride’s sin within her ḥuppa is thus the damage to the name hidden in the word itself."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נדר ״על דעת רבים״ אין לו הפרה, ומתי כלל זה נסוג?",
         "question": "כיצד התמודד הפרוזבול של הלל עם ההימנעות מהלוואה לקראת שנת השמיטה, ומכוח מה יכול בית הדין למנוע את השמטת החוב?",
         "reading": "על מאמר עולא ״עלובה כלה שזינתה בתוך חופתה״ בן יהוידע נשען על דברי האר״י: בעגל, באמרם ״אלה אלהיך״, פגמו ישראל באותיות ״אלה״ של שם אלקים, ובנשיקת העגל פגמו גם באותיות ״מי״, ונמצא שפגמו בשם כולו. מניינו פ״ו, והאותיות פ״ו נמצאות ״תוך חופה״, בתוך התיבה ״חופה״. חטא הכלה בתוך חופתה הוא אפוא הפגם בשם הטמון בתיבה עצמה."
       },
-      "revision": "1b61001178cba7858b75a463854fb65d0849ecfd2459a9e2e81d7de5febfe3f9",
+      "revision": "d8215530abb04fcd2aae2d4c4963bb193334c05ad10487175a5acf6464dfa865",
       "sources": [
         {
           "en": "Gittin 36a",
@@ -31018,12 +31019,13 @@
         "question": "If a borrower owns no land, how can lending him just enough ground for an oven make it possible to write a prozbul?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 37a or 37b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 36b and the next one is on Gittin 38b. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 37a–37b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד ההסברים למילה ״פרוזבול״ חושפים את מטרת המוסד?",
         "question": "אם אין ללווה קרקע, כיצד די בהשאלת מקום להעמדת תנור כדי שיהיה אפשר לכתוב פרוזבול?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ל״ז ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ל״ו ע״ב, והבאה היא על גיטין ל״ח ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 37a–37b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "e8c3eedc4a2654773259bd3ed30ae6b059216677847674bbb8b577411ef92bd9",
+      "revision": "7a16b8055e73ba756b9c07aa60e055bff716c61828258f60b9c237fcdca804a2",
       "sources": [
         {
           "en": "Gittin 37a",
@@ -31043,12 +31045,13 @@
         "question": "How could Rabbi Eliezer free an enslaved man to complete a minyan if he understood “you shall work them forever” as a binding command?",
         "reading": "Ben Yehoyada reads Rabbah’s word naḥtei, “householders descend from their property,” as an acronym: the three causes involve confusion (nevukhim) about Shabbat, freedom (ḥerut), and Torah, whose initials form naḥat. Another hint: the three sins concern property, meals, and slaves, nekhasim, se’uda, avadim, forming nasa, “he journeys” away from his possessions. Each loss is measure for measure: one who frees his slave disdains the bounty God gave him; one who inspects property on Shabbat cuts off the blessing that comes to property from Shabbat’s holiness, “throw away the salt and the meat goes to the dog.”"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד הגמרא לומדת ששבאי קונה את מעשי ידיו של עבד אך לא את גופו?",
         "question": "כיצד יכול היה רבי אליעזר לשחרר את עבדו כדי להשלים מניין, אף שלדעתו ״לעולם בהם תעבודו״ הוא ציווי מחייב?",
         "reading": "בן יהוידע קורא את מילת רבה ״נחתי בעלי בתים מנכסיהון״ כראשי תיבות: שלושת הדברים נוגעים לנבוכים בשבת, לחירות ולתורה, וראשי תיבותיהם ״נחת״. רמז נוסף: שלושת החטאים נוגעים לנכסים, לסעודה ולעבדים, וראשי התיבות ״נסע״, שבעל הבית נוסע מנכסיו. כל הפסד הוא מידה כנגד מידה: המשחרר עבדו מזלזל בשפע שהשפיע לו הקב״ה; המסייר נכסיו בשבת מנתק את הברכה הבאה לממון מכוח קדושת השבת, ״פוץ מלחא ושדי בשרא לכלבא״."
       },
-      "revision": "12b478685fedd3daf62d53bcdb91a918066564ce48bd25ff820f5efb39d8508f",
+      "revision": "148afa5a6b330976d0bdf4f51f41aaa83847f8422874f9f053b5bd25c8f23fea",
       "sources": [
         {
           "en": "Gittin 38a",
@@ -31068,12 +31071,13 @@
         "question": "When a master renounces ownership of an enslaved person, why might a writ of emancipation still be necessary?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 39a or 39b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 38b and the next one is on Gittin 45a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 39a–39b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד ״אין אדם מוציא דבריו לבטלה״ מסביר את העבד המוקדש?",
         "question": "לאחר שאדון הפקיר את עבדו, מדוע עדיין עשוי העבד להזדקק לגט שחרור?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ל״ט ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ל״ח ע״ב, והבאה היא על גיטין מ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 39a–39b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "f15ef0b785ff16fd9ec309a10b9554260859a26c1a515b4f125626200c0bfe09",
+      "revision": "6bc25e6c766f5cd2f68da85b9aafbb90831f264a124f0f23a9b14b64694c9f08",
       "sources": [
         {
           "en": "Gittin 39a",
@@ -31119,12 +31123,13 @@
         "question": "What can be inferred when a master puts tefillin on an enslaved man that cannot be inferred when the man puts them on himself in his master's presence?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 40a or 40b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 38b and the next one is on Gittin 45a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 40a–40b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "איזה סוג מעשה של אדון מלמד שהוא רואה בעבדו בן חורין?",
         "question": "מה אפשר ללמוד על מעמדו של עבד כשרבו מניח לו תפילין, שאי אפשר ללמוד כשהעבד מניח תפילין בעצמו בפני רבו?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין מ׳ ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ל״ח ע״ב, והבאה היא על גיטין מ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 40a–40b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "d56affcce2b96a0f3d89159254f6f529e00c4f558e7cc1340fef7846f4663b08",
+      "revision": "1e27f11d4a5b04fb686e8737eb2c87cf12e91966a880046253687c4b124a1be7",
       "sources": [
         {
           "en": "Gittin 40a",
@@ -31144,12 +31149,13 @@
         "question": "Why did Beit Hillel accept Beit Shammai's objection to having a man who is half enslaved and half free alternate between working for his master and working for himself?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 41a or 41b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 38b and the next one is on Gittin 45a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 41a–41b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רב ועולא קוראים את משנת העבד האפותיקי באופן שונה, ואיזה עיקרון של אחריות כל אחד מוציא ממנה?",
         "question": "מדוע קיבלו בית הלל את השגת בית שמאי על ההסדר שלפיו מי שחציו עבד וחציו בן חורין עובד את רבו יום אחד ואת עצמו יום אחד?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין מ״א ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ל״ח ע״ב, והבאה היא על גיטין מ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 41a–41b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "bf7d3afcc855d89902e3154094fcbb821cdc6681994e9a820b51059b76e74760",
+      "revision": "6cfe97f4c49654947ad73ad80be9f3b008ae183f6551f7baa1ba44b4f9fb4b2c",
       "sources": [
         {
           "en": "Gittin 41a",
@@ -31169,12 +31175,13 @@
         "question": "If an ox kills someone whose emancipation is complete except for the writ, is there still a master entitled to the Torah's thirty-shekel payment?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 42a or 42b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 38b and the next one is on Gittin 45a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 42a–42b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבה אומר שהמחלוקת נעלמת אם האדון מכר את החצי השני?",
         "question": "אם שור המית אדם שלא נותר לשחרורו אלא לקבל גט שחרור, האם עדיין יש לו אדון הזכאי לשלושים השקלים שחייבה התורה?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין מ״ב ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ל״ח ע״ב, והבאה היא על גיטין מ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 42a–42b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "74349c349f3a7f535f44a59514cdd4d50ee6488af38a504704a3dab12a8ca029",
+      "revision": "bc96c6dcb56622966485a1f4d4a4b23e597009df113443e8872e026bedb17679",
       "sources": [
         {
           "en": "Gittin 42a",
@@ -31194,12 +31201,13 @@
         "question": "What happens to the betrothal of a woman who was half enslaved and half free when she later gains her full freedom?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 43a or 43b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 38b and the next one is on Gittin 45a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 43a–43b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אפשר לשאול את שאלת עבד שנמכר לקנס עתידי גם לשיטת רבנן?",
         "question": "מה דינם של קידושי מי שהייתה חציה שפחה וחציה בת חורין והתקדשה, ולאחר מכן השתחררה לגמרי?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין מ״ג ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ל״ח ע״ב, והבאה היא על גיטין מ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 43a–43b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "395f30bd763f088649daf168234ac5f34890a36e784f35c75b2553341fe79bcd",
+      "revision": "86b8fdb81fc50ea810c311827e41457e1f9f53cf3f865817673977c7dbe88b31",
       "sources": [
         {
           "en": "Gittin 43a",
@@ -31219,12 +31227,13 @@
         "question": "If a man sells his slave to a gentile and dies, does the duty to redeem the slave fall on his heir, or was the fine imposed on the seller personally?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 44a or 44b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 38b and the next one is on Gittin 45a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 44a–44b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רב מטיל אחריות על האדון כאשר פרהנג לוקח את העבד?",
         "question": "אם אדם מכר את עבדו לנכרי ומת, האם החיוב לפדות את העבד עובר ליורש, או שקנסו את המוכר עצמו בלבד?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין מ״ד ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ל״ח ע״ב, והבאה היא על גיטין מ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 44a–44b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "9b86c961b4600f5aaa17a55b8a123a6ab88cb0e3e43f6e115b55ce7d6dddac3b",
+      "revision": "82ef4c1e9623b0fe8bd1866b8978c15572149343b2032d90b61480f65b858d63",
       "sources": [
         {
           "en": "Gittin 44a",
@@ -31244,12 +31253,13 @@
         "question": "Does the limit on ransom protect the community from an unbearable expense, or is its purpose to discourage further kidnappings?",
         "reading": "Ben Yehoyada reads Rav Ilish’s surprise at Rav Naḥman’s daughters through the verse “one man in a thousand I found, but a woman among all these I did not find”: it refers to the righteous for whom nature is overturned, like those who stood in fire unharmed, and he thought the daughters who stirred a boiling pot with bare hands were such women. Once he saw them still doing it after their corruption, he concluded it was sorcery from the start. He explains why the raven called first, though Rav Ilish would not trust it: a righteous person’s evil angel too is forced to proclaim good, darkness precedes light as the shell precedes the fruit, and guilt is brought about through the guilty and merit through the meritorious: the raven’s call led the other captive to flee to his death, while Rav Ilish was saved through the dove, the image of the community of Israel. The doubled “Ilish, flee!” is the doubling of a righteous person’s name, a call to run both before and after the river, and a sign that the escape was for him alone. Ben Yehoyada on Gittin 45a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הגמרא קונסת בסוף את הלוקח ולא את המוכר?",
         "question": "האם הגבול שקבעו חכמים לדמי פדיון שבויים נועד למנוע נטל כבד על הציבור, או להרתיע את השובים מלשבות עוד אנשים?",
         "reading": "הבן יהוידע מפרש את תמיהת רב עיליש על בנות רב נחמן לפי הכתוב ״אדם אחד מאלף מצאתי ואשה בכל אלה לא מצאתי״: הוא נאמר על צדיקים שנעשה להם דבר הפך הטבע, כמו העומדים באש ולא נכוו, וסבר שבנות רב נחמן, שבחשו קדרה בידיהן, הן כאלה. כשראה שעדיין הן עושות כן אחר שהחמיצו, הוכרח לומר שמתחילה מעשה כשפים היה. הוא מבאר מדוע קרא העורב תחילה אף שרב עיליש לא סמך עליו: אצל צדיק גם המלאך שמצד הרע מכריז טוב בעל כרחו, החושך קודם לאור כקליפה הקודמת לפרי, ומגלגלין חובה על ידי חייב וזכות על ידי זכאי: כרוז העורב גרם לאותו גברא לברוח ולהיהרג, ורב עיליש ניצל על ידי היונה, שכנסת ישראל נמשלה לה. כפל ״עיליש ברח״ הוא כפל שמו של צדיק בדרך חיבה, רמז לרוץ לפני מעבר המים ואחריו, וסימן שהבריחה נועדה לו לבדו. Ben Yehoyada on Gittin 45a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "98eb6b8b678db2586d2a9d1875e904f7bfdb5b841dea340852644875c4710e55",
+      "revision": "b78823338ae5859963d3806c4f3ae53cc2b4e1c0ab7ff274195ec81b2e7ac529",
       "sources": [
         {
           "en": "Gittin 45a",
@@ -31269,12 +31279,13 @@
         "question": "Why might allowing a man to remarry the wife he divorced over a vow cast doubt on her divorce if the vow could have been annulled?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 46a or 46b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 45a and the next one is on Gittin 47a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 46a–46b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד שתי הלשונות בתנאי רב נחמן נבדלות במטרתן?",
         "question": "מדוע ההיתר לבעל להחזיר את מי שגירש משום נדר עלול לעורר ספק בתוקף הגט אם מתברר שהיה אפשר להתיר את הנדר?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין מ״ו ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין מ״ה ע״א, והבאה היא על גיטין מ״ז ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 46a–46b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "4867c8e9e091e49a18f6b01a031da84ba0211f6d61940e9e5238c94dbe69de1c",
+      "revision": "41fc29b5ced13466450a7cb6519aad65c2bb7ea62faa489e557af56e0381e98e",
       "sources": [
         {
           "en": "Gittin 46a",
@@ -31294,12 +31305,13 @@
         "question": "Can someone who buys the right to a field's produce recite the declaration over the first fruits as well as bring them to the Temple?",
         "reading": "Ben Yehoyada explains why Resh Lakish, who left only a kav of saffron when he died, applied to himself the verse “and they leave their wealth to others.” It was not, God forbid, a sign of a grudging eye; on the contrary, it showed his good eye. He was content with his lot, and the little he had seemed much to him, so much that a kav of saffron deserved to be called “their wealth.” Ben Yehoyada on Gittin 47a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבי אמי הסכים תחילה לפדות את האיש ואחר כך סירב?",
         "question": "האם מי שקנה שדה לפירותיו יכול גם לקרוא את מקרא הביכורים כשהוא מביא את הפירות למקדש?",
         "reading": "הבן יהוידע מבאר מדוע ריש לקיש, שהניח בשעת מותו רק קב של מוריקא, קרא על עצמו ״ועזבו לאחרים חילם״. לא משום צרות עין חס ושלום אמר כך, אלא אדרבה, הראה בזה עין טובה שהייתה לו: הוא היה שמח בחלקו, והמעט שלו נראה בעיניו מרובה, עד שקב של מוריקא היה ראוי לומר עליו ״חילם״. Ben Yehoyada on Gittin 47a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "a2a141a1233b953f0372692a5dfd93083f300c7b0492b3dad24462b37c26f096",
+      "revision": "63613bb9f45943ac931263bd94aa53097d778ab1a7ec4770b2d3ff81f7732fe1",
       "sources": [
         {
           "en": "Gittin 47a",
@@ -31319,12 +31331,13 @@
         "question": "When the Torah requires compensation from “the best of his field,” whose land sets the standard for quality, the land of the person who caused the damage or that of the person who suffered it?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 48a or 48b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 47a and the next one is on Gittin 52a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 48a–48b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שתי המחלוקות של רבי יוחנן וריש לקיש נצרכות?",
         "question": "כשהתורה מחייבת לשלם מ״מיטב שדהו״, לפי שדותיו של מי קובעים מה נחשב עידית, לפי שדות המזיק או לפי שדות הניזק?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין מ״ח ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין מ״ז ע״א, והבאה היא על גיטין נ״ב ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 48a–48b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "dcfe6c6d93721145e83174716329644f86a2c36146b8c8003104288598c0a394",
+      "revision": "61c2eba1b9b73e8da3733c55041131425f9bf23017e1f8a84e68c752de88ae8a",
       "sources": [
         {
           "en": "Gittin 48a",
@@ -31344,12 +31357,13 @@
         "question": "Why do the Sages assign a creditor land of intermediate quality, and what would borrowers risk if the creditor could claim either the best or only the poorest land?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 49a or 49b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 47a and the next one is on Gittin 52a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 49a–49b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רבי ישמעאל ורבי עקיבא קוראים כל אחד את ״מיטב שדהו״?",
         "question": "מדוע קבעו חכמים שבעל חוב גובה מבינונית, ומה עלול לקרות ללווים אם יוכל לגבות מעידית או אם יוכל לגבות מזיבורית בלבד?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין מ״ט ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין מ״ז ע״א, והבאה היא על גיטין נ״ב ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 49a–49b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "d3f74b33811e277d938ed7babaca10af30f3087c701244149b8a546d4b04a894",
+      "revision": "a21286b52dd3d2ee230b10b11709a7d18505a08c29e45966a4f705cd95f26821",
       "sources": [
         {
           "en": "Gittin 49a",
@@ -31395,12 +31409,13 @@
         "question": "When a debtor still has land of his own, does the rule protecting land he has already sold also protect land he has given away?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 50a or 50b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 47a and the next one is on Gittin 52a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 50a–50b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע ערב לכתובה אינו משתעבד, וערב להלוואה משתעבד?",
         "question": "כשנותרה לחייב קרקע בת חורין, האם הכלל המגן על קרקע שכבר מכר מפני גבייה חל גם על קרקע שנתן במתנה?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין נ׳ ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין מ״ז ע״א, והבאה היא על גיטין נ״ב ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 50a–50b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "cca8f27a7acc350ed466a298c9cc16bc07fbfa79e27c2a2aa3fdcb170f01a717",
+      "revision": "5ab3ad263ade38c4530bb8d3118f22f12c777c16b348cc8c19d0bc8d1dc9f424",
       "sources": [
         {
           "en": "Gittin 50a",
@@ -31420,12 +31435,13 @@
         "question": "Why does Rabbi Yitzchak distinguish a finder who returns one of two purses said to have been tied together from one who returns one of two oxen said to have been tied together?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 51a or 51b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 47a and the next one is on Gittin 52a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 51a–51b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד פרסום יכול לבוא במקום שטר בתביעות כלפי לוקחים?",
         "question": "מדוע רבי יצחק מבחין בין מוצא שהחזיר כיס אחד מתוך שני כיסים שלטענת הבעלים היו קשורים זה בזה לבין מוצא שהחזיר שור אחד מתוך שני שוורים שלטענת הבעלים היו קשורים זה בזה?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין נ״א ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין מ״ז ע״א, והבאה היא על גיטין נ״ב ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 51a–51b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "3d99a5005185ce89e41d6a9219ba73539a53e7c50ea078d0d09b9b112f86deb4",
+      "revision": "cc15fcdf94fee58a78ba045281aa5b997b0cb7283e97f6efeaf94338b93c4bb2",
       "sources": [
         {
           "en": "Gittin 51a",
@@ -31445,12 +31461,13 @@
         "question": "Why might the prospect of taking an oath deter a guardian appointed by the orphans' father differently from one appointed by the court?",
         "reading": "Ben Yehoyada asks why Rabbi Meir needed three Sabbath eves to make peace between the quarreling couple. Strife is born of anger, and anger is “smoke” rising in the nose; עשן is the acronym of the three husks, snake, seraph and scorpion, so each Sabbath he nullified one husk, just as fruit is forbidden for three years and holy in the fourth. When the Satan cried “woe,” it was because the Sabbath is called “heart,” the heart of the week that nourishes all its days; for those who desecrate it the numerical value of לב (32) becomes twice וי (16), woe above and woe below. Rabbi Meir restored the “heart” to its place and drove the “woe” out of that man’s house. Ben Yehoyada on Gittin 52a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אפוטרופוס רשאי לקנות תפילין אך לא לפסוק צדקה בשם היתומים?",
         "question": "מדוע החיוב להישבע עלול להרתיע אפוטרופוס שמינה אבי היתומים באופן שונה מאפוטרופוס שמינה בית דין?",
         "reading": "הבן יהוידע שואל מדוע הוצרך רבי מאיר שלוש ערבי שבתות לעשות שלום בין בני הזוג המריבים. המריבה נולדה מן הכעס, וכל כעס הוא עשן העולה באף; ״עשן״ ראשי תיבות של שלוש הקליפות נחש, שרף ועקרב, ולכן בכל שבת ביטל קליפה אחת, כמו ״שלש שנים יהיה לכם ערלים, ובשנה הרביעית יהיה קדש״. כשאמר השטן ״וי״, הרי השבת נקראת לב, שהיא כלב השבוע המחלק חיות לכל ימי החול; למחלליה נהפך מספר ל״ב לשני פעמים ״וי״, וי לעילא ווי לתתא. רבי מאיר החזיר את מספר ל״ב למקומו והוציא את ה״וי״ מביתו של אותו גברא. Ben Yehoyada on Gittin 52a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "1bfb89fa04b9e03ababe8c218c60110cfc2f8e5d68c9d7a5a46c28248b867745",
+      "revision": "e075ad9bb2cc7175dcdec3505609797918015c2dfc660e5395c542d2597b7b44",
       "sources": [
         {
           "en": "Gittin 52a",
@@ -31470,12 +31487,13 @@
         "question": "If someone renders another person's terumah impure without visibly changing it, why should liability depend on whether the act was deliberate?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 53a or 53b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 52a and the next one is on Gittin 55a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 53a–53b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שמואל דוחה את הפירוש ״מנסך ממש״?",
         "question": "אם אדם טימא את תרומתו של חברו בלי לגרום בה שינוי הניכר לעין, מדוע החיוב לשלם תלוי בשאלה אם עשה זאת בשוגג או במזיד?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין נ״ג ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין נ״ב ע״א, והבאה היא על גיטין נ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 53a–53b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "f04ac008ef0a911a31e63f91f11ee615e5ea91ff349c238fe80cb9321942e664",
+      "revision": "a8689d606ce753da5a432888398afd2bfc5352047be64dbf40c2fd7d38913d1a",
       "sources": [
         {
           "en": "Gittin 53a",
@@ -31495,12 +31513,13 @@
         "question": "Once a Torah scroll is in the buyer's hands, why does Rabbi Ami believe the scribe's admission about the divine names for the purpose of his fee but not for the scroll's validity?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 54a or 54b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 52a and the next one is on Gittin 55a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 54a–54b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע השביעית חמורה מן השבת בנטיעה?",
         "question": "לאחר שספר התורה נמסר לקונה, מדוע רבי אמי מאמין לסופר האומר שלא כתב את האזכרות לשמן לעניין הפסד שכרו, אך לא לעניין פסילת הספר?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין נ״ד ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין נ״ב ע״א, והבאה היא על גיטין נ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 54a–54b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "2c98ac9cf2c5f6052f1962877ad1047a9fcb9f0779ce83a6e0622764e6df4534",
+      "revision": "00deb8858710c4de41a656cbbfbe442629f41972fce9fa9cccf0cbdd0d19c16d",
       "sources": [
         {
           "en": "Gittin 54a",
@@ -31520,12 +31539,13 @@
         "question": "If a stolen beam has already been built into a house, why do Beit Hillel let the thief pay its value while Beit Shammai require him to return the beam itself?",
         "reading": "Ben Yehoyada asks why Beit Hillel say “for the sake of penitents” rather than “for the proper ordering of society.” When a person sins, the other side takes a spark of holiness from his soul and builds a great structure upon it. With the husks God acts like Beit Shammai, demolishing the whole palace to retrieve the spark; but with the penitent He acts like Beit Hillel and asks only “the value of the beam”: fasts corresponding to what he damaged, while God Himself breaks down the structure and frees the sparks. Hillel is kindness, the right hand, and Shammai strength, the left; this is why the ruling is specifically the enactment of those who return."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבא מסיק שאין צריך דעתה של האישה בגט?",
         "question": "אם קורה גזולה כבר נקבעה בבניין, מדוע בית הלל מתירים לגזלן לשלם את דמיה ואילו בית שמאי מחייבים אותו להשיב את הקורה עצמה?",
         "reading": "הבן יהוידע שואל מדוע בית הלל אומרים ״משום תקנת השבין״ ולא ״מפני תיקון העולם״. כאשר אדם חוטא, הסטרא אחרא לוקחת חלק קדושה מנפשו ובונה עליו בנין גדול. עם הקליפות הקדוש ברוך הוא מתנהג כבית שמאי, לקעקע כל הבירה כדי ליטול את ניצוץ הקדושה; אבל עם השב בתשובה הוא מתנהג כבית הלל, ואינו מבקש ממנו אלא ״דמי מריש״: תעניות כנגד מה שפגם, והקדוש ברוך הוא עצמו מקעקע את בירת הקליפה ומוציא את הניצוצות. הלל הוא חסד, הימין, ושמאי גבורה, השמאל; ולכן ההלכה היא דווקא תקנתם של השבים."
       },
-      "revision": "cf45aabf2eae6cda7174f2fc98f6b71c7569e98ca610b846507f600d03bb7989",
+      "revision": "1d3dabe25aaac90cda9bb9af9d3b4904b1922e006f53595a6b1e2ed05b627af8",
       "sources": [
         {
           "en": "Gittin 55a",
@@ -31545,12 +31565,13 @@
         "question": "What did Bar Kamtza infer from the Sages' silence at the banquet, and how did that shape his decision to approach the Roman authorities?",
         "reading": "Ben Yehoyada reads the details of the story as signs from Heaven. Bar Kamtza assumed the Sages saw and approved, though they did not see him take the man by the hand. The Caesar sent a calf, recalling that every reckoning carries part of the sin of the golden calf, and the blemish fell on the lips, pointing to evil speech, the sin of the Second Temple, which weighs like the three gravest sins and therefore brought three years of siege and hunger. Rabbi Zekharya’s “humility” was that he would not decide by his own view but sent the matter to the Sanhedrin, and meanwhile the calf left the Temple court and the chance was lost. Nero’s arrows fell on Jerusalem against nature; because he honored a verse and withdrew from destroying the light of the world, Rabbi Meir, who “lit up” the eyes of the Sages, came from him. Rabbi Tzadok fasted forty years, a year for each day of the journey across the Land, as with the spies."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הגמרא מטילה על החכמים ששתקו אחריות חלקית לנקמת בר קמצא?",
         "question": "מה הסיק בר קמצא משתיקת החכמים בסעודה, וכיצד השפיעה מסקנתו על החלטתו לפנות לשלטון הרומי?",
         "reading": "הבן יהוידע קורא את פרטי המעשה כסימנים מן השמים. בר קמצא סבר שהחכמים ראו והסכימו, אף שלא ראו שנטלו בידו והוציאו. הקיסר שלח עגל, לרמוז ש״אין לך כל פקידה שאין בה מעון העגל״, והמום נפל בניב שפתים, רמז ללשון הרע, חטא הבית השני, השקול כנגד שלוש עבירות חמורות, ולכן צר עליה שלוש שנים ברעב. ענוותנותו של רבי זכריה הייתה שלא רצה להורות על פי סברתו אלא על פי הסנהדרין, ובינתיים יצא העגל מן העזרה ואבדה ההזדמנות. חיצי נירון נפלו בירושלים שלא כדרך הטבע; ומשום שכיבד פסוק של תורה וחדל מלהחריב את אורו של עולם, יצא ממנו רבי מאיר, שהאיר עיני חכמים. רבי צדוק ישב ארבעים שנה בתענית, יום לשנה כנגד מהלך ארבעים יום של ארץ ישראל, כבמרגלים."
       },
-      "revision": "de2d12ac4e9191b6141163fc280878cbdc1d1cfda163a5bf7394c558a560b45a",
+      "revision": "ebb0a56721710be7cc7ae274f84f8e37740c94e7f42d4f0fc3fe4889a4d7591a",
       "sources": [
         {
           "en": "Gittin 56a",
@@ -31570,12 +31591,13 @@
         "question": "Why did cutting down a single cedar for a Roman carriage provoke such a fierce response in Beitar, and what did that tree mean to the families who planted it?",
         "reading": "Ben Yehoyada notes that the great destructions all came from slight causes: Kamtza and Bar Kamtza, a rooster and hen, a litter’s pole; Heaven turned trivial events into the instruments of a decree. The price of forty se’ahs for a dinar recalled the Torah given in forty days, and the loss of a single se’ah hinted that one sin was to be sought out. The custom of leading a rooster and hen before the couple is the root of the Baghdad custom; they chose living creatures, not fish, which die out of water. The valley’s streams, two parts water and one blood, were like wine mixed with two parts water, a sign that it was the blood of Torah scholars; and the dew of lights, טל, became “dung,” זבל, of equal value, when the vineyards were fed with blood."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה לומד אונקלוס משלוש הדמויות שהוא מעלה?",
         "question": "מדוע כריתת ארז אחד לצורך מרכבה רומית עוררה תגובה חריפה כל כך בביתר, ומה הייתה משמעותו של העץ למשפחות שנטעו אותו?",
         "reading": "הבן יהוידע מעיר שכל החורבנות הגדולים באו מסיבות קלות: קמצא ובר קמצא, תרנגול ותרנגולת, שקא דריספק; מן השמים גלגלו דברים קלים להיות כלי לגזירה. השער של ארבעים סאה בדינר רמז לתורה שניתנה בארבעים יום, והחיסרון של סאה אחת רמז שיחפשו עון אחד בלבד. מנהג להוליך תרנגול ותרנגולת לפני החתן והכלה הוא שורש מנהג עירו בגדאד; בחרו בבריות חיות ולא בדגים, שמתים כשיוצאים מן המים. הנחלים שבבקעת ידים, שני חלקים מים ואחד דם, כיין המזוג בשני חלקים מים, להורות שזה דמם של בעלי תורה; וה״טל״ של אורות נהפך ל״זבל״, השווה לו במספר, כשבצרו את הכרמים מדמם של ישראל."
       },
-      "revision": "c02700e95d1a869b218a72a58c1d16ce8d19d3ff4fdb2a0c0feccb05aa1e85fd",
+      "revision": "4a4f44a48b0af650bae25b4269b7ca6a1f76eff79043a27fb27a9424ae7929ad",
       "sources": [
         {
           "en": "Gittin 57a",
@@ -31595,12 +31617,13 @@
         "question": "What did Rabbi Yehoshua ben Chananya hear in a captive boy's answer to a verse from Isaiah that moved him to promise to redeem the boy?",
         "reading": "Ben Yehoyada reads the measures of Beitar as measure for measure: forty se’ahs of tefillin corresponded to the Tablets, which weighed forty se’ahs, for they had slighted the honor of the Torah. The four hundred synagogues, each with four hundred teachers and four hundred children, were built to nullify Esau’s four hundred men, the forces of the other side. Rabbi Yehoshua was sure the child would be a teacher in Israel because, by completing the verse “is it not the Lord, against whom we sinned,” he accepted his suffering as atonement and justified the judgment. Tzafnat’s cry “if You had no pity on us, why not on the holiness of Your mighty Name” refers to the Name through which miracles are done, beyond nature. Ben Yehoyada on Gittin 58a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד מזהה רבי יהושע מורה עתידי בתינוק השבוי?",
         "question": "מה שמע רבי יהושע בן חנניה בתשובתו של הילד השבוי לפסוק מישעיהו, שהניע אותו להתחייב לפדותו?",
         "reading": "הבן יהוידע קורא את מידות ביתר כמידה כנגד מידה: ארבעים סאה קציצי תפילין כנגד הלוחות שמשקלם ארבעים סאה, משום שזלזלו בכבוד התורה. ארבע מאות בתי הכנסת, בכל אחד ארבע מאות מלמדים ולפני כל אחד ארבע מאות תינוקות, נעשו לבטל את ״ארבע מאות איש עמו״ של עשו, כוחות הקליפה. רבי יהושע היה בטוח שהתינוק יורה הוראה בישראל משום שבהשלמת הפסוק ״הלא ה׳ זו חטאנו לו״ קיבל את יסוריו לכפרה והצדיק עליו את הדין. זעקת צפנת ״אם עלינו לא חסת, על קדושת שמך הגבור למה לא תחוס״ מכוונת לשם שעל ידו נעשים הנסים, שלמעלה מן הטבע. Ben Yehoyada on Gittin 58a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "61c95cac6079a9eb15fe51fb070af5051b9de24d5b606efce0d825a49450d60a",
+      "revision": "36d45ba8c41c896cfe3256f100bcf919d308b9664e3fd9833852ce04a9a6607c",
       "sources": [
         {
           "en": "Gittin 58a",
@@ -31620,12 +31643,13 @@
         "question": "Why do the Sages recognize a young child's sale of movable goods, and why does the child's understanding matter more than a single fixed age?",
         "reading": "Ben Yehoyada explains why the Gemara keeps challenging with David, Solomon and Ḥizkiya after answering Saul: Samuel outlived only part of Saul’s reign by a few months, so the answer “we mean all the years” seemed to fit Saul alone; with David the years without Ira were many, and Shimi, already condemned for cursing David, might have been considered a dead man from the start. Each new challenge tested whether the same answer could hold. On the priest’s precedence, “to open first, to bless first and to take a fine portion first” are three things corresponding to the letters of כהן, each a letter without a pair in its series. Ben Yehoyada on Gittin 59a, Gittin 59b · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע בית דינו של רבי התחיל את המנין מן הצד?",
         "question": "מדוע הכירו חכמים במכירת מיטלטלין בידי פעוט, ומדוע מידת הבנתו חשובה יותר מקביעת גיל אחד לכל הילדים?",
         "reading": "הבן יהוידע מבאר מדוע הגמרא ממשיכה להקשות מדוד, משלמה ומחזקיה אחר שתירצה בשאול: שאול נשאר בלא שמואל רק שמונה חדשים, ולכן נראה שהתירוץ ״כולהו שני קאמרינן״ מתאים לו לבדו; אצל דוד השנים בלא עירא היאירי היו מרובות, ושמעי, שכבר נתחייב מיתה משעה שקילל את דוד, אפשר שנחשב כגברא קטילא מעיקרא. כל קושיה חדשה בדקה אם אותו תירוץ יכול לעמוד. בקדימת הכהן, ״לפתוח ראשון ולברך ראשון וליטול מנה יפה ראשון״ הם שלושה דברים כנגד שלוש אותיות כה״ן, שכל אחת מהן יחידה ואין לה זוג. Ben Yehoyada on Gittin 59a, Gittin 59b · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "111f4ba197950784d8066989b38f8bd0e9bc54a6f17cdd1807f47abff3ecfb7e",
+      "revision": "c3d11a05dab944ccf4ba54b1b119ad104d9abeaec248c393f7bef9cdcddb78d5",
       "sources": [
         {
           "en": "Gittin 59a",
@@ -31671,12 +31695,13 @@
         "question": "May a teacher write out a single Torah passage for a child, and what evidence does Abaye draw from Queen Helena's gold tablet?",
         "reading": "On “these you may write, but you may not write halakhot,” Ben Yehoyada notes that the Oral Torah was later written down because wisdom of the heart diminished, and reads “whoever is wise will keep these”: one who is truly wise keeps the teaching of “these” and does not need to set it aside. On “the Holy One made a covenant with Israel only for the sake of the oral teachings,” he explains that the Oral Torah is called “faithfulness,” as in “I will betroth you to Me in faithfulness,” because it depends on faith in what is not explicit in the written text. So “did you deal faithfully” on the day of judgment refers to give and take in the Oral Torah, and fits the teaching that one is first judged on Torah. Ben Yehoyada on Gittin 60a, Gittin 60b · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אין קוראים בציבור מחומש, אף שהוא שלם בעצמו?",
         "question": "האם מותר לכתוב לילד פרשה אחת מן התורה כדי שילמד בה, ואיזו ראיה מביא אביי מטבלת הזהב שעשתה הילני המלכה?",
         "reading": "על ״אלה אתה כותב ואי אתה כותב הלכות״ מעיר הבן יהוידע שאחר כך נכתבה תורה שבעל פה משום שנתמעטה חכמת הלב, וקורא ״מי חכם וישמר אלה״: מי שהוא חכם באמת שומר את דרשת ״אלה״ ואינו נצרך לעבור עליה. על ״לא כרת הקדוש ברוך הוא ברית עם ישראל אלא בשביל דברים שבעל פה״ הוא מבאר שתורה שבעל פה מכונה ״אמונה״, ״וארשתיך לי באמונה״, משום שהיא תלויה באמונה שאינה כתובה להדיא בתורה שבכתב. לכן ״נשאת ונתת באמונה״ ביום הדין מכוון למשא ומתן בתורה שבעל פה, ומתיישב עם ״תחילת דינו של אדם על דברי תורה״. Ben Yehoyada on Gittin 60a, Gittin 60b · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "bfb7dd3fe76a04e6628b299ec4fdee39d7bf7392bf4f2819636538e6ea68b6c4",
+      "revision": "6c3da9dc2a26319538bf5ffbb4da1b9e9a28ce87ce27960a421ff5cf470c10d5",
       "sources": [
         {
           "en": "Gittin 60a",
@@ -31696,12 +31721,13 @@
         "question": "How do the Sages apply “the ways of peace” both to a poor gentile who comes to glean and to a sick gentile who needs a visit?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 61a or 61b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 60b and the next one is on Gittin 62a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 61a–61b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רב חסדא אומר שמציאת חרש מוגנת רק מדבריהם, ומה נפקא מינה?",
         "question": "כיצד מיישמים חכמים את העיקרון ״מפני דרכי שלום״ הן בנכרי עני שבא ללקט בשדה והן בנכרי חולה הזקוק לביקור?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ס״א ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ס׳ ע״ב, והבאה היא על גיטין ס״ב ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 61a–61b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "c17d6dc7c21bb4f1dcb66ed6474210d52facfeb6f4a676172195b22557bb088e",
+      "revision": "f5d5b1d499d640f23f701fa8c787ae03355d2ba463977745a2e9c419e817c32e",
       "sources": [
         {
           "en": "Gittin 61a",
@@ -31721,12 +31747,13 @@
         "question": "Why can a husband change his mind after handing a get to his own delivery agent, but lose that right as soon as his wife's agent receives it for her?",
         "reading": "Ben Yehoyada asks why Rav Huna and Rav Ḥisda did not rise for Geniva for the sake of peace, as others honored him. He suggests they meant to leave before he arrived, so their not rising would go unnoticed, or that he was riding, and one would rise out of doubt while the other said that for a man of strife we need not be stringent. Geniva called them “kings” to excuse his own dispute with Mar Ukva, since kings are accustomed to fight one another. The greeting to a king is doubled, one for the king himself and one for the public that depends on him, and so too for a Torah scholar. Ben Yehoyada on Gittin 62a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע התירו חכמים לחבר ללוש ולבדוד בשביל עם הארץ?",
         "question": "מדוע בעל רשאי לחזור בו לאחר שמסר את הגט לשליח ההולכה שלו, אך אינו רשאי לחזור בו מרגע ששליח הקבלה של אשתו קיבל אותו עבורה?",
         "reading": "הבן יהוידע שואל מדוע רב הונא ורב חסדא לא קמו מפני גניבא מפני דרכי שלום, כפי שכיבדוהו אחרים. הוא מציע שהתכוונו לקום וללכת קודם שיגיע אליהם, כך שלא ניכר הדבר, או שהיה רוכב, ואחד אמר לקום מספק, וחבירו אמר שבבעל מחלוקת אין חוששים לחומרא. גניבא קראם ״מלכים״ כדי לרמוז התנצלות על מחלוקתו עם מר עוקבא, שדרך המלכים להילחם זה בזה. שלום למלך כופלים, אחד לו עצמו ואחד לציבור התלוי בו, וכך גם לתלמיד חכם. Ben Yehoyada on Gittin 62a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "a9dc514cf39412dcc97935f1e1d0a65385132f46e25213d0fcb7405f2f85248a",
+      "revision": "a4f0993044822c2147c4ee2595a9cb628a53d83887afb755aaa207631d9bfba4",
       "sources": [
         {
           "en": "Gittin 62a",
@@ -31746,12 +31773,13 @@
         "question": "May a wife appoint someone to receive her get from the husband's messenger, and why might it matter whose agent was appointed first?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 63a or 63b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 62a and the next one is on Gittin 67a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 63a–63b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הצהרת השליח ״שליח לקבלה הוינא״ מבטלת את הגירושין?",
         "question": "האם אישה רשאית למנות שליח שיקבל את גיטה מיד שליח הבעל, ומדוע עשויה להיות חשיבות לשאלה איזה שליח מונה תחילה?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ס״ג ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ס״ב ע״א, והבאה היא על גיטין ס״ז ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 63a–63b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "fb95cd1d71576683d2d58e1de63af083cb036728f4b58036032a438ddade8793",
+      "revision": "8fe4d8e5aceeea11e3c818c960173bd2799d84ec2d9ea907444916762bd58077",
       "sources": [
         {
           "en": "Gittin 63a",
@@ -31771,12 +31799,13 @@
         "question": "A husband says he left the get for safekeeping, while the person holding it says it was given for divorce. Whom do Rav Huna and Rav Chisda believe, and why?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 64a or 64b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 62a and the next one is on Gittin 67a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 64a–64b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רב הונא מאמין לבעל האומר שהגט היה פיקדון?",
         "question": "הבעל אומר שמסר את הגט לפיקדון והשליש המחזיק בו אומר שנמסר לגירושין. למי מאמינים רב הונא ורב חסדא, ומדוע?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ס״ד ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ס״ב ע״א, והבאה היא על גיטין ס״ז ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 64a–64b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "856b5d2573dc8fff8b8835f7c636616469eaaaeded2aabad8eb2fe651718fe75",
+      "revision": "9212f908a8046e38db417e17ba47b3b74ca76b4af44041a2bfc0adbebd65e339",
       "sources": [
         {
           "en": "Gittin 64a",
@@ -31796,12 +31825,13 @@
         "question": "For a woman who eats terumah by virtue of her marriage to a kohen, what difference is there between telling an agent “bring me my get” and telling him “receive my get for me”?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 65a or 65b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 62a and the next one is on Gittin 67a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 65a–65b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מהם שלושת שלבי הקטן לפי רבא, ומה מתיר כל אחד?",
         "question": "אישה האוכלת בתרומה מכוח נישואיה לכהן, מה ההבדל לגביה בין האמירה לשליח ״הבא לי גיטי״ לבין האמירה ״התקבל לי גיטי״?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ס״ה ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ס״ב ע״א, והבאה היא על גיטין ס״ז ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 65a–65b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "907d87585a8046dc933b1d56d6d2a9813a0d4382c7519766bcb0f21682db4f54",
+      "revision": "8089dd774b054aef1738a95d7910ce4747249d3b9eeb1e07c6893ce3ea2f032d",
       "sources": [
         {
           "en": "Gittin 65a",
@@ -31821,12 +31851,13 @@
         "question": "When a healthy man says only “write a get for my wife,” what later evidence can show that he also meant for it to be delivered?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 66a or 66b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 62a and the next one is on Gittin 67a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 66a–66b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רב הונא משווה את גיטו של שכיב מרע למתנתו?",
         "question": "כשאדם בריא אומר רק ״כתבו גט לאשתי״, מה עשוי להתברר ממעשיו לאחר מכן על כוונתו שגם ימסרו לה את הגט?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ס״ו ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ס״ב ע״א, והבאה היא על גיטין ס״ז ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 66a–66b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "e1b96b0826bddef65e536da7191ac4d7f028db7bb7b8b1ee8bdb319d42a65b89",
+      "revision": "f1162dc07cf614055c4e30d50137b7fbb3367b8cd4716e3280e09f047f791722",
       "sources": [
         {
           "en": "Gittin 66a",
@@ -31846,12 +31877,13 @@
         "question": "When a husband addresses ten people, how does adding “all of you” change who must be present when one of them writes the get?",
         "reading": "Ben Yehoyada explains Isi ben Yehuda’s praises. Rabbi Meir is “wise and a scribe”: a scribe who could write the Torah from memory, two qualities rarely found together, deep reasoning and exact memory. Rabbi Tarfon is “a heap of nuts”: אגוז equals טוב in value, and the Torah is called good; like a nut, its shell must be broken by questions before the fruit is reached. Rabbi Yishmael is “a stocked wine shop”: Torah is likened to wine, which comes in many grades of strength, and his teaching had something for every level."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע פסק רבי כרבי יוסי נגד שני תנאים אחרים?",
         "question": "כשבעל פונה לעשרה אנשים, כיצד הוספת המילה ״כולכם״ משנה את דין הנוכחות בשעה שאחד מהם כותב את הגט?",
         "reading": "הבן יהוידע מבאר את שבחי איסי בן יהודה. רבי מאיר ״חכם וסופר״: סופר שיכול לכתוב את התורה שלא מן הכתב, שתי מעלות הפכיות שאינן מצויות יחד, עומק סברא וזכירה מדויקת. רבי טרפון ״גל של אגוזים״: ״אגוז״ בגימטריא ״טוב״, והתורה נקראת טוב; וכמו אגוז, צריך לשבר את הקליפה בקושיות תחילה כדי להוציא את הפרי. רבי ישמעאל ״חנות מיוזנת״: התורה נמשלה ליין, שיש בו מדרגות רבות של תוקף, ובתורתו היה מה לכל מדרגה."
       },
-      "revision": "a14cfe3761a4d3bf36484fed199eb252c1c40356cb132a58e358e516085036bd",
+      "revision": "2a8d6d87bd003a5ceca5aaae42c81376ee29fbe7553b78ce6bca3ea8979cfe9b",
       "sources": [
         {
           "en": "Gittin 67a",
@@ -31871,12 +31903,13 @@
         "question": "Why does Shlomo seek the shamir to build the Temple, and how does Ashmedai's account of its keepers direct the search?",
         "reading": "Ben Yehoyada explains the cosmology behind the story. Following the Arizal, demons differ in their make-up, some of fire and air, some dwelling in the earth, so three hundred kinds in Shiḥin is no surprise. Ashmedai’s mountain faced the husk of nogah, half good and half evil, and he ascended only to its evil half, hearing hidden things from there. The chain bound him while the engraved ring served other purposes; once chained he could no longer change form and stayed in human shape, so people saw Benayahu leading a bound man. “Shamir” hints at “guarding” and its letters form שר ים, “prince of the sea,” its guardian."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד ידע רב ששת על הפח, אף שהיה עיוור?",
         "question": "מדוע שלמה מחפש את השמיר לצורך בניין המקדש, וכיצד דברי אשמדאי על שומרי השמיר מכוונים את החיפוש?",
         "reading": "הבן יהוידע מבאר את תפיסת העולם שמאחורי המעשה. לפי האר״י, השדים שונים בהרכבם, יש מהם מאש ואוויר ויש השוכנים בארץ, ולכן שלוש מאות מיני שדים בשיחין אינם פלא. ההר של אשמדאי היה מכוון כנגד קליפת נוגה, שחציה טוב וחציה רע, והוא עלה רק לחציה הרע ושמע משם דברים נסתרים. השלשלת נועדה לכבול אותו, והעזקא החקוקה הוצרכה לדברים נוספים; משנכבל לא יכול עוד להפוך את גופו ונשאר בדמות אדם, ולכן ראו בני אדם את בניהו מוליך אדם כפות. ״שמיר״ רומז לשמירה, ואותיותיו ״שר ים״, שומרו."
       },
-      "revision": "8f2ed1d8cd73680a92e0c14b143e0d5c1c01ed000063f4cbff4a9bb8fff8683e",
+      "revision": "6f5812565e912e1facf0e0072b38d1f96f36fc42b018ece9b74a476b104a3195",
       "sources": [
         {
           "en": "Gittin 68a",
@@ -31896,12 +31929,13 @@
         "question": "Why does the Gemara bring the laws of a damaged lung or liver in an animal into its discussion of a person bleeding from the mouth, and where does the comparison break down?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 69a or 69b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 68b and the next one is on Gittin 70a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 69a–69b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד הגמרא מבחינה בין דם מן הריאה לדם מן הכבד?",
         "question": "מדוע מביאה הגמרא את דיני הטרפות בריאה ובכבד של בהמה לדיון על אדם שדם יוצא מפיו, ובמה נבדלים המקרים?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ס״ט ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ס״ח ע״ב, והבאה היא על גיטין ע׳ ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 69a–69b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "c1b98201df86f47cb87ace559549ad4b5cf53dfec82997cdbf70ccd5b1b6a031",
+      "revision": "89821d9701e6e5c34e49f902b7d75c3cb6d41f5dec6bebcc6b2bbdb0a6bf0722",
       "sources": [
         {
           "en": "Gittin 69a",
@@ -31947,12 +31981,13 @@
         "question": "If a man authorized a get while lucid and then lost his mental faculties, why do Reish Lakish and Rabbi Yochanan disagree about whether the agents must wait for him to recover?",
         "reading": "Ben Yehoyada reads the eight things that are harmful in excess and good in small measure as a hidden teaching. The first three, travel, wealth and marital relations, have the initials דעת, hinting at “he who increases knowledge increases pain,” since in excess they bring harm. Four others, sleep, work, hot water and bloodletting, have the initials שמחה, hinting at “and of joy, what does it achieve,” a word of small measure: they are good only in moderation. On wealth he adds to Rashi that excess not only keeps a person from Torah and raises his heart, but brings worries of its own. Ben Yehoyada on Gittin 70a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מלמדת עצת אליהו לרבי נתן על הקשר בין הגוף למזג?",
         "question": "אם אדם ציווה לכתוב גט כשהיה בדעתו ואחר כך אחזו קורדייקוס, מדוע נחלקו ריש לקיש ורבי יוחנן אם השליחים צריכים להמתין עד שיבריא?",
         "reading": "הבן יהוידע קורא את שמונת הדברים ש״רובן קשה ומיעוטן יפה״ כתורה נסתרת. שלושת הראשונים, דרך, עושר ותשמיש, ראשי תיבותיהם ״דעת״, לרמוז ״יוסיף דעת יוסיף מכאוב״, שרובם קשה. ארבעה אחרים, שינה, מלאכה, חמין והקזה, ראשי תיבותיהם ״שמחה״, לרמוז ״ולשמחה מה זו עושה״, לשון מיעוט: הם טובים רק במידה. בעושר הוא מוסיף על רש״י שריבויו לא רק מבטל מתלמוד תורה ומגביה את הלב, אלא גם מביא דאגות משלו. Ben Yehoyada on Gittin 70a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "3a3ed4d1adef4da01ccb096e662431810c849acee0d04541cd1ed5082dcd9fd7",
+      "revision": "82e9475bf082d49eb62a3c0298796c23d3a7cc6822ba2202993f43e5b8ed568e",
       "sources": [
         {
           "en": "Gittin 70a",
@@ -31972,12 +32007,13 @@
         "question": "Why might a written message from someone unable to speak establish his wishes about a get even though written testimony is generally excluded in court?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 71a or 71b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 71a–71b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה ההבדל בין חרש, אלם וחרש־אלם?",
         "question": "מדוע ייתכן שדבריו של מי שאינו יכול לדבר יועילו בכתב לבירור רצונו בגט, אף שבדרך כלל אין מקבלים עדות בכתב בבית דין?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ע״א ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 71a–71b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "e6a7c9aeedbc8cf72d1cd1d829871be354068b60bce076b2696d3a4728bed5b9",
+      "revision": "3b18a49eac68407fbb42dff6d672549b2550b5574979a89d8eabfb39ca48da32",
       "sources": [
         {
           "en": "Gittin 71a",
@@ -31997,12 +32033,13 @@
         "question": "How do the words “from today” change the effect of a get that a man gives his wife on condition that he dies?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 72a or 72b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 72a–72b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רב אשי קורא את המשנה כולה כרבי יוסי?",
         "question": "כיצד המילה ״מהיום״ משנה את דינו של גט שאדם נותן לאשתו בתנאי שימות?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ע״ב ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 72a–72b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "4f72adf561b7e7962b8287c1618269b35c57edffe1f0babdb07e527df5872c94",
+      "revision": "d22cf04d0aa350daaefb5d5d4936387edbaecaeef7480fbf240b36d1d6298a08",
       "sources": [
         {
           "en": "Gittin 72a",
@@ -32022,12 +32059,13 @@
         "question": "A sick man gives a conditional get and then dies when a house collapses on him. How does the outcome turn on whether he said “if I die from this illness” or “if I do not recover from this illness”?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 73a or 73b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 73a–73b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבה ורבא משאירים את הגט בתוקפו אף אם הבעל הבריא?",
         "question": "חולה נתן גט על תנאי ומת כשנפל עליו בית. כיצד תלוי הדין בשאלה אם אמר ״אם מתי מחולי זה״ או ״אם לא אעמוד מחולי זה״?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ע״ג ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 73a–73b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "94d3a101be02e0a8d83dc9f54049a73195d4c95f68022495c4e5eda75c67eac9",
+      "revision": "748ee250f963780165d8f811d0e66ced77f63f9c36508d0c706996d4a448bc97",
       "sources": [
         {
           "en": "Gittin 73a",
@@ -32047,12 +32085,13 @@
         "question": "If a woman receives a get on condition that she pay two hundred zuz, what happens if the document is lost before she makes the payment?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 74a or 74b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 74a–74b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה פירוש ״מגורשת ואינה מגורשת״ למעשה?",
         "question": "אישה קיבלה גט בתנאי שתיתן לבעלה מאתיים זוז. מה דינה אם הגט אבד לפני שנתנה לו את המעות?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ע״ד ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 74a–74b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "cf457001a89ac394e8d3875dcd1c6b0e6d622f349c9e409b8b220d9f3f5ee3ca",
+      "revision": "5da1328b192998a2b8566fa2ac0b0397e1bdb028fb84fd14cd92458d116949bd",
       "sources": [
         {
           "en": "Gittin 74a",
@@ -32072,12 +32111,13 @@
         "question": "If a get requires the woman to nurse her husband's son for two years and the child dies earlier, why do the Sages and Rabban Shimon ben Gamliel disagree about the divorce?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 75a or 75b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 75a–75b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה אפשר ומה אי אפשר ללמוד מתקנת הלל על נתינה בעל כורחו?",
         "question": "אם הותנה בגט שהאישה תניק את בנו של הבעל שנתיים והילד מת קודם לכן, מדוע נחלקו חכמים ורבן שמעון בן גמליאל בדין הגט?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ע״ה ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 75a–75b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "82d69f998dce489f34c44649550ead7db2739ee4cf5c0d2d1a5956d80d15128f",
+      "revision": "0b828345e2c32d44393ecef93c794b41075e484135ea63c2bcb416a50c6e90cd",
       "sources": [
         {
           "en": "Gittin 75a",
@@ -32097,12 +32137,13 @@
         "question": "A traveler tells witnesses to write and deliver a get if he fails to return within twelve months. Does the wording allow them to write it early if they wait until the deadline has passed to deliver it?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 76a or 76b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 76a–76b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הגמרא קוראת את מקרה אנטיפרס כשני תנאים נפרדים?",
         "question": "אדם היוצא לדרך מצווה לכתוב ולתת גט אם לא יחזור בתוך שנים עשר חודש. האם מלשון הוראתו אפשר להבין שמותר להקדים את הכתיבה ובלבד שימתינו במסירה עד לאחר המועד?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ע״ו ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 76a–76b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "87ab4e8a91195c7d157e88d645c6c53deffce3690b0c26da4ae6bdc547df6086",
+      "revision": "41964b8eacfa80971179dade3d7a118367df0734002fadb3cf6e2aaa95c45dc2",
       "sources": [
         {
           "en": "Gittin 76a",
@@ -32122,12 +32163,13 @@
         "question": "When a get lands in the wife's courtyard while she is in another town, is the courtyard like her hand because she controls it, or must she stand beside it?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 77a or 77b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 77a–77b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע ״לכשתצא חמה״ שונה מ״על מנת שתצא חמה״?",
         "question": "כשגט מגיע לחצר האישה בשעה שהיא בעיר אחרת, האם די בכך שהחצר משתמרת לדעתה כדי שתיחשב כידה, או שעליה לעמוד בצדה?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ע״ז ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 77a–77b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "c598e483ce7c7d3ac6e7856c3d9ef4dd41b937824c65bded5116b594a5e8c2d1",
+      "revision": "f6b90a8ce1ed687538b1587b93c2da5b9c27b1072a8cdc63a12653488b77dcbd",
       "sources": [
         {
           "en": "Gittin 77a",
@@ -32147,12 +32189,13 @@
         "question": "When a get is thrown in a public place, does “near her” mean it is within the woman's four cubits or that she can guard it even from farther away?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 78a or 78b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 78a–78b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע גט שנזרק למטתה שבביתו כשר?",
         "question": "כשגט נזרק ברשות הרבים, האם ״קרוב לה״ פירושו שהוא בתוך ארבע אמותיה, או שהיא יכולה לשמרו אפילו ממרחק גדול יותר?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ע״ח ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 78a–78b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "f314bc481633b2fdaf2a8edf118780dbc69b2dea284b95d08ef5ad36428745d1",
+      "revision": "797fa842db09f1f361cabff18b4aacc81a2d93022abdb4c63871dd3ae79df618",
       "sources": [
         {
           "en": "Gittin 78a",
@@ -32172,12 +32215,13 @@
         "question": "Why can a get thrown toward a woman count as delivered even if it is erased on the way down, and why is it different if the get is already bound to be destroyed?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 79a or 79b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 79a–79b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע גט באויר מעל גגה כשר לגירושין, אף שלעניין שבת אינו ״מונח״?",
         "question": "מדוע גט שנזרק אל האישה עשוי להיחשב כאילו נמסר גם אם נמחק בירידתו, ומדוע הדין שונה כשמתחילה עמד הגט להישרף?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ע״ט ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 79a–79b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "df1e80a2a4ec5a6cccca42939a9cfbe140e276ac7ebddcfe59111595f6c93cf8",
+      "revision": "c907ff2a20be74a19bfb5326a6792e7d6eca58f9bfb965086cd3502cf4558bed",
       "sources": [
         {
           "en": "Gittin 79a",
@@ -32223,12 +32267,13 @@
         "question": "Why did the Sages require the date on a get to follow the reigning kingdom, and why does Rabbi Meir treat a departure from that formula so seriously?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 80a or 80b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 80a–80b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע תיקנו חכמים לכתוב בגט את שם המלכות השולטת?",
         "question": "מדוע תיקנו חכמים למנות את השנים בגט לפי המלכות השלטת, ומדוע רבי מאיר מחמיר כל כך במי ששינה מן המטבע שקבעו?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין פ׳ ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 80a–80b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "e03712cb8914eece386098601eec9a3ae8e4287b20ab18e271f5826a63a33d0d",
+      "revision": "6573818e00b856d6d7ab77b8bff9a603461515a62a09e27ffdc34cd29346819c",
       "sources": [
         {
           "en": "Gittin 80a",
@@ -32248,12 +32293,13 @@
         "question": "When a divorced couple stay at the same inn, under what circumstances can witnesses to their seclusion establish the need for a second get?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 81a or 81b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 81a–81b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע בית שמאי פוסלים אישה מן הכהונה בגט שנכתב בלבד?",
         "question": "כשבני זוג גרושים לנים באותו פונדק, באילו נסיבות די בעדי ייחוד כדי לחייב גט שני?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין פ״א ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 81a–81b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "266c132d7690773d01660df291f56d33b5713a92fe5d9cc23ced696efeee6a6d",
+      "revision": "021a915b8d59ad6370134b4199ec70e14b8edee30708d796a06a5c9bb67859d4",
       "sources": [
         {
           "en": "Gittin 81a",
@@ -32273,12 +32319,13 @@
         "question": "What is the difference between telling a woman “you are permitted to every man except him” and giving her a get on condition that she does not marry him?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 82a or 82b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 82a–82b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע התיר רבי אמי להשלים גט קרח בעבד?",
         "question": "מה ההבדל בין האמירה לאישה ״הרי את מותרת לכל אדם חוץ מפלוני״ לבין נתינת גט בתנאי שלא תינשא לאותו אדם?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין פ״ב ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 82a–82b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "58ebbc4344c99672912dacfd5cd2cef344460d31e74e68e386fdc0e52d38f308",
+      "revision": "5d8e82516a268df9b29189c0a736d2afdaa6f268ab8e6ddecb5c470aa4f1700d",
       "sources": [
         {
           "en": "Gittin 82a",
@@ -32298,12 +32345,13 @@
         "question": "Why can a condition forbidding the woman to drink wine for thirty days allow a complete severance, while the same restriction for her entire life cannot?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 83a or 83b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 83a–83b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אמר רבי יהושע אין משיבין את הארי לאחר מיתה?",
         "question": "מדוע תנאי האוסר על האישה לשתות יין שלושים יום יכול להתיישב עם דרישת הכריתות, ואילו אותו איסור לכל ימי חייה אינו כריתות?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין פ״ג ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 83a–83b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "efc411e20cb51e3e6a1daa7238595b41240e7da86fa436b78018334c9a3a1e39",
+      "revision": "ca136a16af9c9cd0c78b3c4698292d0fbf384178f1d140dfed863fc509e2287e",
       "sources": [
         {
           "en": "Gittin 83a",
@@ -32323,12 +32371,13 @@
         "question": "When a get is conditional on the woman eating pork, why do Abaye and Rava disagree about whether to treat the condition as impossible to fulfill?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 84a or 84b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 70a and the next one is on Gittin 85a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 84a–84b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע לפי רבא לא תינשא לא לאיש הנקוב ולא לאחר?",
         "question": "כשהבעל מתנה את הגט בכך שהאישה תאכל בשר חזיר, מדוע נחלקו אביי ורבא אם לדון זאת כתנאי שאי אפשר לקיימו?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין פ״ד ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין ע׳ ע״א, והבאה היא על גיטין פ״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 84a–84b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "9c2cb2a1ce2d0d0f7613d88b5b434540d0e103fd475570681c73ff4cf524d005",
+      "revision": "1c16683259f3841a87875f8b6410991b9ac8e6b7356d15a458350ab3c34fa0e4",
       "sources": [
         {
           "en": "Gittin 84a",
@@ -32348,12 +32397,13 @@
         "question": "Why does Rabbi Yehudah require the get to say more than “you are permitted to any man,” and what do the added words make explicit?",
         "reading": "On “a minor is divorced from her father’s betrothal; why, if we need ’she shall go out and be’?”, Ben Yehoyada does not expand here but refers the reader to his own discussions of the question published in the journal Hame’assef, second year, issue 19, section 84, and issue 35, section 147. The question touches the principle that the ability to be divorced is tied to the ability to be married. Ben Yehoyada on Gittin 85a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע סייג של אב או גוי אינו פוסל את הגט?",
         "question": "מדוע רבי יהודה דורש לכתוב בגט יותר מן המילים ״הרי את מותרת לכל אדם״, ומה מבהיר הנוסח שהוא מוסיף?",
         "reading": "על ״קטנה מתגרשת בקידושי אביה; אמאי? והא בעינן ויצאה והיתה״ אין הבן יהוידע מאריך כאן, אלא מפנה לדבריו שכתב בעניין זה בקובץ המאסף, שנה שניה גליון י״ט סימן פ״ד, ובגליון ל״ה סימן קמ״ז. השאלה נוגעת בעיקרון שיכולת הגירושין קשורה ביכולת הקידושין. Ben Yehoyada on Gittin 85a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "8d7a17b6a639bb4d60a1f4b3d962f59e4d26e4a45bdeb0301ce653d1a6bc97fd",
+      "revision": "aed60a5467d51cf2b34028ed7871116c5debe86ec65fc13ce8ee6afadefdce98",
       "sources": [
         {
           "en": "Gittin 85a",
@@ -32373,12 +32423,13 @@
         "question": "How can a get without signatures be valid according to Rabbi Elazar, and what role is left for the witnesses who sign it?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 86a or 86b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 85a and the next one is on Gittin 88a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 86a–86b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע לכל ביטוי בנוסח רבא יש חשיבות?",
         "question": "כיצד ייתכן שגט שאין עליו חתימות כשר לדעת רבי אלעזר, ומה בכל זאת תפקידם של העדים החותמים עליו?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין פ״ו ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין פ״ה ע״א, והבאה היא על גיטין פ״ח ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 86a–86b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "1fbae02766c514ac9e0f7b227f60a8d7458b15a4dcb2dfe7f9527b0a29c086d1",
+      "revision": "aa76c1f9fd414fc73f88af83eec6c2e06011b38715fac3e3846a2257a27bdf95",
       "sources": [
         {
           "en": "Gittin 86a",
@@ -32398,12 +32449,13 @@
         "question": "If two gittin are written side by side, how can the direction of the Hebrew and Greek signatures determine which document has two witnesses?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 87a or 87b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 85a and the next one is on Gittin 88a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 87a–87b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה ההבדל בין כלל לטופס לפי רבי יוחנן וריש לקיש?",
         "question": "כששני גיטין כתובים זה בצד זה, כיצד כיוון החתימות בעברית וביוונית קובע לאיזה מן הגיטין אפשר לייחס שני עדים?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין פ״ז ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין פ״ה ע״א, והבאה היא על גיטין פ״ח ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 87a–87b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "3d9325155ad93a2a1b128c6bdcec1883c6568f16626f785889d771b911642e8e",
+      "revision": "38b76f086aeda59256decf815baeda4cdfe0b2f516f051c4649f48d0c99dc753",
       "sources": [
         {
           "en": "Gittin 87a",
@@ -32423,12 +32475,13 @@
         "question": "How does the Mishnah distinguish between a get compelled by a gentile court on its own authority and one in which gentile officials carry out a Jewish court's ruling?",
         "reading": "Ben Yehoyada asks why the exile of the ten tribes is tied to not making the pilgrimage, a mere positive commandment, rather than to the idolatry that was common. He explains that there were righteous people among them who did not worship idols, whose merit might have averted the exile, as with Sodom; but even they did not go up to the festivals after Hoshea removed the guards, so the decree rested on them too. Tu B’Av was made a festival in Jerusalem, hoping the pilgrimage would resume, while the evil fell on the ten tribes who did not respond. On “craftsman and locksmith” he adds: when the Sages open a matter to permit, purify or acquit, no one can contradict them; when they close it, no one can reopen it. Ben Yehoyada on Gittin 88a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הגמרא תולה את הגלות באי־העלייה לרגל?",
         "question": "כיצד מבחינה המשנה בין גט שנכפה בידי נכרים על דעת עצמם לבין גט שבו הנכרים פועלים מכוח הוראת בית דין של ישראל?",
         "reading": "הבן יהוידע שואל מדוע גלות עשרת השבטים נתלתה בביטול העלייה לרגל, שאינה אלא מצות עשה, ולא בעבודה זרה שהייתה מצויה ביניהם. הוא מבאר שהיו בתוכם צדיקים שלא עבדו עבודה זרה, שזכותם הייתה יכולה לבטל את השבייה כמו בסדום; אבל גם הם לא עלו לרגל אחר שביטל הושע את הפרדסאות, ולכן נתלתה הגזירה גם בהם. ט״ו באב נעשה יום טוב בירושלים מתוך תקווה שתחזור העלייה לרגל, והרעה באה על עשרת השבטים שלא נענו. על ״החרש והמסגר״ הוא מוסיף: כאשר החכמים פותחים להורות היתר, טהרה או זכות, אין אדם יכול לסתור דבריהם, וכאשר סוגרים, אין אדם יכול לפתוח. Ben Yehoyada on Gittin 88a · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "c4c761197f3f11cd931bc39282130937f30059e5ab293966281d0446ffc378d5",
+      "revision": "7f7b8fee3e22f9d5819de4b269330f9ba409313e7b61800689acc53cbbc35e18",
       "sources": [
         {
           "en": "Gittin 88a",
@@ -32448,12 +32501,13 @@
         "question": "What must a court be able to trace about the source of a report of betrothal before it treats the report as a legally significant rumor?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 89a or 89b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the nearest earlier comment is on Gittin 88a and the next one is on Gittin 90a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 89a–89b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע קול גירושין ״שוברו עמו״?",
         "question": "מה צריך בית הדין לברר על מקור השמועה שאישה התקדשה לפני שיחשוש לה כקול קידושין?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין פ״ט ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; ההערה הקרובה הקודמת היא על גיטין פ״ח ע״א, והבאה היא על גיטין צ׳ ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 89a–89b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "085d4f3ae6649929e7e4c1395dbf65f09035213b7168dfe6f449e5da7ccdef1a",
+      "revision": "ad2df4442452b1bcd5383c4336c2e1c30e583f3acbf9e3f5d6733ebb06ba709e",
       "sources": [
         {
           "en": "Gittin 89a",
@@ -35743,12 +35797,13 @@
         "question": "What would change in a husband's rights and obligations if intercourse effects nisuin as well as kiddushin?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 10. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 10a nor 10b is among them in the Senlake edition. The nearest comments are on Kiddushin 2 and Kiddushin 13."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע חשוב לגמרא אם ביאה קונה בתחילתה או בסופה, וכיצד הכוונה מכריעה?",
         "question": "מה ישתנה בזכויותיו ובחיוביו של הבעל אם ביאה עושה נישואין ולא אירוסין בלבד?",
         "reading": "לבן יהוידע אין פירוש על קידושין י׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ב׳ ועל קידושין י״ג."
       },
-      "revision": "65542260be1f6ef1dcedfbd0a1fe8cb7d52b9147d7bc397801954ef6217e3d5e",
+      "revision": "62a1da07d4edab0ebc3ea5f6f81ec195d3e5edc9d58948f48540053bc65011c6",
       "sources": [
         {
           "en": "Kiddushin 10a",
@@ -35768,12 +35823,13 @@
         "question": "How does Reish Lakish use the redemption of a Hebrew maidservant to explain why Beit Shammai require a dinar for kiddushin?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 11. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 11a nor 11b is among them in the Senlake edition. The nearest comments are on Kiddushin 2 and Kiddushin 13."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מום נסתר אינו רלוונטי במכירת עבד אך עשוי להכריע בקידושין?",
         "question": "כיצד לומד ריש לקיש מדין פדיון אמה עברייה מדוע בית שמאי מצריכים דינר לקידושי כסף?",
         "reading": "לבן יהוידע אין פירוש על קידושין י״א. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ב׳ ועל קידושין י״ג."
       },
-      "revision": "0988271e5ef5312e7972456d8127de109b37b5b23683dfc9c23121fe581bfa9d",
+      "revision": "1032d76fd52c34aac7c4a3d5e04ef130dcafa244dd0b9f806159eca469257d8b",
       "sources": [
         {
           "en": "Kiddushin 11a",
@@ -35793,12 +35849,13 @@
         "question": "If a man gives a woman a single date worth less than a perutah locally, why does Shmuel consider what it might be worth in Media?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 12. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 12a nor 12b is among them in the Senlake edition. The nearest comments are on Kiddushin 2 and Kiddushin 13."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מגלים שלושת ההסברים לדינר של בית שמאי על דרכים שונות לבסס שיעור מינימלי?",
         "question": "אם איש נותן לאישה תמר שאינו שווה פרוטה במקומם, מדוע שמואל חושש שמא התמר שווה פרוטה במדי?",
         "reading": "לבן יהוידע אין פירוש על קידושין י״ב. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ב׳ ועל קידושין י״ג."
       },
-      "revision": "b9c0e3508f3345e7648d59b7d67f07ee51b1ece3be0ebe8195b803da18a26053",
+      "revision": "c96dd45fa51341953f17c5b03b31caa29cf5efa03469d2ac8db6bb48f681bceb",
       "sources": [
         {
           "en": "Kiddushin 12a",
@@ -36268,12 +36325,13 @@
         "question": "How does the Gemara read “without money” in the law of a Hebrew maidservant to determine who receives a daughter's betrothal money?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 3. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 3a nor 3b is among them in the Senlake edition. The nearest comments are on Kiddushin 2 and Kiddushin 13."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מלמד הכלל \"דרכים היכא דאיכא פלוגתא, דברים היכא דליכא\" על בחירת המילים של המשנה?",
         "question": "כיצד לומדת הגמרא מן המילים ״אין כסף״ שבדין אמה עברייה למי שייך כסף הקידושין של הבת?",
         "reading": "לבן יהוידע אין פירוש על קידושין ג׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ב׳ ועל קידושין י״ג."
       },
-      "revision": "d15721a30dd3e29ae010b05594b601d666d13a03003053efefebced879a5c0c0",
+      "revision": "12ffe1a13bcf3089a51ed8ac94468da70e2d8c1ffe86ac6ab0b397b1cf7fa672",
       "sources": [
         {
           "en": "Kiddushin 3a",
@@ -36543,12 +36601,13 @@
         "question": "Why does the Torah need separate sources for a father's right to his daughter's earnings and his right to her betrothal money?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 4. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 4a nor 4b is among them in the Senlake edition. The nearest comments are on Kiddushin 2 and Kiddushin 13."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "באיזה מובן בת מאורסה \"יוצאת\" מאביה, ומדוע די בכך להיקש לאמה?",
         "question": "מדוע נדרשים מקורות נפרדים לזכות האב במעשה ידיה של בתו ולזכותו בכסף קידושיה?",
         "reading": "לבן יהוידע אין פירוש על קידושין ד׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ב׳ ועל קידושין י״ג."
       },
-      "revision": "4c420b8db17df1983d4ab0e7e8b39576003f434ee1e35bb39f78c1cc2d649eba",
+      "revision": "719526d7b216a54e08353a1d1075aad1f3acf0a3366d0678dac878e1fabbed52",
       "sources": [
         {
           "en": "Kiddushin 4a",
@@ -36818,12 +36877,13 @@
         "question": "Can chuppah itself create kiddushin, as Rav Huna argues, and how does Rava challenge the inference from what chuppah accomplishes after kiddushin?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 5. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 5a nor 5b is among them in the Senlake edition. The nearest comments are on Kiddushin 2 and Kiddushin 13."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שטר יכול להכניס ולהוציא, ואילו כסף יכול רק להכניס?",
         "question": "האם חופה כשלעצמה יכולה לקנות בקידושין כדעת רב הונא, וכיצד מערער רבא על הראיה ממה שחופה פועלת אחרי קידושין?",
         "reading": "לבן יהוידע אין פירוש על קידושין ה׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ב׳ ועל קידושין י״ג."
       },
-      "revision": "3ac68c38993e55240fc1f5e69ad5bd67ce93bb601c441253767827079257b198",
+      "revision": "4c35f4e728d7fad7349c64aa23da1eb440fcb71135cadd27dd5c8acfd2c5a9f5",
       "sources": [
         {
           "en": "Kiddushin 5a",
@@ -37093,12 +37153,13 @@
         "question": "If a man gives a woman money without saying what it is for, when can their preceding conversation establish that he gave it for kiddushin?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 6. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 6a nor 6b is among them in the Senlake edition. The nearest comments are on Kiddushin 2 and Kiddushin 13."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע \"הריני אישך\" אינו מועיל ואילו \"הרי את אשתי\" מועיל?",
         "question": "כשאדם נותן לאישה מעות ואינו מפרש לשם מה, מתי אפשר ללמוד מן השיחה שקדמה לנתינה שנתן אותן לשם קידושין?",
         "reading": "לבן יהוידע אין פירוש על קידושין ו׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ב׳ ועל קידושין י״ג."
       },
-      "revision": "8bf6d458e3a457267db7e6e0686ba0529e90b4a50c0afeceab2b3ea16ab645e5",
+      "revision": "030e7d4d12f6a0a54b239b2d8ad618202a7f93f63b91d34e9827057b5b52e18e",
       "sources": [
         {
           "en": "Kiddushin 6a",
@@ -37368,12 +37429,13 @@
         "question": "How can a woman become betrothed by telling a man to give money to someone else, and what does Rava learn from the obligation of a guarantor?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 7. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 7a nor 7b is among them in the Senlake edition. The nearest comments are on Kiddushin 2 and Kiddushin 13."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד דיני ערב ועבד כנעני משלימים כל אחד חלק חסר בקידושין של שלושה צדדים?",
         "question": "כיצד יכולה אישה להתקדש כשהיא אומרת לאיש לתת את הכסף לאדם אחר, ומה לומד רבא מחיובו של ערב?",
         "reading": "לבן יהוידע אין פירוש על קידושין ז׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ב׳ ועל קידושין י״ג."
       },
-      "revision": "84ddf06c47cd150359dc485815713344af81f93240680e72ffe7bfad4f0a7b2b",
+      "revision": "30ccdef3531dbeea5d461d5171c9d51657aeb5c3597f4bdc50dfc22a1ee857a5",
       "sources": [
         {
           "en": "Kiddushin 7a",
@@ -37643,12 +37705,13 @@
         "question": "Why can handing over one dinar toward a promised hundred effect kiddushin, while handing over collateral for the hundred may accomplish nothing?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 8. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 8a nor 8b is among them in the Senlake edition. The nearest comments are on Kiddushin 2 and Kiddushin 13."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע לפי רב יוסף חפצים ששווים די עלולים שלא לקדש אם שוויים אינו קצוב?",
         "question": "מדוע נתינת דינר אחד מתוך מאה שהבטיח יכולה להחיל קידושין, ואילו מסירת משכון להבטחת המאה עשויה שלא להועיל כלל?",
         "reading": "לבן יהוידע אין פירוש על קידושין ח׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ב׳ ועל קידושין י״ג."
       },
-      "revision": "f5c51fe68d2a21ca1bb669508a258185e7b1d909b24ae4d2889bafd1c5a8133e",
+      "revision": "eb4c691ceed52158e89de38e89893345845c81ec77970609a448c58c482945fe",
       "sources": [
         {
           "en": "Kiddushin 8a",
@@ -37743,12 +37806,13 @@
         "question": "Why does Reish Lakish compare a betrothal document to both a get and money when asking whether it must be written specifically for this woman?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 9. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 9a nor 9b is among them in the Senlake edition. The nearest comments are on Kiddushin 2 and Kiddushin 13."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע \"הב, הב\" אינו נחשב הסכמה, ומדוע אף \"הב\" אחד נדחה להלכה?",
         "question": "מדוע ריש לקיש משווה שטר קידושין הן לגט והן לכסף כשהוא שואל אם השטר צריך להיכתב לשמה של אישה זו?",
         "reading": "לבן יהוידע אין פירוש על קידושין ט׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ב׳ ועל קידושין י״ג."
       },
-      "revision": "d5f0045d98c7b1f5e2871d8c244a0341406cfc112cc768df16a27a9c6a4e4847",
+      "revision": "7e9e44f975020480c71912055cf48ca67b4a0ad07274056beed7f19c711292d2",
       "sources": [
         {
           "en": "Kiddushin 9a",
