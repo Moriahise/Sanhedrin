@@ -224,6 +224,51 @@
       }
     ]
   },
+  "5787-2026-12-26": {
+    "date": "2026-12-26",
+    "en": {
+      "body": "The opening passage begins with sight and identification. Yisrael sees Yosef’s sons and asks, “Who are these?” Yosef answers, “They are my sons, whom God gave me here.” The next verse then states that Yisrael’s eyes were heavy with age and he could not see. The scene therefore places seeing, not seeing, and naming close together before the blessing itself unfolds.",
+      "question": "How do the closing chapters of Bereshit speak of blessing and future while still keeping painful memory in view?",
+      "questions": [
+        "What does the scene with Yaakov, Yosef, and Yosef’s sons emphasize before the question of precedence is explained?",
+        "How does the text present Ephraim’s setting before Menasheh while still speaking about Menasheh’s future?",
+        "In Yaakov’s words to his sons, where does recollection of earlier actions shape what is said about what lies ahead?"
+      ],
+      "title": "Blessing, memory, and order at the end of Bereshit"
+    },
+    "he": {
+      "body": "הקטע הפותח מתחיל בראייה ובזיהוי. ישראל רואה את בני יוסף ושואל: ״מי אלה?״ יוסף משיב: ״בני הם אשר נתן לי אלהים בזה״. בפסוק הבא נאמר שעיני ישראל כבדו מזוקן ואינו יכול לראות. הסצנה מציבה אפוא ראייה, אי־ראייה וקריאת זהות זו בצד זו עוד לפני שהברכה עצמה נפרשת.",
+      "question": "כיצד פרקי הסיום של בראשית מדברים על ברכה ועתיד ובו בזמן משאירים את הזיכרון הכואב לעין?",
+      "questions": [
+        "מה מדגישה הסצנה עם יעקב, יוסף ובני יוסף עוד לפני שמתבארת שאלת הקדימה?",
+        "כיצד מציג הכתוב את העמדת אפרים לפני מנשה ובכל זאת ממשיך לדבר על עתידו של מנשה?",
+        "בדברי יעקב לבניו, היכן זיכרון המעשים הקודמים מעצב את מה שנאמר על מה שעומד לבוא?"
+      ],
+      "title": "ברכה, זיכרון וסדר בסוף ספר בראשית"
+    },
+    "sources": [
+      {
+        "en": "Genesis 48:8-20",
+        "he": "בראשית מ״ח:ח׳-כ׳",
+        "url": "https://www.sefaria.org/Genesis_48:8-20"
+      },
+      {
+        "en": "Genesis 49:1-12",
+        "he": "בראשית מ״ט:א׳-י״ב",
+        "url": "https://www.sefaria.org/Genesis_49:1-12"
+      },
+      {
+        "en": "Genesis 50:15-26",
+        "he": "בראשית נ׳:ט״ו-כ״ו",
+        "url": "https://www.sefaria.org/Genesis_50:15-26"
+      },
+      {
+        "en": "Full weekly study at Shiurim",
+        "he": "השיעור המלא באתר שיעורים",
+        "url": "https://moriahise.github.io/Shiurim/shiur/5787-2026-12-26/"
+      }
+    ]
+  },
   "zohar-5787-2026-11-21": {
     "date": "2026-11-21",
     "en": {
@@ -396,6 +441,41 @@
         "en": "Full Zohar shiur",
         "he": "שיעור הזוהר המלא",
         "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-19/"
+      }
+    ]
+  },
+  "zohar-5787-2026-12-26": {
+    "date": "2026-12-26",
+    "en": {
+      "body": "The opening reads Jacob’s life in Egypt through a prophetic awareness of the exiles his descendants will encounter. Living here includes concern for what follows him. The next paragraph compares the language about Jacob and Moses and preserves variant wording about the speculum of prophecy. Keep that comparison within the passage instead of constructing a complete hierarchy of prophecy from it. The route begins with a life whose inward horizon reaches beyond its remaining years, preparing the reader for the later questions of burial, blessing and inheritance.",
+      "question": "What can be handed onward when a life is approaching its end?",
+      "questions": [
+        "What can be handed onward when a life is approaching its end?",
+        "Compare Joining the fathers and attending to the days with Joseph’s death does not end the covenantal relation. Which exact source words support the connection?",
+        "After reading all intervening chapters, what complication or alternative reading should be added to these four studies?"
+      ],
+      "title": "Zohar · A life entrusted to days, blessing and covenant"
+    },
+    "he": {
+      "body": "הפתיחה קוראת את חיי יעקב במצרים באמצעות ידיעה נבואית של הגלויות שיפגשו בניו. החיים כוללים כאן דאגה למה שבא אחריו. הפסקה הבאה משווה את הלשון על יעקב ומשה ומשמרת חילוף נוסח בדימוי אספקלריית הנבואה. יש להשאיר את ההשוואה בתוך הקטע ולא לבנות ממנה מדרג שלם של נבואה. המסלול מתחיל בחיים שאופקם הפנימי חורג משנותיהם הנותרות, ומכין לשאלות הקבורה, הברכה והנחלה שבהמשך.",
+      "question": "מה אפשר למסור הלאה כאשר החיים מתקרבים לסיומם?",
+      "questions": [
+        "מה אפשר למסור הלאה כאשר החיים מתקרבים לסיומם?",
+        "השוו בין ההצטרפות לאבות והקשב לימים לבין מות יוסף אינו מסיים את יחס הברית. אילו מילים מדויקות במקור תומכות בקישור?",
+        "אחרי קריאת כל הפרקים שבין התחנות, איזו מורכבות או קריאה חלופית יש להוסיף לארבעת העיונים?"
+      ],
+      "title": "זוהר · חיים המופקדים בימים, בברכה ובברית"
+    },
+    "sources": [
+      {
+        "en": "Zohar · original text",
+        "he": "זוהר · נוסח המקור",
+        "url": "https://www.sefaria.org/Zohar,_Vayechi"
+      },
+      {
+        "en": "Full Zohar shiur",
+        "he": "שיעור הזוהר המלא",
+        "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-26/"
       }
     ]
   }
