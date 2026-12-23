@@ -22,7 +22,6 @@
     "cycle-14-keritot-4": "2026-12-12",
     "cycle-14-keritot-5": "2026-12-12",
     "cycle-14-keritot-6": "2026-12-12",
-    "cycle-14-temurah-18": "2026-12-12",
     "cycle-14-temurah-19": "2026-12-12",
     "cycle-14-temurah-20": "2026-12-12",
     "cycle-14-temurah-21": "2026-12-12",
@@ -6828,6 +6827,32 @@
           "en": "Temurah 17b",
           "he": "תמורה י״ז ב",
           "url": "https://www.sefaria.org/Temurah_17b"
+        }
+      ]
+    },
+    "cycle-14-temurah-18": {
+      "en": {
+        "discuss": "Why might offspring of offerings lead to herds?",
+        "question": "May the offspring of a peace offering be offered, and what happens to offspring of thanksgiving and burnt offerings?",
+        "reading": "The rule that what dies in a sin offering grazes in a guilt offering is a tradition, so the verse teaches a positive command if one offered it. Rav Huna says a guilt offering transferred to grazing and slaughtered without intent is valid as a burnt offering, but only once transferred, “it” as it is."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ולדות קדשים עלולים להוביל לעדרים?",
+        "question": "האם ולד שלמים קרב, ומה דינם של ולדות תודה ועולה?",
+        "reading": "הכלל שכל שבחטאת מתה באשם רועה הוא הלכה גמירי לה, ולכן הפסוק מלמד שאם עבר והקריב קאי בעשה. רב הונא אומר שאשם שניתק לרעייה ושחטו סתם כשר לשם עולה, אבל רק משניתק, \"הוא\" בהווייתו יהא."
+      },
+      "revision": "c07a5989239beb0a10561447cdae78286299e22e0fc127cf23e4e3491a4aaa06",
+      "sources": [
+        {
+          "en": "Temurah 18a",
+          "he": "תמורה י״ח א",
+          "url": "https://www.sefaria.org/Temurah_18a"
+        },
+        {
+          "en": "Temurah 18b",
+          "he": "תמורה י״ח ב",
+          "url": "https://www.sefaria.org/Temurah_18b"
         }
       ]
     },
@@ -52857,12 +52882,13 @@
         "question": "What authority does a king actually have, and is his power a right or a warning?",
         "reading": "Ben Yehoyada explains why Boaz’s strength was only “Palti’s humility” (20a): Boaz had arguments of permission, since Ruth came to him for levirate marriage, so mastering himself was truly hard; for Palti, Mikhal was another man’s wife and would herself have refused, so his restraint was easy. Yet “you excel above them all” is Palti, because his restraint lasted years, not a night or months. On the three commandments of entering the Land (20b), he finds their initials in me’am, from the people: melekh, Amalek, mikdash, king, Amalek, Temple, in their order, hinted in “I exalted one chosen from the people.” Amalek must precede the Temple because Amalek came when Israel asked “is HaShem in our midst?“, so only after Amalek is erased may HaShem’s house be built in their midst. And Solomon ruled “from Tifsaḥ to Gaza“: the difference between their values, 466, equals beyishuv olam, “in all the inhabited world.”"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע פלטי משובח יותר מיוסף ובועז?",
         "question": "איזו סמכות יש למלך באמת, והאם כוחו הוא זכות או אזהרה?",
         "reading": "הבן יהוידע מסביר מדוע תקפו של בועז היה רק \"ענוותנותו של פלטי\" (כ.): לבועז היו טענות היתר, שהרי רות באה אליו בתורת יבום, ולכן כיבוש יצרו היה קשה באמת; אצל פלטי מיכל הייתה אשת איש והיא עצמה הייתה מסרבת, ולכן כיבושו היה קל. ובכל זאת \"ואת עלית על כולנה\" זה פלטי, משום שכיבושו נמשך שנים, לא לילה ולא חודשים. על שלוש המצוות של הכניסה לארץ (כ:) הוא מוצא את ראשי התיבות שלהן ב\"מעם\": מלך, עמלק, מקדש, כסדרן, ברמז \"הרימותי בחור מעם\". עמלק קודם למקדש משום שעמלק בא כאשר אמרו \"היש ה׳ בקרבנו\", ולכן רק אחרי מחיית עמלק ייבנה הבית שבו ה׳ שוכן בקרבם. ושלמה רדה \"מתפסח ועד עזה\": ההפרש בין מספריהם, תס״ו, עולה \"בישוב עולם\"."
       },
-      "revision": "08a8b658f1697702ec52c39c1bc6b9b1c873329aaf3b55b270bb043f81f13ad1",
+      "revision": "44ea681e63775e430b9f41e0f136f28526b4980be18f4ffd3a035bbe52a131ca",
       "sources": [
         {
           "en": "Sanhedrin 20a",
@@ -52882,12 +52908,13 @@
         "question": "Why does the Torah limit even a king’s private life, and what happens when he trusts his own understanding of the reason?",
         "reading": "Ben Yehoyada gives reasons for numbers and names. The king’s limit of eighteen wives recalls the teaching that whoever follows his wife’s counsel falls into Gehinnom, which spans eighteen supernal cubits, so the number reminds him constantly. Mikhal is called Egla because she was dear to David like a calf, or because egla reads “ag la,” seventy-three is hers, the value of ḥokhma: her wisdom, placing the household image in David’s bed, saved his life. Pilegesh, concubine, reads “pelag shem,” half the Name: husband and wife together hold the Name Y-H, but without full marriage only half remains. On Gabriel’s reed planted in the sea when Solomon married Pharaoh’s daughter (21b), he insists it is a riddle, not literal geography: HaShem prepares the cure before the blow; kaneh with yam spells nekima, vengeance, the means of Edom’s eventual fall, and Pharaoh’s name spelled out equals Esav."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נראה שרבי יהודה ורבי שמעון מחליפים כאן את שיטותיהם בדרישת טעמא דקרא?",
         "question": "מדוע התורה מגבילה אפילו את חייו הפרטיים של המלך, ומה קורה כשהוא סומך על הבנתו את הטעם?",
         "reading": "הבן יהוידע נותן טעמים למספרים ולשמות. גבול שמונה עשרה הנשים של המלך מזכיר את מאמר חז״ל שכל ההולך בעצת אשתו נופל בגיהנם, שהיא שמונה עשרה אמות של מעלה, כך שהמספר מזכיר לו זאת תמיד. מיכל נקראת עגלה משום שהייתה חביבה על דוד כעגלה, או משום ש\"עגלה\" — \"ע״ג לה\", כמניין \"חכמה\": חכמתה, שבה שמה את התרפים במיטת דוד, הצילה את חייו. \"פילגשים\" — \"פלג שם\", חצי שם: איש ואשה זכו — שם י־ה ביניהם, ובלא נישואין שלמים נשאר רק חציו. על הקנה שנעץ גבריאל בים כשנשא שלמה את בת פרעה (כא:) הוא עומד על כך שזו חידה ולא גאוגרפיה כפשוטה: הקב״ה מקדים רפואה למכה; \"קנה\" עם \"ים\" הם אותיות \"נקימה\", שבה תהיה מפלת אדום, ומילוי שם \"פרעה\" עולה \"עשו\"."
       },
-      "revision": "47e98466e9dca2798c611b05992c6f176e5a6dc0ac7df91ce3b2aaf2f4ea9866",
+      "revision": "e376927d8e49df1628235f8b1cc3e6bd77080b0c5b016d4ec4a4d049d5915d34",
       "sources": [
         {
           "en": "Sanhedrin 21a",
@@ -52907,12 +52934,13 @@
         "question": "What gives something lasting dignity: its form, its use or the bond it represents?",
         "reading": "Ben Yehoyada reads the letters. “In this script the Torah was given; when they sinned it became ro’etz, a breaker” (22a): one who studies Torah is a king, otzer, one who restrains and rules, and Ashurit is king over all scripts; the letters of otzer and ro’etz are the same, so when Israel lost the royal standing that Torah gave them, the ruling script itself became a stumbling block. “One who prays should see himself as if the Shekhina is opposite him“: opposite the letters of adam, man, in the alphabet stand bet-he-nun, fifty-seven, the value of the Divine Names El and HaShem together, so “I have set HaShem before me always.” On “mene mene tekel,” he explains the doubled “mene“: there were two counts of seventy years, Jeremiah’s and Daniel’s, and Belshazzar erred in both, so his kingdom was ended; “tekel,” weighed on the scales, alludes to Tishrei, whose sign is Libra, when his account was judged. On 22b he reads “more bitter than death” as describing a harsh nature that a good woman overcomes “with words.”"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מונח על הכף במחלוקת אם כתב התורה נשתנה?",
         "question": "מה מעניק לדבר כבוד מתמיד: צורתו, השימוש בו או הקשר שהוא מייצג?",
         "reading": "הבן יהוידע קורא את האותיות. \"בכתב זה ניתנה תורה, כיון שחטאו נהפך להם לרועץ\" (כב.): העוסק בתורה נקרא מלך, \"עוצר\", המושל, וכתב אשורית מולך על כל הכתבים; אותיות \"עוצר\" ו\"רועץ\" שוות, ולכן כשאיבדו ישראל את שם המלכות שהתורה העניקה להם, נהפך הכתב המולך עצמו למכשול. \"המתפלל צריך שיראה עצמו כאילו שכינה כנגדו\": כנגד אותיות \"אדם\" באלף-בית עומדות ב-ה-נ, נ״ז, כמניין א־ל הוי־ה, וזהו \"שויתי ה׳ לנגדי תמיד\". על \"מנא מנא תקל\" הוא מסביר את הכפילות: היו שני מניינים של שבעים שנה, של ירמיה ושל דניאל, ובלשצר טעה בשניהם, ולכן נשלמה מלכותו; \"תקל\", נשקל במאזנים, רומז לתשרי שמזלו מאזניים, שבו נבדק פנקסו. בדף כב: הוא קורא \"מר ממות\" כמתאר טבע קשה שאשה טובה מתגברת עליו \"במילי\"."
       },
-      "revision": "6f03e5581f99e6aa45179bd9f785899b80dc7603828106cf9c62eb861a3c4650",
+      "revision": "d33094b34b6063f79c84754046a38669e6734a022c804453f60c2a502530dc3f",
       "sources": [
         {
           "en": "Sanhedrin 22a",
@@ -52932,12 +52960,13 @@
         "question": "How much control should litigants have over who judges them and who testifies against them?",
         "reading": "On “this is what the scrupulous of Jerusalem (nekiyei hada’at) would do” (23a), Ben Yehoyada explains their name through the letters of da’at, knowledge: dalet for din, judgment, ayin for edut, testimony, and tav, four hundred, for the place of the meal; they would not sit in judgment, sign testimony or enter a meal without knowing who was with them. The order follows frequency: signing as a witness is the most common occasion, a court of chosen arbitrators less so, and sages rarely attended meals at all, keeping their distance even from festive ones."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע בחירת דיין אחד בידי כל בעל דין מולידה \"דין אמת\"?",
         "question": "כמה שליטה צריכה להיות לבעלי הדין במי שדן אותם ובמי שמעיד נגדם?",
         "reading": "על \"כך היו נקיי הדעת שבירושלים עושין\" (כג.) הבן יהוידע מסביר את שמם דרך אותיות \"דעת\": ד׳ — דין, ע׳ — עדות, ות׳, ארבע מאות, — מדור הסעודה; הם לא ישבו בדין, לא חתמו על עדות ולא נכנסו לסעודה אלא אם ידעו מי עמהם. הסדר הולך לפי השכיחות: חתימה בעדות מצויה ביותר, בית דין של בוררים פחות, וחכמים כמעט לא נכנסו לסעודות, והתרחקו אפילו מסעודת מצוה."
       },
-      "revision": "9d97b2c73a50fd6595aebd9d8915e18abd5cf72a282b08c0e097610418d479e3",
+      "revision": "62b6f54e43d86ee7551993cd56685664f9e9732bcd9c8a578369defcc682afbf",
       "sources": [
         {
           "en": "Sanhedrin 23a",
@@ -52957,12 +52986,13 @@
         "question": "Can a person bind himself to a judgment by an unfit judge, and what makes a person unfit to testify in the first place?",
         "reading": "Ben Yehoyada asks why Reish Lakish “uproots mountains” while Rabbi Meir “uproots mountains of mountains” (24a): the lower “mountains” are the attributes of the heart, the higher are the intellect, and a Tanna like Rabbi Meir draws from a higher source than an Amora. Reish Lakish called him “a holy mouth” because a sage’s body is like Mount Sinai, carrying Torah within, and the letters around har, mountain, in the alphabet, kuf-dalet before and vav-shin after, spell kadosh, holy. He explains Zechariah’s two staffs, “Pleasantness” and “Binders“: a staff can support a man or strike him, as Torah becomes an elixir of life or the reverse; and makel, staff, is formed by the last letters of Avraham, Yitzḥak and Yisrael, the three pillars a scholar must embody: Scripture, Mishnah and Talmud, or Torah, service and kindness."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מלמד הביטוי של ריש לקיש \"פה קדוש\" על הדרך לחלוק על חכם גדול ממך?",
         "question": "האם אדם יכול לחייב את עצמו בדין של דיין פסול, ומה עושה אדם פסול לעדות מלכתחילה?",
         "reading": "הבן יהוידע שואל מדוע ריש לקיש \"עוקר הרים\" ואילו רבי מאיר \"עוקר הרי הרים\" (כד.): ה\"הרים\" התחתונים הם מידות הלב, והעליונים הם השכל, ותנא כרבי מאיר יונק ממקור עליון יותר מאמורא. ריש לקיש קרא לו \"פה קדוש\" משום שגוף התלמיד חכם כהר סיני, שהתורה בקרבו, והאותיות הסובבות את \"הר\" באלף-בית, ק-ד לפניו ו-ש אחריו, הן \"קדוש\". הוא מסביר את שני המקלות של זכריה, \"נועם\" ו\"חובלים\": מקל יכול להיות משענת לאדם או להכותו, כשם שהתורה נעשית סם חיים או להפך; ו\"מקל\" הם סופי תיבות אברהם, יצחק וישראל, שלושת העמודים שתלמיד חכם צריך לגלם: מקרא, משנה ותלמוד, או תורה, עבודה וגמילות חסדים."
       },
-      "revision": "b034a11bebce0599e4aa6c0ae72822f318f06db237f66185d8acc29250a95047",
+      "revision": "75a6e4067f3d2f576a79ccd676baa6a738dd6f3e421853b089067e341459f74a",
       "sources": [
         {
           "en": "Sanhedrin 24a",
@@ -52982,12 +53012,13 @@
         "question": "What kind of conduct makes a person’s word in court untrustworthy, and how can he regain trust?",
         "reading": "On the tax collector, Rabbi Zeira’s father, who warned the sages when the chief collector came, “go, my people, enter your chambers” (25b), Ben Yehoyada notes that he spoke in hints to the sages but plainly to the common people. The saying “the father is slaughtered before the son, and the son before the father” means that money is a person’s life, as “the blood is the soul“; taking a man’s money is like slaughtering him before those who live from his support, and sometimes it is the father who supports the son, sometimes the reverse, so both forms are said."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבא מקבל את עדות הלווה נגד בר בנטוס אך לא נגד עצמו?",
         "question": "איזו התנהגות עושה את דברו של אדם בבית הדין לבלתי אמין, וכיצד יוכל לחזור ולזכות באמון?",
         "reading": "על המוכס, אביו של רבי זירא, שהיה מזהיר את החכמים כשבא ריש נהרא, \"לך עמי בא בחדריך\" (כה:), הבן יהוידע מעיר שלחכמים דיבר ברמז ולהמון העם בגלוי. האמרה \"נכיס אבא לפום ברא\" — הממון הוא חיותו של אדם, כמו \"כי הדם הוא הנפש\"; הנוטל ממון מאדם כאילו שוחטו לפני המתפרנסים ממנו, ויש שהאב מפרנס את הבן ויש שהבן מפרנס את האב, ולכן נאמרו שתי הלשונות."
       },
-      "revision": "77b26319df4d1c3e0a3e25b0758af4deb442335d37bbef96ec9b6d28d82e49cb",
+      "revision": "a3ffacee6b21c10d5079e86cafa63abff515f62c48b6eb606d1e018a54fb062d",
       "sources": [
         {
           "en": "Sanhedrin 25a",
@@ -53007,12 +53038,13 @@
         "question": "When does suspicion disqualify a person, and when must it be proven and proclaimed?",
         "reading": "Ben Yehoyada reads the names in the story of Shevna (26a). Shevna taught thirteen myriads and Hezekiah eleven, so Shevna grew proud of his two extra academies: his name reads “bet sane,” two, he hated; and the arrow, gira, reads “yod-gimmel ra’a,” he saw thirteen. The numerical difference between Shevna and Ḥizkiya equals avrekh, the title given to Joseph as the king’s father, which Shevna coveted. His leprosy was measure for measure: he studied Torah while plotting against the king, joining the clean and unclean, so he was struck with tzara’at, which equals shor and ḥamor, the ox and donkey that may not plow together. On 26b, he was dragged on thorns because he turned “one heart” (eḥad, with dalet) into “another heart” (aḥer, with resh), removing the small thorn on the corner of the dalet. And the Torah “given in secret” includes passages that seem like empty tales but hold supernal secrets."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע השווה ריש לקיש תחילה את שני החכמים לרועי בקר, ומדוע חזר בו?",
         "question": "מתי החשד פוסל אדם, ומתי יש להוכיחו ולהכריז עליו?",
         "reading": "הבן יהוידע קורא את השמות בסיפור שבנא (כו.). שבנא דרש בשלוש עשרה רבוותא וחזקיה באחת עשרה, ושבנא התגאה בשתי ישיבותיו העודפות: שמו — \"ב׳ שנא\", בעבור שתיים שנא; והחץ, \"גירא\" — \"י״ג רא\", ראה שלוש עשרה. ההפרש בין מספר \"שבנא\" למספר \"חזקיה\" עולה \"אברך\", התואר שניתן ליוסף כאב למלך, ושבנא חמד אותו. צרעתו הייתה מידה כנגד מידה: עסק בתורה ובלבו מחשבות נגד המלך, חיבר טהור וטמא, ולכן לקה ב\"צרעת\", העולה \"שור חמור\", שאסור לחרוש בהם יחד. בדף כו: נגרר על הקוצים משום שהפך \"לב אחד\" בדל״ת ל\"לב אחר\" ברי״ש, והסיר את הקוץ שבקרן הדל״ת. והתורה \"שניתנה בחשאי\" כוללת פרשיות הנראות כסיפורי תוהו ובאמת יש בהן סודות עליונים."
       },
-      "revision": "0c35fc10740256312f9159009c3a072915af108e860119e143586b4decc635d0",
+      "revision": "8abc609e327750bcc70e919a9a4aa9cba8e4071e82c43df88f436763da041916",
       "sources": [
         {
           "en": "Sanhedrin 26a",
@@ -53032,12 +53064,13 @@
         "question": "Does a witness’s unfitness reach backward into earlier testimony, and why are relatives excluded even when they would tell the truth?",
         "reading": "Ben Yehoyada does not comment on Sanhedrin 27, which is devoted to the laws of disqualified witnesses and relatives. His nearest remarks frame it: on 26 he reads the story of Shevna, whose pride in his larger following led him to betray the king, a lesson that a group bound by wickedness does not count; on 29a he resumes with comments on “false witnesses are cheap for their hire” and on the rule that whoever adds detracts, themes close to the reliability of testimony discussed here."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבא קורא לדין עד זומם \"חידוש\", וכיצד זה משפיע על הפסלות למפרע?",
         "question": "האם פסלותו של עד חלה למפרע על עדויות קודמות, ומדוע נפסלים קרובים אפילו כשהיו אומרים אמת?",
         "reading": "הבן יהוידע אינו מפרש בסנהדרין כ״ז, המוקדש לדיני עדים פסולים וקרובים. דבריו הסמוכים מקיפים אותו: בדף כ״ו הוא קורא את סיפור שבנא, שגאוותו במספר תלמידיו הביאה אותו לבגוד במלך, לימוד שקבוצה הקשורה ברשעה אינה מן המניין; ובדף כ״ט. הוא חוזר עם הערות על \"סהדי שקרי אאגרייהו זילי\" ועל הכלל שכל המוסיף גורע, נושאים הקרובים לשאלת מהימנות העדות הנדונה כאן."
       },
-      "revision": "8cae3b87c9589e40365b61c3b46115ccfba5d371b8974c9d3af529f91438bd28",
+      "revision": "4942cefb782a79eb6c5c9426a58d29aa13b43ac85a873c4f40e2edb37bbd46bf",
       "sources": [
         {
           "en": "Sanhedrin 27a",
@@ -53057,12 +53090,13 @@
         "question": "Where does family end for the purposes of the law, and why does it matter whether one counts by blood, by marriage or by generations?",
         "reading": "Ben Yehoyada does not comment on Sanhedrin 28, a technical sugya mapping family relationships for testimony. His nearest comments frame it: on 26 he reads Shevna’s betrayal as the fall of a proud man who counted followers instead of weighing integrity; on 29a he turns to the saying “false witnesses are cheap for their hire” and to the rule that whoever adds detracts, themes that stand behind the careful limits drawn on this daf."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבא דוחה את הטיעון ההגיוני של רמי בר חמא לפסילת קרובים המעידים יחד?",
         "question": "היכן נגמרת המשפחה לעניין ההלכה, ומדוע משנה אם מונים לפי דם, לפי נישואין או לפי דורות?",
         "reading": "הבן יהוידע אינו מפרש בסנהדרין כ״ח, סוגיה טכנית הממפה קשרי משפחה לעניין עדות. דבריו הסמוכים מקיפים אותה: בדף כ״ו הוא קורא את בגידת שבנא כנפילת גאוותן שמנה מספרים במקום לשקול יושר; ובדף כ״ט. הוא פונה לאמרה \"סהדי שקרי אאגרייהו זילי\" ולכלל שכל המוסיף גורע, נושאים העומדים ברקע הגבולות הזהירים שנמתחים בדף זה."
       },
-      "revision": "209237ac6241dd8f0802c488939bd3b611a95cb9a607495dcc075681c7b581ac",
+      "revision": "06fdd81cc70b5c63a440b3105cab44888115a19508b891d04202015d46f432b5",
       "sources": [
         {
           "en": "Sanhedrin 28a",
@@ -53082,12 +53116,13 @@
         "question": "How does a court make sure that what reaches it as testimony is true, deliberate and not merely words?",
         "reading": "On Rav Ashi’s warning to witnesses, “false witnesses are cheap even to those who hire them” (29a), Ben Yehoyada answers the Ḥida’s question why this would frighten them: those who hired them will speak of them with contempt among their friends, the matter will travel and reach the court, so it is better for the witnesses to confess now and be spared. On “whoever adds detracts,” he reads Rav Mesharshiya’s proof from amatayim in a human setting: a man with heavy speech who means to give “matayim,” two hundred garments, may sound an extra alef and be heard as “amatayim,” two cubits; his addition caused a loss, just as Eve’s added fence around the tree became the snake’s opening. He chose an example where the extra letter falls at the start of the word, since a stammer adds sound at the beginning, not the middle."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע סירב מר עוקבא לדון אף אחרי שהודה שאינו עוד קרוב?",
         "question": "כיצד בית הדין מוודא שמה שמגיע אליו כעדות הוא אמת, מכוון ולא דיבור בעלמא?",
         "reading": "על אזהרת רב אשי לעדים \"סהדי שקרי אאגרייהו זילי\" (כט.) הבן יהוידע משיב על שאלת החיד״א מה תפחידם: השוכרים אותם ידברו בגנותם לפני חבריהם, הדבר יתגלגל ויגיע לבית הדין, ולכן מוטב להם להודות עתה ולהינצל. על \"כל המוסיף גורע\" הוא קורא את ראיית רב משרשיא מ\"אמתים\" במצב אנושי: אדם כבד פה המבקש לתת \"מאתים\" חתיכות בגד עלול להשמיע אל״ף יתירה ולהישמע \"אמתים\", שתי אמות; תוספתו גרמה גרעון, כשם שהגדר שהוסיפה חוה סביב העץ נעשתה פתח לנחש. הוא בחר דוגמה שבה האות היתירה בראש התיבה, שהרי כבדות הלשון מוסיפה צליל בתחילת התיבה ולא באמצעה."
       },
-      "revision": "d7d2e6c852d12e71b5bbbab331639853b86cfed9e0e2c4eee333743778f73af2",
+      "revision": "70df728458434a85ef240ec97e63e78ee4ecfecf471be1bd95aa90b18aa2f9c3",
       "sources": [
         {
           "en": "Sanhedrin 29a",
@@ -53133,12 +53168,13 @@
         "question": "When do two separate observations add up to one testimony, and how much disagreement can testimony bear?",
         "reading": "On “words of dreams neither raise nor lower” (30a), Ben Yehoyada asks why a dream that proved true about the amount and place of the hidden money is not trusted about its being second tithe. Every dream contains idle words; since the amount and place were true, the “second tithe” claim is assigned to the idle part, and the money stays ordinary. He adds another reading: perhaps the dream meant that the father earned this money through the merit of the second tithe he separated beyond the obligatory tenth, the extra that completes a fifth, whose reward is paid in this world; the dream came to urge the son to do likewise. On 30b he explains why Rabbi Yoḥanan first said “let him speak” and only after ordaining Rabbi Yosei son of Rabbi Ḥanina asked “tell me how you heard“: the ordination came first so the teaching would be heard from an ordained man, and when it proved trivial, “since you ascended, you shall not descend” protected his standing."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע חלום שצדק בסכום ובמקום עדיין אינו מכריע את מעמד הממון?",
         "question": "מתי שתי תצפיות נפרדות מצטרפות לעדות אחת, וכמה מחלוקת יכולה העדות לשאת?",
         "reading": "על \"דברי חלומות לא מעלין ולא מורידין\" (ל.) הבן יהוידע שואל מדוע חלום שהתאמת בסכום ובמקום הכסף הטמון אינו נאמן לגבי היותו מעשר שני. אין חלום בלא דברים בטלים; מאחר שהסכום והמקום אמת, תולים את \"מעשר שני\" בחלק הבטל, והממון נשאר חולין. הוא מוסיף קריאה אחרת: אולי כוונת החלום הייתה שהאב הרוויח ממון זה בזכות המעשר השני שהפריש מעבר לעשירית החובה, התוספת המשלימה לחומש, ששכרה משתלם בעולם הזה; והחלום בא לזרז את הבן לנהוג כמותו. בדף ל: הוא מסביר מדוע אמר רבי יוחנן תחילה \"לימא איזי\" ורק אחרי שסמך את רבי יוסי ברבי חנינא שאל \"אמור לי כיצד שמעת\": הסמיכה קדמה כדי שהשמועה תישמע מפי מוסמך, וכשנמצאה פשוטה, \"כיון שעלית לא תרד\" שמר על מעמדו."
       },
-      "revision": "c5ae55223b450c4b2e57d87903e9102010610a70298361b030afb10b8041adb1",
+      "revision": "036707cd66d051b3e086497153239782e09c7e324cd3e8cf9d1982fd568f4ded",
       "sources": [
         {
           "en": "Sanhedrin 30a",
@@ -53158,12 +53194,13 @@
         "question": "How long should a verdict remain open to new evidence, and where should a case be heard?",
         "reading": "On the Mishnah’s two verses against a judge revealing his dissent (31a), Ben Yehoyada explains why the second, “a talebearer reveals secrets,” is needed: the Torah’s verse might refer only to slander, while the judge who says “my colleagues outvoted me” says nothing false and they may even be right; the verse from Proverbs shows that revealing a secret is itself talebearing. On 31b he asks why the Sages greeted Mar Ukva as one “with radiance like the son of Bitya“: Bitya saw the light of the Shekhina on the infant Moses when she opened the basket, and she risked herself to save him. He then discusses the tradition linking Mar Ukva with Natan Tzutzita, the wealthy man who conquered his desire for a married woman and was later seen by Rabbi Akiva with a radiant light upon his head, concluding that they were two different people who shared the same merit of light."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע עדות \"מטבע שחור\" ו\"מטבע לבן\" עדיין מצטרפת בדיני ממונות?",
         "question": "כמה זמן צריך פסק דין להישאר פתוח לראיות חדשות, והיכן ראוי שהדין יישמע?",
         "reading": "על שני הפסוקים שבמשנה נגד דיין המגלה את דעת המיעוט שלו (לא.) הבן יהוידע מסביר מדוע נצרך השני, \"הולך רכיל מגלה סוד\": הפסוק שבתורה עשוי להתייחס רק ללשון הרע, ואילו הדיין האומר \"חבריי רבו עלי\" אינו אומר שקר ואפשר שהדין עמם; הפסוק ממשלי מראה שגילוי סוד עצמו הוא רכילות. בדף לא: הוא שואל מדוע הקדימו החכמים שלום למר עוקבא \"לדזיו ליה כבר בתיה\": בתיה ראתה אור שכינה על משה התינוק כשפתחה את התיבה, ואף סיכנה עצמה להצילו. אחר כך הוא דן במסורת המזהה את מר עוקבא עם נתן צוציתא, העשיר שכבש את יצרו לאשת איש ואחר כך ראהו רבי עקיבא ואור גדול על ראשו, ומסיק ששניים היו, ששניהם זכו לאותו אור."
       },
-      "revision": "4ef93b922ea678996f3d4b490cc930d9259dcd6375c7c16d55c7b2da598c04f0",
+      "revision": "a1c3f120b157a1674429240f50fb4ebf68c55a66e497963f508457840e6124e4",
       "sources": [
         {
           "en": "Sanhedrin 31a",
@@ -53183,12 +53220,13 @@
         "question": "Why does the law build its strongest protections around the life of the accused?",
         "reading": "On “justice, justice you shall pursue: one for judgment and one for compromise,” illustrated by two ships and two camels meeting on a narrow way (32b), Ben Yehoyada explains why both examples are needed: with ships, the unladen one waits without effort, but a camel’s owner must hold back a restless animal, so one might think he need not yield; with camels, one might think the laden one goes first only to spare the animal suffering, which ships lack. On “follow a fine court,” he reads yafeh, fine: the yod, wisdom, stands before the pe, the mouth of witnesses and litigants, and the he, understanding, after it: a good judge suspects deceit with wisdom before he hears and examines it with understanding after. The sound of millstones announced a circumcision, since millstones joined together are an image of man and wife; the light of a lamp announced a wedding, for ner, lamp, equals 250, the sum of three supernal unions."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "איזה מן ההבדלים שבמשנה נראה לך החשוב ביותר, ומדוע?",
         "question": "מדוע ההלכה בונה את הגנותיה החזקות ביותר סביב חייו של הנאשם?",
         "reading": "על \"צדק צדק תרדף — אחד לדין ואחד לפשרה\", הממוחש בשתי ספינות ושני גמלים הנפגשים בדרך צרה (לב:), הבן יהוידע מסביר מדוע נצרכות שתי הדוגמאות: בספינות, הריקה ממתינה בלי טורח, אבל בעל הגמל צריך לרסן בהמה קצרת רוח, והייתי אומר שאינו צריך לוותר; בגמלים, הייתי אומר שהטעונה עוברת ראשונה רק משום צער בעלי חיים, שאינו בספינות. על \"הלך אחר בית דין יפה\" הוא קורא \"יפה\": היו״ד, חכמה, עומדת לפני הפ״ה, פי העדים ובעלי הדין, והה״א, בינה, אחריה: דיין טוב חושד ברמאות בחכמתו לפני שהוא שומע, ובוחן אותה בבינתו אחרי ששמע. קול ריחיים הודיע על ברית מילה, שהרי ריחיים המחוברים הם דמות איש ואשה; ואור הנר הודיע על משתה, שהרי \"נר\" עולה ר״נ, סכום שלושה ייחודים עליונים."
       },
-      "revision": "2bd932c831fbd27b82f5d7842b3cc6a3f068bb47cdd321f6650154d535a88b9f",
+      "revision": "8e180362830727f3c8cfe6075cb9bbbce6aa17ee2bb646b8a1293a0d921668e6",
       "sources": [
         {
           "en": "Sanhedrin 32a",
@@ -53208,12 +53246,13 @@
         "question": "What happens when a judge makes a mistake, and why may an acquittal not be undone?",
         "reading": "On Rabbi Akiva’s words to Rabbi Tarfon, who had wrongly declared a cow tereifa, “your donkey is gone, Tarfon” (33a), Ben Yehoyada asks: Rabbi Tarfon was wealthy and needed no donkey sale to pay. He suggests that Rabbi Tarfon meant to sell his own riding donkey as a lasting reminder to himself not to rule from his own reasoning; or the phrase is wordplay: he had not received a tradition and ruled stringently out of doubt, so Rabbi Akiva told him “your ḥumra, your stringency, is gone,” it had no place here. On 33b, Rabbi Yoḥanan’s sharp reply “while your fire burns, go cut your gourd and roast it” hints, he says, that the answer is an explicit verse (kera, gourd, sounds like mikra, Scripture) in the portion of Kedoshim, whose name he reads as “kadu sim,” place the fire of Torah in your heart."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע טעות בדבר משנה נבחנת אחרת מטעות בשיקול הדעת?",
         "question": "מה קורה כשדיין טועה, ומדוע אין לבטל זיכוי?",
         "reading": "על דברי רבי עקיבא לרבי טרפון, שהטריף פרה בטעות, \"הלכה חמורך טרפון\" (לג.) הבן יהוידע שואל: רבי טרפון היה עשיר ולא נזקק למכור חמור כדי לשלם. הוא מציע שרבי טרפון התכוון למכור את חמור הרכיבה שלו כתזכורת מתמדת לעצמו שלא להורות מדעתו; או שהלשון היא מליצה: הוא לא קיבל מסורת והחמיר מספק, ורבי עקיבא אמר לו \"הלכה חומרתך\", שלא היה לה מקום כאן. בדף לג: התשובה החריפה של רבי יוחנן \"אדמוקדך יקיד, זיל קוץ קרך וצלי\" רומזת, לדבריו, שהתשובה היא \"קרא\" מפורש, מקרא, בפרשת קדושים, ששמה נקרא \"קדו שים\": שים את אש התורה בלבך."
       },
-      "revision": "b91c52da692cb5e92ad1ff9789cf6b3ac5e1fb3ccc5a4288f83cea1dbed5df18",
+      "revision": "38c3676197748a227c82045c264046c84e06b561ee284eab746f3ab92680cd89",
       "sources": [
         {
           "en": "Sanhedrin 33a",
@@ -53233,12 +53272,13 @@
         "question": "How does a court count opinions fairly, and what counts as two reasons rather than one?",
         "reading": "On “HaShem spoke once, I heard twice; one verse yields many meanings” and “like a hammer that shatters rock” (34a), Ben Yehoyada asks why the verse says “two” if a verse yields many. He reads shtayim as “shat yam,” set it like a sea: HaShem spoke one verse, and you are to treat it like a sea holding vast waters, so that from each crown of each letter heaps of laws emerge. And patish, hammer, is pashti, “my plain meaning,” with its letters reversed: not only allusion and homily, but even the plain sense of a verse breaks into many meanings, as sparks fly from rock under a hammer."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע עד אינו מלמד חובה, והאם הוא מלמד זכות?",
         "question": "כיצד בית הדין מונה דעות בהגינות, ומה נחשב לשני טעמים ולא לאחד?",
         "reading": "על \"אחת דבר אלהים, שתים זו שמעתי — מקרא אחד יוצא לכמה טעמים\" ועל \"וכפטיש יפוצץ סלע\" (לד.) הבן יהוידע שואל מדוע אמר הכתוב \"שתים\" אם מקרא אחד יוצא לכמה טעמים. הוא קורא \"שתים\" — \"שת ים\": הקב״ה דיבר מקרא אחד, ואתה שית אותו כים המכיל מים רבים, שמכל קוץ וקוץ יוצאים תלי תלים של הלכות. ו\"פטיש\" הוא אותיות \"פשטי\" בהיפוך: לא רק הרמז והדרש, אלא אף הפשט של המקרא מתחלק לכמה טעמים, כניצוצות הניתזים מן הסלע תחת הפטיש."
       },
-      "revision": "5bf8ac31a7f5885a56802c29b5b86d2f2f69d9f75246fab9d5a705b24546e1d4",
+      "revision": "1fee87f69dc5aaea3954dcc586c040e6bbf99ea6cc89429bdd1ce8b5b814a87b",
       "sources": [
         {
           "en": "Sanhedrin 34a",
@@ -53258,12 +53298,13 @@
         "question": "Why should a court deliberately slow down when a life is at stake, and what may it not override to carry out a sentence?",
         "reading": "On “the Holy One said to Moses: divide courts among them” at Peor (35a), Ben Yehoyada explains why many courts: the Cloud covered the camp for twelve mil and no sun shone through, but over each guilty person a hole opened and the sun fell on his head; with courts scattered in many places, the miracle of many openings became more public. On Rava’s derivation from “ashru ḥamotz,” he asks how we know it speaks of capital cases; he reads ḥamotz reversed as moḥetz, crushes, as in “crushing the corners of Moab“: be slow in the judgment that crushes life. And “relieve the robbed, not the robber” teaches, he says, that where a powerful robber intimidates witnesses, the court may place the burden of proof on the robber, as Rav Ḥisda did when he told a claimant to bring witnesses that he was a brother."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אותה השהיה המשובחת בדין נעשית עוון בצדקה?",
         "question": "מדוע בית הדין צריך להאט במכוון כאשר חיים מונחים על הכף, ומה אסור לו לדחות כדי לבצע גזר דין?",
         "reading": "על \"אמר לו הקב״ה למשה: חלק עליהם בתי דינין\" בפעור (לה.) הבן יהוידע מסביר מדוע בתי דין רבים: הענן האהיל על המחנה שנים עשר מיל ולא זרחה עליהם שמש, אבל מעל כל חוטא נעשה נקב בענן וירדה השמש על ראשו; בבתי דין מפוזרים במקומות רבים, נעשו נקבים רבים והנס התפרסם יותר. על דרשת רבא \"אשרו חמוץ\" הוא שואל מנין שמדובר בדיני נפשות; הוא קורא \"חמוץ\" בהיפוך אותיות \"מוחץ\", כמו \"ומחץ פאתי מואב\": השהו את הדין המוחץ נפשות. ו\"אשרו חמוץ ולא חומץ\" מלמד, לדבריו, שבמקום שגזלן אלים מפחיד את העדים, בית הדין רשאי להטיל את חובת הראיה על הגזלן, כפי שעשה רב חסדא כשאמר לטוען שיביא עדים שהוא אח."
       },
-      "revision": "0bf02f485e5d5b9b51f9ab898be7c93e40a1cd45ccfad5c0e98c563de4d4bce9",
+      "revision": "9a4e73f266f11347d47d75e969933137cab98026e5b187961d76fc398e9e7837",
       "sources": [
         {
           "en": "Sanhedrin 35a",
@@ -53283,12 +53324,13 @@
         "question": "Who should speak first in a court, and what qualities make a person fit to judge capital cases?",
         "reading": "On “from Moses to Rebbi we have not found Torah and greatness in one place” (36a), Ben Yehoyada traces the combination to da’at, knowledge, which mediates between ḥokhma and bina: greatness flows from wisdom and Torah from understanding, and only one who attained da’at, like Moses, held both in one place, as “by knowledge the rooms are filled with precious and pleasant wealth“: precious wealth is greatness, pleasantness is Torah, whose “ways are pleasant.” Why does the Gemara name Shevna against Hezekiah and not Isaiah? Because it lists heads of academies who taught publicly, and Isaiah had disciples, “sons of the prophets,” but no academy. On 36b he explains why “you are all fair, my beloved, there is no blemish in you” cannot mean a bodily blemish: even an ugly nickname given to a beautiful person to ward off the evil eye counts as a “blemish” that is absent, so the verse must mean blemish of lineage."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע פתח בית דינו של רבי בכל הדינים מן הצד?",
         "question": "מי צריך לפתוח בבית הדין, ואילו תכונות עושות אדם ראוי לדון דיני נפשות?",
         "reading": "על \"מימות משה ועד רבי לא מצינו תורה וגדולה במקום אחד\" (לו.) הבן יהוידע מייחס את הצירוף לדעת, המכריעה בין חכמה ובינה: הגדולה נמשכת מן החכמה והתורה מן הבינה, ורק מי שזכה לדעת, כמשה, החזיק בשתיהן במקום אחד, כמו \"ובדעת חדרים ימלאו כל הון יקר ונעים\": \"הון יקר\" — גדולה, \"ונעים\" — תורה, ש\"דרכיה דרכי נועם\". מדוע מזכירה הגמרא את שבנא כנגד חזקיה ולא את ישעיה? משום שהיא מונה ראשי ישיבות שלימדו ברבים, ולישעיה היו תלמידים, \"בני הנביאים\", אך לא ישיבה קבועה. בדף לו: הוא מסביר מדוע \"כולך יפה רעיתי ומום אין בך\" אינו יכול לכוון למום גופני: אפילו כינוי מכוער שנותנים ליפה כדי לדחות עין הרע נחשב \"מום\" שאינו בך, ולכן הפסוק מכוון למום של יחוס."
       },
-      "revision": "e9a889e8c01e9eff60fde216c9e9830b90c04153eb2726af53fad743f5d7a149",
+      "revision": "346b52051cc341e63f35df6e8e3946d1a82e91eacf832be19cf088b508f6c62b",
       "sources": [
         {
           "en": "Sanhedrin 36a",
@@ -53308,12 +53350,13 @@
         "question": "Why must witnesses in capital cases be made to feel the weight of a single human life?",
         "reading": "On “your navel, this is the Sanhedrin” (37a), Ben Yehoyada offers a reading of his own: shorerekh divides into sar rakh, “a tender prince,” because the Torah, called tushiya, weakens the strength of the one who toils in it, and scholars are called princes. “It sits in the navel of the world” is hidden in the word itself: written defectively, olam, spelled out as ayin, lamed, mem, has lamed-mem at its center, numerically seventy, the Sanhedrin. The Sanhedrin is like the moon, sometimes revealed and sometimes covered, present while the Temple stands and hidden when it does not; it is likened to wheat because wheat brings peace, and so do true judgments. A hedge of roses is a strange fence, since roses draw the thief closer: so permitted seclusion with one’s wife in her impurity could arouse desire, and still Israel keeps the boundary. On 37b he explains why Shimon ben Shataḥ called HaShem “the Master of thoughts“: the Yerushalmi tells that he was shown punishment for an unfulfilled thought, and he kept this title on his lips to remind himself that intentions, too, are judged."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מלמד דימוי \"אגן הסהר\" על אופן עבודתה של הסנהדרין?",
         "question": "מדוע יש להעמיד את העדים בדיני נפשות מול כובדם של חיי אדם אחד?",
         "reading": "על \"שררך — זו סנהדרין\" (לז.) הבן יהוידע מציע קריאה משלו: \"שררך\" נחלק ל\"שר רך\", משום שהתורה, הנקראת \"תושיה\", מתשת כוחו של העוסק בה, ותלמידי חכמים נקראים שרים. \"שיושבת בטבורו של עולם\" רמוז בתיבה עצמה: \"עלם\" כתיב חסר, ובמילוי עי״ן למ״ד מ״ם האותיות ל״מ עומדות באמצע, בגימטריא שבעים — הסנהדרין. הסנהדרין דומה לסהר, פעמים נגלה ופעמים מכוסה: בזמן שהמקדש קיים הם נגלים, ובחורבנו מכוסים; ונמשלו לחטים משום שחטים מביאים שלום לעולם, וכן משפטי אמת. סוגה בשושנים היא גדר מוזרה, שהרי השושנים מקרבות את הגנב: כך היתר היחוד עם אשתו נדה עלול לעורר את התאווה, ואף על פי כן ישראל שומרים את הגדר. בדף לז: הוא מסביר מדוע קרא שמעון בן שטח להקב״ה \"בעל מחשבות\": הירושלמי מספר שהראו לו עונש על מחשבה שלא קיים, והוא שם את התואר הזה על לשונו כדי לזכור שגם המחשבות נידונות."
       },
-      "revision": "8fc8061fdcc1a36a3d6ff5ffd8b7566a3f5df0a9dd19745d6925dd41813e2a78",
+      "revision": "cf550fc25534a33ce7228bc59308a978f7f8675d3f9b81b51cf0ca3f1d213241",
       "sources": [
         {
           "en": "Sanhedrin 37a",
@@ -53333,12 +53376,13 @@
         "question": "What does the creation of one person teach about human dignity, humility and the answer to those who deny the One?",
         "reading": "On “wine was given with seventy letters and secret with seventy letters; wine entered, secret came out” (38a), Ben Yehoyada reads Rebbi’s rebuke “you throw thorns in my eyes” as a play on the wine itself: einai, “my eyes,” reversed reads yayin ayin, wine whose value is seventy. The thorns are plural because the boys pricked twice: they spoke of Rebbi’s departure from the world and placed the Babylonian Exilarch above him; Rabbi Ḥiyya answered that Rebbi himself had revealed this, having said he would seat the Exilarch above him, and Rebbi cared not for his own honor but for that of the Land of Israel. “Seventy letters” is shown literally: spelling out the alphabet up to yod yields thirty letters, twice for the two yods of yayin, and from kaf to nun ten more, seventy in all; the Torah, too, is sod, seventy, with seventy faces, so one derash need not frighten. On 38b, on the hours of Adam’s day, he notes that other sources place the birth of Cain and Abel after the sin and proposes an emended order; and the angels were burned not for asking but for answering as though the Holy One needed their counsel, when the right answer was the third group’s: “the whole world is Yours.”"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הקפיד רבי על דרשת הבנים, וכיצד פייס אותו רבי חייא?",
         "question": "מה מלמדת בריאתו של אדם יחידי על כבוד האדם, על הענווה ועל התשובה לכופרים באחדות?",
         "reading": "על \"נתן יין בשבעים אותיות ונתן סוד בשבעים אותיות; נכנס יין יצא סוד\" (לח.) הבן יהוידע קורא את תוכחת רבי \"קוצים אתם מטילים לי בעיני\" כרמז ליין עצמו: \"עיני\" בהיפוך — \"יין ע\", יין שמספרו שבעים. \"קוצים\" בלשון רבים, משום שהבנים דקרו פעמיים: דרשו על סילוקו מן העולם והקדימו את ראש הגולה שבבבל לפניו; ורבי חייא השיב שרבי עצמו גילה זאת, באמרו שיושיב את ראש הגולה למעלה ממנו, ורבי לא הקפיד על כבודו אלא על כבוד ארץ ישראל. \"שבעים אותיות\" מוכח כפשוטו: במילוי האלפא ביתא עד יו״ד יש שלושים אותיות, פעמיים לשתי היו״דין של \"יין\", ומכ״ף עד נו״ן עוד עשר, ובסך הכל שבעים; וגם התורה היא \"סוד\", שבעים, שבעים פנים לה, ולכן דרשה אחת אינה צריכה להבהיל. בדף לח: על שעות יומו של אדם הוא מעיר שמקורות אחרים מאחרים את לידת קין והבל לאחר החטא, ומציע הגהה בסדר; והמלאכים נשרפו לא על השאלה אלא על שהשיבו כאילו הקב״ה צריך לעצתם, בשעה שהתשובה הראויה היא של הכת השלישית: \"כל העולם כולו שלך הוא\"."
       },
-      "revision": "7a2445ad38f9512aae1a860c3158d7012c8e42ec2aafa2fbd587b81f29a152b3",
+      "revision": "67e837f15084df88c71f2d3169f4bf6c51122588d98ba13bf677dbf1cc884c4a",
       "sources": [
         {
           "en": "Sanhedrin 38a",
@@ -53358,12 +53402,13 @@
         "question": "How does the Gemara answer those who mock the One, and may one rejoice when the wicked fall?",
         "reading": "On “the fathers ate sour grapes and the children’s teeth are set on edge” (39a), Ben Yehoyada applies Rashi’s fable of the fox and the wolf to Adam: had he waited until the night of Shabbat, his eating would have repaired the worlds above; he ate “unripe fruit” on Shabbat eve, and his children are beaten with the rods of hard livelihood in this world, itself a “Shabbat eve.” “The righteous one is rescued from trouble“: the righteous unite in every act the two holy Names whose sum is ninety-one, and tzara, “trouble,” 295, equals tzei tzaddik, “go out, righteous one.” Rabban Gamliel’s daughter answered the emperor for the honor of all women, hearing in “a thief” a slight that man would not want woman unless she were taken from him; her raw meat was a baby’s sucking piece, which disgusts even after roasting. Teeth rather than hairs were asked because hairs cannot be checked, but teeth can be counted on the spot. On 39b, “when the wicked perish there is song,” reshaim reversed hides shin, the chain of Omri: Ahab and his line."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה לימדה בתו של רבן גמליאל את הקיסר על הדרך שבה ניתנת מתנה?",
         "question": "כיצד משיבה הגמרא למלעיגים על האחד, והאם מותר לשמוח במפלת רשעים?",
         "reading": "על \"אבות אכלו בוסר ושני בנים תקהינה\" (לט.) הבן יהוידע מחיל את משל השועל והזאב שברש״י על אדם הראשון: אילו המתין עד ליל שבת, הייתה אכילתו מתקנת את העולמות העליונים; הוא אכל \"בוסר\" בערב שבת, ובניו לוקים במקלות דוחק הפרנסה בעולם הזה, שהוא עצמו \"ערב שבת\". \"צדיק מצרה נחלץ\": הצדיק מייחד בכל מעשיו את שני השמות הקדושים שמספרם צ״א, ו\"צרה\", ר״צ״ה, עולה כ\"צא צדיק\". בתו של רבן גמליאל השיבה לקיסר לכבוד כל הנשים, כי שמעה ב\"גנב\" זלזול, כאילו האיש לא היה רוצה באשה אילו לא נלקחה ממנו בגניבה; ו\"אומצא דבשרא\" הייתה חתיכה שמוצץ התינוק, הנמאסת אף לאחר צלייה. על השיניים שאל ולא על השערות, משום שאת השערות אי אפשר לבדוק, ואת השיניים אפשר למנות במקום. בדף לט: \"ובאבוד רשעים רנה\" — \"רשעים\" בהיפוך: ש׳ עמרי, שלשלת עמרי, אחאב וזרעו."
       },
-      "revision": "0efaeb3854508df948139933d85ff021066dc86564c7ecb83f297e28ed019623",
+      "revision": "5e7979fe6c25186954918ca0d7b04634b04688f107f97fe43cbac8b11aa7011d",
       "sources": [
         {
           "en": "Sanhedrin 39a",
@@ -53409,12 +53454,13 @@
         "question": "How does the court test witnesses so precisely, and why does every step lean toward acquittal?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 40. The nearest comment before it is on 39a, on “the fathers ate sour grapes“: had Adam waited for the night of Shabbat, his eating would have repaired the worlds above; he ate “unripe fruit” on Shabbat eve, and his children suffer the hardship of livelihood in this world, which is itself a “Shabbat eve.” The nearest comment after it is on 42a, on blessing the new moon “until it is like a bow with a peg” or “until it is full“: following the Rema, he describes the crescent before the seventh day as an open bow, the half-circle after it as a bow with a peg, and the full moon after the sixteenth; the present diminishing of the moon hints that the Name is not yet whole, and in the future, when it is completed, the moon will be whole. Both comments read a deficiency in the present as waiting for its repair; on our daf, the court’s patience with witnesses and its overnight deliberation serve a similar end, not to close a life before the truth is complete."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע \"איני יודע\" מבטל עדות בחקירות ולא בבדיקות?",
         "question": "כיצד בודק בית הדין את העדים בדקדוק כזה, ומדוע כל שלב נוטה לזכות?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין מ׳. הפירוש הקרוב שלפניו הוא על לט., על \"אבות אכלו בוסר\": אילו המתין אדם הראשון עד ליל שבת, הייתה אכילתו מתקנת את העולמות העליונים; הוא אכל \"בוסר\" בערב שבת, ובניו סובלים את דוחק הפרנסה בעולם הזה, שהוא עצמו \"ערב שבת\". הפירוש הקרוב שאחריו הוא על מב., על ברכת הלבנה \"עד שתתמלא פגימתה\" — \"כי יתירא\" או \"כי נפיא\": בעקבות הרמ״ה הוא מתאר את הלבנה לפני שבעה כקשת בלי יתד, את חצי העיגול שאחריהם כקשת ביתד, ואת הלבנה המלאה אחרי ט״ז; מיעוט הלבנה בהווה רומז שעדיין אין השם שלם, ולעתיד, כשישתלם, תהיה הלבנה שלמה. שני הפירושים קוראים חסרון בהווה כהמתנה לתיקונו; ובדף שלנו, סבלנותו של בית הדין עם העדים והעיון הלילי משרתים מטרה דומה: שלא לחתום חיים לפני שהאמת שלמה."
       },
-      "revision": "32ccbddac5f6197898bfdd5e6cef0a62f93dd8f9e3bc19e73f4be1a967e97359",
+      "revision": "71c42a206710a2a76492f0ebe52aa3eb2ed4720a7bb74ff7706173992f8e6bcf",
       "sources": [
         {
           "en": "Sanhedrin 40a",
@@ -53434,12 +53480,13 @@
         "question": "Which details must witnesses agree on, and how much error can testimony bear?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 41. The nearest comment before it is on 39a, where he applies the fable of the wolf punished on Shabbat eve to Adam, who ate “unripe fruit” before its time, so that his children bear the hardship of livelihood. The nearest comment after it is on 42a, and it continues the very question with which our daf closes, until when the new moon may be blessed: one view says until it is like a bow with a peg, the half-circle after seven days, and the other until it is full, after sixteen days. Ben Yehoyada adds that the moon’s present half-deficiency hints that the Name is not yet complete; when it is completed in the future, the moon too will be whole. The time limits of our daf, for witnesses and for the moon alike, measure how much imperfection can still be accepted."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נותנת התורה כמה מקורות להתראה?",
         "question": "באילו פרטים חייבים העדים להסכים, וכמה טעות יכולה העדות לשאת?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין מ״א. הפירוש הקרוב שלפניו הוא על לט., שם הוא מחיל את משל הזאב שלקה בערב שבת על אדם הראשון, שאכל \"בוסר\" לפני זמנו, ולכן בניו נושאים את דוחק הפרנסה. הפירוש הקרוב שאחריו הוא על מב., והוא ממשיך בדיוק את השאלה שבה נחתם דפנו: עד מתי מברכים על הלבנה — לדעה אחת עד שתהא \"כי יתירא\", כחצי עיגול אחרי שבעה, ולדעה אחרת \"כי נפיא\", אחרי ט״ז. הבן יהוידע מוסיף שחסרונה של הלבנה, החצי, רומז שעדיין אין השם שלם, ולעתיד, כשישתלם, תהיה גם הלבנה שלמה. גבולות הזמן שבדף שלנו, לעדים וללבנה כאחד, מודדים כמה חסרון עדיין אפשר לקבל."
       },
-      "revision": "f0931504d62a10a7b3f65a0ef671ea6b62ead48449edb61929df9a4ac3f53f1f",
+      "revision": "455ae9cae76d01d35e7fd3f1e9f3562665d447deab334232af7722174627f26a",
       "sources": [
         {
           "en": "Sanhedrin 41a",
@@ -53459,12 +53506,13 @@
         "question": "How does the court protect both the accused and its own dignity when a verdict is hard to reach?",
         "reading": "On “whoever blesses the new month in its time is as if he greets the face of the Shekhina” (42a), Ben Yehoyada explains “in its time” as after seven full days from the molad. The moon alludes to Malkhut, whose highest rise is the “seventh level,” which, as the Ari writes, it has not yet reached since creation, not even in the First Temple; when it does, no nation will rule Israel. He finds this in “his king shall be higher than Agag, and his kingdom exalted“: Agag equals seven, the seventh level, at which the kingdom is lifted. Blessing after seven full days shows that Malkhut will reach that level, and “greeting the face” means receiving the Shekhina’s elevation. The letters before those of the Name of Lordship spell besukka, eighty-seven, the value of levana, the moon, as in “You hide them in a shelter (besukka) from the strife of tongues.” The two shapes of the moon are a half-circle, like a bent kaf, and a full circle, like a samekh: the present half-lack hints that the Name is not yet whole, and the wheel of the world turns, so the moon, now poor, will rise to be “a woman of valor, the crown of her husband.”"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אין אומרים \"דיין האמת\" כשהלבנה חסרה, ולא \"הטוב והמטיב\" כשהיא מתמלאת?",
         "question": "כיצד מגן בית הדין הן על הנידון והן על כבודו שלו, כשקשה להגיע להכרעה?",
         "reading": "על \"כל המברך על החודש בזמנו כאילו מקבל פני שכינה\" (מב.) הבן יהוידע מפרש \"בזמנו\" — אחרי שבעה ימים שלמים מעת לעת מן המולד. הלבנה רומזת למלכות, שעילויה הגדול הוא \"המדרגה השביעית\", שלדברי האר״י לא הגיעה אליה מבריאת העולם ועד עתה, ואפילו בבית ראשון; וכשתגיע, לא תשלוט שום אומה בישראל. הוא מוצא זאת ב\"וירם מאגג מלכו ותנשא מלכותו\": \"אגג\" בגימטריא שבעה, המדרגה השביעית, שבה מתנשאת המלכות. הברכה אחרי שבעה שלמים מורה שהמלכות תגיע למדרגה זו, ו\"מקבל פני\" — מקבל את חשיבותה ועילויה של השכינה. האותיות שלפני אותיות שם האדנות הן \"בסכה\", פ״ז, כמניין \"לבנה\", כמו \"תצפנם בסכה מריב לשונות\". שתי צורות הלבנה הן חצי עיגול, ככ״ף כפופה, ועיגול שלם, כסמ״ך: החסרון של החצי רומז שעדיין אין השם שלם, ו\"גלגל הוא שחוזר בעולם\", שהלבנה העניה עתידה להתעלות ולהיות \"אשת חיל עטרת בעלה\"."
       },
-      "revision": "54b62ad93a1e41bbf080c0159fd2accc59db62b109c7ba8c881012b67f108681",
+      "revision": "0e3c95493342bc39e2377f28cbbb9c944675ea7f7cbf36f9524d8053677caf54",
       "sources": [
         {
           "en": "Sanhedrin 42a",
@@ -53484,12 +53532,13 @@
         "question": "Why does the court keep searching for acquittal even on the way to execution, and what does confession give the condemned?",
         "reading": "On “the prominent women of Jerusalem would donate and bring” the wine with frankincense to the condemned (43a), Ben Yehoyada explains why women: they descend from Eve, who began the sin of the tree that brought death into the world, and so women take on this act of mercy toward one about to die. They are called yekarot because ḥesed is called yakar, “how precious (yakar) is Your kindness,” and the Shunammite asked for a “small wall-room,” kir, which reversed reads yakar. On 43b, on “whoever slaughters his inclination and confesses honors the Holy One in two worlds,” he notes that the inclination is called lev, the heart, thirty-two; broken in two, as “a broken heart,” it becomes vai vai, sixteen and sixteen, the confession “woe for the hidden, woe for the revealed.” Two “woes” equal kavod, honor, thirty-two, and the extra nun in “he honors Me” (yekhabdanni) is fifty, twice twenty-five, the two letters heh of this world and the next. Following Rabbi Ḥayyim Vital on the Ari’s reading of the pulse, he finds that the letters before yetzer, kuf-peh-tet, with tet split into dalet-heh, spell hadofek, “the pulse“: the inclination’s work is felt in the pulse; and tzori, “balsam,” hides hayetzer, which “is only sap,” burning like fire."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע משלם הציבור על הסודר, הסוס והיין כשאין אחר שישלם?",
         "question": "מדוע ממשיך בית הדין לחפש זכות גם בדרך לבית הסקילה, ומה נותן הוידוי לנידון?",
         "reading": "על \"נשים יקרות שבירושלים היו מתנדבות ומביאות אותן\" — את הכוס של יין עם הלבונה לנידון (מג.) — הבן יהוידע מסביר מדוע נשים: הן מתייחסות לחוה, שהתחילה בחטא עץ הדעת שהביא מיתה לעולם, ולכן הנשים נוטלות על עצמן את החסד הזה עם מי שעומד למות. הן נקראות \"יקרות\" משום שהחסד נקרא \"יקר\", \"מה יקר חסדך\", והשונמית ביקשה \"עליית קיר קטנה\" — \"קיר\" בהיפוך אותיות \"יקר\". בדף מג: על \"כל הזובח את יצרו ומתוודה עליו מעלה עליו הכתוב כאילו כבדו להקב״ה בשני עולמות\" הוא מעיר שהיצר נקרא \"לב\", ל״ב; כשהוא נשבר לשניים, כ\"לב נשבר\", הוא נעשה \"וי וי\", ט״ז וט״ז, הוידוי \"וי על הנסתרות, וי על הנגלות\". שני ה\"וי\" עולים \"כבוד\", ל״ב, והנו״ן היתירה ב\"יכבדנני\" היא חמשים, כ״ה וכ״ה, שתי ההי״ן של העולם הזה והעולם הבא. בעקבות רבי חיים ויטאל על דרכו של האר״י בדפק הוא מוצא שהאותיות שלפני \"יצר\", קפ״ט, כשהטי״ת נחלקת לד״ה, הן \"הדפק\": מעשה היצר ניכר בדפק; ו\"הצרי\" — אותיות \"היצר\", ש\"אינו אלא שרף\", בוער כאש."
       },
-      "revision": "1fcd95b4579839c512ec0f1ee15f399257804bcbd113f5d57a3cf1cc4b84675b",
+      "revision": "c4cfaba430707efb5a3b0acc6b990488e5672484762edd9f04ddad5a40db96e6",
       "sources": [
         {
           "en": "Sanhedrin 43a",
@@ -53509,12 +53558,13 @@
         "question": "What makes confession atone, even for one whose sin brought disaster on all Israel?",
         "reading": "On “Achan stretched his foreskin” (44a), Ben Yehoyada reads the phrase as a figure: sin is called “foreskin of the heart,” and this sin of taking from the dedicated spoils was not new for Achan; he had done it four times, and the “foreskin” stretched on until the fifth. “A wanton deed (nevala)” is the reverse of levana, the full moon: a maiden whole is like the full moon, and when she is blemished, levana turns into nevala; the opening words of the Mishnah of Ketubot, betula nisset la-yom ha-revi’i, form both words. Joshua took all Israel and Achan’s children to the judgment not to punish them but so that they would see and fear. On “the poor man speaks entreaties: this is Moses; the rich man answers with impudence: this is Joshua,” he lets “poor” and “rich” turn both ways: Moses saw himself as poor, yet his face was like the sun; Joshua showed himself rich in bold speech, yet his face was like the moon, with no light of its own, and he could not restore the laws forgotten in the mourning for Moses. Anav, “humble,” is written without yod, while Joshua received a yod in his name. On 44b, emek, “valley,” spelled out hides panim, the “faces” of halakha: Joshua spent the night teaching laws with their reasons; and the spirit Paskonit may be Michael, the side of ḥesed, for once kindness closes, no one reopens."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה אומר \"אף על פי שחטא ישראל הוא\" על הזהות הכללית?",
         "question": "מה עושה את הוידוי למכפר, אפילו למי שחטאו הביא אסון על כל ישראל?",
         "reading": "על \"עכן מושך בערלתו היה\" (מד.) הבן יהוידע קורא את הלשון כמליצה: העון נקרא \"ערלת לב\", ועון החרם לא היה חדש אצל עכן; הוא חטא בו ארבע פעמים, והערלה נמשכה עד הפעם החמישית. \"נבלה\" היא היפוך \"לבנה\" במלואה: נערה שלמה דומה ללבנה המלאה, וכשנפגמה מתהפכת \"לבנה\" ל\"נבלה\"; ראשי התיבות \"בתולה נשאת ליום הרביעי\" יוצרים את שתי המילים. יהושע לקח את כל ישראל ואת בני עכן לדין לא כדי להענישם אלא כדי שיראו ויתייראו. על \"תחנונים ידבר רש — זה משה; ועשיר יענה עזות — זה יהושע\" הוא מחזיר \"רש\" ו\"עשיר\" לכאן ולכאן: משה ראה עצמו רש, אך באמת היה עשיר, שפניו כפני חמה; יהושע הראה עצמו עשיר בדבריו הקשים, אך היה רש, שפניו כפני לבנה שאין לה אור משלה, ולא יכול להחזיר את ההלכות שנשתכחו באבלו של משה. \"ענו\" נכתב חסר יו״ד, ויהושע קיבל יו״ד בשמו. בדף מד: במילוי \"עמק\" טמונות אותיות \"פנים\", פנים של הלכה: יהושע לן בלילה ההוא ולימד הלכות עם טעמיהן; ו\"רוח פסקונית\" אפשר שהוא מיכאל, מצד החסד, שכיון שהחסד סוגר שוב אין מי שפותח."
       },
-      "revision": "22638ea4c64f0095471fdbed76dbfd1565c9436d2f496a1757dad9f4fcf89412",
+      "revision": "9c60a9debaa7ace5d07e78088c63326d5b32659fdd400d7b30188477887f6132",
       "sources": [
         {
           "en": "Sanhedrin 44a",
@@ -53534,12 +53584,13 @@
         "question": "How does the Torah preserve human dignity even in the execution of a capital sentence?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 45. The nearest comment before it is on 44a, where he reads “Achan stretched his foreskin” as a figure for a sin repeated until it hardened like a covering of the heart, and Joshua’s gathering of all Israel to the judgment as a lesson meant to instill fear, not a punishment of the innocent. The nearest comment after it is on 46a, on “when a person suffers, what does the Shekhina say? 'My head is heavy, my arm is heavy'”: thought and speech are in the head, deeds in the arm, and since every limb was created for His honor and service, the Shekhina calls them “my head” and “my arm”; and kalani hints at kilus, praise, for Israel was created to praise Him, so that the pain of even an executed person is felt above. These comments frame our daf: even at the place of stoning the Torah demands “love your neighbor as yourself,” a death as merciful as possible and a body not left in disgrace."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה דורש \"ברור לו מיתה יפה\" מבית הדין?",
         "question": "כיצד שומרת התורה על כבוד האדם אפילו בביצוע עונש מוות?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין מ״ה. הפירוש הקרוב שלפניו הוא על מד., שם הוא קורא את \"עכן מושך בערלתו היה\" כמליצה על חטא שנשנה עד שהתקשה כערלת לב, ואת קיבוץ כל ישראל לדין כלימוד שנועד להטיל מורא, לא כעונש לחפים מפשע. הפירוש הקרוב שאחריו הוא על מו., על \"בשעה שאדם מצטער, שכינה מה לשון אומרת? קלני מראשי, קלני מזרועי\": המחשבה והדיבור בראש והמעשה בזרוע, ומכיוון שכל האברים נבראו לכבודו ולעבודתו, השכינה קוראת להם \"ראשי\" ו\"זרועי\"; ו\"קלני\" רומז לקילוס, שלא נבראו ישראל אלא לקלס להקב״ה, ולכן צערו של אפילו מומת מורגש למעלה. פירושים אלה מקיפים את דפנו: גם בבית הסקילה התורה דורשת \"ואהבת לרעך כמוך\", מיתה רחומה ככל האפשר וגוף שאינו נשאר בבזיון."
       },
-      "revision": "7e8f0415ed19ce22bf174c357a5442cc8e2fd888a2b804bc76b2f31334a5ac1c",
+      "revision": "b3a24ed424b05119085b05bbcb12f825d776b4e00a0b1d0612d08aa2fad8ec3b",
       "sources": [
         {
           "en": "Sanhedrin 45a",
@@ -53559,12 +53610,13 @@
         "question": "Why must even the body of an executed sinner be treated with honor?",
         "reading": "On “when a person suffers, what does the Shekhina say? 'My head is heavy, my arm is heavy'” (46a), Ben Yehoyada explains that thought and speech dwell in the head and deeds in the arm, and since all limbs were created for His honor and service, the Shekhina calls them “my head” and “my arm,” as “I have set My king.” Kalani is chosen because Israel was created to praise, kales, as “this people I formed for Myself, they shall tell My praise.” When a person is killed and ceases, the samekh of kales breaks into nun and yod, and kales becomes kalani: the head and arm made for praise have become “heaviness.” Hence “what language does it say”: human language, for no heaviness truly reaches above. The two court graveyards, one for those slain and strangled and one for those stoned and burned, correspond to the two pairs of letters of the Name that each kind of sin blemishes. On 46b, the parable of twin brothers, one a king and one a robber, means the soul, the divine image with its spiritual limbs, and the body with its corresponding physical limbs: “in the divine image” is the soul, “He created man” the body, and hanging the body is an insult to the king who resembles it."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה ההבדל בין \"שלא מן התורה\" ל\"לעבור על דברי תורה\" בדברי רבי אליעזר בן יעקב?",
         "question": "מדוע יש לנהוג כבוד אפילו בגופו של חוטא שהוצא להורג?",
         "reading": "על \"בשעה שאדם מצטער, שכינה מה לשון אומרת? קלני מראשי, קלני מזרועי\" (מו.) הבן יהוידע מסביר שהמחשבה והדיבור שוכנים בראש, והמעשה בזרוע, ומכיוון שכל האברים נבראו לכבודו ולעבודתו, השכינה קוראת להם \"ראשי\" ו\"זרועי\", כמו \"ואני נסכתי מלכי\". \"קלני\" נבחר משום שישראל נבראו לקלס, \"עם זו יצרתי לי תהלתי יספרו\". כשאדם נהרג ובטל מן העולם, הסמ״ך של \"קלס\" נשבר לנו״ן ויו״ד, ו\"קלס\" נעשה \"קלני\": הראש והזרוע שנבראו לקילוס נעשו קלון. לכן \"מה לשון אומרת\": לשון בני אדם, שהרי באמת אין קלון למעלה. שני בתי הקברות של בית הדין, אחד לנהרגין ולנחנקין ואחד לנסקלין ולנשרפין, מכוונים כנגד שני זוגות האותיות של השם שכל סוג חטא פוגם בהן. בדף מו: משל שני אחים תאומים, אחד מלך ואחד ליסטים, הוא הנשמה, צלם אלקים עם אבריה הרוחניים, והגוף עם אבריו הגשמיים המכוונים כנגדם: \"בצלם אלקים\" זו הנשמה, \"ברא את האדם\" זה הגוף, ותליית הגוף היא זלזול במלך הדומה לו."
       },
-      "revision": "65be5078ba12193bd23529ae8d09b4b043d601fdcc8261def21eefcb9c519f16",
+      "revision": "a50d902d5979c103a44a81efe2a29fee9dc5eae7e3807250002cd005847899c1",
       "sources": [
         {
           "en": "Sanhedrin 46a",
@@ -53584,12 +53636,13 @@
         "question": "Does death itself bring atonement, and what does that mean for how the dead are buried?",
         "reading": "Ben Yehoyada comments on 47b, on the people who took dust from Rav’s grave as a cure for a one-day fever. He explains Rav’s merit by one of the ten pious practices that Sefer Yuḥasin records of him: after eating every delicacy, Rav would eat a little dust, to fulfill “He has broken my teeth with gravel,” and the Seder HaDorot holds that he did so after every meal, not only on the eve of the Ninth of Av. Rabbi Ḥayyim Vital teaches that the inanimate is dust and cannot be eaten, yet a little dust taken with fruit or vegetables refines the inanimate; Rav’s intention separated the dross and the forces of evil clinging to holy sparks in that dust, and so his grave’s dust could separate illness from a body. His grave, eighteen cubits long, hints at ḥai, life. Alternatively, measure for measure: Rav was gentle and humble, regarding himself as dust, “let my soul be as dust to all,” though a Torah scholar by nature should burn like fire; because he made himself dust instead of fire, the dust of his grave drives out the fever, which is fire."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נשתבח חזקיה על שגירר עצמות אביו?",
         "question": "האם המיתה עצמה מכפרת, ומה משמעות הדבר לגבי הדרך שבה קוברים את המתים?",
         "reading": "הבן יהוידע מפרש על מז:, על אלה שהיו לוקחים עפר מקברו של רב לאשתא בת יומא. הוא מסביר את זכותו של רב באחת מעשר מדות החסידות שספר היוחסין מביא עליו: אחרי שאכל כל מטעמים שבעולם, היה אוכל מעט עפר לקיים \"ויגרס בחצץ שני\", ובעל סדר הדורות סובר שעשה כן אחר כל אכילה, ולא רק בערב תשעה באב. רבי חיים ויטאל מלמד שהדומם הוא עפר ואינו נאכל, ובכל זאת מעט עפר הנאכל עם פרי או ירק מברר את הדומם; כוונתו של רב הפרידה את הסיגים וכוחות הרע הדבוקים בניצוצי הקדושה שבעפר, ולכן זכה עפר קברו להפריד את החולי מגוף האדם. קברו, שאורכו שמונה עשרה אמה, רומז ל\"חי\". ובאופן אחר, מידה כנגד מידה: רב היה נוח ועניו, ראה עצמו כעפר, \"ונפשי כעפר לכל תהיה\", אף שתלמיד חכם מטבעו ראוי להיות כאש; ומכיוון שעשה עצמו עפר במקום אש, עפר קברו דוחה את הקדחת, שהיא אש."
       },
-      "revision": "f1d39610b1be9a159454257a3498eca546d99b6ae7e7f71c3ca0b37c9501a081",
+      "revision": "bad0cbe263e2daeebe4eedcbf2870e3aad49d81f4d1ed19de95683c4d4506f31",
       "sources": [
         {
           "en": "Sanhedrin 47a",
@@ -53609,12 +53662,13 @@
         "question": "Does intention alone make an object holy or forbidden, and who inherits the property of the executed?",
         "reading": "Ben Yehoyada comments on 48b. On “according to the one who says the property of those executed by the king goes to the king, this is why it says 'Naboth cursed HaShem and king',” he asks why the questioner found “HaShem” any easier than “king.” His answer: the questioner held that the blasphemy charge was added to calm the people, who might say innocent blood was shed through testimony Ahab had bought; since witnesses to blasphemy must finally repeat the very words before the Sanhedrin, who then rend their garments, no one would believe they would utter such words falsely. He adds that it came upon Naboth measure for measure: Naboth had a wondrous voice and went up each festival to sing praises to the Holy One, but that year he did not go, and he was killed through false testimony about his speech. On “lacking bread: this is Jeconiah,” he reconciles Rashi with the Maharsha: eating at Evil-merodach’s table is not “lacking bread”; the lack was the bread of affliction in Nebuchadnezzar’s prison. The superfluous “his allowance” means that the meager meal he had then later became “a continual allowance from the king.”"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מצריך רבא מעשה בנוסף להזמנה?",
         "question": "האם הכוונה לבדה עושה חפץ קדוש או אסור, ומי יורש את נכסי ההרוגים?",
         "reading": "הבן יהוידע מפרש על מח:. על \"בשלמא למאן דאמר נכסיהם למלך, היינו דכתיב 'ברך נבות אלקים ומלך'\", הוא שואל מדוע \"אלקים\" נוח יותר למקשן מ\"מלך\". תשובתו: המקשן סבר שעדות ברכת השם נוספה כדי לשכך את דעת המון העם, שעלולים לומר שנשפך דם נקי בעדות שקר שאחאב שיחד; ומכיוון שעדי המגדף צריכים לבסוף לומר את הדברים ממש לפני הסנהדרין, שקורעים בגדיהם, לא יחשדו בהם שאמרו כפירה כזו בשקר. הוא מוסיף שהדבר אירע לנבות מידה כנגד מידה: לנבות היה קול ערב ביותר, והיה עולה לרגל בכל שנה ואומר שירות ותשבחות להקב״ה, ואותה שנה לא עלה, ונהרג בעדות שקר על דיבורו. על \"וחסר לחם — זה יכניה\" הוא מיישב את רש״י עם המהרש״א: אכילה על שולחן אויל מרודך אינה \"חסר לחם\"; החסרון היה לחם צר בבית האסורין של נבוכדנצר. \"וארוחתו\" היתירה פירושה שהארוחה הדלה שהייתה לו אז נעשתה אחר כך \"ארוחת תמיד נתנה לו מאת המלך\"."
       },
-      "revision": "2b25c4a185604fd48e36a7fcf4a25286fe396b195729ba78a37cb30416715826",
+      "revision": "f482021bf0c9a3ca0580a204766a3641380152f66aa41b7d6650d0a8d61fb2ab",
       "sources": [
         {
           "en": "Sanhedrin 48a",
@@ -53634,12 +53688,13 @@
         "question": "How did Solomon weigh Joab’s defense, and why must the order of the four court deaths be fixed?",
         "reading": "Ben Yehoyada comments on 49a. On “'he did not follow Absalom': he wished to follow, but did not,” he explains what troubled the Gemara: the verse should have read “and he did not follow after Absalom,” putting the action first; the unusual order joins “after Absalom” to the preceding clause, as if to say he did follow, in thought, but in deed he did not. On “to speak with him quietly (bashelí),” Rashi says Joab asked how a woman without hands performs ḥalitza, and Abner bent down to show him; Ben Yehoyada asks how Abner did not sense the trap, and reconstructs the conversation: Abner argued he killed Asahel as a pursuer, reasoning from the burglar; Joab asked whether that was a decree limited to its case; Abner answered, “follow the reason”; Joab pressed: then a woman without hands removes the shoe with her teeth, but ḥalitza is done standing and that requires kneeling; and so Abner bent down to demonstrate. Amasa did not suspect, because Joab embraced him with the right hand and struck with the left, the arm bearing tefillin, with which no one would expect blood to be shed. Joab’s house “as the wilderness” was free of theft and immorality, though he was always at war."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "האם טענת גאולת הדם של יואב משכנעת, ומדוע הניח אותה שלמה?",
         "question": "כיצד שקל שלמה את הגנתו של יואב, ומדוע חייב סדר ארבע מיתות בית דין להיות קבוע?",
         "reading": "הבן יהוידע מפרש על מט.. על \"'ואחרי אבשלום לא נטה' — שביקש לנטות ולא נטה\" הוא מסביר מה הקשה לגמרא: היה לכתוב לומר \"ולא נטה אחרי אבשלום\" ולהקדים את הפעולה; הסדר החריג מצמיד את \"אחרי אבשלום\" למה שלפניו, כלומר נטה במחשבה, אך במעשה לא נטה. על \"לדבר אתו בשלי\" רש״י מפרש ששאלו גידמת היאך חולצת, ואבנר שחה להראות לו; הבן יהוידע תמה כיצד לא הרגיש אבנר במלכודת, ומשחזר את השיחה: אבנר טען שהרג את עשהאל כרודף, מדין הבא במחתרת; יואב שאל שמא גזירת הכתוב היא ואין לך בו אלא חידושו; אבנר השיב \"זיל בתר טעמא\"; יואב לחץ: אם כן גידמת חולצת בשיניה, אך חליצה מעומד, ובשיניים צריך לכרוע; וכך שחה אבנר להראות. עמשא לא חשד, משום שיואב חיבקו ביד ימין והכה ביד שמאל, היד שהתפילין קשורות בה, שאין אדם מעלה על דעתו שישפוך בה דם. ביתו של יואב \"כמדבר\" היה מנוקה מגזל ועריות, אף שיואב היה תמיד במלחמה."
       },
-      "revision": "d2d42a84e1165df0aaa54d7881f707863fb9fbbb1126893372c84bee700f7a86",
+      "revision": "c416f4c92ee1fb9fa3f37ee2789b9174dcb273ac3ffc242a3822163e67916398",
       "sources": [
         {
           "en": "Sanhedrin 49a",
@@ -53685,12 +53740,13 @@
         "question": "How does the Gemara decide which of two deaths is more severe, and why does it matter?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 50. The nearest comment before it is on 49a, on “he wished to follow Absalom but did not”: the unusual word order of the verse joins “after Absalom” to the preceding clause, teaching that Joab followed Absalom in thought though not in deed. The nearest comment after it is on 52a, on the priest’s daughter who “profanes her father”: once they treated him as holy, giving him the first right to speak, bless and take the choice portion, and now they treat him as profane; and “cursed is the one who bore this,” for the bond of betrothal is a mark that confines a woman to one husband. Both frame the debate of our daf: the weight of a sin is measured not only by the act but by whom it dishonors, a father, a city or the Omnipresent Himself."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע חטאו של המדיח נחשב גדול מחטא הנידחים?",
         "question": "כיצד מכריעה הגמרא איזו משתי מיתות חמורה יותר, ומדוע הדבר חשוב?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין נ׳. הפירוש הקרוב שלפניו הוא על מט., על \"שביקש לנטות ולא נטה\": סדר המילים החריג בפסוק מצמיד את \"אחרי אבשלום\" למה שלפניו, ומלמד שיואב נטה אחרי אבשלום במחשבה אך לא במעשה. הפירוש הקרוב שאחריו הוא על נב., על בת כהן ש\"את אביה היא מחללת\": אם היו נוהגים בו קודש, לפתוח ראשון, לברך ראשון וליטול מנה יפה ראשון, נוהגים בו חול; ו\"ארור שזו ילד\", שהאירוסין הם אות האוסרת את האשה לזולת בעלה. שניהם ממסגרים את הוויכוח שבדפנו: משקלו של חטא נמדד לא רק לפי המעשה אלא לפי מי שהוא מבזה — אב, עיר או המקום עצמו."
       },
-      "revision": "c6f4d169ed8cf09f5eb340779b495a8a74fa7cd3131d130558e6dcbbd127fbb0",
+      "revision": "d5e2086309fb93cee43bed0a78ac2e274e73c7c54b186178f6da5b27a491eb12",
       "sources": [
         {
           "en": "Sanhedrin 50a",
@@ -53710,12 +53766,13 @@
         "question": "Why study in detail laws of executions that no court can carry out today?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 51. The nearest comment before it is on 49a, where he reads Joab’s following Absalom “in thought but not in deed” from the unusual order of the verse. The nearest comment after it is on 52a, on our very subject, the priest’s daughter who “profanes her father”: once people treated him as holy, letting him open first, bless first and take the choice portion first, and now they treat him as profane; and “cursed is the one who bore this,” because the daughter came from the organ called “sign,” and betrothal sets a mark on a woman that binds her to one husband alone. Our daf asks the legal side of that question: does the priest’s daughter keep her father’s holiness, and its stringency, even after marrying outside the priesthood?"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אפשר היה לחשוב שבת כהן הנשואה לישראל פטורה משריפה?",
         "question": "מדוע ללמוד בפירוט דיני מיתות שאין בית דין יכול לקיים היום?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין נ״א. הפירוש הקרוב שלפניו הוא על מט., שם הוא קורא מסדר המילים החריג בפסוק שיואב נטה אחרי אבשלום \"במחשבה ולא במעשה\". הפירוש הקרוב שאחריו הוא על נב., על הנושא שלנו עצמו, בת כהן ש\"את אביה היא מחללת\": אם היו נוהגים בו קודש, לפתוח ראשון, לברך ראשון וליטול מנה יפה ראשון, נוהגים בו חול; ו\"ארור שזו ילד\", משום שהבת יצאה מן האבר הנקרא \"אות\", והאירוסין נותנים באשה אות האוסרת אותה לכל זולת בעלה. דפנו שואל את הצד ההלכתי של אותה שאלה: האם בת כהן שומרת על קדושת אביה, ועל חומרתה, גם אחרי שנישאה שלא לכהן?"
       },
-      "revision": "8b592921c0387b407bf5920bddecb2376c4f5ade76cd5b5cdc09828130050c86",
+      "revision": "f8cd05f05997c2645ef816fb0aa524d054ebfe1ce327562893ebb71ebd27f112",
       "sources": [
         {
           "en": "Sanhedrin 51a",
@@ -53735,12 +53792,13 @@
         "question": "Why does the Torah specify exactly how each death is performed, and what guides the choice of method?",
         "reading": "On “she profanes her father: if they treated him as holy, they now treat him as profane” (52a), Ben Yehoyada links the holiness to “you shall sanctify him,” to open first, bless first and take the choice portion first; honor given in words is now replaced by disgrace in words, “cursed is the one who bore this.” The curse is arur because betrothal sets a mark, tav, on a woman so that she has one head and not two; one who betrays her husband makes “two heads,” and measure for measure the tav of ot is split in two, turning ot into arur. The three phrases, “who bore, who raised, who brought forth,” match the three stages by which a child comes into being. On Koraḥ’s flatterers, ḥanupa splits into ḥanu peh, “they camped for the mouth,” for food and drink; and the “teeth” gnashed by the prince of Gehinnom are the forces of judgment. On the fire that entered the nostrils of Nadav and Avihu, not the mouth as in court burning: they spoke against Moses and Aaron, the leaders of the generation, who are called “the nose,” and the fire split into four threads, for Moses and Aaron correspond to netzaḥ and hod, “the hooks of the pillars.” On 52b, a scholar is first like a golden kiton, a goblet, whose letters spell tikkun, repair, for the scholar is the world’s repair."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד משקפים מעשי הבן את כבוד ההורה?",
         "question": "מדוע מפרטת התורה בדיוק כיצד מתבצעת כל מיתה, ומה מנחה את בחירת הדרך?",
         "reading": "על \"את אביה היא מחללת — שאם היו נוהגים בו קודש, נוהגים בו חול\" (נב.) הבן יהוידע מקשר את הקדושה ל\"וקדשתו\": לפתוח ראשון, לברך ראשון וליטול מנה יפה ראשון; הכבוד שניתן בדברים מתחלף בבזיון בדברים: \"ארור שזו ילד\". הקללה בלשון \"ארור\", משום שהאירוסין נותנים באשה תי״ו, סימן, שיהיה לה ראש אחד ולא שניים; המזנה תחת בעלה עושה \"תרין רישין\", ומידה כנגד מידה מתחלקת התי״ו של \"אות\" לשתיים, ו\"אות\" נעשה \"ארור\". שלושת הלשונות, \"ילד, גידל, יצאה מחלציו\", כנגד שלושת השלבים שבהם הוולד בא לעולם. על החנפים של קרח: \"חנופה\" נחלקת ל\"חנו פה\", חנו אצלו בשביל הפה, אכילה ושתייה; וה\"שיניים\" ששר של גיהנם חורק הן כוחות הדין. על האש שנכנסה בחוטמם של נדב ואביהוא ולא בפה, כבשריפת בית דין: הם דיברו נגד משה ואהרן, גדולי הדור, הנקראים \"חוטם\", והאש נחלקה לארבעה חוטין, משום שמשה ואהרן כנגד נצח והוד, \"ווי העמודים\". בדף נב: תלמיד חכם דומה תחילה ל\"קיתון\" של זהב, שאותיותיו \"תיקון\", שהתלמיד חכם הוא תיקון העולם."
       },
-      "revision": "84953e1e5a4f6612e5c05bc684243a175338391eb36aca92cbd4357c152e6a12",
+      "revision": "10a913342e10ce69431b64b0cc588daefcc29261fec40e8a6ad5051a67091ba7",
       "sources": [
         {
           "en": "Sanhedrin 52a",
@@ -53760,12 +53818,13 @@
         "question": "How does the Talmud determine which sinners are stoned when the Torah does not say so explicitly?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 53. The nearest comment before it is on 52a, on the priest’s daughter who “profanes her father”: the honor once given to the father in words is replaced by disgrace in words, and the curse arur arises when the mark of betrothal is split by a second attachment. The nearest comment after it is on 55a, on “you shall burn their asherim”: if trees, which neither eat nor drink nor smell, are destroyed because they became a stumbling block for people, how much more so a person who causes another to stumble. Between these lies our daf, which opens the list of those who are stoned: the most severe forbidden relations and the sins against the foundations of faith, measured by the damage they do to the bonds of family and to the honor of the One."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נחשבת המיתה שאין בה רושם למיתה הסתמית?",
         "question": "כיצד קובע התלמוד אילו חוטאים נסקלים כשהתורה אינה אומרת זאת במפורש?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין נ״ג. הפירוש הקרוב שלפניו הוא על נב., על בת כהן ש\"את אביה היא מחללת\": הכבוד שניתן לאב בדברים מתחלף בבזיון בדברים, והקללה \"ארור\" נולדת כשאות האירוסין נחלקת בהתחברות שנייה. הפירוש הקרוב שאחריו הוא על נה., על \"ואשריהם תשרפון באש\": אם אילנות, שאין אוכלים ואין שותים ואין מריחים, נשרפים משום שבאה לאדם תקלה על ידם, קל וחומר אדם שמכשיל את חברו. ביניהם עומד דפנו, הפותח את רשימת הנסקלין: העריות החמורות והחטאים כנגד יסודות האמונה, הנמדדים לפי הנזק שהם גורמים לקשרי המשפחה ולכבוד האחד."
       },
-      "revision": "f383dea6c0eb2aafd5a82413bea2477194b43029bb5f61989ce424cd842ea458",
+      "revision": "63ed3f40039ba097ac78a7e8e1451471665d91362ff6271d03d0ddc0e0949d7f",
       "sources": [
         {
           "en": "Sanhedrin 53a",
@@ -53785,12 +53844,13 @@
         "question": "Why does the Gemara insist on finding both a punishment and a separate warning for each sin?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 54. The nearest comment before it is on 52a, on the priest’s daughter who “profanes her father,” where the honor spoken of the father turns to disgrace, and arur arises when the single bond of marriage is split. The nearest comment after it is on 55a, on “you shall burn their asherim”: if trees that neither eat, drink nor smell are destroyed because a person stumbled through them, how much more a human being who causes another to sin; and so too the animal in our Mishnah is stoned, not for any guilt of its own, but because a sin came about through it and it should not be pointed to and remembered. Our daf supplies the legal scaffolding for these laws: for each stoned relation, the Gemara looks separately for the punishment and for the warning, since the Torah does not punish without first warning."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נסקלת הבהמה אם אין לה אשמה?",
         "question": "מדוע מתעקשת הגמרא למצוא לכל חטא גם עונש וגם אזהרה נפרדת?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין נ״ד. הפירוש הקרוב שלפניו הוא על נב., על בת כהן ש\"את אביה היא מחללת\", שבה הכבוד שנאמר על האב מתחלף בבזיון, ו\"ארור\" נולד כשקשר הנישואין היחיד נחלק. הפירוש הקרוב שאחריו הוא על נה., על \"ואשריהם תשרפון באש\": אם אילנות שאין אוכלים ואין שותים ואין מריחים נשרפים משום שאדם נכשל על ידם, קל וחומר אדם המחטיא את חברו; וכן הבהמה שבמשנתנו נסקלת לא משום אשמה שלה, אלא משום שבאה תקלה על ידה ושלא יאמרו \"זו היא\". דפנו מספק את התשתית ההלכתית לדינים אלה: בכל ערווה שבסקילה מחפשת הגמרא בנפרד את העונש ואת האזהרה, שהרי אין התורה עונשת אלא אם כן הזהירה."
       },
-      "revision": "078a39e8290d60bae4cdec639ace89f7a5f03a43d96ff580ad3bd16bf7ca7b5b",
+      "revision": "13ca0c2dec0242d8f3c5cea9845a4a11721967a7fc0e1067bab48788b4491b37",
       "sources": [
         {
           "en": "Sanhedrin 54a",
@@ -53810,12 +53870,13 @@
         "question": "Why is something destroyed when it bears no guilt, only because sin came about through it?",
         "reading": "On “'you shall burn their asherim': if trees, which neither eat nor drink nor smell, the Torah said destroy, burn and consume, because a stumbling came to man through them” (55a), Ben Yehoyada notes that every vengeance and judgment is carried out through Malkhut, the attribute of kingship, in the secret of “the law of the kingdom is the law,” for dina has the letters of the Name of Lordship. As the Ari taught, that Name is the root of 325 judgments, since five times its value of sixty-five is 325, shin-kaf-heh. The three verbs of destruction, hashḥet, seraf and kalé, begin with heh, shin and kaf, the letters of 325. The destruction of the trees is thus an act of the attribute of judgment itself, carried out in full measure against whatever became an instrument of sin, even when it bears no guilt of its own."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה ההבדל בין תקלה לקלון כטעמים לסקילת הבהמה?",
         "question": "מדוע משמידים דבר שאין בו אשמה, רק משום שבא חטא על ידו?",
         "reading": "על \"'ואשריהם תשרפון באש' — ומה אילנות שאין אוכלין ואין שותין ואין מריחין, אמרה תורה השחת, שרוף וכלה, הואיל ובאה לאדם תקלה על ידן\" (נה.) הבן יהוידע מעיר שכל נקמה ודין נעשים על ידי המלכות, בסוד \"דינא דמלכותא דינא\", ש\"דינא\" אותיות שם האדנות. כפי שלימד האר״י, שם זה הוא סוד שכ״ה דינין, שהרי חמש פעמים מספרו, ס״ה, עולה שכ״ה. שלושת פעלי ההשחתה, \"השחת, שרוף וכלה\", פותחים בה״א, שי״ן וכ״ף, אותיות שכ״ה. השמדת האילנות היא אפוא פעולה של מידת הדין עצמה, הנעשית במלוא מידתה כלפי מה שנעשה כלי לחטא, גם כשאין בו אשמה משלו."
       },
-      "revision": "293c4f483d61b665ea94c9b54494aa28a706ce575774da91b5580b60fcf9c1c7",
+      "revision": "81c855ba85ef022ef2f30d4403ebf98f60158804cfec5b4beb2e11290af7661d",
       "sources": [
         {
           "en": "Sanhedrin 55a",
@@ -53835,12 +53896,13 @@
         "question": "What is the minimum moral law that the Torah demands of all humanity, and why does blasphemy head it?",
         "reading": "On “the descendants of Noah were commanded seven mitzvot” (56a), Ben Yehoyada offers several reasons for the number seven: so that humanity could live and endure in this world of seven climates; or in correspondence to the seven kings who were broken; or to guard people from the seven forces of impurity of the evil inclination, which match its seven names, so that it would not destroy them entirely as it did the generations of the flood and the dispersion. He then asks why the seven are named for Noah rather than Adam, who was commanded them first. His answer: Adam was commanded nine, since, as Tosafot write, meat was forbidden to him and he was commanded not to eat from the tree of knowledge; afterward meat was permitted to Noah and his sons, and the tree no longer applied, so only with Noah do the commandments number seven."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אין העד השני והשלישי חוזרים ומזכירים את השם?",
         "question": "מהו המוסר המינימלי שהתורה דורשת מכל האנושות, ומדוע ברכת השם עומדת בראשו?",
         "reading": "על \"שבע מצוות נצטוו בני נח\" (נו.) הבן יהוידע מציע כמה טעמים למספר שבע: כדי שעל ידם יוכלו לדור ולהתקיים בעולם הזה, שהוא שבעה אקלימים; או כנגד שבעה מלכים שנשברו; או כדי לשמור את בני האדם משבעה כוחות הטומאה של היצר הרע, כנגד שבעה שמותיו, שלא יאבדם לגמרי כדור המבול ודור הפלגה. אחר כך הוא שואל מדוע נקראות שבע המצוות על שם נח ולא על שם אדם הראשון, שנצטווה בהן תחילה. תשובתו: אדם הראשון נצטווה בתשע, שכן, כפי שכתבו התוספות, נאסר עליו הבשר ונצטווה שלא לאכול מעץ הדעת; אחר כך הותר הבשר לנח ולבניו, ומצוות עץ הדעת לא נהגה בהם, ולכן רק אצל נח הן שבע."
       },
-      "revision": "04ec1505d888f4dc39276705e972b9b93e085a49c84eda815633f5e9e1b8788c",
+      "revision": "3425b792aaf6c2a9e811422ea4886078c267e4a7c3039b25673f76e06b128fd9",
       "sources": [
         {
           "en": "Sanhedrin 56a",
@@ -53860,12 +53922,13 @@
         "question": "How strict is the law that binds every human being, and why does it differ from the law of Israel?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 57. The nearest comment before it is on 56a, where he explains the seven Noahide commandments by the seven climates of the world, the seven kings who were broken, or the seven forces of the evil inclination, and notes that they bear Noah’s name because Adam was commanded nine, including the tree of knowledge and the prohibition of meat. The nearest comment after it is on 58b, on “one who strikes the cheek of a Jew is as if he struck the cheek of the Shekhina”: following the Shelah, he reads a holy Name, associated with the fear of heaven, as hidden in the human face, so that “that His fear may be upon your faces” is meant literally. Between these, our daf asks how far human beings, even without Sinai, are held accountable for the dignity of life and of one another."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע דוחה רב ששת את הדעה שרק שלושה חטאים חייבים מיתה?",
         "question": "עד כמה מחמיר החוק המחייב כל אדם, ומדוע הוא שונה מחוק ישראל?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין נ״ז. הפירוש הקרוב שלפניו הוא על נו., שם הוא מסביר את שבע מצוות בני נח כנגד שבעה אקלימים, שבעה מלכים שנשברו או שבעה כוחות היצר הרע, ומעיר שהן נקראות על שם נח משום שאדם הראשון נצטווה בתשע, כולל עץ הדעת ואיסור בשר. הפירוש הקרוב שאחריו הוא על נח:, על \"הסוטר לועו של ישראל כאילו סוטר לועו של שכינה\": בעקבות השל״ה הוא רואה שם קדוש, הקשור ליראת שמים, טמון בפני האדם, כך ש\"למען תהיה יראתו על פניכם\" הוא כפשוטו. ביניהם שואל דפנו עד כמה בני האדם, גם בלי סיני, נתבעים לכבוד החיים ולכבוד זה את זה."
       },
-      "revision": "348d1b658dbf3e9fe8556242573b771e0a312d19376f12b7b7d1c87cb3a64e8a",
+      "revision": "5299ac77ff07f0ba211de823228cba4d10ada5b07504a106d33196202d448eea",
       "sources": [
         {
           "en": "Sanhedrin 57a",
@@ -53885,12 +53948,13 @@
         "question": "Why does raising a hand against another person, even without striking, count as wickedness?",
         "reading": "On “one who slaps the cheek of a Jew is as if he slapped the cheek of the Shekhina” (58b), Ben Yehoyada follows the Shelah: the four-letter Name, whose value is twenty-six, is hinted in the human face, the two eyes like two yods and the nose like a vav, and again in the two nostrils and the wall between them; twice twenty-six is fifty-two, the Name filled with heh, the secret of Malkhut, called the fear of HaShem. Hence “that His fear may be upon your faces” is meant literally, and one who strikes a face strikes the light of holiness resting upon it: “a snare to a man who swallows the holy.” On the one who raises his hand being called “wicked,” he infers that a mere raised hand suffices, since the verse calls even a righteous man wicked for it. “No remedy but burial” is measure for measure: one who lifts the lower limb, the hand, above his fellow’s head is buried, where the lower earth is placed above him. “The land was given to men of the arm” recalls that Cain, from the side of gevura, called the arm, took the land; and “one who works his land”: one who makes himself like a servant, content because nothing he holds is his own, shall have plenty of bread."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע גזרו חכמים הגבלות על קרובי הגר מלפני גיורו?",
         "question": "מדוע הרמת יד על אדם אחר, אפילו בלי להכות, נחשבת רשעות?",
         "reading": "על \"הסוטר לועו של ישראל כאילו סוטר לועו של שכינה\" (נח:) הבן יהוידע הולך בעקבות השל״ה: השם בן ארבע האותיות, שמספרו כ״ו, רמוז בפני האדם: שתי העיניים כשתי יודי״ן והחוטם כוי״ו; ושוב בשני הנחיריים ובכותל שביניהם; ושתי פעמים כ״ו הן שם ב״ן, השם במילוי ההי״ן, סוד המלכות הנקראת יראת ה׳. לכן \"למען תהיה יראתו על פניכם\" כפשוטו, והסוטר פנים סוטר את אור הקדושה החופף עליהם: \"מוקש אדם ילע קודש\". על המרים יד שנקרא \"רשע\" הוא מדייק שדי בהרמת יד בלבד, שהרי הכתוב קורא אפילו לצדיק רשע בשל כך. \"אין לו תקנה אלא קבורה\" — מידה כנגד מידה: מי שהרים את האבר התחתון, היד, מעל ראש חבירו, נקבר, והעפר התחתון מונח מעליו. \"לא ניתנה קרקע אלא לבעלי זרועות\" מזכיר שקין, מצד הגבורה הנקראת זרוע, לקח את הקרקע; ו\"עובד אדמתו ישבע לחם\": מי שעושה עצמו כעבד, מסתפק משום שאין דבר ממה שבידו שלו, ישבע לחם."
       },
-      "revision": "8fa704f99b89831bb65ec7eb1f7c4a9f2b060cf9d23a64ae810592f8d483ac39",
+      "revision": "dc93d87d54095e5d05e2c2dc6714d086b54050a92ce62d904bc96b06e16ae6ad",
       "sources": [
         {
           "en": "Sanhedrin 58a",
@@ -53910,12 +53974,13 @@
         "question": "Which commandments bind all humanity, and how do we know when a law given to Noah still applies?",
         "reading": "On “'which a person (ha-adam) shall do and live by them': it does not say priests, Levites and Israelites, but 'the person'” (59a), Ben Yehoyada asks why the Gemara names all three rather than simply “Israel.” His answer: Israel is called adam, while the nations are ha-adam; Israel holds three levels of holiness, priests, Levites and Israelites, each drawn from the two-letter Name whose value is fifteen, and three times fifteen is forty-five, the value of adam. So “priests, Levites and Israelites” is another way of saying adam, and the point is that the verse says ha-adam. A gentile who studies his seven commandments is “like a High Priest”: the High Priest’s two distinctions, eight garments and the tenth of Tishrei, form ḥai, eighteen, hidden in “and live (va-ḥai) by them.” He adds that the reading “idolater” there is a printer’s error for “gentile.” On 59b, following the Ari, Adam named the animals and so refined them, leaving no need to refine them by eating; only plants still needed that, so only they were permitted. After the sin, the mixture returned, yet humanity lacked strength to refine meat until Noah’s sons, and then only clean animals. And ḥaval, “woe,” reverses ḥelev, the choice part, for the loss of what was precious."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד יכול נכרי העוסק בתורה להיות גם אסור וגם \"ככהן גדול\"?",
         "question": "אילו מצוות מחייבות את כל האנושות, וכיצד יודעים מתי דין שניתן לנח עדיין חל?",
         "reading": "על \"'אשר יעשה אתם האדם וחי בהם' — כהנים לויים וישראלים לא נאמר, אלא 'האדם'\" (נט.) הבן יהוידע שואל מדוע מזכירה הגמרא את שלושתם ולא פשוט \"ישראל\". תשובתו: ישראל נקראים \"אדם\", והאומות \"האדם\"; בישראל יש שלוש מדרגות קדושה, כהנים, לויים וישראלים, וכל קדושה נמשכת מן השם בן שתי האותיות שמספרו ט״ו, ושלוש פעמים ט״ו הן מ״ה, כמניין \"אדם\". לכן \"כהנים לויים וישראלים\" הוא דרך אחרת לומר \"אדם\", והעיקר הוא שהכתוב אומר \"האדם\". נכרי העוסק בשבע מצוותיו \"ככהן גדול\": שני יתרונות הכהן הגדול, שמונה בגדים ויו״ד בתשרי, יוצרים \"ח״י\", הרמוז ב\"וחי בהם\". הוא מוסיף שהגרסה \"עובד כוכבים\" שם היא טעות דפוס, וצריך לגרוס \"גוי\". בדף נט:, בעקבות האר״י, אדם הראשון קרא שמות לבהמות וכך בירר אותן, ולא היה צורך לבררן באכילה; רק הצמחים עדיין נצרכו לכך, ולכן רק הם הותרו. אחרי החטא חזרה התערובת, אך לא היה כוח בבני האדם לברר בשר עד בני נח, ורק בבהמות טהורות. ו\"חבל\" הוא היפוך \"חלב\", המובחר, על אבדן הדבר היקר."
       },
-      "revision": "67e114af81796bd603fe46448c5de43755ed0501892abd56418fcd558c3d76ce",
+      "revision": "c746c9ca40327cece9e0b934700167bd24448c4bbcfc89a0b92c92d935d5f8e7",
       "sources": [
         {
           "en": "Sanhedrin 59a",
@@ -53961,12 +54026,13 @@
         "question": "Why must the judges hear the blasphemy itself, and which acts of idol worship carry the death penalty?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 60. The nearest comment before it is on 59a, where he explains why the Gemara says “not priests, Levites and Israelites, but ha-adam”: Israel, holding three levels of holiness each drawn from the two-letter Name, is called adam, forty-five, while the nations are called ha-adam. The nearest comment after it is on 63a, on “had it not been for the vav in he’elukha, Israel would have deserved destruction”: he answers the Petaḥ Einayim’s question from Neḥemya, where the singular is written, by saying that most of the people said the plural, “these are your gods who brought you up,” while a bolder minority said the singular; HaShem judged the community by its majority. Both frame our daf, which turns to idol worship: what counts as worship, and how sharply the court must hear the words of blasphemy before it may judge."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע עומדים הדיינים כשהם שומעים את הגידוף?",
         "question": "מדוע חייבים הדיינים לשמוע את הגידוף עצמו, ואילו מעשי עבודה זרה חייבים מיתה?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין ס׳. הפירוש הקרוב שלפניו הוא על נט., שם הוא מסביר מדוע אומרת הגמרא \"כהנים לויים וישראלים לא נאמר, אלא האדם\": ישראל, שבהם שלוש מדרגות קדושה, כל אחת נמשכת מן השם בן שתי האותיות, נקראים \"אדם\", מ״ה, והאומות נקראות \"האדם\". הפירוש הקרוב שאחריו הוא על סג., על \"אלמלא וי״ו שב'העלוך' נתחייבו שונאיהם של ישראל כליה\": הוא מיישב את קושיית בעל פתח עינים מנחמיה, שבו כתוב בלשון יחיד, ואומר שרוב העם אמרו בלשון רבים, \"אלה אלהיך ישראל אשר העלוך\", ומיעוט שפקר יותר אמר בלשון יחיד; והקב״ה דן את הציבור אחר רובו. שניהם ממסגרים את דפנו, הפונה אל עבודה זרה: מה נחשב עבודה, ועד כמה חייב בית הדין לשמוע בחדות את דברי הגידוף לפני שידון."
       },
-      "revision": "83bc0dec320ce9427eccdee84790dab967af620e6fdfdbef89b7999917821d01",
+      "revision": "4b193aadafcee7c776ce295ee19fecc574e906e2d86518015da894dcee81bbc5",
       "sources": [
         {
           "en": "Sanhedrin 60a",
@@ -53986,12 +54052,13 @@
         "question": "Is idolatry defined by the act, by the word, or by the heart?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 61. The nearest comment before it is on 59a, where Israel’s three levels of holiness are summed in adam, forty-five, while the nations are ha-adam, and a gentile who studies his own commandments is crowned with ḥai, the High Priest’s two distinctions. The nearest comment after it is on 63a, where the plural “these are your gods who brought you up” saved Israel at the golden calf, because the majority intended an intermediary rather than a rival god, and the community is judged by its majority. That comment leads directly into the question of our daf: when is an act or a word truly idolatry, and when does motive, whether love, fear or ridicule, change the judgment?"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מלמדת ההשתחוויה כלל לכל עבודות הכבוד?",
         "question": "האם עבודה זרה מוגדרת במעשה, בדיבור או בלב?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין ס״א. הפירוש הקרוב שלפניו הוא על נט., שם שלוש מדרגות הקדושה של ישראל מצטרפות ל\"אדם\", מ״ה, והאומות הן \"האדם\", ונכרי העוסק במצוותיו מתעטר ב\"ח״י\", שני יתרונות הכהן הגדול. הפירוש הקרוב שאחריו הוא על סג., שם לשון הרבים \"אלה אלהיך ישראל אשר העלוך\" הצילה את ישראל בעגל, משום שהרוב התכוונו לממוצע ולא לאל מתחרה, והציבור נידון אחר רובו. פירוש זה מוביל ישר אל שאלת דפנו: מתי מעשה או דיבור הוא באמת עבודה זרה, ומתי המניע — אהבה, יראה או לגלוג — משנה את הדין?"
       },
-      "revision": "bcd24106792b7e509819cb86b7bb03ced4c9bcf7f28a1b2da38bc54a0364a76b",
+      "revision": "5564e40addd5c4f8ef0778894ae6b9141c15eb8b891b447ac7ad4c2678f41699",
       "sources": [
         {
           "en": "Sanhedrin 61a",
@@ -54011,12 +54078,13 @@
         "question": "When one lapse of awareness produces several forbidden acts, does the Torah count one sin or many?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 62. The nearest comment before it is on 59a, where a gentile who studies his commandments is likened to a High Priest, whose two distinctions, eight garments and the tenth of Tishrei, are hinted in ḥai of “and live by them.” The nearest comment after it is on 63a, on “had it not been for the vav in he’elukha”: the majority at the golden calf spoke in the plural and the community was judged by its majority. Both bear on our daf, which asks how many acts of sin a single lapse of awareness contains, and whether the Torah counts a person’s errors one by one or as a single failure."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע חשוב אם הכהן המשיח השתחווה מיראה או סבר שמותר?",
         "question": "כשהעלם אחד מוליד כמה מעשים אסורים, האם התורה סופרת חטא אחד או רבים?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין ס״ב. הפירוש הקרוב שלפניו הוא על נט., שם נכרי העוסק במצוותיו משול לכהן גדול, ששני יתרונותיו, שמונה בגדים ויו״ד בתשרי, רמוזים ב\"ח״י\" של \"וחי בהם\". הפירוש הקרוב שאחריו הוא על סג., על \"אלמלא וי״ו שב'העלוך'\": רוב העם בעגל אמרו בלשון רבים, והציבור נידון אחר רובו. שניהם נוגעים לדפנו, השואל כמה מעשי חטא כלולים בהעלם אחד, והאם התורה סופרת את שגיאות האדם אחת לאחת או כנפילה אחת."
       },
-      "revision": "712a7bac91ec77b777a53e76437d6f733817266bd7ec58ebadd284b2a62e118b",
+      "revision": "ca379d513df7e0e5e5394c735087b95e9ce3457586a19fba57898cce2d46f98e",
       "sources": [
         {
           "en": "Sanhedrin 62a",
@@ -54036,12 +54104,13 @@
         "question": "Why is partnering the One with anything else so grave, and why does the Talmud permit mocking idolatry?",
         "reading": "On “had it not been for the vav in he’elukha, Israel would have deserved destruction” (63a), Ben Yehoyada takes up the Petaḥ Einayim’s question from Neḥemya, where the singular is written: most of the people said the plural, “these are your gods who brought you up,” naming partners, while a bolder minority said the singular; HaShem judged the community by its majority, and Neḥemya recalls His kindness in not destroying them though some said worse. Hence Eikha: “for this (zeh) our heart is faint,” for the few who said zeh; “for these (eleh) our eyes are dim,” for the many. Alternatively, the plural was said aloud, from fear of open heresy, and the singular in the heart. On “whoever joins the name of Heaven with something else is uprooted,” he asks how the Sages could say “three partners in a person”: what a person does through nature may be joined to HaShem’s work, since nature itself is His decree, as parents' seed forms a child only by His decree. Verses like “fear HaShem, my son, and the king” separate the two by a word, and “David their king” names a different title. On 63b, Aḥaz’s “passing his son through fire” was a real burning for the gods of Sefarvayim, from which Ḥizkiyahu was saved by the salamander’s blood."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד יכולה אות אחת להכריע את גורלו של עם?",
         "question": "מדוע שיתוף האחד עם דבר אחר חמור כל כך, ומדוע מתיר התלמוד ליצנות בעבודה זרה?",
         "reading": "על \"אלמלא וי״ו שב'העלוך' נתחייבו שונאיהם של ישראל כליה\" (סג.) הבן יהוידע עוסק בקושיית בעל פתח עינים מנחמיה, שבו כתוב בלשון יחיד: רוב העם אמרו בלשון רבים, \"אלה אלהיך ישראל אשר העלוך\", בשיתוף, ומיעוט שפקר יותר אמר בלשון יחיד; הקב״ה דן את הציבור אחר רובו, ונחמיה מזכיר את חסדו שלא כילה אותם אף שהיו שאמרו גרוע מזה. מכאן באיכה: \"על זה היה דוה לבנו\" — על המועטים שאמרו \"זה\"; \"על אלה חשכו עינינו\" — על המרובים. לחלופין, לשון הרבים נאמרה בפה, מיראת כפירה גלויה, ולשון היחיד בלב. על \"כל המשתף שם שמים ודבר אחר נעקר מן העולם\" הוא שואל כיצד אמרו חכמים \"שלשה שותפים באדם\": מה שאדם עושה בדרך הטבע מותר לשתפו עם מעשה הקב״ה, שהרי הטבע עצמו גזירתו, כמו זרע האב והאם, שאינו נעשה ולד אלא בגזירתו. פסוקים כ\"ירא את ה׳ בני ומלך\" מפרידים ביניהם במילה, ו\"דוד מלכם\" מזכיר תואר אחר. בדף סג: \"גם את בנו העביר באש\" של אחז הייתה שריפה ממש לאלהי ספרוים, וחזקיהו ניצל בדם הסלמנדרא."
       },
-      "revision": "76576a27ee8376d92c440b9d4f75970458563a7d8798c234a02161e8906a1a31",
+      "revision": "f780ca8e0953ad9b19d6a4c581e4da728013f7d40c857f177a20297088a630fe",
       "sources": [
         {
           "en": "Sanhedrin 63a",
@@ -54061,12 +54130,13 @@
         "question": "How strong was the pull of idolatry, and why is the Molekh rite treated as a law of its own?",
         "reading": "On “'those who attached themselves (nitzmadim) to Ba’al Pe’or': like a bracelet (tzamid) on a woman’s hand” (64a), loosely, Ben Yehoyada asks why the image is a bracelet rather than a necklace, which is also loose. His answer: the sin of idolatry blemishes the two-letter Name, whose letters in the atbash exchange become mem and tzadi, and whose fillings and fillings-of-fillings contain fourteen letters, yod-dalet; so tzamid reads tzam-yad: the blemish of tzam with its fourteen letters. In contrast, “you who cleave to HaShem” cleave truly, for the source of souls is rooted in the source of the sefirot, unlike the angels, of whom it says “their messengers cried outside.” Israel’s bond to the idol was loose; their bond to HaShem is essential."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מלמד סיפור הילד ועבודתו הזרה על עומק אחיזתה של עבודה זרה?",
         "question": "עד כמה חזקה הייתה משיכת עבודה זרה, ומדוע דין המולך עומד בפני עצמו?",
         "reading": "על \"'הנצמדים לבעל פעור' — כצמיד על ידי אשה\" (סד.), שהוא רפוי, הבן יהוידע שואל מדוע הדימוי הוא צמיד ולא רביד שעל הצוואר, שגם הוא רפוי. תשובתו: עון עבודה זרה פוגם בשם בן שתי האותיות, שבא״ת ב״ש מתחלף באותיות מ״צ, ובמילואו ובמילוי מילואו יש י״ד אותיות; ולכן \"צמיד\" נקרא \"צמ י״ד\": הפגם ב\"צמ\" עם י״ד אותיותיו. לעומת זאת, \"ואתם הדבקים בה׳ אלקיכם\" דבקים ממש, שמחצב הנשמות נטוע במחצב הספירות, מה שאין כן במלאכים, שעליהם נאמר \"הן אראלם צעקו חוצה\". הקשר של ישראל לעבודה זרה היה רפוי; הקשר שלהם להקב״ה מהותי."
       },
-      "revision": "d67b77f0a98c9a669ea7a4883219b81a455a07cdd026c325dcd9b5ce24885428",
+      "revision": "2d2c061d26e6c69d3fa012dc09f0b71681fc8fa3aeb56774ea1549406ea149f0",
       "sources": [
         {
           "en": "Sanhedrin 64a",
@@ -54086,12 +54156,13 @@
         "question": "What separates forbidden contact with hidden powers from the creative power of the righteous?",
         "reading": "On Turnus Rufus’s question to Rabbi Akiva, “what makes this day different from two days?” (65b), Ben Yehoyada asks why “two days” rather than “the days of the week.” His answer: other nations kept one weekday as a day of rest, one on the first day and another on the sixth, the days on either side of Shabbat; so the question was why Israel’s seventh day surpasses those two. The three proofs Rabbi Akiva gave match Shabbat’s three levels of holiness, night, morning and afternoon. “His father’s grave proves it, for it does not smoke on Shabbat” cannot mean the physical grave; it means his father’s place in Gehinnom, whose fire rests on Shabbat, as the Midrash tells that his father, raised by necromancy, would not rise on Shabbat. So “you disgraced him, shamed him and cursed him”: disgraced by denying his superiority, shamed by refuting him, and cursed by revealing that his father was still being judged. Rabbi Akiva wept at “one who inquires of the dead” because he himself had lived forty years in poverty and ignorance without that suffering opening the gates of understanding for him, until he turned to Torah."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אומר רבא שהגידוף \"בלב\"?",
         "question": "מה מבדיל בין מגע אסור בכוחות נסתרים לבין כוח הבריאה של הצדיקים?",
         "reading": "על שאלת טורנוסרופוס לרבי עקיבא \"מה יום מיומים\" (סה:) הבן יהוידע שואל מדוע \"מיומים\" ולא \"מן הימים\". תשובתו: אצל אומות אחרות היה יום מנוחה מיוחד בשבוע, אצל אחת היום הראשון ואצל אחרת היום השישי, הסמוכים לשבת משני צדיה; ולכן השאלה היא מה יתרון יום השביעי של ישראל על שני הימים האלה. שלוש ההוכחות שנתן רבי עקיבא מכוונות כנגד שלוש מדרגות הקדושה של השבת, לילה, שחרית ומנחה. \"קברו של אביו יוכיח, שאינו מעלה עשן בשבת\" אינו יכול להיות הקבר הגשמי; הכוונה למקומו של אביו בגיהנם, שאשו נחה בשבת, כפי שמספר המדרש שאביו, כשהועלה באוב, לא עלה בשבת. לכן \"בזיתו, ביישתו וקיללתו\": ביזית — שהכחשת את יתרונו, ביישת — שהפרכת אותו, וקיללת — שגילית שאביו עדיין נידון. רבי עקיבא בכה על \"דורש אל המתים\" משום שהוא עצמו חי ארבעים שנה בעוני ובעמי הארציות, ואותו סבל לא פתח לו את שערי הבינה, עד שפנה לתורה."
       },
-      "revision": "5c5b076e10131299b0e00152f4df62abf006bd5aa1ae82d69f7e5a0d633070eb",
+      "revision": "cf4843ad2f325b3e485677825013aa8235bf8601083514f62dce42b717da61b4",
       "sources": [
         {
           "en": "Sanhedrin 65a",
@@ -54111,12 +54182,13 @@
         "question": "Why does the Torah treat a curse against a parent as gravely as a blow, and why is cursing anyone forbidden?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 66. The nearest comment before it is on 65b, on Turnus Rufus’s “what makes this day different from two days?”: other nations kept a weekly rest day on the first or the sixth day, flanking Shabbat, and Rabbi Akiva’s three proofs answered why the seventh surpasses them, matching Shabbat’s three levels of holiness. The nearest comment after it is on 67a, on “'a sorceress': man and woman alike, but the verse says sorceress because most women are found in sorcery.” Between these lies our daf, which moves from superstition to Shabbat and then to the honor owed to parents and to every person, making speech itself a matter of capital law."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אסור לסמוך על סימנים?",
         "question": "מדוע מתייחסת התורה לקללת הורה בחומרה כמו להכאה, ומדוע אסור לקלל כל אדם?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין ס״ו. הפירוש הקרוב שלפניו הוא על סה:, על \"מה יום מיומים\" של טורנוסרופוס: אומות אחרות קבעו יום מנוחה שבועי ביום הראשון או בשישי, משני צדי השבת, ושלוש הוכחותיו של רבי עקיבא השיבו מדוע השביעי עולה עליהם, כנגד שלוש מדרגות הקדושה של השבת. הפירוש הקרוב שאחריו הוא על סז., על \"'מכשפה' — אחד האיש ואחד האשה, אלא מפני שרוב נשים מצויות בכשפים\". ביניהם עומד דפנו, העובר מאמונה תפלה אל השבת, ומשם אל הכבוד המגיע להורים ולכל אדם, ועושה את הדיבור עצמו לעניין של דיני נפשות."
       },
-      "revision": "76c1774781c25251e3b09ce81232891362a82c9fd1347580e8410ea5915e9ebf",
+      "revision": "4171126faab7526eddcc1340e5672d1751c5cefdea80359bbdd5739f895010ca",
       "sources": [
         {
           "en": "Sanhedrin 66a",
@@ -54136,12 +54208,13 @@
         "question": "Why does the Torah lay traps for the inciter, and what makes sorcery a denial of the order of creation?",
         "reading": "On “'a sorceress': man and woman alike, but the verse speaks of the common case” (67a), Ben Yehoyada explains in kabbalistic terms that sorcery works through spirits of impurity, which cling to the forces of judgment. On 67b, “why is it called keshafim? Because they contradict the heavenly entourage”: every natural process has an appointed angel, and sorcery changes nature, overriding those appointees; HaShem allowed this power only after Adam’s sin strengthened the other side, and in our time, as that side has weakened, sorcery and demons are far rarer. On “it is the finger of Elokim”: a demon cannot take hold of a creature smaller than a barleycorn, just as impurity does not rest on less than that measure. In Egypt every louse had grown as large as an egg, so the magicians tried to bring small lice from beyond Egypt’s borders and could not, and admitted HaShem’s hand. On Ze’eiri’s donkey that turned to wood in water, he explains that the officials returned his money out of respect; whatever is done by impure powers is tested in water, for the source of impurity has the value of tzame, “thirsty,” and “all who thirst, go to the water”: water repels impurity, as in immersion and the washing of hands."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע המסית הוא החוטא היחיד שמכמינים לו עדים?",
         "question": "מדוע מכמינה התורה עדים למסית, ומה עושה את הכשפים להכחשת סדר הבריאה?",
         "reading": "על \"'מכשפה' — אחד האיש ואחד האשה, אלא שדיבר הכתוב בהווה\" (סז.) הבן יהוידע מסביר בדרך הקבלה שהכשפים פועלים באמצעות רוחות טומאה, הנאחזות בכוחות הדין. בדף סז:, \"למה נקרא שמן כשפים? שמכחישין פמליא של מעלה\": על כל דבר טבעי יש ממונה מלמעלה, והכשפים, המשנים את הטבע, מכחישים את הממונים; הקב״ה נתן להם כוח זה רק אחרי שחטא אדם הראשון הגביר את הסטרא אחרא, ובזמן הזה, כשנחלשה, נחלש גם כוח הכשפים והשדים. על \"אצבע אלקים היא\": השד אינו יכול ליטול בריה פחותה מכשעורה, כמו שהטומאה אינה שורה על פחות מכשיעור. במצרים גדלה כל כינה כביצה, ולכן ניסו החרטומים להביא כינים קטנות מחוץ לגבול מצרים ולא יכלו, והודו בידו של הקב״ה. על חמורו של זעירי שנהפך לעץ במים הוא מסביר שאנשי הממשלה החזירו לו את מעותיו מכבודו; כל הנעשה בכוחות הטומאה נבדק במים, שמקור הטומאה מספרו כ\"צמא\", ו\"הוי כל צמא לכו למים\": המים דוחים את הטומאה, כבטבילה ובנטילת ידים."
       },
-      "revision": "88de1ff28d625680e8c06eebf6a627e984331ef79d8fe9765d7037aecd02b4ff",
+      "revision": "8c4a3bb3273e4be7a3bf433a3d2a08c8a14a2cdec686ad425b5418f0d0e70f8d",
       "sources": [
         {
           "en": "Sanhedrin 67a",
@@ -54161,12 +54234,13 @@
         "question": "What is lost when a great teacher is left without students, and why does the Torah set narrow limits on the rebellious son?",
         "reading": "On Rabbi Eliezer’s last day (68a), Ben Yehoyada notes that when he asked “why have you not come until now?” and they said “we had no time,” they did not lie: either one may alter the truth for honor as for peace, or they meant a particular time when they truly had none. “I would be surprised if they die a natural death”: the Torah protects from an unusual death, and since they had neglected learning from him, it would not protect them. Rabbi Akiva asked about himself because he was the one who had brought Rabbi Eliezer word of his excommunication. When told “yours will be harsher,” Rabbi Eliezer placed his two arms on his heart to explain why: following the Ari, Rabbi Akiva’s soul came from the aspect of the arms, which a person can raise above his own head, so he could reach higher in Torah than all his colleagues; the final letters of “light is sown (zarua) for the righteous, and for the upright of heart, joy” spell Akiva, and zarua is also zero’a, the arm. Placing the arms on the heart hinted that Rabbi Akiva’s deeds and sharp reasoning, the work of the hands, were joined with a whole heart for the sake of Heaven; therefore his failure to come and learn weighed the more."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע גער רבי אליעזר בבנו על חליצת תפיליו?",
         "question": "מה אובד כשרב גדול נשאר בלי תלמידים, ומדוע קובעת התורה גבולות צרים לבן סורר ומורה?",
         "reading": "על יומו האחרון של רבי אליעזר (סח.) הבן יהוידע מעיר שכאשר שאל \"ועד עכשיו למה לא באתם?\" ואמרו \"לא היה לנו פנאי\", לא שיקרו: או שמותר לשנות מפני הכבוד כמו מפני השלום, או שהתכוונו לעת מסוימת שבה באמת לא היה להם פנאי. \"תמה אני אם ימותו מיתת עצמן\": התורה מצלת ממיתה משונה, ומכיוון שזלזלו בלימוד ממנו, לא תציל אותם. רבי עקיבא שאל על עצמו משום שהוא שהלך להודיעו כשברכוהו. כשנאמר לו \"שלך קשה משלהן\", נטל רבי אליעזר שתי זרועותיו והניחן על לבו כדי לרמוז את הטעם: לפי האר״י, נשמת רבי עקיבא הייתה מבחינת הזרועות, שהאדם יכול להרים מעל ראשו, ולכן יכול היה להשיג בתורה למעלה מכל חבריו; סופי התיבות של \"אור זרע לצדיק ולישרי לב שמחה\" הם עקיבה, ו\"זרע\" אותיות \"זרוע\". הנחת הזרועות על הלב רמזה שמעשיו ופלפולו של רבי עקיבא, מעשה הידים, היו שלמים בכוונת הלב לשם שמים; ולכן גדול עונשו על שלא בא ללמוד."
       },
-      "revision": "d817a8dbe5f7ab2c70cc3b8b46fadcb0352f0737d08b285b7b3ea0f6e67a0917",
+      "revision": "bcb5651f2baa29eca94de33fdaa24368390ebfd286b33563d8889e6f1983ba20",
       "sources": [
         {
           "en": "Sanhedrin 68a",
@@ -54186,12 +54260,13 @@
         "question": "May a capital court rely on a statistical majority, and why is the rebellious son limited to a son?",
         "reading": "Ben Yehoyada comments on 69b on the Gemara’s search through biblical genealogies. Why does it cite “these are the generations of Terah: Terah begot Abram, Naḥor and Haran” rather than the earlier verse, “Terah lived seventy years and begot Abram, Naḥor and Haran”? The earlier verse proves nothing, since all three could have been born together; but in the later verse the repeated “et” before each name is unnecessary after “these are the generations,” as with “the generations of the sons of Noah,” and so it teaches that each was born separately. On “Iscah: because all gazed (sakhin) at her beauty,” he asks why the Gemara brings Rabbi Yitzḥak’s second interpretation at all, and explains by a chain of sharp reasoning: without it, one could object that Milkah was born before Iscah, so the calculation should give a younger age; the double “father of Milkah and father of Iscah” shows Haran was called after both, implying they were twins, and the second interpretation of Iscah’s name supports reading the verse this way."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הופך חלון של שלושה חודשים את הדין לכמעט עיוני?",
         "question": "האם רשאי בית דין של נפשות לסמוך על רוב, ומדוע מוגבל דין בן סורר ומורה לבן בלבד?",
         "reading": "הבן יהוידע מפרש על סט: את חיפוש הגמרא בייחוסי המקרא. מדוע היא מביאה \"ואלה תולדות תרח, תרח הוליד את אברם את נחור ואת הרן\" ולא את הפסוק הקודם, \"ויחי תרח שבעים שנה ויולד את אברם את נחור ואת הרן\"? הפסוק הקודם אינו מוכיח דבר, שהרי שלושתם יכלו להיוולד בכרס אחד; אבל בפסוק המאוחר ה\"את\" הכפול לפני כל שם אינו נחוץ אחרי \"ואלה תולדות\", כמו \"ואלה תולדות בני נח\", ולכן הוא מלמד שכל אחד נולד בפני עצמו. על \"יסכה — שהכל סכין ביופיה\" הוא שואל מדוע מביאה הגמרא את דרשתו השנייה של רבי יצחק, ומסביר בדרך חריפות: בלעדיה אפשר היה להקשות שמלכה נולדה לפני יסכה, ולכן החשבון צריך לתת גיל צעיר יותר; ה\"אבי מלכה ואבי יסכה\" הכפול מראה שהרן נקרא על שם שתיהן, ומכאן שתאומות היו, והדרשה השנייה על שם יסכה תומכת בקריאה זו."
       },
-      "revision": "3f2bbf97593a031044a28bb9b08264b6ba5163aa9b96c8e9db4d5d89d3a40773",
+      "revision": "f7970ba13cb295e85d94ddf147783f82e56142b56ef610eae3a3415cc998f38d",
       "sources": [
         {
           "en": "Sanhedrin 69a",
@@ -54237,12 +54312,13 @@
         "question": "Why does the law of the rebellious son depend on meat and wine, and what does the Gemara teach about wine itself?",
         "reading": "On “it is a decree of the verse: a son and not a daughter” (70a), Ben Yehoyada follows the Kli Yakar: since a rebellious son “never was and never will be,” the law was written to teach Israel discipline. The evil inclination says: sin without fear, you are HaShem’s children and a father does not destroy his son; the Torah answers with parents who bring their son to court, “and all Israel will hear and fear.” Since, as the Alshikh writes, Israel has the status of “son,” the law is stated of a son only. “Its end is blood”: the fillings after the plain letters of yayin, two vavs spelled out, equal dam, forty-four; the letters before yayin, tet-tet-mem, equal ḥen, fifty-eight, and those after, kaf-kaf-samekh, a hundred, together hinting ḥenek, strangling, the death for adultery to which drunkenness leads. “Tirash, read tirosh”: one who drinks a little and opens his mouth in Torah brings the alef of the Torah between resh and shin, turning rash, poor, into rosh, head. On 70b, Bathsheba bound Solomon to the pillar because, sleeping late through a sorcery of painted stars, he delayed the morning offering, neglecting the pillar of avoda on which the world stands; “now they will say his mother caused it” alludes to Bathsheba as Eve, who pressed grapes for Adam."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע סעודת מצוה פוטרת את בן סורר ומורה?",
         "question": "מדוע תלוי דין בן סורר ומורה בבשר וביין, ומה מלמדת הגמרא על היין עצמו?",
         "reading": "על \"גזירת הכתוב היא: בן ולא בת\" (ע.) הבן יהוידע הולך בעקבות הכלי יקר: מכיוון ש\"בן סורר ומורה לא היה ולא עתיד להיות\", נכתב הדין כדי ללמד את ישראל מוסר. היצר הרע אומר: חטאו בלי פחד, בנים אתם לה׳ אלקיכם ואין האב מאבד את בנו; התורה משיבה בהורים המביאים את בנם לבית דין, \"וכל ישראל ישמעו ויראו\". ומכיוון שלפי האלשיך לישראל יש דין \"בן\", נאמר הדין בבן בלבד. \"אחריתו דם\": אותיות המילוי שאחרי הפשוט של \"יין\", שני ווי״ן במילואן, עולות \"דם\", מ״ד; האותיות שלפני \"יין\", טט״ם, עולות \"חן\", נ״ח, ושאחריו, ככ״ס, מאה, ויחד רומזות \"חנק\", מיתת אשת איש שהשכרות מביאה אליה. \"תירש וקרינן תירוש\": השותה מעט ופותח פיו בדברי תורה מביא את האל״ף של התורה בין הרי״ש לשי״ן, והופך \"רש\" ל\"ראש\". בדף ע: בת שבע כפאתו לשלמה על העמוד משום שישן מאוחר בכישוף של כוכבים מצוירים, ואיחר את תמיד של שחר, וביטל את עמוד העבודה שהעולם עומד עליו; \"עכשיו יאמרו אמו גרמה לו\" רומז לבת שבע כחוה, שסחטה ענבים לאדם הראשון."
       },
-      "revision": "9419d07281813447661b126e6c771f6be7d0d13b220b68cf5a3a821f95a4fb48",
+      "revision": "6291d54a3f45fc936b2ca5fc07199f173d19c8b2709206ae9a9c98b8b6b008f8",
       "sources": [
         {
           "en": "Sanhedrin 70a",
@@ -54262,12 +54338,13 @@
         "question": "Why would the Torah write a law that was never carried out, and what does “judged by his end” mean?",
         "reading": "On “one who sleeps in the study hall, his Torah becomes torn into shreds” (71a), Ben Yehoyada tears the letters of Torah: tav split becomes two reshes, resh split becomes two kufs, giving rak, “only,” only recitation and only analysis; vav split becomes bet-dalet, heh becomes alef-dalet, giving avad dalet, “the four are lost,” the four levels of PaRDeS. On “since voice must be alike, appearance and height must be alike too,” he explains why the Torah demands equal voices at all: the rebellious son is punished so severely because he transgressed the reverence of father and mother at once; two speakers cannot be heard as one, but when the parents are alike in voice, appearance and height, the son experiences his father’s command as his mother’s too, and transgresses both reverences together. He rejects the claim of the Iyun Ya’akov that such likeness implies infertility, citing the Gemara and Shulḥan Arukh that one with signs of maturity is not so classified unless all signs are present. “Never was and never will be (atid)”: following the Ari, in the future the commandments will be fulfilled spiritually, and even then this one will not, since it has no spiritual root."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע צריכים ההורים להיות שווים בקול, במראה ובקומה?",
         "question": "מדוע תכתוב התורה דין שמעולם לא נעשה, ומה פירוש \"נידון על שם סופו\"?",
         "reading": "על \"הישן בבית המדרש, תורתו נעשית לו קרעים קרעים\" (עא.) הבן יהוידע קורע את אותיות \"תורה\": התי״ו נחלקת לשתי רי״ש, הרי״ש נחלקת לשתי קו״ף, ויוצא \"רק\" — רק גרסה ורק עיון; הוי״ו נחלקת לב״ד, הה״א לא״ד, ויוצא \"אבד ד׳\" — אבדו ממנו ארבעת חלקי הפרד״ס. על \"מדקול בעינן שוין, מראה וקומה נמי בעינן שוין\" הוא מסביר מדוע דורשת התורה קול שווה בכלל: בן סורר ומורה נענש בחומרה משום שעבר על מורא אביו ואמו בבת אחת; שני מדברים אינם נשמעים כאחד, אבל כשההורים שווים בקול, במראה ובקומה, הבן חווה את ציווי אביו כציווי אמו, ועובר על שני המוראות יחד. הוא דוחה את טענת העיון יעקב שדמיון כזה מעיד על עקרות, ומביא מן הגמרא ומן השולחן ערוך שמי שהביא שתי שערות אינו בכלל זה אלא אם כן נמצאו בו כל הסימנים. \"לא היה ולא עתיד להיות\": לפי האר״י, לעתיד יקיימו את המצוות ברוחניות, ואפילו אז מצווה זו לא תתקיים, שאין לה שורש רוחני."
       },
-      "revision": "b442f941e4b2ea392cd7c06904aa198f425bdb41cd7006c75f4cadc5b2d88d25",
+      "revision": "954296ae3c13232ca647decf6431c6f8955a1eb1ded06cd878442763340804b9",
       "sources": [
         {
           "en": "Sanhedrin 71a",
@@ -54287,12 +54364,13 @@
         "question": "When may one take a life to prevent a killing, and how does the Torah weigh presumption against certainty?",
         "reading": "On “let him die innocent rather than guilty, for the death of the wicked (mitatan) benefits them and the world” (72a), Ben Yehoyada asks why “their death” rather than “death for the wicked,” as in the parallel clauses. “Death for the wicked” would mean the ordinary natural death; “their death” means a sudden, early death fitting them, which benefits them by stopping the growth of their sins. On “he goes out to the crossroads and robs people,” he answers the classic difficulty: how can the rebellious son be judged by his end, when of Ishmael HaShem said He judges a person only “as he is there”? Ishmael had not yet begun the evil at all, while the rebellious son has already begun by stealing from his father to eat and drink; so the Mishnah says “robs,” which continues what he started. Why is “tranquility for the wicked is bad” placed next to “their death”? Because both explain the son’s law: he is liable only when he eats on another’s property, where he is not afraid; one who fears has no tranquility, and without tranquility his heart is not drawn further into evil."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "איזו חזקה מתירה להרוג את הבא במחתרת?",
         "question": "מתי מותר ליטול נפש כדי למנוע הריגה, וכיצד שוקלת התורה חזקה מול ודאות?",
         "reading": "על \"ימות זכאי ואל ימות חייב, שמיתתן של רשעים הנאה להן והנאה לעולם\" (עב.) הבן יהוידע שואל מדוע \"מיתתן\" ולא \"מיתה לרשעים\", כמו בשאר הבבות. \"מיתה לרשעים\" הייתה משמעה המיתה הטבעית הנהוגה; \"מיתתן\" — מיתה פתאומית ומוקדמת הראויה להם, שהיא הנאה להם משום שהיא עוצרת את ריבוי חטאיהם. על \"ויוצא לפרשת דרכים ומלסטם את הבריות\" הוא מיישב את הקושיה הידועה: איך נידון בן סורר על שם סופו, והרי על ישמעאל אמר הקב״ה שאינו דן אדם אלא \"באשר הוא שם\"? ישמעאל לא התחיל ברעה כלל, ואילו בן סורר כבר התחיל, שגנב משל אביו ואכל ושתה; ולכן נאמר \"מלסטם\", המשך למה שהתחיל. מדוע \"שקט לרשעים רע להן\" סמוך ל\"מיתתן\"? משום ששניהם מסבירים את דין הבן: אינו חייב אלא כשאוכל ברשות אחרים, שאינו מפחד; מי שמפחד אין לו שקט, ובלי שקט אין לבו נמשך יותר אחר הרע."
       },
-      "revision": "8f4f9f5a2aeb0e4496abb26b07a52a71917c2a13c00e71f5f79498f9a30fc837",
+      "revision": "0c9398ad4c31750e46ccb169cba53dc657a6c07a3765d7f9f4ef9ef6e8491dfd",
       "sources": [
         {
           "en": "Sanhedrin 72a",
@@ -54312,12 +54390,13 @@
         "question": "When does the Torah allow, and even require, using force to stop another from sinning or killing?",
         "reading": "On “this applies to himself; but to trouble himself and hire workers, one might say not; so we are taught” (73a), Ben Yehoyada asks where money is hinted in “do not stand by your neighbor’s blood.” He answers from the Sages' reading of “all the substance (yekum) at their feet”: a person’s money is what makes him stand on his feet. So “do not stand (ta’amod) by your neighbor’s blood” also means: do not stand upon your money, refusing to spend it, when you see your neighbor’s blood in danger; spend and pay out to protect his life. The duty to rescue thus reaches beyond the body to the purse."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מותר להרוג רודף אך לא מחלל שבת?",
         "question": "מתי מתירה התורה, ואף מחייבת, שימוש בכוח כדי לעצור אחר מלחטוא או להרוג?",
         "reading": "על \"הני מילי בנפשו, אבל מיטרח ומיגר אגירי, אימא לא; קא משמע לן\" (עג.) הבן יהוידע שואל היכן רמוז ממון בפסוק \"לא תעמוד על דם רעך\". הוא משיב מדרשת חכמים על \"ואת כל היקום אשר ברגליהם\": זה ממונו של אדם, שמעמידו על רגליו. לכן \"לא תעמוד על דם רעך\" פירושו גם: אל תעמוד על ממונך, בסירוב לפזרו, כשאתה רואה את דם רעך בסכנה; פזר והוצא כדי לשמור על חייו. חובת ההצלה מגיעה אפוא מעבר לגוף, אל הכיס."
       },
-      "revision": "aabcdd22c95c1cb63aff198ead6589e68e85240e5a8dcc2b95bbd47cfbc6832a",
+      "revision": "682721ea3d7b7194524461477d9fd8e40f8a81f1bb277e57472f6233a255fb3d",
       "sources": [
         {
           "en": "Sanhedrin 73a",
@@ -54337,12 +54416,13 @@
         "question": "When must a person give up his life rather than transgress, and why?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 74. The nearest comment before it is on 73a, where he reads “do not stand by your neighbor’s blood” as also “do not stand on your money”: wealth is what makes a person stand on his feet, and one must spend it to save a life. The nearest comment after it is on 75a, on the man sick with desire, of whom the Sages ruled that the woman may not even speak with him from behind a fence: Ben Yehoyada explains what he would gain even unseen, and why Rav Pappa’s reason of family blemish differs from Rav Aḥa’s. Between these stands our daf, which marks the boundary of the value of life: for most commandments life comes first, but for three sins, and in certain times and places, a person must give his life rather than transgress."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אסור להרוג רודף שאפשר לעצרו בפציעה?",
         "question": "מתי חייב אדם למסור את נפשו ולא לעבור, ומדוע?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין ע״ד. הפירוש הקרוב שלפניו הוא על עג., שם הוא קורא את \"לא תעמוד על דם רעך\" גם כ\"לא תעמוד על ממונך\": הממון הוא שמעמיד את האדם על רגליו, וחייבים להוציאו להצלת נפש. הפירוש הקרוב שאחריו הוא על עה., על מי שהעלה לבו טינא, שעליו פסקו חכמים שלא תספר עמו אפילו מאחורי הגדר: הבן יהוידע מסביר מה הנאה יש לו אף בלי לראותה, ומדוע טעמו של רב פפא, פגם משפחה, שונה מטעמו של רב אחא. ביניהם עומד דפנו, המסמן את גבול ערך החיים: ברוב המצוות החיים קודמים, אך בשלוש עבירות, ובזמנים ובמקומות מסוימים, אדם חייב למסור את נפשו ולא לעבור."
       },
-      "revision": "a153d407c2f6c6e26f0c944775dc772808bc9df51bd75676511728bca0e38e49",
+      "revision": "f49e567766139737320740c0041eccdc5a847e635490e41c4ea1c6f042718fd5",
       "sources": [
         {
           "en": "Sanhedrin 74a",
@@ -54362,12 +54442,13 @@
         "question": "Why may a life not be saved by permitting a breach of modesty, and how does the Torah extend the law of “a woman and her daughter”?",
         "reading": "On the man whose desire endangered his life, of whom the Sages ruled “let him die” rather than allow even conversation “from behind a fence” (75a), Ben Yehoyada explains that even unseen contact would feed the imagination, which is itself the source of desire, and so it too was forbidden. What is the difference between Rav Pappa’s reason, family blemish, and Rav Aḥa’s, that Jewish women not be wanton? Where the man is himself a relative, his death from this longing would bring added shame to the family, so Rav Pappa might permit while Rav Aḥa would not; or where the woman was already suspected, so no added blemish would arise; forgiveness by the family is no solution, for it cannot bind its minors. On “since the Temple was destroyed, the pleasure of permitted relations was taken and given to transgressors,” he insists this does not mean Heaven took and gave it; rather, all desire draws from the husk of the evil inclination, which was weakened while the incense and the priestly garments existed, and since the destruction has grown strong, weakening permitted desire and strengthening forbidden desire; “stolen waters are sweet” proves only that forbidden pleasure is felt more."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע סירבו החכמים אפילו לשיחה מאחורי הגדר?",
         "question": "מדוע אין מצילין נפש על ידי היתר פריצות, וכיצד מרחיבה התורה את דין \"אשה ובתה\"?",
         "reading": "על האיש שתאוותו סיכנה את חייו, שעליו פסקו חכמים \"ימות\" ולא תספר עמו אפילו \"מאחורי הגדר\" (עה.), הבן יהוידע מסביר שאפילו מגע שאינו נראה מזין את הדמיון, שהוא עצמו מקור התאווה, ולכן גם הוא נאסר. מה ההבדל בין טעמו של רב פפא, פגם משפחה, לבין טעמו של רב אחא, שלא יהיו בנות ישראל פרוצות? היכן שהחושק עצמו קרוב משפחה, מותו מחשק זה היה מוסיף פגם למשפחה, ולכן רב פפא אולי היה מתיר ורב אחא לא; או היכן שכבר יצא קול על האשה, שאין פגם נוסף; מחילת המשפחה אינה פתרון, שהרי אינה יכולה לחייב את קטניה. על \"מיום שחרב בית המקדש ניטלה טעם ביאה וניתנה לעוברי עבירה\" הוא מדגיש שאין הכוונה שבשמים נטלו ונתנו; אלא כל התאווה נמשכת מקליפת היצר הרע, שנחלשה בזמן שהיו קטורת ובגדי כהונה, ומאז החורבן התחזקה, והחלישה את תאוות ההיתר והגבירה את תאוות האיסור; \"מים גנובים ימתקו\" מוכיח רק שבאיסור ההנאה מורגשת יותר."
       },
-      "revision": "8354b1cef0e334c6a506973fa665835cf2ed09d0b47056443578f2856b3b2e44",
+      "revision": "4ffdd4d84ad23a896a369dcf40e2855663043c4138f47789c56b7bbbdf842bb8",
       "sources": [
         {
           "en": "Sanhedrin 75a",
@@ -54387,12 +54468,13 @@
         "question": "How do the laws of marriage protect the dignity of daughters, and what makes a killing murder?",
         "reading": "Ben Yehoyada comments on 76b. On “who is a poor, wicked, cunning man? One who delays the marriage of his grown daughter,” he asks where the cunning lies: either he pretends that she must first grow wiser in running a home to please a husband, or he casts false aspersions on those who would marry her without a dowry, all to keep her labor for himself. On “one who returns a lost item to a gentile,” of whom it says “HaShem will not forgive him,” he notes the Yerushalmi’s accounts that Shimon ben Shataḥ, the elder Sages and Rabbi Shmuel returned found valuables to gentiles. He reconciles them: the Gemara here speaks of a return that costs great effort and time, such as chasing a strayed ox or salvaging property, which would be a gift of one’s strength and hours; where a pearl, a purse of coins or a jewel was simply found and handed back, there is no such loss, and returning it sanctifies the Name."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה עושה את השהיית נישואי הבת ל\"ערמה\"?",
         "question": "כיצד מגינים דיני הנישואין על כבוד הבנות, ומה עושה הריגה לרציחה?",
         "reading": "הבן יהוידע מפרש על עו:. על \"איזהו עני רשע ערום? זה המשהה בתו בוגרת\" הוא שואל היכן הערמה: או שהוא מעמיד פנים שהיא צריכה קודם להתלמד בעסקי הבית כדי שתמצא חן בעיני בעלה, או שהוא מוציא דופי בשקר על הרוצים לישאנה בחנם, והכל כדי ליהנות ממלאכתה. על \"והמחזיר אבידה לעכו״ם\", שעליו נאמר \"לא יאבה ה׳ סלוח לו\", הוא מביא מן הירושלמי ששמעון בן שטח, רבותינו הזקנים ורבי שמואל החזירו מציאות לנכרים. הוא מיישב: כאן מדובר בהשבה הכרוכה בטורח ובאיבוד זמן רב, כגון שור נדח או הצלת ממון, שהיא מתנת חנם מכוח גופו ומשעותיו; אבל מרגלית, צרור דינרים או תכשיט שנמצאו והוחזרו, אין בהם הפסד כזה, והשבתם היא קידוש השם."
       },
-      "revision": "249f4571c78c9f3d16b206a2cd57b977b4603a21fc3a482f299a2ab62973ed12",
+      "revision": "7c56255c94e2ab5c83c812091f871affc3e3b3acc4bad9b7cc3ae7fe57b86629",
       "sources": [
         {
           "en": "Sanhedrin 76a",
@@ -54412,12 +54494,13 @@
         "question": "Where does the court draw the line between killing and merely causing a death?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 77. The nearest comment before it is on 76b, where he distinguishes a return of lost property that costs great effort and time, a “gift” of one’s strength, from the simple return of a found jewel, which sanctifies the Name. The nearest comment after it, on 81a, reads “he did not eat on the mountains” as “he did not live on his ancestors' merit,” linking humility to good deeds. Both turn on responsibility measured precisely: what a person actually gives, and what he himself has earned. Our daf applies that precision to death: a person is executed only for what his own act directly brought about."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע פטור מי שכפת אחר לפני ארי?",
         "question": "היכן מותח בית הדין את הגבול בין הריגה לבין גרימת מוות?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין ע״ז. הפירוש הקרוב שלפניו הוא על עו:, שם הוא מבחין בין השבת אבידה הכרוכה בטורח ובאיבוד זמן רב, \"מתנה\" מכוח גופו, לבין השבה פשוטה של תכשיט שנמצא, שהיא קידוש השם. הפירוש הקרוב שאחריו, על פא., קורא את \"אל ההרים לא אכל\" כ\"שלא אכל בזכות אבותיו\", וקושר ענווה למעשים טובים. שניהם סובבים סביב אחריות הנמדדת בדיוק: מה אדם נותן באמת, ומה הוא עצמו הרוויח. דפנו מחיל את הדיוק הזה על המוות: אדם נהרג רק על מה שמעשהו שלו הביא ישירות."
       },
-      "revision": "9f8ae93e207c398bb144d99a5de46cbff9460e5e4d0aa74ceedfda403e80178a",
+      "revision": "4db6e27162f0b9697857ec8d10210bc7004561b7305166ffe8b6adaaca5a6993",
       "sources": [
         {
           "en": "Sanhedrin 77a",
@@ -54437,12 +54520,13 @@
         "question": "How does the court determine who caused a death when many contributed or the victim was already dying?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 78. The nearest comment before it is on 76b, where he distinguishes the effortful return of lost property, a gift of strength and time, from the simple return of a found jewel, which sanctifies the Name. The nearest comment after it is on 81a, on “he did not eat on the mountains”: he did not rely on his fathers' merit, a humility that guards a person’s good deeds from pride. Our daf continues the precise measure of responsibility begun on the previous daf: who among several strikers killed, whether one who kills a man already doomed is a murderer, and how the court waits and assesses before it judges."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע כל העשרה פטורים לדעת רבנן?",
         "question": "כיצד קובע בית הדין מי גרם למוות כשרבים תרמו לו או כשהנרצח כבר היה נוטה למות?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין ע״ח. הפירוש הקרוב שלפניו הוא על עו:, שם הוא מבחין בין השבת אבידה בטורח, מתנה של כוח וזמן, לבין השבת תכשיט שנמצא, שהיא קידוש השם. הפירוש הקרוב שאחריו הוא על פא., על \"אל ההרים לא אכל\": שלא סמך על זכות אבותיו, ענווה השומרת על מעשיו הטובים של אדם מגאווה. דפנו ממשיך את המדידה המדויקת של האחריות שהחלה בדף הקודם: מי מבין כמה מכים הרג, האם ההורג אדם שכבר נטה למות הוא רוצח, וכיצד בית הדין ממתין ואומד לפני שהוא דן."
       },
-      "revision": "a2c3f9cd9251b4ec9067a2825f34d242f45f1952347ae3a911cf13ef00a62596",
+      "revision": "b2b7d20e0b1c09391366fc84a0014d75373cf0dd50f52c3ae95b8f8792f2ac5f",
       "sources": [
         {
           "en": "Sanhedrin 78a",
@@ -54462,12 +54546,13 @@
         "question": "Does a killer who meant to kill someone else deserve death, and what does a court do when it cannot identify the guilty?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 79. The nearest comment before it is on 76b, distinguishing the burdensome return of a lost item, which gives away one’s strength and time, from the simple return of a found jewel, which sanctifies the Name. The nearest comment after it is on 81a, on “he did not eat on the mountains”: a person who does not lean on his ancestors' merit protects his good deeds from pride. Our daf, like these, insists on exact accounting: a person is judged for what he intended and did to this particular victim, and where the court cannot know who did what, it does not guess at the cost of a life."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מצריך רבי שמעון כוונה כלפי הנפגע המסוים?",
         "question": "האם רוצח שנתכוון להרוג אדם אחר חייב מיתה, ומה עושה בית הדין כשאינו יכול לזהות את האשם?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין ע״ט. הפירוש הקרוב שלפניו הוא על עו:, המבחין בין השבת אבידה בטורח, הנותנת כוח וזמן, לבין השבת תכשיט שנמצא, שהיא קידוש השם. הפירוש הקרוב שאחריו הוא על פא., על \"אל ההרים לא אכל\": מי שאינו נשען על זכות אבותיו שומר את מעשיו הטובים מגאווה. דפנו, כמותם, מקפיד על חשבון מדויק: אדם נידון על מה שנתכוון ועשה לנפגע מסוים, והיכן שבית הדין אינו יכול לדעת מי עשה מה, אינו מנחש במחיר חיים."
       },
-      "revision": "2b3d7f80bcf9b7c473f7ab7b4ad9fdea9015b9f26e16ed798d5b5792f567512b",
+      "revision": "4f7dac2ad724fbe726deaa2e0b598cdfcd06b8b2a19cd13a8c264a2cdb1f61b7",
       "sources": [
         {
           "en": "Sanhedrin 79a",
@@ -54513,12 +54598,13 @@
         "question": "How does the court act when it cannot know who is guilty or what is forbidden?",
         "reading": "Ben Yehoyada has no comment on Sanhedrin 80. The nearest comment before it is on 76b, distinguishing the toilsome return of a lost item from the effortless return of a found jewel that sanctifies the Name. The nearest comment after it is on 81a, on the righteous man who “did not eat on the mountains,” who did not live on his ancestors' merit, so his good deeds are guarded by humility. Between them, our daf keeps working out how a court acts under doubt: where it cannot tell who shot, which ox is condemned or what a calf drew from its mother, it does not convict on uncertainty, and it takes care even over the correct wording of a teaching."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אפילו נוכחותו של אבא חלפתא אינה משנה את הדין?",
         "question": "כיצד פועל בית הדין כשאינו יכול לדעת מי אשם או מה אסור?",
         "reading": "לבן יהוידע אין פירוש על סנהדרין פ׳. הפירוש הקרוב שלפניו הוא על עו:, המבחין בין השבת אבידה בטורח לבין השבת תכשיט שנמצא בלי טורח, שהיא קידוש השם. הפירוש הקרוב שאחריו הוא על פא., על הצדיק ש\"אל ההרים לא אכל\", שלא חי מזכות אבותיו, ולכן מעשיו הטובים שמורים בענווה. ביניהם ממשיך דפנו לברר כיצד פועל בית דין בספק: היכן שאינו יכול לדעת מי ירה, איזה שור נגמר דינו או מה ינק העגל מאמו, אינו מחייב מספק, והוא מקפיד אפילו על הנוסח הנכון של שמועה."
       },
-      "revision": "5d4f57e621382a138e54c341ca286257c8be80ce4f6da9ce262cb8e07ba19bcb",
+      "revision": "67f4098a8359f890bc6339c262959593d781d75e6a94478a8acf44582a4e4750",
       "sources": [
         {
           "en": "Sanhedrin 80a",
@@ -54538,12 +54624,13 @@
         "question": "What may the court do when a man deserves death but cannot be executed by law?",
         "reading": "On “'he did not eat on the mountains': he did not eat by his fathers' merit” (81a), Ben Yehoyada links the virtues of Ezekiel’s righteous man into one chain. A person with ten times more Torah and good deeds than others is open to pride; his defense is to believe that his wealth, life and children come by his own merit, not by the stars, so that he fears he may have used up his reward, as Jacob said “I am diminished by all the kindnesses.” So he “did not eat by his fathers' merit,” and therefore “did not walk with an upright stature,” for pride is like idolatry, a taking of what belongs to HaShem alone; therefore he “did not encroach on another’s trade,” which is also taking what is not his. Why is encroaching on a trade called “defiling his neighbor’s wife”? One who takes a man’s livelihood drives him to work in another town while his wife stays behind, so she cannot immerse and remains in impurity, as if he had defiled her. On 81b, “evil slays the wicked” must refer to the vaulted chamber, for the ordinary deaths are already explicit; the punishment mirrors the crime: he brought his victim into the narrow grave, so he is placed in a narrow chamber."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד יתקן בן את טעות אביו?",
         "question": "מה רשאי בית הדין לעשות כשאדם ראוי למיתה אך אי אפשר להמיתו על פי הדין?",
         "reading": "על \"'אל ההרים לא אכל' — שלא אכל בזכות אבותיו\" (פא.) הבן יהוידע קושר את מידות הצדיק של יחזקאל לשרשרת אחת. אדם שיש בידו תורה ומעשים טובים עשר ידות על אחרים עלול להתגאות; ההגנה שלו היא לחשוב שעושרו, חייו ובניו באים לו בזכותו שלו, ולא מן המזל, וכך יחשוש שמא כלה שכרו, כמו שאמר יעקב \"קטנתי מכל החסדים\". לכן \"שלא אכל בזכות אבותיו\", ולכן \"שלא הלך בקומה זקופה\", שהמתגאה כאילו עובד עבודה זרה, ולוקח מה ששייך להקב״ה לבדו; ולכן \"לא ירד לאומנות חבירו\", שגם היא לקיחת מה שאינו שלו. מדוע נקראת הירידה לאומנות חבירו \"את אשת רעהו לא טימא\"? מי שלוקח פרנסת חבירו גורם לו לעסוק באומנותו בעיר אחרת, ואשתו נשארת, ואינה יכולה לטבול, ונשארת בטומאתה, כאילו הוא טימא אותה. בדף פא: \"תמותת רשע רעה\" חייב לכוון לכיפה, שהרי המיתות הרגילות כבר מפורשות; העונש מכוון כנגד החטא: הוא הכניס את חבירו לקבר הצר, ולכן מכניסים אותו לכיפה צרה."
       },
-      "revision": "66c1923d747522c0e8206511a2c203a3464185cf05bb23ba9a13998351c87388",
+      "revision": "179397314d188e4524ff3560770189b02f596d48c95817643bcd3e56d9283e8a",
       "sources": [
         {
           "en": "Sanhedrin 81a",
@@ -54563,12 +54650,13 @@
         "question": "Why does the Torah leave room for zealots, and why does it hedge that room with such limits?",
         "reading": "On “it was written on Jehoiakim’s skull: this and yet another” (82a), Ben Yehoyada explains why his shame was engraved there: according to 103b he engraved forbidden names on his own body, so his disgrace was engraved on his skull; and it was the skull, gulgolet, because it hints at gilgul, reincarnation, signaling that in the end he would have repair and not be counted among those with no share in the World to Come. Rabbi Ḥiyya bar Avuya reburied it because he thought people had dug it up, and only the second time understood that it rose by Heaven’s will; he wrapped it in silk thinking a king deserved burial in shrouds among the kings. On 82b, “six miracles were done for Pinḥas” match six holy powers in him: sparks of Joseph and of Yitro from birth, the souls of Nadav and Avihu that entered him, the merit of Levi the zealot and of Aaron who turned back wrath. The angels sought to push him away because he waited until the sinner’s strength failed, prolonging the plague; HaShem answered “leave him, a zealot son of a zealot”: Levi too waited until the third day at Shekhem rather than rely on a great miracle, and Aaron in his humility hesitated to approach the altar, so Pinḥas chose the smaller miracle."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אין בית הדין מורה לקנאי לפעול?",
         "question": "מדוע משאירה התורה מקום לקנאין, ומדוע היא מגבילה מקום זה בגבולות כה רבים?",
         "reading": "על \"כתוב על גולגלתו של יהויקים: זאת ועוד אחרת\" (פב.) הבן יהוידע מסביר מדוע נחקק בזיונו שם: לפי קג: חקק שמות אסורים על גופו, ולכן נחקק בזיונו על גולגלתו; ודווקא על הגולגולת, שהיא לשון \"גלגול\", לרמוז שלבסוף יהיה לו תיקון, ולא יימנה עם אלו שאין להם חלק לעולם הבא. רבי חייא בר אבויה קבר אותה שוב משום שחשב שבני אדם הוציאוה, ורק בפעם השנייה הבין שעלתה ברצון שמים; כרכה בשיראין מתוך מחשבה שמלך ראוי להיקבר בתכריכין בקברות מלכים. בדף פב:, \"ששה נסים נעשו לו לפנחס\" כנגד ששה כוחות קדושה שהיו בו: ניצוצות של יוסף ושל יתרו מלידתו, נשמות נדב ואביהוא שנכנסו בו, זכות לוי הקנאי וזכות אהרן משיב החמה. מלאכי השרת ביקשו לדחפו משום שהמתין עד שתש כוחו של החוטא, והאריך את המגפה; הקב״ה השיב \"הניחו לו, קנאי בן קנאי\": גם לוי המתין עד היום השלישי בשכם ולא סמך על נס גדול, ואהרן בענוותו היה בוש לגשת אל המזבח; לכן בחר פנחס בנס הקטן."
       },
-      "revision": "97c53e896a3efd4f272e58d80b5911fbcb52587f4f755c2192917ac5f5306425",
+      "revision": "5e0fcd1a43f73bbfc207c21c1856aedbc9e8d0b0df1ecd00bf50637189a08a7f",
       "sources": [
         {
           "en": "Sanhedrin 82a",
