@@ -22,7 +22,6 @@
     "cycle-14-keritot-4": "2026-12-12",
     "cycle-14-keritot-5": "2026-12-12",
     "cycle-14-keritot-6": "2026-12-12",
-    "cycle-14-temurah-19": "2026-12-12",
     "cycle-14-temurah-20": "2026-12-12",
     "cycle-14-temurah-21": "2026-12-12",
     "cycle-14-temurah-22": "2026-12-12",
@@ -421,67 +420,12 @@
     "cycle-15-bava-metzia-97": "2026-12-10",
     "cycle-15-bava-metzia-98": "2026-12-10",
     "cycle-15-bava-metzia-99": "2026-12-10",
-    "cycle-15-berakhot-2": "2026-12-04",
     "cycle-15-berakhot-3": "2026-12-11",
     "cycle-15-berakhot-4": "2026-12-11",
     "cycle-15-berakhot-5": "2026-12-11",
     "cycle-15-berakhot-6": "2026-12-11",
     "cycle-15-berakhot-7": "2026-12-11",
     "cycle-15-berakhot-8": "2026-12-11",
-    "cycle-15-gittin-2": "2026-12-04",
-    "cycle-15-gittin-90": "2026-12-05",
-    "cycle-15-kiddushin-2": "2026-12-05",
-    "cycle-15-kiddushin-31": "2026-12-06",
-    "cycle-15-kiddushin-32": "2026-12-06",
-    "cycle-15-kiddushin-33": "2026-12-06",
-    "cycle-15-kiddushin-34": "2026-12-06",
-    "cycle-15-kiddushin-35": "2026-12-06",
-    "cycle-15-kiddushin-36": "2026-12-06",
-    "cycle-15-kiddushin-37": "2026-12-06",
-    "cycle-15-kiddushin-38": "2026-12-06",
-    "cycle-15-kiddushin-39": "2026-12-06",
-    "cycle-15-kiddushin-40": "2026-12-06",
-    "cycle-15-kiddushin-41": "2026-12-06",
-    "cycle-15-kiddushin-42": "2026-12-06",
-    "cycle-15-kiddushin-43": "2026-12-06",
-    "cycle-15-kiddushin-44": "2026-12-06",
-    "cycle-15-kiddushin-45": "2026-12-06",
-    "cycle-15-kiddushin-46": "2026-12-06",
-    "cycle-15-kiddushin-47": "2026-12-06",
-    "cycle-15-kiddushin-48": "2026-12-06",
-    "cycle-15-kiddushin-49": "2026-12-06",
-    "cycle-15-kiddushin-50": "2026-12-06",
-    "cycle-15-kiddushin-51": "2026-12-06",
-    "cycle-15-kiddushin-52": "2026-12-06",
-    "cycle-15-kiddushin-53": "2026-12-06",
-    "cycle-15-kiddushin-54": "2026-12-06",
-    "cycle-15-kiddushin-55": "2026-12-06",
-    "cycle-15-kiddushin-56": "2026-12-06",
-    "cycle-15-kiddushin-57": "2026-12-06",
-    "cycle-15-kiddushin-58": "2026-12-06",
-    "cycle-15-kiddushin-59": "2026-12-06",
-    "cycle-15-kiddushin-60": "2026-12-06",
-    "cycle-15-kiddushin-61": "2026-12-06",
-    "cycle-15-kiddushin-62": "2026-12-06",
-    "cycle-15-kiddushin-63": "2026-12-06",
-    "cycle-15-kiddushin-64": "2026-12-06",
-    "cycle-15-kiddushin-65": "2026-12-06",
-    "cycle-15-kiddushin-66": "2026-12-06",
-    "cycle-15-kiddushin-67": "2026-12-06",
-    "cycle-15-kiddushin-68": "2026-12-06",
-    "cycle-15-kiddushin-69": "2026-12-06",
-    "cycle-15-kiddushin-70": "2026-12-06",
-    "cycle-15-kiddushin-71": "2026-12-06",
-    "cycle-15-kiddushin-72": "2026-12-06",
-    "cycle-15-kiddushin-73": "2026-12-06",
-    "cycle-15-kiddushin-74": "2026-12-06",
-    "cycle-15-kiddushin-75": "2026-12-06",
-    "cycle-15-kiddushin-76": "2026-12-06",
-    "cycle-15-kiddushin-77": "2026-12-06",
-    "cycle-15-kiddushin-78": "2026-12-06",
-    "cycle-15-kiddushin-79": "2026-12-06",
-    "cycle-15-kiddushin-80": "2026-12-06",
-    "cycle-15-kiddushin-81": "2026-12-06",
     "cycle-15-kiddushin-82": "2026-12-06"
   },
   "sheets": {
@@ -6856,6 +6800,32 @@
         }
       ]
     },
+    "cycle-14-temurah-19": {
+      "en": {
+        "discuss": "Why should offspring follow the surplus?",
+        "question": "Can a female set aside for a male-only offering receive intrinsic sanctity, and what happens to her offspring?",
+        "reading": "Abaye objects: Rabbi Elazar says the offspring of a female set aside for Pesaḥ, after Pesaḥ, is offered as a peace offering, though its mother had no such name. Rava answers that a leftover Pesaḥ is itself a peace offering. Abaye says offspring go where the surplus goes. Rav Ukva bar Ḥama objects from a baraita, and Ravina explains it as one who set aside a pregnant animal, following Rabbi Yoḥanan that a fetus is not its mother’s thigh."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הוולד הולך למקום שהמותר הולך?",
+        "question": "האם נקבה שהופרשה לקרבן של זכר מקבלת קדושת הגוף, ומה דין ולדה?",
+        "reading": "אביי מקשה: רבי אלעזר אומר שוולד נקבה שהופרשה לפסח, אחר הפסח, קרב שלמים, אף שאין שם שלמים על אמו. רבא משיב שמותר הפסח עצמו קרב שלמים. אביי אומר שלמקום שהמותר הולך, הוולד הולך. רב עוקבא בר חמא מקשה מברייתא, ורבינא מעמיד במפריש בהמה מעוברת, כרבי יוחנן שעובר לאו ירך אמו."
+      },
+      "revision": "0c00015e7c3ff41b1835b189c394d9c97e5b3055e16724cb0412c066cc930bec",
+      "sources": [
+        {
+          "en": "Temurah 19a",
+          "he": "תמורה י״ט א",
+          "url": "https://www.sefaria.org/Temurah_19a"
+        },
+        {
+          "en": "Temurah 19b",
+          "he": "תמורה י״ט ב",
+          "url": "https://www.sefaria.org/Temurah_19b"
+        }
+      ]
+    },
     "cycle-14-temurah-2": {
       "en": {
         "discuss": "Why does the exchange take effect if it is forbidden?",
@@ -7575,12 +7545,13 @@
         "question": "What makes an illness dangerous enough to override Shabbat, and how does that standard decide whether one may seek healing from an idolater?",
         "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 28a or 28b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 27a and the next one is on Avodah Zarah 29b. The essence of this daf therefore rests on the Gemara itself."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מגדיר רב מכה שצריכה אומד כדוחה שבת?",
         "question": "מה הופך מחלה למסוכנת דיה כדי לדחות את השבת, וכיצד אמת מידה זו מכריעה אם מותר לבקש רפואה מעובד עבודה זרה?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה כ״ח ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ז ע״א, והבאה היא על עבודה זרה כ״ט ע״ב. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
       },
-      "revision": "dbb19fb85738d97512b1530b7c22a7c9090f1f1eecc0f001a01975975e4c2926",
+      "revision": "c36bb8a55f989a075013fef8519f4b09866e196a031f764bccf26be1830ced35",
       "sources": [
         {
           "en": "Avodah Zarah 28a",
@@ -7600,12 +7571,13 @@
         "question": "Why does the mishnah forbid benefit from certain gentile foods, and why did Rabbi Yehoshua refuse to tell Rabbi Yishmael the reason for the ban on their cheese?",
         "reading": "Ben Yehoyada asks why Rabbi Yehoshua diverted Rabbi Yishmael specifically to the verse “for your love is better than wine.” He explains from the Sages’ reading: the words of the beloved, the rabbinic enactments, are dearer than the wine of Torah, and transgressing them is punished more severely, so that people should not dismiss them as “a person like me decreed this.” Rabbi Yehoshua concealed the reason for the cheese decree to strengthen it, and the verse itself hinted at why."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מראה מגינה על יהודי המסתפר אצל גוי ברשות היחיד?",
         "question": "מדוע אוסרת המשנה הנאה ממאכלי גויים מסוימים, ומדוע סירב רבי יהושע לגלות לרבי ישמעאל את טעם איסור גבינתם?",
         "reading": "בן יהוידע שואל מדוע הסיח רבי יהושע את רבי ישמעאל דווקא לפסוק ״כי טובים דודיך מיין״. הוא מסביר על פי דרשת חז״ל: ערבים עלי דברי דודים, דברי סופרים, יותר מיינה של תורה, והעובר עליהם חמור יותר, כדי שלא יקלו בהם באמרם ״אדם כמוני גזר״. רבי יהושע הסתיר את טעם גזרת הגבינה כדי לחזקה, והפסוק עצמו רמז לטעם ההסתרה."
       },
-      "revision": "0a7f9f42dc682b05c0bf49fcef2c205d818a7fa5f0ba76c0c65485bbf0f6ee90",
+      "revision": "b87747fb218b418436b2d3fc50f09593eed23e4ffa656ab3bac58a25ba85cf84",
       "sources": [
         {
           "en": "Avodah Zarah 29a",
@@ -7651,12 +7623,13 @@
         "question": "Why does the Gemara separate the religious concern of libation from the safety concern of uncovered liquids, and how does changing the wine change each?",
         "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 30a or 30b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 29b and the next one is on Avodah Zarah 35a. The essence of this daf therefore rests on the Gemara itself."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הגמרא מתייחסת לניסוך ולגילוי כחששות נפרדים, וכיצד הם חלים על יין מזוג ומבושל?",
         "question": "מדוע הגמרא מפרידה בין החשש הדתי של ניסוך לבין חשש הבטיחות של גילוי, וכיצד שינוי היין משנה כל אחד מהם?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ל׳ ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ט ע״ב, והבאה היא על עבודה זרה ל״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
       },
-      "revision": "5a3c51c8368c687bf9a7f157e4442f3febe2bc0acb9ca2c6c5afe4b72c9068c1",
+      "revision": "91cc10f46a2902a93ad6d712dcee8f156ce81aecaa4636919f305022665b037c",
       "sources": [
         {
           "en": "Avodah Zarah 30a",
@@ -7676,12 +7649,13 @@
         "question": "How much protection does a seal give wine left in gentile hands, and is the ban on gentile beer about social distance or about safety?",
         "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 31a or 31b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 29b and the next one is on Avodah Zarah 35a. The essence of this daf therefore rests on the Gemara itself."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע יין המופקד אצל גוי אסור בשתייה ומותר בהנאה, ובמה שונה משנת בר קפרא?",
         "question": "כמה הגנה נותן חותם ליין שנשאר בידי גויים, והאם איסור שכר הגויים נוגע להרחקה חברתית או לבטיחות?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ל״א ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ט ע״ב, והבאה היא על עבודה זרה ל״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
       },
-      "revision": "853743cdb136ff31bf2635babb7268faf646f5a72fdefc6069a53f17b2cdddf9",
+      "revision": "f9d9531f9ddd023c51a3484f493b46b3ce3b04ba11b9856b0626ad39c5f34450",
       "sources": [
         {
           "en": "Avodah Zarah 31a",
@@ -7701,12 +7675,13 @@
         "question": "How does the Gemara decide whether an object linked to idolatry remains forbidden when used indirectly, and how does the direction of a journey change what is permitted?",
         "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 32a or 32b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 29b and the next one is on Avodah Zarah 35a. The essence of this daf therefore rests on the Gemara itself."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מתיר רב אשי חומץ של שכר ארמאי מן האוצר?",
         "question": "כיצד מכריעה הגמרא אם חפץ הקשור לעבודה זרה נשאר אסור כשמשתמשים בו בעקיפין, וכיצד כיוון ההליכה משנה את המותר?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ל״ב ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ט ע״ב, והבאה היא על עבודה זרה ל״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
       },
-      "revision": "58bc7eb59a6267ee8b2edb7380f94528759a95232558278f292d54fb8220a372",
+      "revision": "a0d245b9d9c2867225cb08533611b57c55a2e33a8a70e847b1f44c3f64d91824",
       "sources": [
         {
           "en": "Avodah Zarah 32a",
@@ -7726,12 +7701,13 @@
         "question": "How does the Gemara measure what a vessel has absorbed, and what process is enough to purge it of forbidden wine?",
         "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 33a or 33b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 29b and the next one is on Avodah Zarah 35a. The essence of this daf therefore rests on the Gemara itself."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע ישראל החוזר מן היריד אסור, ואילו גוי מותר?",
         "question": "כיצד מודדת הגמרא מה כלי בלע, ואיזה תהליך מספיק כדי לטהרו מיין אסור?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ל״ג ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ט ע״ב, והבאה היא על עבודה זרה ל״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
       },
-      "revision": "189c1518eb8b80c45116493a765bc97e6e4783bab4408cd1b4ffd97e5725fbd2",
+      "revision": "4aec5eb5c65fbb6d57127e6e08b0a7f61dd6bd49230b31bf1357480ed894baf8",
       "sources": [
         {
           "en": "Avodah Zarah 33a",
@@ -7751,12 +7727,13 @@
         "question": "Why can the passage of time or the manner of use permit a vessel or product that was once forbidden, and how does Rabbi Akiva’s humility in Ginzak model this kind of inquiry?",
         "reading": "Ben Yehoyada, the Talmud commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai), records no comment on Avodah Zarah 34a or 34b. His remarks on this tractate are selective and gather around aggadic passages, verses, and textual difficulties; the nearest earlier comment is on Avodah Zarah 29b and the next one is on Avodah Zarah 35a. The essence of this daf therefore rests on the Gemara itself."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אסר מרימר כלים מצופים לפסח והתירם ליין נסך?",
         "question": "מדוע חלוף הזמן או אופן השימוש יכולים להתיר כלי או מוצר שהיה אסור, וכיצד ענוותנותו של רבי עקיבא בגינזק מדגימה בירור מסוג זה?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על עבודה זרה ל״ד ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה, פסוקים וקושיות בלשון; ההערה הקרובה הקודמת היא על עבודה זרה כ״ט ע״ב, והבאה היא על עבודה זרה ל״ה ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה."
       },
-      "revision": "0874574dd40448fb97f196e5beb866add2de528d9e40248ac64ead8e3aed6b65",
+      "revision": "a40281a8684dce8af7eb892a51ed8879faba6def68a69cfa70fcbdec3d7c6825",
       "sources": [
         {
           "en": "Avodah Zarah 34a",
@@ -7776,12 +7753,13 @@
         "question": "Why are the words of the Sages called dearer than the wine of Torah, and what does the history of the bans on cheese, bread, and oil show about rabbinic decrees?",
         "reading": "Ben Yehoyada explains why Torah is called wine: like wine, the older it is, the better. The words of the Sages are called “love,” דודים, like breasts that nurse and sustain the child. Though Torah is like aged wine and the Sages’ words are new by comparison, Israel says the Sages’ words are sweeter to it than the wine of Torah."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע המעמיד נחשב קיים בגבינה אף שכמותו מועטת?",
         "question": "מדוע דברי סופרים נקראים ערבים יותר מיינה של תורה, ומה מראה תולדות האיסורים על גבינה, פת ושמן על גזרות חכמים?",
         "reading": "בן יהוידע מסביר מדוע התורה נקראת יין: כמו יין, כל מה שמתיישן משתבח. דברי סופרים נקראים ״דודים״, כמו דדים המניקים את הולד וזנים אותו. אף שהתורה כיין ישן ודברי סופרים חדשים לעומתה, אומרת כנסת ישראל שדברי סופרים ערבים עליה יותר מיינה של תורה."
       },
-      "revision": "751f48bab4db40a70c34a339719f64a63b666dd3ac7d97682558e69005ade5bd",
+      "revision": "7a7312f3386a9bdd57b7d7a8fa535b05a885feca50665a5cf90a7025c30eecfe",
       "sources": [
         {
           "en": "Avodah Zarah 35a",
@@ -21008,17 +20986,29 @@
       ]
     },
     "cycle-15-berakhot-2": {
+      "ben_yehoyada": {
+        "en": "The Gemara asks why the Mishnah marks the time of evening Shema by the kohanim’s return to eating terumah. Ben Yehoyada adds a second reason for that wording. In the Zohar, the Torah’s call to take terumah alludes to declaring God’s unity twice each day. The morning and evening declarations each contribute forty-nine letters to that reading. Ben Yehoyada draws out what the comparison asks of the person who recites Shema. Just as the kohen must approach terumah in purity, the person declaring God’s unity must attend to the purity of the mouth through which the declaration is made. The Mishnah’s time marker thus also teaches how to approach the mitzvah.",
+        "he": "הגמרא שואלת מדוע תלתה המשנה את זמן קריאת שמע של ערבית בשעה שהכהנים חוזרים לאכול בתרומה. בן יהוידע מוסיף טעם ללשון זו. בזוהר נרמזה בפסוק ״ויקחו לי תרומה״ מצוות ייחוד השם פעמיים ביום. בקריאת שחרית ובקריאת ערבית יש לפי דרשה זו מ״ט אותיות בכל פעם. בן יהוידע מבאר מה מלמד הדמיון על הקורא קריאת שמע. כשם שהכהן ניגש לאכילת התרומה בטהרה, כך המקבל עליו עול מלכות שמים צריך להקפיד על טהרת הפה שבו הוא מייחד את השם. נמצא שקביעת הזמן במשנה מלמדת גם כיצד לגשת אל המצווה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Berachos, Daf 2a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ברכות, דף ב׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Berakhot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L35"
+          }
+        ]
+      },
       "en": {
         "discuss": "Why does the mishnah define the start of evening Shema by the priests’ eating rather than by the stars?",
         "question": "Why does the Talmud open with a question of time, and how does it define a moment that cannot be seen directly?",
         "reading": "The mishnah asks: from when does one recite Shema in the evening? From the time the priests enter to eat their terumah until the end of the first watch, says Rabbi Eliezer; the Sages say until midnight; Rabban Gamliel says until dawn. The beginning is defined not by a clock or a star, but by a ritual moment in the life of the priests. The end is disputed among three positions, each given in a different unit of the night."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מגדירה המשנה את תחילת קריאת שמע של ערבית באכילת הכהנים ולא בכוכבים?",
         "question": "מדוע נפתח התלמוד בשאלה של זמן, וכיצד הוא מגדיר רגע שאי אפשר לראותו ישירות?",
         "reading": "המשנה שואלת: מאימתי קורין את שמע בערבין? משעה שהכהנים נכנסים לאכול בתרומתן עד סוף האשמורה הראשונה, דברי רבי אליעזר; וחכמים אומרים עד חצות; רבן גמליאל אומר עד שיעלה עמוד השחר. ההתחלה מוגדרת לא בשעון ולא בכוכב, אלא ברגע פולחני בחייהם של הכהנים. הסוף שנוי במחלוקת בין שלוש עמדות, כל אחת ביחידה אחרת של הלילה."
       },
-      "revision": "1832457331fc69874bf3e11fff4c0f2f9158237b62d75ee0a2fbbba95d63bad9",
+      "revision": "3a66295df4a500c48569d5e0249c37f89149eae5d26c9ca78491e335cd9c3a88",
       "sources": [
         {
           "en": "Berakhot 2a",
@@ -30605,12 +30595,13 @@
         "question": "When an agent brings a get from abroad, what does his declaration establish according to Rabbah, and what problem does it solve according to Rava?",
         "reading": "Ben Yehoyada, the commentary of Rabbi Yosef Ḥayyim of Baghdad (the Ben Ish Ḥai) on the Talmud, records no comment on Gittin 2a or 2b. His remarks on this tractate are selective and gather around aggadic passages and textual cruxes; the next one is on Gittin 6a. The essence of this daf therefore rests on the Gemara itself. Ben Yehoyada on Gittin 2a–2b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מלמדת ההרחבה או הצמצום של כל תנא על תכלית הדין?",
         "question": "כששליח מביא גט ממדינת הים, מה מתברר באמירת ״בפני נכתב ובפני נחתם״ לדעת רבה, ואיזה קושי היא פותרת לדעת רבא?",
         "reading": "בן יהוידע, פירושו של רבי יוסף חיים מבגדאד (בעל הבן איש חי) על התלמוד, אינו מביא דברים על גיטין ב׳ ע״א או ע״ב. דבריו על המסכת סלקטיביים ומתרכזים סביב קטעי אגדה וקושיות בנוסח; והבאה היא על גיטין ו׳ ע״א. לכן תמצית הדף הזה נשענת על הגמרא עצמה. Ben Yehoyada on Gittin 2a–2b: no comment in the edition · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897"
       },
-      "revision": "c416123711dfd95652f467234b151751f9ea15373b525e5fb53cd2b83fab5a2d",
+      "revision": "b0f705297d3c5c4aa39caf9ca45ec107857a3c1e3a58f7e721e270826dbae510",
       "sources": [
         {
           "en": "Gittin 2a",
@@ -32632,12 +32623,13 @@
         "question": "How do Beit Shammai, Beit Hillel, and Rabbi Akiva read the same verse to reach different conclusions about a husband's grounds for divorce?",
         "reading": "Ben Yehoyada explains Rabbi Meir’s parable: the fly is the evil inclination for forbidden relations, since a fly settles on sweetness, and “stolen waters are sweet”; its letters, זבוב, hint at “זב בו,” flowing with impurity. The parable uses wine because wine leads to adultery, as the suspected wife is told “much wine causes it,” and one who sees her in her disgrace should abstain from wine. As for Papos ben Yehuda, known from the time of Rabbi Yehoshua ben Peraḥya though here linked to Rabbi Akiva’s era, there were two of that name, or he lived very long."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד בית שמאי, בית הלל ורבי עקיבא קוראים כל אחד את ״ערות דבר״?",
         "question": "כיצד בית שמאי, בית הלל ורבי עקיבא דורשים את אותו פסוק ומגיעים למסקנות שונות בשאלה מאיזה טעם רשאי אדם לגרש את אשתו?",
         "reading": "הבן יהוידע מבאר את משל רבי מאיר: הזבוב הוא יצר הרע של תאוות הניאוף, שהזבוב חונה על המתיקה, ובתאווה זו כתוב ״מים גנובים ימתקו״; ואותיותיו ״זבוב״ רומזות ״זב בו״. המשל נעשה ביין משום שהיין סרסור לעבירת הניאוף, כמו שאומרים לסוטה ״הרבה יין עושה״, והרואה סוטה בקלקולה יזיר עצמו מן היין. ופפוס בן יהודה, הידוע מימי רבי יהושע בן פרחיה, ואילו כאן נקשר לימי רבי עקיבא: אפשר שהיו שניים בשם זה, או שהאריך ימים הרבה."
       },
-      "revision": "24e6c6977b0cf03c755cbffb50900451831cd52df403adb08a02790a3511e75b",
+      "revision": "39763f9d9b4066b285d7b0438ca283693c627aec1accced37dbf4f2be8703528",
       "sources": [
         {
           "en": "Gittin 90a",
@@ -36136,12 +36128,13 @@
         "question": "Why does the opening Mishnah describe a woman as “acquired,” and how does the purchase of Ephron's field help explain that choice of words?",
         "reading": "Ben Yehoyada reads the opening Mishnah as a hint about Torah, which is called a betrothed bride of Israel (\"morasha\" read as \"me'orasa\"). It is \"acquired\" in the same three ways: money, by spending one's means to hire a sharp and God-fearing teacher; a document, by owning precious and corrected books; and intercourse, by pouring one's very strength into toil, since Torah endures only in one who \"kills himself\" over it. He adds that the initials of kesef, shtar, bi'ah spell keves (a male lamb, the side of mercy) and their final letters spell parah (a cow, the side of judgment), with mercy written above judgment."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע חשוב לגמרא אם המשנה אומרת \"נקנית\" או \"מקדש\", ומה כל מילה מגלה על מקור הדין?",
         "question": "מדוע המשנה פותחת בלשון ״האשה נקנית״, וכיצד קניית שדה עפרון מסבירה את בחירת הלשון הזאת?",
         "reading": "בן יהוידע קורא את משנת הפתיחה כרמז לתורה, הקרויה ארוסתו של ישראל (\"מורשה\" — \"מאורסה\"). גם היא נקנית בשלוש הדרכים: בכסף — שיוציא ממונו לשכור רב פקח וירא שמים; בשטר — שיהיו לו ספרים יקרים ומוגהים; ובביאה — שיתיש כוחו ביגיעה, שאין התורה מתקיימת אלא במי שממית עצמו עליה. עוד הוא מוסיף שראשי התיבות של כסף שטר ביאה הם \"כבש\", זכר מסטרא דרחמי, וסופי התיבות הם \"פרה\", נקבה מסטרא דדינא, והחסד כתוב למעלה מן הדין."
       },
-      "revision": "eed408d32f16425d0ffdea8d23c0a20f5e53b0cf03ad47a8a7370d7e989f7b97",
+      "revision": "74c2f87d3c5580d7f29800acd0e142698bf0e6ca6300ed70487d2cd1d8388620",
       "sources": [
         {
           "en": "Kiddushin 2a",
@@ -36473,12 +36466,13 @@
         "question": "Why do the Sages turn to Dama ben Netina's refusal to wake his father to answer the question of how far honoring a parent extends?",
         "reading": "Ben Yehoyada asks why the widow's son asked Rabbi Yehoshua again: he wanted a clear answer from both sages, and to avoid seeming to slight Rabbi Eliezer he added a new question about divorced parents. \"Pour them water and squawk like chickens\" means: serve them equally, and appease each with words, since divorced parents will each resent not being served first. Ulla preached at the Nasi's door to teach the Nasi's house not to make decrees for their own honor, as the nations learned from \"honor your father\" that God's commands are for our good."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הכתוב מקדים אב בכבוד ואם במורא?",
         "question": "מדוע משיבים חכמים על השאלה ״עד היכן כיבוד אב ואם״ דווקא בסיפור על דמא בן נתינה שסירב להעיר את אביו?",
         "reading": "בן יהוידע שואל מדוע שב בן האלמנה ושאל את רבי יהושע: הוא רצה תשובה ברורה משני החכמים, וכדי שלא ייראה כמזלזל ברבי אליעזר הוסיף שאלה חדשה על הורים גרושים. \"הטל להן מים בספל וקעקע להם כתרנגולים\" פירושו: שמש אותם בשווה, ופייס כל אחד בדברים, שהרי הורים גרושים יקפידו כל אחד על שלא הקדים אותו. עולא דרש אפיתחא דבי נשיאה ללמד את בית הנשיא שלא יגזרו גזירות לכבודם, כשם שאומות העולם למדו מ\"כבד את אביך\" שמצוות ה' לטובתנו."
       },
-      "revision": "cbac0ed94beef02a213cb5b213de4581d3fb03c8d8c0ef55151795547dc390e2",
+      "revision": "5dce37eb1f4288ede75a02971eee4fec0c8ba9a96df5b4ba1beb90d5b4a63731",
       "sources": [
         {
           "en": "Kiddushin 31a",
@@ -36498,12 +36492,13 @@
         "question": "If a father asks his son for water just as another mitzvah needs doing, why does Isi ben Yehudah ask whether someone else can perform that mitzvah?",
         "reading": "On Rabban Gamliel serving drinks, Ben Yehoyada asks why Rabbi Eliezer could refuse the cup, given the rule that one does not refuse a greater person and that a host's word should be obeyed. He answers that refusing out of respect for the host's own honor is not the kind of refusal those rules forbid. On Rabbi Tzadok's list, \"He makes the winds blow, raises clouds, brings rain,\" he notes that dew is omitted because it falls unseen at night, while the others are visible to all."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע חשוב אם עלות כיבוד ההורים באה מן האב או מן הבן?",
         "question": "כשאב מבקש מבנו מים ובאותה שעה מזדמנת לבן מצווה אחרת, מדוע איסי בן יהודה בוחן אם אחרים יכולים לקיימה?",
         "reading": "על רבן גמליאל המשקה את החכמים שואל בן יהוידע כיצד יכול היה רבי אליעזר לסרב לכוס, הרי אין מסרבין לגדול וכל מה שיאמר לך בעל הבית עשה. הוא משיב שסירוב מתוך כבודו של המארח אינו הסירוב שכללים אלה אוסרים. על רשימת רבי צדוק, \"משיב רוחות ומעלה נשיאים ומוריד מטר\", הוא מעיר שהטל לא נזכר משום שהוא יורד בלילה ואינו ניכר, ואילו האחרים נראים לעיני הכל."
       },
-      "revision": "3951c0f873bbd3b2e3dfc57e67519530af4abfcc9057f5b90060690b867cd5e6",
+      "revision": "e41ac467d911337360f8e9e6668eeda24436b1e03d3f2b07e95905b2e29eff91",
       "sources": [
         {
           "en": "Kiddushin 32a",
@@ -36523,12 +36518,13 @@
         "question": "What did Rabbi Yochanan see in the life experience of elderly non-Jews that led him to rise in their presence?",
         "reading": "Ben Yehoyada questions Rashi's explanation of \"you will cause them to stumble in the future\": would the pilgrims stop bringing first fruits merely because no one rose for them? He notes that they knew craftsmen did not rise even for scholars. On Rav Naḥman's \"how many Naḥman bar Abba are in the market,\" he observes that Rav Naḥman's father was named Ya'akov, so \"bar Abba\" is a modest title of importance, as in \"he made me a father to Pharaoh\": the honor shown me is for the Torah, not my lineage."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אומנים אינם רשאים להפסיק ממלאכתם לעמוד מפני חכמים, ובכל זאת עומדים מפני מביאי ביכורים?",
         "question": "מה ראה רבי יוחנן בניסיון חייהם של זקנים נכרים שבגללו היה קם מפניהם?",
         "reading": "בן יהוידע מקשה על פירוש רש\"י ל\"נמצאת מכשילן לעתיד לבוא\": וכי משום שאין קמים מפניהם יחדלו מלהביא ביכורים? והלוא ידעו שאין קמים אפילו מפני תלמיד חכם. על \"כמה נחמן בר אבא איכא בשוקא\" הוא מעיר ששם אביו של רב נחמן היה יעקב, ו\"בר אבא\" הוא לשון חשיבות צנועה, כמו \"וישימני לאב לפרעה\": הכבוד שעושים לי הוא בשביל התורה ולא בשביל ייחוסי."
       },
-      "revision": "2f253ae95d05ed9202383c8779da5add47384259c6b9c19e1f1f089d5d5c709e",
+      "revision": "e5a272c8a52df5eac806e2c2904ac8f83515a37791fac7c2768c7c1abae98eea",
       "sources": [
         {
           "en": "Kiddushin 33a",
@@ -36548,12 +36544,13 @@
         "question": "Why are matzah and Hakhel, both obligatory for women, insufficient to establish that women must observe every time-bound positive commandment?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 34. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 34a nor 34b is among them in the Senlake edition. The nearest comments are on Kiddushin 33 and Kiddushin 36."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה משמעות כלל רבי יוחנן \"אין למדין מן הכללות\" לקריאת כללי המשנה?",
         "question": "מדוע חיוב הנשים במצה ובהקהל אינו מספיק כדי ללמד שהן חייבות בכל מצוות עשה שהזמן גרמן?",
         "reading": "לבן יהוידע אין פירוש על קידושין ל״ד. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ל״ג ועל קידושין ל״ו."
       },
-      "revision": "ecf0223b6ce43f96156b10ce2365af51de5f524c9cf417d2dfab33d266c4d26c",
+      "revision": "c61d1206ece1e26caff46405c7eb5404ec4a8e4fb913a8f6748401fe38e67925",
       "sources": [
         {
           "en": "Kiddushin 34a",
@@ -36573,12 +36570,13 @@
         "question": "How does the Torah link the prohibition on rounding the hair at the temples to the prohibition on destroying the beard, and what does that imply for women?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 35. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 35a nor 35b is among them in the Senlake edition. The nearest comments are on Kiddushin 33 and Kiddushin 36."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד דרשת פפונאי, המקישה את כל התורה לתפילין, מכריעה את חיובי הנשים בשני סוגי מצוות העשה?",
         "question": "כיצד קושרת התורה את איסור הקפת פאת הראש לאיסור השחתת הזקן, ומה נלמד מן הקשר הזה לעניין נשים?",
         "reading": "לבן יהוידע אין פירוש על קידושין ל״ה. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ל״ג ועל קידושין ל״ו."
       },
-      "revision": "a880f4418510be7bef75edc6b12319e8991cff933acfb0596d36994a6919e266",
+      "revision": "ddd0def0229e7ce0f67f9a4600b2cdc64b8f0692dbcc1e044cec69dd3193b787",
       "sources": [
         {
           "en": "Kiddushin 35a",
@@ -36598,12 +36596,13 @@
         "question": "Do Israel retain the name “children of God” even when they sin, and why does Rabbi Meir need several verses to answer Rabbi Yehudah?",
         "reading": "Ben Yehoyada asks where Rabbi Yehuda finds the condition \"when you act like sons\": the verse says \"banim atem,\" \"sons you are,\" not \"atem banim,\" and he reads it as \"sons, when you are attached to the Lord your God.\" He cites the Rashba that here the halakha follows Rabbi Meir, against the usual rule, because the verses support him, and reads \"incline your ear to My sayings (la-amarai)\" as a hint to \"le-Meir\": do not despair of mercy. That is why Rabbi Meir was buried standing, since his view gives Israel a standing that does not fall even when they fail."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע כיוון הגזרה השווה חשוב במחלוקת אביי ורבא על איסי?",
         "question": "האם ישראל נקראים בנים למקום גם כשהם חוטאים, ומדוע רבי מאיר מביא כמה פסוקים כדי להשיב לרבי יהודה?",
         "reading": "בן יהוידע שואל מנין לרבי יהודה התנאי \"בזמן שאתם נוהגים מנהג בנים\": הכתוב אומר \"בנים אתם\" ולא \"אתם בנים\", והוא קורא \"בנים — כאשר אתם לה' אלהיכם\", דבקים בו. הוא מביא את הרשב\"א שכאן הלכה כרבי מאיר, שלא כרגיל, משום שהפסוקים מדויקים כמותו, ודורש \"לאמרי הט אזנך\" — באותיות \"למאיר\": אל תתייאש מן הרחמים. לכן נקבר רבי מאיר מעומד, שבסברתו נעשתה עמידה לישראל שאינם נופלים אף כשאינם עושים רצון המקום."
       },
-      "revision": "a363adac4a2ed726a6b8248ee191d81dc06858c718149585c23c56ce8e8d42c6",
+      "revision": "6292f60b73c091f731337751d6fe26353381694be7d2bdbca558abf4a788aeb6",
       "sources": [
         {
           "en": "Kiddushin 36a",
@@ -36623,12 +36622,13 @@
         "question": "What makes a mitzvah an obligation of the land or an obligation of the person, and how does that distinction determine whether it applies outside Eretz Yisrael?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 37. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 37a nor 37b is among them in the Senlake edition. The nearest comments are on Kiddushin 36 and Kiddushin 38."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רב יהודה מגדיר מחדש \"תלויה בארץ\" כחובת קרקע ולא לפי הופעת המילה \"ביאה\"?",
         "question": "מה קובע אם מצווה היא חובת קרקע או חובת הגוף, וכיצד הבחנה זו קובעת אם היא נוהגת גם בחוץ לארץ?",
         "reading": "לבן יהוידע אין פירוש על קידושין ל״ז. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ל״ו ועל קידושין ל״ח."
       },
-      "revision": "95f147fe6547732f526e114d7dea3119c23ac5e096b368f9af79a60e8cc5ea59",
+      "revision": "629d79dbeb34ccdbf55d5036d5afa3697e2f929a9f19fe7fb24a91c2a4a09ec1",
       "sources": [
         {
           "en": "Kiddushin 37a",
@@ -36648,12 +36648,13 @@
         "question": "Did Israel wait to eat the land's grain because the omer had not yet been offered, or because they still had manna to eat?",
         "reading": "Ben Yehoyada asks why God gave the cakes Israel took from Egypt the taste of manna. Bread made by human hands with a heavenly taste served as an intermediate between plain bread and the manna, a spiritual food, so that they could bear the manna's power. Alternatively, it hinted that He meant to give them manna anyway, and their complaints were needless."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד הביטויים \"ארץ נושבת\" ו\"קצה ארץ כנען\" נעשים שני רגעים שונים בסיפור המן?",
         "question": "האם ישראל המתינו מלאכול מתבואת הארץ מפני שעדיין לא הוקרב העומר, או מפני שעדיין היה בידם מן לאכול?",
         "reading": "בן יהוידע שואל מדוע הטעים הקב\"ה את העוגות שהוציאו ממצרים בטעם מן. לחם מעשה ידי אדם בטעם רוחני היה ממוצע בין לחם גשמי פשוט לבין המן הרוחני, כדי שיוכלו לסבול את כוחו של המן. או שרמז להם שגם בלי צעקתם ותלונתם היה מוריד להם לחם מן השמים."
       },
-      "revision": "55d871592ebbf5fca859a645a679ffbea823db76b0b9ad2ed20e574575d5d846",
+      "revision": "973d8324e69cb39cf9877a40297161e10d043fc954240eb8d6c59419ac9d4bd7",
       "sources": [
         {
           "en": "Kiddushin 38a",
@@ -36673,12 +36674,13 @@
         "question": "How does Rabbi Yaakov understand the Torah's promise of long life in light of the son who died after obeying his father and sending away the mother bird?",
         "reading": "On the boy who honored his father and sent away the mother bird, then fell and died, Ben Yehoyada cites the Iyun Ya'akov: the story combines two mitzvot to show that the second, at least, was done for its own sake, since he already had a promised reward for the first; yet he died, so there is no reward in this world. The repeated \"and where\" reflects the view that the \"vav\" may divide, so even one of the two rewards is missing. The world \"entirely good\" and \"entirely long\" refers to life after the resurrection, distinct from the soul's reward."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבי יוחנן קילל את האומרים שאין ערלה בחוצה לארץ, ובכל זאת התיר שם ספק ערלה?",
         "question": "כיצד מפרש רבי יעקב את הבטחת התורה לאריכות ימים לנוכח מותו של הבן שקיים גם את מצוות אביו וגם את מצוות שילוח הקן?",
         "reading": "על הנער שכיבד את אביו ושילח את האם, ונפל ומת, מביא בן יהוידע את עיון יעקב: המעשה מצרף שתי מצוות כדי להראות שלפחות השנייה נעשתה לשמה, שהרי כבר היה לו שכר מובטח על הראשונה; ובכל זאת מת, ומכאן שאין שכר בעולם הזה. \"והיכן\" הכפול משקף את השיטה שוי\"ו לחלק, כך שאפילו אחד משני השכרים חסר. ו\"עולם שכולו טוב\" ו\"עולם שכולו ארוך\" הם החיים לאחר תחיית המתים, לבד משכר הנשמות בעולם הבא."
       },
-      "revision": "7266c37b6252b90ec92ec49220dd0b74bac0df5e5b5d8c5ade57c05da4322363",
+      "revision": "9f0ece10e39857a46bc26c771ac37ccd77ae4f3fbdda0b194c5b1f03b1534914",
       "sources": [
         {
           "en": "Kiddushin 39a",
@@ -36724,12 +36726,13 @@
         "question": "Why does Rabbi Elazar son of Rabbi Shimon ask a person weighing a single deed to consider the balance of the whole world's merits as well as his own?",
         "reading": "When Rabbi Ḥanina says \"two Caesar-bearers guarded me all night,\" Ben Yehoyada reads it as a humble hint at the two angels who always accompany the righteous. A miracle is done for one who escapes forbidden intercourse measure for measure: he overrode the nature of desire implanted in man, so nature is changed for him, and every change of nature is called a miracle."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד מעשי רבי צדוק ורב כהנא ממחישים את \"גברי כח עשי דברו\"?",
         "question": "מדוע רבי אלעזר ברבי שמעון מבקש מאדם השוקל מעשה אחד לראות לנגד עיניו גם את כף הזכויות של העולם כולו?",
         "reading": "על דברי רבי חנינא \"שני נושאי קיסר שמרוני כל הלילה\" אומר בן יהוידע שזו רמיזה בענווה לשני המלאכים המלווים את הצדיק תמיד. ונס נעשה למי שניצל מדבר ערוה מידה כנגד מידה: הוא כפה את טבע התאווה הטבוע באדם, ולכן משנים לו את הטבע, וכל שינוי טבע נקרא נס."
       },
-      "revision": "f4247f756a11beacacf7ea1ce391f2dd18aa2a65f790d11b45d5258200a396ba",
+      "revision": "0bb17c660685fc565b957653bb6a08f5852c3f45382e8435391989d09e554eaf",
       "sources": [
         {
           "en": "Kiddushin 40a",
@@ -36749,12 +36752,13 @@
         "question": "If kiddushin can be performed through an agent, why does the Mishnah mention the option of acting in person first?",
         "reading": "Bar Kappara's \"nothing came into his hand but his anger\" is precise, Ben Yehoyada explains: a person's traits are marked in the lines of the hand, and each night the soul seals the day's deeds \"by the hand of every man.\" One who is insulted and stays silent takes the merits of the one who shames him, but only if he does not seethe inside; one who silently rages gains nothing from the insult but the sin of his anger, since anger is likened to idolatry, which is sinful even in the heart alone."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מצוה בו יותר מבשלוחו, וכיצד רב ספרא ורבא ממחישים זאת?",
         "question": "אם אפשר לקדש ולהתקדש על ידי שליח, מדוע המשנה מקדימה להזכיר שהאיש והאישה יכולים לפעול בעצמם?",
         "reading": "\"לא עלתה בידו אלא רגזנותו\" מדויק, מבאר בן יהוידע: מידות האדם רשומות בשרטוטי כף היד, ובכל לילה הנשמה חותמת על מעשי היום \"ביד כל אדם יחתום\". הנעלב ושותק נוטל את זכויות המחרף, אבל רק אם אינו מתמלא רוגז בלבו; הרוגז בלבו ושותק אין בידו מן הזכויות אלא עוון רגזנותו, שהכעס כעבודה זרה, שעוונה אף בלב בלבד."
       },
-      "revision": "9be2a3d168b0026931378ac25d236fb827c78c740f7fb6c847883559a0070aff",
+      "revision": "968848fad02a141febd0b232a76426887fb6f98a73fdd251e9b57880074c199e",
       "sources": [
         {
           "en": "Kiddushin 41a",
@@ -36774,12 +36778,13 @@
         "question": "Why does the principle that an agent acts on behalf of the sender usually cease to apply when the instruction is to commit a transgression?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 42. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 42a nor 42b is among them in the Senlake edition. The nearest comments are on Kiddushin 41 and Kiddushin 49."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד לומד רבי יונתן שליחות בקדשים כאשר הוא דורש את ״כל קהל עדת ישראל״ לדבר אחר?",
         "question": "מדוע הכלל ״שלוחו של אדם כמותו״ אינו חל בדרך כלל כאשר השליח נצטווה לעבור עבירה?",
         "reading": "לבן יהוידע אין פירוש על קידושין מ״ב. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין מ״א ועל קידושין מ״ט."
       },
-      "revision": "5445ed1b7d0293bc21c559ba0ec05cf194ff0e4d7d88e8b1afd1ddd708474f07",
+      "revision": "5905e3ba3d9346ada1f3030a653b27257788c368737383ef66cb49bf6482d7c1",
       "sources": [
         {
           "en": "Kiddushin 42a",
@@ -36799,12 +36804,13 @@
         "question": "Can the two men sent to carry out a betrothal also serve as its witnesses, and why might their very status as agents count against them?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 43. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 43a nor 43b is among them in the Senlake edition. The nearest comments are on Kiddushin 41 and Kiddushin 49."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד קובעת הגמרא שאין שליח לדבר עבירה בכל התורה?",
         "question": "האם שניים שנשלחו לקדש אישה יכולים לשמש גם כעדי הקידושין, ומדוע עצם היותם שליחים עשוי למנוע זאת?",
         "reading": "לבן יהוידע אין פירוש על קידושין מ״ג. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין מ״א ועל קידושין מ״ט."
       },
-      "revision": "d6c10d8dc00beb89a918b38f00210cf53c728bad9857cea0344e39655ab05383",
+      "revision": "7cc895c6f60bb17a3cc5af64fbf8f27db28dd2b3093d728878e1c6e410fe5cc2",
       "sources": [
         {
           "en": "Kiddushin 43a",
@@ -36824,12 +36830,13 @@
         "question": "If a betrothed na'arah can receive her own get while her father is alive, can she also appoint an agent to receive it for her?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 44. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 44a nor 44b is among them in the Senlake edition. The nearest comments are on Kiddushin 41 and Kiddushin 49."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד ההבחנה של רבי יוחנן בין מדעתה לבעל כורחה מסבירה מי מקבל קידושין וגירושין?",
         "question": "אם נערה מאורסה יכולה לקבל את גיטה בעצמה בחיי אביה, האם היא יכולה גם למנות שליח שיקבל אותו בשבילה?",
         "reading": "לבן יהוידע אין פירוש על קידושין מ״ד. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין מ״א ועל קידושין מ״ט."
       },
-      "revision": "5e7576254f4761fcd0df84527f9ad56de709516434e024ef56c50130a08c0a2c",
+      "revision": "1b016f6ce6dc84e1853597874fadbffe22c91cd67488689b2682953ef819918b",
       "sources": [
         {
           "en": "Kiddushin 44a",
@@ -36849,12 +36856,13 @@
         "question": "When two fathers share a cup of wine and one proposes his son as the other's son-in-law, what evidence is there that the absent son authorized the kiddushin?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 45. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 45a nor 45b is among them in the Senlake edition. The nearest comments are on Kiddushin 41 and Kiddushin 49."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד תשובת רב עמרם בקידושי יעוד מסלקת את קושיית רב המנונא?",
         "question": "כששני אבות שותים יחד ואחד נותן כוס לחברו כדי לקדש את בתו לבנו, מה יכול להוכיח שהבן שאינו שם הסמיך את אביו לקדש עבורו?",
         "reading": "לבן יהוידע אין פירוש על קידושין מ״ה. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין מ״א ועל קידושין מ״ט."
       },
-      "revision": "27dbec768f7b6ab1cfc4c72b24246e39dd149eb50606d674cb1833f8cead90ad",
+      "revision": "8c51a304039551fac2a305a391e8a24e4b4584e0e55507c07f5448fd0f8fb576",
       "sources": [
         {
           "en": "Kiddushin 45a",
@@ -36874,12 +36882,13 @@
         "question": "If a man gives a woman several dates for kiddushin, how does his wording determine whether their values can be added together to make a perutah?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 46. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 46a nor 46b is among them in the Senlake edition. The nearest comments are on Kiddushin 41 and Kiddushin 49."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רב אסי מתרץ את ״אם מאן ימאן אביה״, ומה מוסיפים רב נחמן בר יצחק ואביי?",
         "question": "כשאדם נותן לאישה כמה תמרים לשם קידושין, כיצד קובעת לשונו אם שוויים מצטרף לפרוטה?",
         "reading": "לבן יהוידע אין פירוש על קידושין מ״ו. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין מ״א ועל קידושין מ״ט."
       },
-      "revision": "3e3178fbd8f2cb27c0af89b995fbdb889bfe4960b92721dfeb4137b067fa3fcf",
+      "revision": "dbffc75a17968eb9bb7b480370e6ccb0b9e4b1134350b786b87f2e13af7c0d55",
       "sources": [
         {
           "en": "Kiddushin 46a",
@@ -36899,12 +36908,13 @@
         "question": "Why does Rav distinguish between betrothing a woman with money she owes him and betrothing her with money he left in her safekeeping?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 47. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 47a nor 47b is among them in the Senlake edition. The nearest comments are on Kiddushin 41 and Kiddushin 49."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע ״באלו״ עושה אותה מקודשת אף אם אכלה, ולא כן ״בזו ובזו״?",
         "question": "מדוע רב מבחין בין קידושין בכסף שהאישה חייבת לו מחמת הלוואה לבין קידושין בכסף שהפקיד אצלה?",
         "reading": "לבן יהוידע אין פירוש על קידושין מ״ז. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין מ״א ועל קידושין מ״ט."
       },
-      "revision": "43e0e2bbdc3cbeaaa6cb2322bdfe8a4d6f6d0b916a96c49dfb7fe1fe1807fb3d",
+      "revision": "ba6de16a58165065a0b7c7082d918268d2f179582587c303206276e9037f5267",
       "sources": [
         {
           "en": "Kiddushin 47a",
@@ -36924,12 +36934,13 @@
         "question": "If a woman asks a craftsman to make jewelry for her as kiddushin, why does it matter whether his wages accrue as he works or only when he finishes?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 48. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 48a nor 48b is among them in the Senlake edition. The nearest comments are on Kiddushin 41 and Kiddushin 49."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד ההסברים השונים למחלוקת בקידושי שטר משאירים את פסק רב במלוה על כנו?",
         "question": "כשאישה מבקשת מאומן שיעשה לה תכשיטים ובשכרו תתקדש לו, מדוע חשוב אם חיוב השכר מצטבר במהלך המלאכה או חל רק בסופה?",
         "reading": "לבן יהוידע אין פירוש על קידושין מ״ח. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין מ״א ועל קידושין מ״ט."
       },
-      "revision": "35e0f39b3d877af6d47d9d743850cc20e27e7954a5d6328d8b268f57b633559a",
+      "revision": "3a77ba6eeedb8ec646846f3c4e497b5147b274602ec6721a0e60e79a0d3e0cb3",
       "sources": [
         {
           "en": "Kiddushin 48a",
@@ -36949,12 +36960,13 @@
         "question": "If a man known for wrongdoing betroths a woman “on condition that I am righteous,” why does the Gemara take seriously a thought of repentance that nobody else can see?",
         "reading": "On Rabbi Yehuda's statement that one who translates a verse literally is a liar and one who adds is a blasphemer, Ben Yehoyada writes that, were he not afraid, he would reverse the reading: the literal translator blasphemes and the one who adds is a liar; but he notes that he has no manuscripts or early printings of Kiddushin to check."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שיטת רבי שמעון חלה בשבח ממון ולא בשבח יוחסין?",
         "question": "כשאדם הידוע כרשע מקדש אישה ״על מנת שאני צדיק״, מדוע הגמרא חוששת להרהור תשובה שאיש מלבדו אינו יכול לראות?",
         "reading": "על דברי רבי יהודה ״המתרגם פסוק כצורתו הרי זה בדאי והמוסיף עליו הרי זה מחרף ומגדף״ כותב בן יהוידע שלולא שהיה מתיירא היה גורס להפך: המתרגם כצורתו מחרף ומגדף, והמוסיף בדאי; אך הוא מציין שאין בידו כתבי יד או דפוסים ישנים של מסכת קידושין לבדוק."
       },
-      "revision": "3363f865c59e702c4716f516ee207e56247cd600d4a45e171aba5ffe7bd0ac39",
+      "revision": "62a4d5b3e802f13f862cfe2330f2353db1a0b7cabf6da410699a8c49d316a9f8",
       "sources": [
         {
           "en": "Kiddushin 49a",
@@ -37000,12 +37012,13 @@
         "question": "How can an agent tell whether the place his sender named is a condition of the betrothal or simply a clue to where the woman can be found?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 50. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 50a nor 50b is among them in the Senlake edition. The nearest comments are on Kiddushin 49 and Kiddushin 52."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע כל מקור מוצע ל״דברים שבלב אינם דברים״ נדחה עד מקרה המעילה?",
         "question": "כיצד מבחין השליח בין ציון מקום המגביל את שליחותו לקדש לבין ציון מקום שרק מסייע לו למצוא את האישה?",
         "reading": "לבן יהוידע אין פירוש על קידושין נ׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין מ״ט ועל קידושין נ״ב."
       },
-      "revision": "bd62f305e721e270c6c7bd51eb61e772c64d41d48d76f7a2d8ac8ea6752a01c4",
+      "revision": "d7d87ca3a42e22afa39e3ea46de24374c8c01ceae9dc82e9ce175b68f9199fdd",
       "sources": [
         {
           "en": "Kiddushin 50a",
@@ -37025,12 +37038,13 @@
         "question": "If a man betroths one of two sisters without identifying which one, why do Abaye and Rava disagree about whether kiddushin take effect at all?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 51. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 51a nor 51b is among them in the Senlake edition. The nearest comments are on Kiddushin 49 and Kiddushin 52."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד מעשר, מעשר בהמה ותודה נמלטים כל אחד מכלל רבה?",
         "question": "אם אדם מקדש אחת משתי אחיות בלי לפרש איזו מהן, מדוע נחלקו אביי ורבא אם הקידושין חלים בכלל?",
         "reading": "לבן יהוידע אין פירוש על קידושין נ״א. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין מ״ט ועל קידושין נ״ב."
       },
-      "revision": "26d893d9f258180fcc35e7d2a8f27b5f48bd573fb91573749552860f60457706",
+      "revision": "736086927fbfc285e226ed44e0a4eb1f76bb624d2eb7f40e162178a7812ba1ff",
       "sources": [
         {
           "en": "Kiddushin 51a",
@@ -37050,12 +37064,13 @@
         "question": "Why did Rava reject kiddushin performed with a handful of onions from a crop the sharecropper and landowner were to divide, and how might taking a full bundle have changed the sharecropper's claim?",
         "reading": "Rabbi Yehuda called Rabbi Meir's students \"kanteranim,\" Ben Yehoyada suggests, as a play on letters: Torah scholars are called the \"sheath\" (nartek) of Torah, and \"kanteranim\" reverses those letters. Sages sometimes argue the opposite of the truth to sharpen their listeners (lefake'aḥ), but these students came, he said, not to sharpen but to defeat (lekape'aḥ)."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע ברייתא דטביומי מפריכה את רבא, ומה מציין ״יע״ל קג״ם״?",
         "question": "מדוע דחה רבא את קידושי האריס שקידש בקומץ בצלים מן היבול המשותף, ואיזו טענה הייתה עומדת לאריס אילו לקח אגודה שלמה?",
         "reading": "רבי יהודה קרא לתלמידי רבי מאיר ״קנתרנים״, מציע בן יהוידע, כמשחק אותיות: תלמידי חכמים נקראים ״נרתק״ של התורה, ו״קנתרנים״ הוא ״נרתקים״ בהיפוך אותיות. דרך החכמים לומר לפעמים הפך האמת כדי לפקח את השומעים ולחדדם, אבל אלו באו, אמר, לא לפקח אלא לקפח."
       },
-      "revision": "71fefc937b32f47d4c4323237ed53edae5b532b9a5f1ce0f92b85b7bd39ff108",
+      "revision": "761d6077acf9badadce6a4283731fd8656fb4f26ae2690314353d6a67eb824bc",
       "sources": [
         {
           "en": "Kiddushin 52a",
@@ -37075,12 +37090,13 @@
         "question": "When a kohen receives a portion of an offering to eat, does that give him the right to use it for kiddushin, and what do the rules against trading portions show?",
         "reading": "Tosafot ask why only this man was called ben Ḥamtzan, if the gluttons all snatched; they answer that he snatched from a glutton like himself, while the others took only from the modest. Ben Yehoyada adds: the modest forgave and would not shame anyone, but the gluttons, robbed by one bolder than they, gave him the name — like the short man who complained that another had cheated him and, told that a short man is full of cunning, replied that the other was shorter still, so that next to him he counts as tall. Ben Yehoyada on Kiddushin 53 · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897 https://www.sefaria.org/Ben_Yehoyada_on_Kiddushin.53a"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד ברייתת החלוקה בקדשים מסייעת לרבי יוחנן נגד רב?",
         "question": "כשכהן מקבל חלק בקרבן לאכילה, האם הוא רשאי לקדש בו אישה, ומה מלמד האיסור על הכהנים להחליף ביניהם את חלקיהם?",
         "reading": "התוספות שואלים מדוע רק זה נקרא ״בן חמצן״, אם כל הגרגרנים חוטפים; ומתרצים שהוא חטף מגרגרן כמותו, והאחרים חטפו רק מן הצנועים. בן יהוידע מוסיף: הצנועים מחלו ולא רצו לגנות איש, אבל הגרגרנים, שנחטף מהם על ידי עז מהם, הם שקראו לו כך — כמו הקצר שקבל לפני השר שאחר רימה אותו, וכשאמרו לו שקצר קומה מלא ערמה, השיב שהאחר קצר ממנו, ולגביו הוא נחשב ארוך. Ben Yehoyada on Kiddushin 53 · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897 https://www.sefaria.org/Ben_Yehoyada_on_Kiddushin.53a"
       },
-      "revision": "728641aac5876217d3126c3461851c89e343ca817c364fbadb6d3deeb1f8dae6",
+      "revision": "2d92723120dade49b6cff5042401045cfdfb6e8668372e86f76abb806b0ee871",
       "sources": [
         {
           "en": "Kiddushin 53a",
@@ -37100,12 +37116,13 @@
         "question": "Why does Rav distinguish a priestly garment still fit for service from one that has worn out when explaining Rabbi Meir's view of unwitting misuse of sacred property?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 54. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 54a nor 54b is among them in the Senlake edition. The nearest comments are on Kiddushin 53 and Kiddushin 59."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע קשה לרב שרבי מאיר מבחין בין מזיד לשוגג בהקדש?",
         "question": "מדוע רב מבחין בין בגד כהונה שעדיין ראוי לעבודה לבין בגד שבלה כשהוא מפרש את שיטת רבי מאיר במעילה בשוגג?",
         "reading": "לבן יהוידע אין פירוש על קידושין נ״ד. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין נ״ג ועל קידושין נ״ט."
       },
-      "revision": "e98654aaa21ecb84825206b0bbb4abb3199c518591a8afc9f0898502048403cc",
+      "revision": "fd28c9ff8da3944f83b6677c7d403b320c6b7291556e711ff4185ec488ec41e6",
       "sources": [
         {
           "en": "Kiddushin 54a",
@@ -37125,12 +37142,13 @@
         "question": "A male animal is found between Jerusalem and Migdal Eder. How can the finder account for the possibility that it was consecrated either as a burnt offering or as a peace offering?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 55. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 55a nor 55b is among them in the Senlake edition. The nearest comments are on Kiddushin 53 and Kiddushin 59."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רבי אושעיא משתמש בבהמה שנמצאה כדי להמחיש את שיטת רבי מאיר בחילול במזיד?",
         "question": "נמצאה בהמה זכר בין ירושלים למגדל עדר. כיצד יכול המוצא לצאת ידי הספק שמא הוקדשה לעולה ושמא לשלמים?",
         "reading": "לבן יהוידע אין פירוש על קידושין נ״ה. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין נ״ג ועל קידושין נ״ט."
       },
-      "revision": "9445c1921fb20586e400efa03249e1e9965109d77f626e6e89c552677f62db4c",
+      "revision": "33ee905b6b1104b8aa22884abd4f8373b0d9ef4a51889825b2849f8bed3bdb89",
       "sources": [
         {
           "en": "Kiddushin 55a",
@@ -37150,12 +37168,13 @@
         "question": "Why does the Gemara need a separate basis for forbidding benefit from an ox sentenced to stoning if its meat is already forbidden to eat?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 56. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 56a nor 56b is among them in the Senlake edition. The nearest comments are on Kiddushin 53 and Kiddushin 59."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רבי אלעזר מיישב את פסק רבי יהודה שבמזיד קידש במעשר?",
         "question": "מדוע הגמרא זקוקה למקור נוסף לאיסור הנאה משור הנסקל, אם בשרו כבר אסור באכילה?",
         "reading": "לבן יהוידע אין פירוש על קידושין נ״ו. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין נ״ג ועל קידושין נ״ט."
       },
-      "revision": "716701d2b4775b6bf3adf55c4d229358c170bdccf9b8837611f97932ef715f74",
+      "revision": "7cc6fa3067d5a90153911aa7fd7acae10af8e0d4c5ee4956b4788f5f4789d4c0",
       "sources": [
         {
           "en": "Kiddushin 56a",
@@ -37175,12 +37194,13 @@
         "question": "Why does Rava reason that the live bird released after a metzora's purification must be permitted to whoever later catches it?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 57. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 57a nor 57b is among them in the Senlake edition. The nearest comments are on Kiddushin 53 and Kiddushin 59."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מלמד מעשה שמעון העמסוני על שיטת דרשת ״את״?",
         "question": "מדוע רבא מסיק שהציפור החיה המשולחת בטהרת המצורע מוכרחה להיות מותרת למי שיצוד אותה אחר כך?",
         "reading": "לבן יהוידע אין פירוש על קידושין נ״ז. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין נ״ג ועל קידושין נ״ט."
       },
-      "revision": "47698d3ecc2e5ee9691f8269cc209d7f23a7f38e13b34434c4996c7228c80318",
+      "revision": "6f3090e7bb95cfb88422f29ad796583b5f88ceccacd53810ee99d80181c1ef6e",
       "sources": [
         {
           "en": "Kiddushin 57a",
@@ -37200,12 +37220,13 @@
         "question": "How does Abaye distinguish payment for bringing the ashes and drawing water for purification from payment for sprinkling the water or mixing in the ashes?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 58. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 58a nor 58b is among them in the Senlake edition. The nearest comments are on Kiddushin 53 and Kiddushin 59."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רבה מיישב את הסתירה בשיטת רבי שמעון בחולין שנשחטו בעזרה?",
         "question": "כיצד מבחין אביי בין שכר הבאת האפר ומילוי המים לצורך טהרה לבין שכר ההזאה וקידוש המים באפר?",
         "reading": "לבן יהוידע אין פירוש על קידושין נ״ח. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין נ״ג ועל קידושין נ״ט."
       },
-      "revision": "357b217ee21014d9f1660e8ac71691f2ed768d67907ca7ceb5905be267ecf6e6",
+      "revision": "d8b4ccd1c6be92a991a2a6c6ec196861a55218f235b557adb1f9962aaefb1b25",
       "sources": [
         {
           "en": "Kiddushin 58a",
@@ -37225,12 +37246,13 @@
         "question": "What does the example of a poor man reaching for a cake teach Rabbi Abba about buying a field that Rav Giddel was already trying to buy?",
         "reading": "How could Rav Giddel, Rabbi Zeira and Rav Yitzḥak Nappaḥa suspect a great man like Rabbi Abba of knowingly taking what another was negotiating for? Ben Yehoyada explains that Rav Giddel had not yet agreed on a price with the seller, and the seller himself offered the field to Rabbi Abba — both cases where, according to the authorities he cites, the rule of the \"poor man and the cake\" does not apply. They complained only because a man of his stature should be stricter for appearance's sake, and Rav Yitzḥak first asked the law and then why he had not been stringent."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע המשנה אומרת כאן ״לחבירו״ ובמשנה הקודמת ״לשלוחו״?",
         "question": "מה מלמד המשל על עני המהפך בחררה את רבי אבא בעניין השדה שקנה בשעה שרב גידל כבר עסק בקנייתו?",
         "reading": "כיצד חשדו רב גידל, רבי זירא ורב יצחק נפחא באדם גדול כרבי אבא שקנה ביודעין מה שאחר מהפך בו? בן יהוידע מבאר שרב גידל עדיין לא פסק דמים עם המוכר, והמוכר עצמו הציע את הקרקע לרבי אבא — שני מקרים שלפי הפוסקים שהוא מביא אין בהם דין ״עני המהפך בחררה״. הם קבלו רק משום שאדם חשוב ראוי להחמיר על עצמו מפני מראית העין, ולכן שאל רב יצחק תחילה את הדין ואחר כך מדוע לא החמיר."
       },
-      "revision": "7a9ae796757a97b6453b17a26377f09f1f778beeee63bac90654c22f40c3dd87",
+      "revision": "eb446efb1ee2012ec6a108887222fc377f3be605d90a012e21950135bf4f7247",
       "sources": [
         {
           "en": "Kiddushin 59a",
@@ -37276,12 +37298,13 @@
         "question": "If a woman accepts kiddushin on condition that she receive two hundred zuz, can she accept another man's kiddushin before the first man pays?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 60. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 60a nor 60b is among them in the Senlake edition. The nearest comments are on Kiddushin 59 and Kiddushin 61."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אביי פוסק שלפי רב צריכה גט רק מן הראשון ומן האחרון?",
         "question": "אישה קיבלה קידושין בתנאי שייתן לה המקדש מאתיים זוז. האם קידושין שקיבלה מאדם אחר לפני התשלום יכולים לחול?",
         "reading": "לבן יהוידע אין פירוש על קידושין ס׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין נ״ט ועל קידושין ס״א."
       },
-      "revision": "72c176e1c6c1ca67e8c1bf8645fac29b318dbc231998ebb8d4f79b38c167a7e5",
+      "revision": "119993e7e2fa852aeb2ab798f7a30144e085a50a35e46a8e4a1b0492f0fb6662",
       "sources": [
         {
           "en": "Kiddushin 60a",
@@ -37301,12 +37324,13 @@
         "question": "Why does Rabbi Meir learn from Moshe's agreement with Gad and Reuven that a condition must state what happens both if it is fulfilled and if it is not?",
         "reading": "Why did Rabbi Meir not cite the earlier verses \"if you do well\" or \"if you walk in My statutes\"? Ben Yehoyada answers that these are God's words, and a word of good from God, even conditional, is not retracted; so the doubling there could be explained as needed to reverse that promise. He cited Gad and Reuben, words of Moses after the giving of the Torah, and not Eliezer's \"then you shall be free of my oath,\" which preceded Sinai and might reflect only the customs of Noah's descendants."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נקעים וסלעים בני עשרה טפחים אינם נמדדים עם השדה, וכיצד שונים הקדש ומכר?",
         "question": "מדוע לומד רבי מאיר מתנאו של משה עם בני גד ובני ראובן שצריך לפרש גם מה יקרה אם יתקיים התנאי וגם מה יקרה אם לא יתקיים?",
         "reading": "מדוע לא הביא רבי מאיר את הפסוקים הקודמים ״אם תיטיב״ או ״אם בחקתי תלכו״? בן יהוידע משיב שאלו דברי ה׳, וכל דיבור לטובה היוצא מפי הקב״ה, אפילו על תנאי, אינו חוזר; ולכן אפשר לבאר שם את הכפילות כדרושה לבטל את ההבטחה. הוא הביא את בני גד ובני ראובן, דברי משה לאחר מתן תורה, ולא ״אז תנקה מאלתי״ של אליעזר, שקדם לסיני ואפשר שהוא רק ממנהגי בני נח."
       },
-      "revision": "e6638d1a1f02ac39f7f32a9e4bffced693a95bb56a050191a7336a3c469fc648",
+      "revision": "6d28ec1b53766f1a8f0fe5aa2a5ecd5831cfe9c7b6197ee7f983b182476e7430",
       "sources": [
         {
           "en": "Kiddushin 61a",
@@ -37326,12 +37350,13 @@
         "question": "Why can a person's power to detach produce matter for a future designation of terumah, while a prospective convert cannot effect kiddushin now to take effect after conversion?",
         "reading": "Rava explains \"the sword\" as coarse salt, hard barley bread and onions. Ben Yehoyada gives reasons: the Sages said salt needs cooking like ox meat, so coarse salt is hard on the stomach — one should eat finely ground salt; and barley bread is fit only when fresh. He adds that the letters of ḥerev (8+200+2) with the doubled vowel segol (30) equal 1,240, the value of the three foods with the kollel. Ben Yehoyada on Kiddushin 62 · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897 https://www.sefaria.org/Ben_Yehoyada_on_Kiddushin.62a"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד פסוקי הסוטה וההזאה מתיישבים לפי רבי מאיר ורבי חנינא בן גמליאל?",
         "question": "מדוע היכולת לתלוש פירות יכולה להועיל להפרשת תרומה שתחול לאחר התלישה, ואילו מי שעתיד להתגייר אינו יכול לקדש עכשיו כדי שהקידושין יחולו לאחר גיורו?",
         "reading": "רבא מפרש ״חרב״ כמלח גסה, פת שעורים קשה ובצלים. בן יהוידע נותן טעמים: אמרו חז״ל שמלח צריך בישול כבשר שור, ולכן מלח גסה קשה למעיים — יש לאכול מלח דק כקמח; ופת שעורים ראויה רק סמוך לאפייתה. ומוסיף שאותיות ״חרב״ מלאות עם נקוד הסגול הכפול עולות כמנין שלושת המאכלים עם הכולל. Ben Yehoyada on Kiddushin 62 · Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897 https://www.sefaria.org/Ben_Yehoyada_on_Kiddushin.62a"
       },
-      "revision": "14eb4afb2047ebb2a2c17b27b5c46803da8d9698ccbe38b8f35f4739beada925",
+      "revision": "e1a1b2c586a2a9ef117a85ef09e130ac715d450899fea8344f7f6069256133c3",
       "sources": [
         {
           "en": "Kiddushin 62a",
@@ -37351,12 +37376,13 @@
         "question": "When a man betroths a woman on condition that his father agree, do his words require an explicit yes, silence, or simply the absence of an objection?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 63. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 63a nor 63b is among them in the Senlake edition. The nearest comments are on Kiddushin 62 and Kiddushin 66."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "אילו תנאים סוברים שאדם מקנה דבר שלא בא לעולם, וכיצד מוצא רבי עקיבא מן הרשימה?",
         "question": "כשאדם מקדש אישה ״על מנת שירצה אבא״, האם כוונתו שהאב יאמר הן, שישתוק בשעת שמיעה, או שלא ימחה?",
         "reading": "לבן יהוידע אין פירוש על קידושין ס״ג. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ס״ב ועל קידושין ס״ו."
       },
-      "revision": "ad9c5707c3f0c1a600f013d7f999ea3d77f343e9088623ba6ab97f6d402a8534",
+      "revision": "656d2ad5cae000f03840de5e946f8e2d0e902381e42b796c17b919943d81e559",
       "sources": [
         {
           "en": "Kiddushin 63a",
@@ -37376,12 +37402,13 @@
         "question": "When a father with daughters from two marriages says “I betrothed my eldest daughter,” which daughters could he mean according to Rabbi Meir and Rabbi Yosei?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 64. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 64a nor 64b is among them in the Senlake edition. The nearest comments are on Kiddushin 62 and Kiddushin 66."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע האב נאמן על קידושי בתו הקטנה וגירושיה, אך לא כשהיא גדולה?",
         "question": "כשאב שיש לו בנות משתי נשים אומר ״קידשתי את בתי הגדולה״, לאילו בנות יכול היה להתכוון לדעת רבי מאיר ולדעת רבי יוסי?",
         "reading": "לבן יהוידע אין פירוש על קידושין ס״ד. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ס״ב ועל קידושין ס״ו."
       },
-      "revision": "9fc6d34604ca97ed5efe83530a4c32d56d1ea5d01efd493bffc50559bae46518",
+      "revision": "578bdf5fe1b0a86d9d8ea99e5ece20f4a0206aa0587328341df5994fe7447b27",
       "sources": [
         {
           "en": "Kiddushin 64a",
@@ -37401,12 +37428,13 @@
         "question": "If he says “I betrothed you” and she denies it, why does his statement restrict whom he may marry without imposing a corresponding restriction on her?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 65. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 65a nor 65b is among them in the Senlake edition. The nearest comments are on Kiddushin 62 and Kiddushin 66."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אביי מגביל את מחלוקת רבי מאיר ורבי יוסי לשתי כתי בנות?",
         "question": "כשהוא אומר ״קידשתיך״ והיא מכחישה, מדוע דבריו אוסרים אותו בקרובותיה בלי לאסור אותה בקרוביו?",
         "reading": "לבן יהוידע אין פירוש על קידושין ס״ה. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ס״ב ועל קידושין ס״ו."
       },
-      "revision": "dd14e76117681870f5b55c7417d051ae469076c627cedee4fafff7727a112b9a",
+      "revision": "534cca69e9f5ab67f42eed5ac3084f7c67efb699a30f91c5d358e6de0783d866",
       "sources": [
         {
           "en": "Kiddushin 65a",
@@ -37426,12 +37454,13 @@
         "question": "Why is the Temple service a kohen already performed judged differently when he is discovered to be the son of a divorcée and when he is discovered to have a disqualifying blemish?",
         "reading": "King Yannai's \"great joy\" came from thinking his own strength had won the victory; since it was not for the sake of Heaven, he stumbled into shedding the blood of the righteous, and the golden tables, rather than the wooden tables of the poor, show his pride. Elazar ben Po'ira is named by his father to hint that he opened (pa'ar) his mouth to inform on the Sages; Yehuda ben Gedidya's name hints at the \"cutting off\" that his words caused, and \"the crown of kingship suffices for you\" implies that even Yannai's kingship was rabbinically questionable, since kings should come from families fit to marry priests."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אביי ורבא חלוקים בעד אחד על אשה שזינתה, וכיצד הם קוראים את פסק מר שמואל?",
         "question": "מדוע שונה דינה של עבודה שכבר עשה כהן כשנודע שהוא בן גרושה מדינה כשנודע שהיה בעל מום?",
         "reading": "״שמחה גדולה״ של ינאי באה מכך שחשב שכחו ועוצם ידו עשו לו את החיל הזה; ומשום שלא היתה לשם שמים נכשל בשפיכת דם צדיקים, והשולחנות של זהב, ולא של עץ כשל עניים, מעידים על גאוותו. אלעזר בן פועירא נזכר בשם אביו לרמוז שפער פיו להלשין על החכמים; ושם יהודה בן גדידיה רומז לכריתה שגרמו דבריו, ו״רב לך כתר מלכות״ משמע שגם המלכות שלו היתה מפוקפקת מדרבנן, שאין מעמידין מלך אלא מן המשיאין לכהונה."
       },
-      "revision": "e78fdbae76bad9acd16b990f8938bcc79ae42d3aa457eef6c90a507a8db868d5",
+      "revision": "2b076b02d5c1cf420467a480772c334cf0d895aae4f42f61d6c6049cd665b0f9",
       "sources": [
         {
           "en": "Kiddushin 66a",
@@ -37451,12 +37480,13 @@
         "question": "How does the Gemara use the case of a wife's sister to distinguish a forbidden union in which kiddushin take no effect from one in which they do?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 67. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 67a nor 67b is among them in the Senlake edition. The nearest comments are on Kiddushin 66 and Kiddushin 69."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע גר שנשא ממזרת מקשה על כלל המשנה, וכיצד מתורץ?",
         "question": "כיצד לומדת הגמרא מדין אחות אישה להבחין בין איסור ערווה שבו אין קידושין תופסים לבין איסור שבו הקידושין תופסים?",
         "reading": "לבן יהוידע אין פירוש על קידושין ס״ז. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ס״ו ועל קידושין ס״ט."
       },
-      "revision": "26ed36360d08b33004b029e906d76d4bfa09416756a5dc62678cbb13452b24d3",
+      "revision": "a72711c13c44c1f705b293186c9de22cf84bb783be30a9408b008a5bedc3e3a5",
       "sources": [
         {
           "en": "Kiddushin 67a",
@@ -37476,12 +37506,13 @@
         "question": "How does Rabbi Shimon bar Yochai read the words “for he will turn your son away” to identify which grandchild the Torah calls “your son”?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 68. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 68a nor 68b is among them in the Senlake edition. The nearest comments are on Kiddushin 66 and Kiddushin 69."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע העריות מוקשות לאחות אשה ולא לנדה?",
         "question": "כיצד דורש רבי שמעון בן יוחאי את המילים ״כי יסיר את בנך״ כדי לברר לאיזה נכד קוראת התורה ״בנך״?",
         "reading": "לבן יהוידע אין פירוש על קידושין ס״ח. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ס״ו ועל קידושין ס״ט."
       },
-      "revision": "2d5a50ac73ef0e5faa0b49687cf45cc34c2fab2ac0b03173c6c4891bef42ede4",
+      "revision": "2a3b981155eb601fbdf291c6cb0bc85cd3d15ab56d285465126a9caa717d7f31",
       "sources": [
         {
           "en": "Kiddushin 68a",
@@ -37501,12 +37532,13 @@
         "question": "Why does the Mishnah introduce its ten categories of lineage by saying that they “came up from Babylonia,” and what difference does it make whether Ezra led them up or they came on their own?",
         "reading": "How can the baraita learn both the Temple's height and the Land's from \"you shall arise and go up\"? Ben Yehoyada answers that the doubled wording is expounded: \"arise\" — going from a low place to a high one — teaches that the Land of Israel is higher than other lands, and \"go up\" that the Temple is higher than the Land. The Gemara preferred a different verse for the Land because the context, \"matters of dispute within your gates,\" speaks of those already in the Land."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רבי טרפון מציע לטהר את צאצאי הממזר, ומדוע הכוונה לכתחילה?",
         "question": "מדוע המשנה מציגה את עשרת היוחסין בלשון ״עלו מבבל״, ומה ההבדל בין הדעה שעזרא העלה אותם לבין הדעה שעלו מאליהם?",
         "reading": "כיצד הברייתא לומדת את גובה המקדש ואת גובה הארץ שניהם מ״וקמת ועלית״? בן יהוידע משיב שהלשון הכפולה נדרשת: ״וקמת״ — הליכה ממקום שפל לגבוה — מלמד שארץ ישראל גבוהה מכל הארצות, ו״ועלית״ שהמקדש גבוה מן הארץ. הגמרא העדיפה פסוק אחר לגובה הארץ, משום שההקשר, ״דברי ריבת בשעריך״, עוסק במי שכבר נמצא בארץ."
       },
-      "revision": "f1e5a0a2f69d17607595e0e0067bd6c24b70fa9de129a0bf9d2928aa7f6798aa",
+      "revision": "0ddc0ab6b4d4f9de36f1b91c9ca6f8989a600a827d14b9402811e0a86faae932",
       "sources": [
         {
           "en": "Kiddushin 69a",
@@ -37552,12 +37584,13 @@
         "question": "Why did Rav Yehudah take a man's habit of calling others slaves as a reason to question the man's own claim to distinguished ancestry?",
         "reading": "\"One who marries a woman for money will have unfit children\": Ben Yehoyada notes that the final nun of mamon belongs to the letters mantzepakh, valued 300 (shin-tav), leaving the letters of mum, so mamon becomes \"shat mum\" — \"he set a blemish.\" And \"the new moon,\" thirty days, corresponds to the full spelling of the divine name Yah, which does not shine on such a marriage; his son Rabbi Ya'akov explains it as the standard thirty-day term of a loan."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד השמות תל מלח, תל חרשא וכרוב אדון אמר משמשים ראיה ליוחסין שעלו?",
         "question": "מדוע ראה רב יהודה בהרגלו של אדם לכנות אחרים עבדים עילה לפקפק בטענתו על ייחוסו שלו?",
         "reading": "״הנושא אשה לשם ממון הויין לו בנים שאינם מהוגנים״: בן יהוידע מעיר שנו״ן של ממון היא מאותיות מנצפ״ך שמספרן ש״ת, ונשארות אותיות ״מום״, ונמצא ״ממון״ נהפך ל״שת מום״. ו״חודש״, שלשים יום, כנגד מילוי שם י־ה שאינו מאיר בנישואין כאלה; ובנו רבי יעקב מפרש שזהו זמן סתם מלוה, שלשים יום."
       },
-      "revision": "5e277a722c66048386a6b47b833ed4adfdb2faecd31d2676fb7fbbea7f1cbbce",
+      "revision": "97e6662e434903be0c86e1be4e576942dbde6eef2a7d86a265adcbc40c42e42f",
       "sources": [
         {
           "en": "Kiddushin 70a",
@@ -37577,12 +37610,13 @@
         "question": "When Rav Yehudah hesitates to find a wife for his son because of uncertainty about ancestry, why does Ulla direct his attention to how people behave in a quarrel?",
         "reading": "\"Money purifies mamzerim\": plainly, a mamzer purifies his offspring through a maidservant bought with his money, the purification being attributed to its cause. Ben Yehoyada also cites the Ashkenazi sages: brazenness is a sign of a mamzer, but if the brazen one is rich, the sign is lost, for people say \"the rich man answers boldly\" — so money covers for mamzerim."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הגמרא סוברת שמשפחה שנטמעה נטמעה, וכיצד הדבר משפיע על שתיקת החכמים?",
         "question": "כשרב יהודה מהסס להשיא את בנו מחמת ספק בייחוס, מדוע עולא מפנה את תשומת לבו להתנהגותם של אנשים בשעת מריבה?",
         "reading": "״כסף מטהר ממזרים״: לפי הפשט, ממזר מטהר את זרעו בשפחה שהיא מקנת כספו, והטהרה נתלית במסבב, בכסף. בן יהוידע מביא גם בשם רבני אשכנז: עזות פנים סימן לממזר, אבל אם העז עשיר אבד הסימן, שיאמרו ״ועשיר יענה עזות״ — נמצא שהכסף מחפה על הממזרים."
       },
-      "revision": "f0a6b52ddfaf384b70aba252ac6cba951a02139017614d64d6799ca39fc63a13",
+      "revision": "9ef3a63d9ad7afbd4ccf0b47312954cf48c520ba16a678242034c0284cc8c0c9",
       "sources": [
         {
           "en": "Kiddushin 71a",
@@ -37602,12 +37636,13 @@
         "question": "How do Rabbi Yosei and Rabbi Meir read Yechezkel's promise of purification differently when asking whether the marriage restrictions on mamzerim will endure in the future?",
         "reading": "Rabbi asked Levi to show him the Persians: they resemble the legions of David's house — Ben Yehoyada explains, as the Gemara says of David's troops, that they march one after another in orderly file, not in a disordered mass. The Ḥabbarin resemble destructive angels, which once given power do not distinguish righteous from wicked; and the Ishmaelites, who braid their hair like women, resemble the hairy demons of the outhouse."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד גבולות בבל ליוחסין שונים מגבולותיה לגיטין, לפי רב פפא ורב יוסף?",
         "question": "כיצד קוראים רבי יוסי ורבי מאיר באופן שונה את הבטחת הטהרה שביחזקאל כשהם דנים אם איסורם של ממזרים לבוא בקהל יעמוד גם לעתיד לבוא?",
         "reading": "רבי ביקש מלוי שיראהו את הפרסיים: הם דומים לחיילות של בית דוד — בן יהוידע מבאר, כפי שנאמר על חיילות דוד, שהולכים זה אחר זה בסדר נכון ולא בערבוביה. החברים דומים למלאכי חבלה, שמשניתנה להם רשות אינם מבחינים בין צדיק לרשע; והישמעאלים, הקולעים שערותיהם כנשים, דומים לשעירים של בית הכסא."
       },
-      "revision": "c914b29dd2e504a0cd2d93eacba312acd2864ce7d77d579e2e0945507b928fb2",
+      "revision": "b875789d0e26c096bc4bf663114e5c2358203e05abd1bf5f5bce60745f0b9cf5",
       "sources": [
         {
           "en": "Kiddushin 72a",
@@ -37627,12 +37662,13 @@
         "question": "Why do signs that someone cared for a baby, such as oil on its skin or an amulet around its neck, matter when deciding whether it has the status of an asufi?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 73. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 73a nor 73b is among them in the Senlake edition. The nearest comments are on Kiddushin 72 and Kiddushin 76."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רבי יוסי ורבי יהודה מונים את ה״קהלות״ כדי להכריע אם גר מותר בממזרת?",
         "question": "מדוע סימנים לכך שמישהו טיפל בתינוק, כגון משיחת גופו בשמן או תליית קמיע עליו, משפיעים על ההכרעה אם דינו כאסופי?",
         "reading": "לבן יהוידע אין פירוש על קידושין ע״ג. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ע״ב ועל קידושין ע״ו."
       },
-      "revision": "99c81ed31bc5a13f5bed22c03219fa915a9bcd4ef5df3eeb8e62a99fb82f4fa8",
+      "revision": "111e82e0f8c0f6a4e1336a197ffde31956516f290efba09f26ecc4898ce52152",
       "sources": [
         {
           "en": "Kiddushin 73a",
@@ -37652,12 +37688,13 @@
         "question": "When the identity of a firstborn is in doubt, why does Rav Nachman set different time limits for accepting the word of the midwife, the mother, and the father?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 74. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 74a nor 74b is among them in the Senlake edition. The nearest comments are on Kiddushin 72 and Kiddushin 76."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע המוכר והדיין נאמנים רק בנסיבות מוגבלות?",
         "question": "כשיש ספק מיהו הבכור, מדוע רב נחמן מבחין בין משך הזמן שבו נאמנת החיה, הזמן שבו נאמנת האם ונאמנותו של האב?",
         "reading": "לבן יהוידע אין פירוש על קידושין ע״ד. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ע״ב ועל קידושין ע״ו."
       },
-      "revision": "fe7daaac1999c564334fb70948a922ecd1077090a8922662732d4fd17a4578d6",
+      "revision": "352910ad250f1349546adf1c3e0236d8195bf5b32bf5ea472ad6ed56b4582f6f",
       "sources": [
         {
           "en": "Kiddushin 74a",
@@ -37677,12 +37714,13 @@
         "question": "How can uncertainty about a family's priestly lineage affect whether a kohen may marry a widow from that family, and what difference does a double doubt make?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 75. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 75a nor 75b is among them in the Senlake edition. The nearest comments are on Kiddushin 72 and Kiddushin 76."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד התנא קמא, רבי יוסי ורבן שמעון בן גמליאל לומדים כל אחד מכהן גדול באלמנה?",
         "question": "כיצד משפיע ספק חללות במשפחה על השאלה אם כהן רשאי לשאת אלמנה מאותה משפחה, ומה משנה קיומו של ספק ספיקא?",
         "reading": "לבן יהוידע אין פירוש על קידושין ע״ה. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ע״ב ועל קידושין ע״ו."
       },
-      "revision": "77c38e803084b0dbb4215328deec5e4c220b2d7e485722a1987846170425b9b0",
+      "revision": "dbe8b25490b1ed88e4f1db73ddc594c0e67b354f0fefee972ef6dc9498b807db",
       "sources": [
         {
           "en": "Kiddushin 75a",
@@ -37702,12 +37740,13 @@
         "question": "Why may an inquiry into a family's priestly ancestry stop at an ancestor who served at the altar?",
         "reading": "Why did the Gemara first think \"there is no blemish in you\" refers to lineage rather than a physical blemish? Because \"you are all fair\" already covers the body, so \"no blemish\" must add something — the flaw of mamzer status, mamzer being read as \"mum zar,\" a foreign blemish."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "אילו טעמים שונים ניתנים לאיסור החיתון בכותים?",
         "question": "מדוע אפשר להפסיק את בדיקת ייחוסה של משפחת כהונה כשמגיעים לאב קדמון שעבד על גבי המזבח?",
         "reading": "מדוע סברה הגמרא תחילה ש״ומום אין בך״ עוסק ביוחסין ולא במום ממש? משום ש״כולך יפה״ כבר כולל את הגוף, ולכן ״ומום אין בך״ מוסיף דבר — פסול ממזרות, ו״ממזר״ נוטריקון ״מום זר״."
       },
-      "revision": "1f80ecd7aa03f5c3fc6f285bc2aced1969cecf59ef6fbf097f2e4581bc68a830",
+      "revision": "ea942468951b1adbec6236dcf7645472a630053feef43332019c73b399381f6f",
       "sources": [
         {
           "en": "Kiddushin 76a",
@@ -37727,12 +37766,13 @@
         "question": "Why may the daughter of an Israelite man and a chalalah marry a kohen, while the daughter of a chalal and an Israelite woman may not?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 77. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 77a nor 77b is among them in the Senlake edition. The nearest comments are on Kiddushin 76 and Kiddushin 81."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע בת חלל פסולה לעולם, ואילו בת חללה כשרה?",
         "question": "מדוע בתם של ישראל וחללה כשרה להינשא לכהן, ואילו בתם של חלל ובת ישראל פסולה לכהונה?",
         "reading": "לבן יהוידע אין פירוש על קידושין ע״ז. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ע״ו ועל קידושין פ״א."
       },
-      "revision": "eeb122e3f9ec0702407b62cda3b4604228ca323bbf94588894ccb481655c27e9",
+      "revision": "c5cc5aad8393254247e8d1aab02b2db84e523b97d7362ea8dc880d8b0cb084d1",
       "sources": [
         {
           "en": "Kiddushin 77a",
@@ -37752,12 +37792,13 @@
         "question": "Does the Torah's authority for a father to identify his firstborn also make him credible when he declares his son disqualified by lineage?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 78. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 78a nor 78b is among them in the Senlake edition. The nearest comments are on Kiddushin 76 and Kiddushin 81."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד אביי ורבא חלוקים אם קידושין לבדם מחייבים כהן גדול באלמנה?",
         "question": "האם הנאמנות שנתנה התורה לאב להכיר בבנו הבכור מקנה לו גם נאמנות לפסול את בנו לעניין יוחסין?",
         "reading": "לבן יהוידע אין פירוש על קידושין ע״ח. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ע״ו ועל קידושין פ״א."
       },
-      "revision": "926257d34f859859df6b22ac124bdb300de964ca2319cde85f6840fe78a850e2",
+      "revision": "c9bb5cf81d86031701cdc2790fbcfd54713a60d115dcfdc4d24c3f149e3fcdce",
       "sources": [
         {
           "en": "Kiddushin 78a",
@@ -37777,12 +37818,13 @@
         "question": "A father arranged kiddushin for his daughter on the road while she accepted kiddushin in town. Can signs of maturity found later that day establish who had authority that morning?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 79. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 79a nor 79b is among them in the Senlake edition. The nearest comments are on Kiddushin 76 and Kiddushin 81."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נדרשים גם דין האב וגם דין האשה בקידושין מתחרים?",
         "question": "אב קידש את בתו בדרך והיא קידשה את עצמה בעיר. האם סימני בגרות שנמצאו בה בהמשך אותו יום יכולים להכריע בידי מי הייתה הסמכות בבוקר?",
         "reading": "לבן יהוידע אין פירוש על קידושין ע״ט. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ע״ו ועל קידושין פ״א."
       },
-      "revision": "1fa27eb114b5ec35a40d5f292ce03ea4c7190289dcc3d5755626f5449b626d72",
+      "revision": "7c30237b9f39886b5e2b0323c7810eb9710404464f48286000c3bcad4806ecba",
       "sources": [
         {
           "en": "Kiddushin 79a",
@@ -37828,12 +37870,13 @@
         "question": "When children are seen clinging to a woman as their mother, for which purposes may a court rely on that relationship without further proof?",
         "reading": "Ben Yehoyada writes no comment on Kiddushin 80. His commentary on this tractate addresses only selected, mostly aggadic passages, and neither 80a nor 80b is among them in the Senlake edition. The nearest comments are on Kiddushin 76 and Kiddushin 81."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "עד היכן מגיעה חזקת המשפחה, לפי רבי יוחנן וריש לקיש?",
         "question": "כשרואים ילדים כרוכים אחר אישה כאמם, לאילו עניינים רשאי בית דין לסמוך על חזקה זו בלי ראיה נוספת?",
         "reading": "לבן יהוידע אין פירוש על קידושין פ׳. פירושו למסכת זו עוסק רק בקטעים נבחרים, רובם אגדתיים, ובמהדורת סנלייק אין בהם לא עמוד א ולא עמוד ב של דף זה. הפירושים הקרובים ביותר הם על קידושין ע״ו ועל קידושין פ״א."
       },
-      "revision": "eb5364419e0a4c040e46a8726879168216eaa40dc452904bc2e9ccbb636c28cd",
+      "revision": "b55a0bc9c99d0cef9fd69aec352f29ccf81d02d5463b0614ef1bdbb9c4bea438",
       "sources": [
         {
           "en": "Kiddushin 80a",
@@ -37853,12 +37896,13 @@
         "question": "Why does Rav distinguish between a woman traveling with two men on the road and a woman in their company in town when applying the rules of yichud?",
         "reading": "Rabbi Meir and Rabbi Akiva mocked sinners, implying that overcoming the inclination is easy and belittling the righteous and penitents who struggled. Heaven therefore let Satan show them the inclination's force — and as a woman's appearance only, not a real woman, so that even after the miraculous rescue they would not have sinned by gazing at a real woman. Rabbi Akiva's story, though he was the teacher, comes second because he surely told his students what happened to him, as he had mocked before them."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "אילו סידורים מעשיים נותנת הגמרא כדי להימנע מייחוד אסור?",
         "question": "מדוע רב מבחין בדיני ייחוד בין אישה ההולכת בדרך עם שני אנשים לבין אישה הנמצאת בחברתם בעיר?",
         "reading": "רבי מאיר ורבי עקיבא היו מתלוצצים בעוברי עבירה, וכאילו הראו שקל לאדם להתגבר על יצרו, והקטינו את מעלת הצדיקים ובעלי התשובה שנלחמו בו. לכן הניחו משמים לשטן להראות להם את תוקף היצר — ובדמות אשה בלבד ולא באשה ממש, כדי שגם לאחר ההצלה בנס לא ייכשלו בהסתכלות באשה ממש. מעשה רבי עקיבא, אף שהיה הרב, בא שני, משום שבוודאי סיפר לתלמידיו מה שקרה לו, שהרי לפניהם התלוצץ."
       },
-      "revision": "9ea45d29ab93c5e4ebba050fc642a0788da37f36b910fde2a07e6ffc76f1bce6",
+      "revision": "e2441fc9fbdbb90216970076cc8e1d897b87da1994981b3cf596f8c09a3de13a",
       "sources": [
         {
           "en": "Kiddushin 81a",
