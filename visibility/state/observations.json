@@ -156,9 +156,9 @@
     }
   },
   "2026-W52": {
-    "daf_archive_missing": 38,
+    "daf_archive_missing": 37,
     "daf_editions": 2710,
-    "daf_permanent_editions": 2672,
+    "daf_permanent_editions": 2673,
     "daf_recent_archive_gaps": [],
     "daf_with_related_qa": 2166,
     "feed_entries": {
@@ -167,7 +167,7 @@
     },
     "learning_pages": 32,
     "observed_date_has_daf": true,
-    "observed_on": "2026-12-24",
+    "observed_on": "2026-12-25",
     "public_links": {
       "moriah": {
         "en": true,
@@ -178,7 +178,7 @@
         "he": true
       }
     },
-    "sitemap_urls": 5381,
+    "sitemap_urls": 5383,
     "voluntary_reports_week_to_date": {
       "repeat_session_reports": 0,
       "session_reports": 0
