@@ -85,64 +85,6 @@
     "cycle-15-bava-batra-146": "2026-12-12",
     "cycle-15-bava-batra-147": "2026-12-12",
     "cycle-15-bava-batra-148": "2026-12-12",
-    "cycle-15-bava-batra-20": "2026-12-10",
-    "cycle-15-bava-batra-21": "2026-12-10",
-    "cycle-15-bava-batra-22": "2026-12-10",
-    "cycle-15-bava-batra-23": "2026-12-10",
-    "cycle-15-bava-batra-24": "2026-12-10",
-    "cycle-15-bava-batra-25": "2026-12-10",
-    "cycle-15-bava-batra-26": "2026-12-10",
-    "cycle-15-bava-batra-27": "2026-12-10",
-    "cycle-15-bava-batra-28": "2026-12-10",
-    "cycle-15-bava-batra-29": "2026-12-11",
-    "cycle-15-bava-batra-30": "2026-12-11",
-    "cycle-15-bava-batra-31": "2026-12-11",
-    "cycle-15-bava-batra-32": "2026-12-11",
-    "cycle-15-bava-batra-33": "2026-12-11",
-    "cycle-15-bava-batra-34": "2026-12-11",
-    "cycle-15-bava-batra-35": "2026-12-11",
-    "cycle-15-bava-batra-36": "2026-12-11",
-    "cycle-15-bava-batra-37": "2026-12-11",
-    "cycle-15-bava-batra-38": "2026-12-11",
-    "cycle-15-bava-batra-39": "2026-12-11",
-    "cycle-15-bava-batra-40": "2026-12-11",
-    "cycle-15-bava-batra-41": "2026-12-11",
-    "cycle-15-bava-batra-42": "2026-12-11",
-    "cycle-15-bava-batra-43": "2026-12-11",
-    "cycle-15-bava-batra-44": "2026-12-11",
-    "cycle-15-bava-batra-45": "2026-12-11",
-    "cycle-15-bava-batra-46": "2026-12-11",
-    "cycle-15-bava-batra-47": "2026-12-11",
-    "cycle-15-bava-batra-48": "2026-12-11",
-    "cycle-15-bava-batra-49": "2026-12-11",
-    "cycle-15-bava-batra-50": "2026-12-11",
-    "cycle-15-bava-batra-51": "2026-12-11",
-    "cycle-15-bava-batra-52": "2026-12-11",
-    "cycle-15-bava-batra-53": "2026-12-11",
-    "cycle-15-bava-batra-54": "2026-12-11",
-    "cycle-15-bava-batra-55": "2026-12-11",
-    "cycle-15-bava-batra-56": "2026-12-11",
-    "cycle-15-bava-batra-57": "2026-12-11",
-    "cycle-15-bava-batra-58": "2026-12-11",
-    "cycle-15-bava-batra-59": "2026-12-11",
-    "cycle-15-bava-batra-60": "2026-12-11",
-    "cycle-15-bava-batra-61": "2026-12-11",
-    "cycle-15-bava-batra-62": "2026-12-11",
-    "cycle-15-bava-batra-63": "2026-12-11",
-    "cycle-15-bava-batra-64": "2026-12-11",
-    "cycle-15-bava-batra-65": "2026-12-11",
-    "cycle-15-bava-batra-66": "2026-12-11",
-    "cycle-15-bava-batra-67": "2026-12-11",
-    "cycle-15-bava-batra-68": "2026-12-11",
-    "cycle-15-bava-batra-69": "2026-12-11",
-    "cycle-15-bava-batra-70": "2026-12-11",
-    "cycle-15-bava-batra-71": "2026-12-11",
-    "cycle-15-bava-batra-72": "2026-12-11",
-    "cycle-15-bava-batra-73": "2026-12-11",
-    "cycle-15-bava-batra-74": "2026-12-11",
-    "cycle-15-bava-batra-75": "2026-12-11",
-    "cycle-15-bava-batra-76": "2026-12-11",
-    "cycle-15-bava-batra-77": "2026-12-11",
     "cycle-15-bava-batra-78": "2026-12-11",
     "cycle-15-bava-batra-79": "2026-12-11",
     "cycle-15-bava-batra-80": "2026-12-11",
@@ -164,13 +106,7 @@
     "cycle-15-bava-batra-96": "2026-12-12",
     "cycle-15-bava-batra-97": "2026-12-12",
     "cycle-15-bava-batra-98": "2026-12-12",
-    "cycle-15-bava-batra-99": "2026-12-12",
-    "cycle-15-berakhot-3": "2026-12-11",
-    "cycle-15-berakhot-4": "2026-12-11",
-    "cycle-15-berakhot-5": "2026-12-11",
-    "cycle-15-berakhot-6": "2026-12-11",
-    "cycle-15-berakhot-7": "2026-12-11",
-    "cycle-15-berakhot-8": "2026-12-11"
+    "cycle-15-bava-batra-99": "2026-12-12"
   },
   "sheets": {
     "cycle-14-arakhin-10": {
@@ -11010,12 +10946,13 @@
         "question": "When is an object treated as a fixed part of a structure, and when does a lawful activity in one's home become a nuisance a neighbor may stop?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 20. His nearest comments in this tractate are on Daf 17 and Daf 21; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "איזה עיקרון אחד מבאר כל פריט ברשימת הברייתא?",
         "question": "מתי חפץ נחשב חלק קבוע ממבנה, ומתי פעילות כשרה בביתו של אדם הופכת למטרד שהשכן רשאי לעכב?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף כ׳. דבריו הסמוכים במסכת הם בדף י״ז ובדף כ״א; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "c9f00f3ef688846f935748d14144ccd40b283c87e1fa0a7ad40a38440b04835a",
+      "revision": "5d9710eb24bbb1dc6fdc352aa85e49fcd0579d80a94f28e0c153e32350a52653",
       "sources": [
         {
           "en": "Bava Batra 20a",
@@ -11035,12 +10972,13 @@
         "question": "When does the public good of education or a neighbor's livelihood limit what others may do in a shared space?",
         "reading": "Ben Yehoyada explains the earlier ordinance of admitting students \"about\" sixteen or seventeen: a healthy fifteen-year-old who looks sixteen, or a weak sixteen-year-old who looks seventeen, is admitted before three full years have passed since bar mitzvah, since three years establish a ḥazakah, and the body is called a \"house,\" so the evil inclination would gain a hold. The ages six and seven correspond to the five books of the Written Torah and the six orders of the Oral Torah. He asks why the regional schools were thought sufficient if orphans had not gone up to Jerusalem, and answers that in Jerusalem children were admitted young and needed a father to bring them, so the Sages raised the age so youths could travel alone; when older students rebelled, Yehoshua ben Gamla lowered the age and therefore placed teachers in every town. The sandal strap is a wide piece that makes a loud sound without real pain, so that others who hear it are moved to study. Joab's soldiers followed him because they assumed a prophetic ruling for that time."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע כל שלב בתולדות החינוך נכשל, ומה פתרה תקנת יהושע בן גמלא?",
         "question": "מתי טובת הציבור שבחינוך או פרנסתו של שכן מגבילות את מה שאחרים רשאים לעשות במרחב משותף?",
         "reading": "בן יהוידע מבאר את התקנה הקודמת להכניס תלמידים \"כבן\" שש עשרה או שבע עשרה: בריא בן חמש עשרה הנראה כבן שש עשרה, או כחוש בן שש עשרה הנראה כבן שבע עשרה, מוכנס לפני שעברו שלוש שנים שלמות מבר המצווה, שכן שלוש שנים הן חזקה, והגוף נקרא \"בית\", והיצר היה מחזיק בו. הגילים שש ושבע הם כנגד חמשה חומשי תורה שבכתב וששה סדרי תורה שבעל פה. הוא שואל מדוע הסתפקו במלמדים בכל פלך אם יתומים לא עלו לירושלים, ומשיב שבירושלים הכניסו ילדים קטנים שהיו צריכים אב להעלותם, ולכן העלו את הגיל כדי שהנערים יעלו לבדם; וכשהנערים הגדולים בעטו, הוריד יהושע בן גמלא את הגיל ולכן הושיב מלמדים בכל עיר. ערקתא דמסאנא היא חתיכת עור רחבה שמשמיעה קול גדול בלי כאב ממש, כדי שהשומעים יתעוררו ללמוד. אנשיו של יואב הלכו אחריו משום שחשבו שזו הוראת שעה על פי נביא."
       },
-      "revision": "319105f36d66f01b1537e1b9fba4a8ead73b13a54ca831b0c11e42176880966d",
+      "revision": "3e0a5673a37533d135d669d2c0656d060af9630bad016b704c0b7b54eea6e072",
       "sources": [
         {
           "en": "Bava Batra 21a",
@@ -11060,12 +10998,13 @@
         "question": "How should a community balance protection of local livelihood, honor due to scholars, and the right to build on one's own land?",
         "reading": "Ben Yehoyada suggests that Rav Adda's question about an elephant that swallowed a basket concerned purity because Torah raises a person from impurity to purity. Striking Rav Dimi's sandal meant: sell at once, before even removing your sandals, for no market will be reserved for you; or, following Rabbi Ḥayyim Vital, that Rav Dimi's merit lay in escorting guests and the dead, a mitzvah of the feet, not yet in scholarship; or that he \"did not find his feet in the study hall.\" Rav Dimi was, according to the Arizal, a reincarnation of King Hezekiah, completing his years; hence Rav Yosef compared his humiliation to that of the King of Edom. Rabbi Ḥayyim Vital reported that Rava twice sent him greetings to make peace with Rav Dimi, whom Ben Yehoyada explains had two grievances against Rava: he had delegated the test and had not compelled his student to apologize. \"Gnawing bones at Abaye's\" was not contempt but praise of Rava's sharp students, and \"I am greater\" referred to Rava's servant, though listeners took it otherwise."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע תלמיד חכם רשאי לקבוע חנות במקום שאחרים אינם רשאים?",
         "question": "כיצד צריכה קהילה לאזן בין הגנה על פרנסה מקומית, הכבוד הראוי לתלמידי חכמים, והזכות לבנות על קרקע שלו?",
         "reading": "בן יהוידע מציע ששאלת רב אדא על פיל שבלע כפיפה עסקה בטומאה וטהרה מפני שהתורה מעלה את האדם מטומאה לטהרה. הטפיחה על סנדלו של רב דימי פירושה: מכור מיד, אף לפני שתחלוץ סנדלך, כי לא ינקטו לך שוקא; או, על פי רבי חיים ויטאל, שזכותו של רב דימי הייתה בלוויית אורחים ומתים, מצווה שברגליים, ועדיין לא בצורבא מרבנן; או ש\"לא מצא רגליו בבית המדרש\". לפי האר\"י רב דימי היה גלגול חזקיהו המלך, שהשלים את שנותיו; לכן השווה רב יוסף את עלבונו לעלבון מלך אדום. רבי חיים ויטאל סיפר שרבא שלח לו שלום פעמיים כדי להשלים עם רב דימי, ובן יהוידע מבאר שהיו לרב דימי שתי תרעומות על רבא: ששלח אחר לבדקו, ושלא כפה על תלמידו לבקש מחילה. \"מגרריתו גרמי בי אביי\" אינו זלזול אלא שבח לתלמידיו החריפים של רבא, ו\"עדיפנא מיניה\" נאמר על שמעיה דרבא, אף שהשומעים הבינו אחרת."
       },
-      "revision": "84a33ba13c5a4c8b3456b82737c0d8e446f0e7a58bfc2749822e97f23dc67160",
+      "revision": "33d5e9769784ab60a17e634f73894b57ade95c01ed138e48bcc6905db0b40ca8",
       "sources": [
         {
           "en": "Bava Batra 22a",
@@ -11085,12 +11024,13 @@
         "question": "When the source of a found object is uncertain, should we follow the majority of possible sources or the nearest one?",
         "reading": "Ben Yehoyada builds on Rabbi Ḥayyim Vital's report that Rabbi Yirmeya, who constantly asked questions and was expelled for them, asks every question in the heavenly academy, and that his question about a chick with one leg inside fifty cubits had a hidden meaning: the entry of the higher \"mind\" into the lower attribute, which enters first with one \"leg\" and then the other, within the fifty gates of understanding. Ben Yehoyada adds that Rabbi Yirmeya's later answers, for which he was readmitted, that one written witness and one oral witness combine, or that a court of three writes \"we were three\" though one has died, are the solution to his earlier question: the two legs combine and the whole is present from the start. He was expelled because opposing forces stirred the Sages' impatience before the answer was found, and readmitted with honor when the answer broke that opposition."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רגישותו של רב יוסף משנה את הדין במקרה שלו?",
         "question": "כאשר מקורו של חפץ שנמצא אינו ודאי, האם הולכים אחר רוב המקורות האפשריים או אחר הקרוב ביותר?",
         "reading": "בן יהוידע נשען על דברי רבי חיים ויטאל שרבי ירמיה, שהיה שואל תמיד ונענש בגירוש על כך, הוא השואל את כל השאלות במתיבתא דרקיעא, ושלשאלתו על גוזל שרגלו אחת בתוך חמישים אמה היה סוד: כניסת המוחין העליונים למידה התחתונה, שנכנסים תחילה ברגל אחת ואחר כך בשנייה, בתוך חמישים שערי בינה. בן יהוידע מוסיף שתשובותיו המאוחרות של רבי ירמיה, שבזכותן הוכנס חזרה, שעד אחד בכתב ועד אחד בעל פה מצטרפים, או ששלושה שישבו לקיים שטר כותבים \"במותב תלתא הוינא\" אף שאחד מת, הן הפתרון לשאלתו הראשונה: שתי הרגליים מצטרפות והשלם נמצא מן ההתחלה. הוא גורש מפני שכוחות מנגדים עוררו את קוצר רוחם של החכמים לפני שנמצאה התשובה, והוכנס בכבוד כשהתשובה שברה את ההתנגדות."
       },
-      "revision": "04f7ea50dbb0157e56f694c31855b47e7d6a9abcea84f0aeb3a7900aa4a5e07d",
+      "revision": "062eb4446657239b0b054b824a2423fb92802f6964435dc655c65a6269303657",
       "sources": [
         {
           "en": "Bava Batra 23a",
@@ -11110,12 +11050,13 @@
         "question": "When the origin of something is uncertain, how do majority, proximity, and frequency combine, and how does a community weigh its interests against an individual's tree?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 24. His nearest comments in this tractate are on Daf 23 and Daf 25; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד הוספת \"מצוי\" לרוב משנה את כוחה של חזקה?",
         "question": "כאשר מקורו של דבר אינו ודאי, כיצד מתחברים רוב, קרוב ומצוי, וכיצד ציבור שוקל את האינטרס שלו מול אילנו של יחיד?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף כ״ד. דבריו הסמוכים במסכת הם בדף כ״ג ובדף כ״ה; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "b39c3a670a686bba67754d6309d290989da068e4737cc1e9f53c5bb30c580a9c",
+      "revision": "66b162bb1c441408180a8e85644a4a392752546276f434d95c09a822a2cb49e7",
       "sources": [
         {
           "en": "Bava Batra 24a",
@@ -11135,12 +11076,13 @@
         "question": "Where does the Divine Presence rest, and how does that question shape both prayer and the placement of things that offend?",
         "reading": "Ben Yehoyada explains why we thank our fathers for \"the place of prayer\": had a direction not been fixed in Scripture, people who believe the Divine Presence fills the earth would have found a single direction strange, or even heretical, as with the eastward prayer of the heretics. Prayer is built of twenty-two letters, the value of טובה, so we \"acknowledge the good.\" Even those who hold that the Presence is everywhere agree that it is more revealed in the west, as the soul fills the body yet is revealed in the heart. In the language of kabbalah, the order of \"circles\" supports praying in every direction and the order of \"straightness\" supports the west, toward the Holy of Holies, the gate of heaven; the west corresponds to Yesod and Malkhut, the gate through which prayer enters, and the full spelling of the name אדנ־י equals the Aramaic תרעא, gate. The four winds correspond to the four levels of interpretation. \"Whoever wishes to be wise should face south\" hints that in spiritual matters one should see himself as lacking, and in material matters as rich; wisdom brings wealth from others who honor the sage."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מקום השכינה עשוי להשפיע על מיקום הבורסקי?",
         "question": "היכן שורה השכינה, וכיצד שאלה זו מעצבת גם את התפילה וגם את מיקומם של דברים פוגעניים?",
         "reading": "בן יהוידע מבאר מדוע מחזיקים טובה לאבות על ש\"הודיעונו מקום תפילה\": אילו לא נקבע כיוון בכתוב, היה המון העם, המאמין שהשכינה ממלאת את הארץ, רואה כיוון אחד כדבר זר, ואף כמינות, כתפילת המינים למזרח. התפילה בנויה מכ\"ב אותיות, מספר \"טובה\", ולכן \"נחזיק טובה\". גם הסוברים שהשכינה בכל מקום מודים שבמערב היא מתגלה יותר, כשם שהנשמה ממלאה את הגוף ומתגלה בלב. בדרך הקבלה, סדר העיגולים תומך בתפילה לכל צד, וסדר היושר בתפילה למערב, כנגד בית קדשי הקדשים, שער השמים; המערב כנגד יסוד ומלכות, השער שבו התפילה נכנסת, ומילוי השם אדנ־י עולה \"תרעא\", שער. ארבע הרוחות כנגד ארבעת חלקי הפרד\"ס. \"הרוצה שיחכים ידרים\" רומז שבעניינים רוחניים יראה עצמו חסר ובגשמיים עשיר; והחכמה מביאה עושר מאחרים המכבדים את החכם."
       },
-      "revision": "c7fbb250d265ad44fdff302c99e32e50d43946a1450e763bd961e13edd53d2c9",
+      "revision": "653d4f2810fb06ad576e80da1a7d63c295651b7658abf5f0aab8e1d4d994c00a",
       "sources": [
         {
           "en": "Bava Batra 25a",
@@ -11160,12 +11102,13 @@
         "question": "When does damage count as one's own direct act, and how far do one's rights in a tree extend into a neighbor's land?",
         "reading": "Ben Yehoyada asks how Rava bar Rav Ḥanan could say \"if the Master wishes, let him cut them,\" when Rav forbids cutting a palm that yields a kav, and why Rabbi Ḥanina's son is cited. He answers that his palm yielded a kav only in some years. Whether Rav's prohibition applies to such a tree was a doubt; ordinarily a rabbinic doubt is lenient, but Rabbi Ḥanina's story shows danger to life, where even a doubt is treated strictly, so he himself refused. Rav Yosef, however, held clearly that Rav meant only a tree that yields a kav every year, and so Rava bar Rav Ḥanan said: act on your own view and cut it."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבינא מבחין בין ניצוץ למוץ?",
         "question": "מתי נזק נחשב למעשהו הישיר של אדם, ועד כמה זכויותיו באילן מתפשטות לתוך קרקע שכנו?",
         "reading": "בן יהוידע שואל כיצד יכול רבה בר רב חנן לומר \"מר, אי ניחא ליה ליקוץ\", כשרב אוסר לקצוץ דקל הטוען קב, ומדוע מובא בנו של רבי חנינא. הוא משיב שהדקל שלו טען קב רק בחלק מן השנים. אם איסורו של רב חל על אילן כזה היה ספק; בדרך כלל ספק דרבנן לקולא, אבל סיפור רבי חנינא מראה שיש בזה סכנת נפשות, שבה אף ספק לחומרא, ולכן הוא עצמו סירב. רב יוסף, לעומת זאת, סבר בבירור שרב התכוון רק לאילן הטוען קב בכל שנה, ולכן אמר לו רבה בר רב חנן: עשה כסברתך וקצוץ."
       },
-      "revision": "6114229a369a33be271973c4344c54f065f92c7ac28c5dd0034c531fd18d4c20",
+      "revision": "84cfe1a2bf7038273cf8780034118e96805490e8fc10057d96d57aa30e98aab5",
       "sources": [
         {
           "en": "Bava Batra 26a",
@@ -11185,12 +11128,13 @@
         "question": "How precise must a halakhic measure be, and how should current damage be weighed against future damage?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 27. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע חכם רשאי \"לא לדייק\" רק לחומרא?",
         "question": "עד כמה מדויק צריך להיות שיעור הלכתי, וכיצד יש לשקול נזק הווה מול נזק עתידי?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף כ״ז. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "c7e794e499176c4ef3c85a63c61f7f2f27b189d8b14ef383f06aad28d4f2bf8c",
+      "revision": "4a10e6514df5deff4ec7b6b60952042e927b6be57bded44976f2bf13e107f027",
       "sources": [
         {
           "en": "Bava Batra 27a",
@@ -11210,12 +11154,13 @@
         "question": "Why should three years of undisturbed use prove ownership, and what kind of source can establish such a rule?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 28. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד דין שלוש השנים שונה בין בית השלחין לשדה הבעל?",
         "question": "מדוע שלוש שנים של שימוש בלי מחאה יוכיחו בעלות, ואיזה מקור יכול לקבוע כלל כזה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף כ״ח. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "708ea5601c6b67d511bd932cc2b9cd21c2dad4e8d49e8ca99d848ee106b197e7",
+      "revision": "454c19305aba813b42ca33891d6b47e1bde1849bb78af0c6c2727a3340db7aa2",
       "sources": [
         {
           "en": "Bava Batra 28a",
@@ -11235,12 +11180,13 @@
         "question": "What does three years of silence actually demonstrate: waiver, indifference, or the end of the time one keeps a deed?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 29. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אביי דוחה כלל המשתנה לפי אופיו של כל בעלים?",
         "question": "מה מוכיחות באמת שלוש שנים של שתיקה: מחילה, אי־הקפדה, או סוף הזמן שבו אדם שומר שטר?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף כ״ט. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "fc423291f28f217f304508f2131cc999494b1e60111234ba92adf6c2089b832c",
+      "revision": "cf6fad3bd23ec1ee40de5a5b048bc50d1bc914c487812a487d05463f68c24587",
       "sources": [
         {
           "en": "Bava Batra 29a",
@@ -11286,12 +11232,13 @@
         "question": "When a person's words or conduct seem to concede that land is not his, when does the court accept his explanation?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 30. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רבא ורב נחמן נשארים כל אחד עקבי בשני המקרים?",
         "question": "כאשר דבריו או התנהגותו של אדם נראים כהודאה שהקרקע אינה שלו, מתי בית הדין מקבל את הסברו?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ל׳. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "900269827206fa4ea28ca3469928e351ffdc7f94a3a614943c84aba5e199081f",
+      "revision": "db107721fc2d4bf3412147c9b0e314f1872238c32aff0de3a1792fa5af0c20c5",
       "sources": [
         {
           "en": "Bava Batra 30a",
@@ -11311,12 +11258,13 @@
         "question": "May a litigant refine or replace his claim, and may a court reverse its own ruling when new evidence appears?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 31. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע לא אומרים מיגו במקום עדים?",
         "question": "האם בעל דין רשאי לדייק או להחליף את טענתו, והאם בית דין רשאי לחזור מפסקו כשמופיעה ראיה חדשה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ל״א. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "897d9b6128237baa44a5d4ec3bd02fb488047e934cc97fb36d30f72465e4d107",
+      "revision": "28744c80fda2f6f81a49a642752b33cee8e23987f868446463c92670e0cadc78",
       "sources": [
         {
           "en": "Bava Batra 31a",
@@ -11336,12 +11284,13 @@
         "question": "When a litigant's own admission undermines his document, can the court still rule for him because he could have lied?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 32. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "האם החשש לכבוד בית הדין וצירוף עדים הם שתי דרכים שונות לקרוא אותה מחלוקת?",
         "question": "כאשר הודאתו של בעל דין מערערת את שטרו, האם בית הדין יכול עדיין לפסוק לטובתו משום שיכול היה לשקר?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ל״ב. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "3ec8b07f4a28fea4ba24a61bae4d18e7d67d65e50a5edb4a02083f6d206b51f2",
+      "revision": "06a7d41910b08e145c0e22c7f11ae816fabbe510707f04b037e80f5ce8aad82c",
       "sources": [
         {
           "en": "Bava Batra 32a",
@@ -11361,12 +11310,13 @@
         "question": "When does a litigant's ability to make a better claim protect him, and when does public knowledge or partial evidence defeat it?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 33. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע ידיעה ציבורית שהקרקע של יתומים גוברת על המיגו?",
         "question": "מתי היכולת לטעון טענה טובה יותר מגינה על בעל דין, ומתי ידיעה ציבורית או ראיה חלקית גוברות עליה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ל״ג. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "25a851dd89866e8840fba988a8403e3abdd5d332bb72e164d802ee4a6ce9a92f",
+      "revision": "da13129e94a15cd3ef5a7dce7c305f1e294489b255428a2ac2be216e1a4f9981",
       "sources": [
         {
           "en": "Bava Batra 33a",
@@ -11386,12 +11336,13 @@
         "question": "What should a court do when the rules of evidence cannot decide a case at all?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 34. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע חוטף שהודה אינו יכול לישבע?",
         "question": "מה צריך בית דין לעשות כאשר דיני הראיות אינם יכולים להכריע את המקרה כלל?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ל״ד. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "7cb8ce1ab7e21cfbfd66cf4c479776f7bd2c83f076e9c55cb2f3820e90198ddc",
+      "revision": "b7a2680a5bbaefa21fa3e63ed9c2b01d14a2838f55ae83bea17b3360aa66a219",
       "sources": [
         {
           "en": "Bava Batra 34a",
@@ -11411,12 +11362,13 @@
         "question": "Why does the law sometimes divide disputed property, sometimes leave it to the judges' discretion, and sometimes let the stronger take it?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 35. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אפשרות של בירור עתידי מעדיפה \"כל דאלים גבר\"?",
         "question": "מדוע הדין לפעמים מחלק נכס שנוי במחלוקת, לפעמים משאירו לשיקול דעת הדיינים, ולפעמים מניח לחזק לקחתו?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ל״ה. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "906dff48133f170c958d99b12c51798aed8ecea9c7f0473907aa27d44efd4fed",
+      "revision": "21b3f7ded53da23829683358cd2795757cad7ab307bbaff9c44486cb3ac1b673",
       "sources": [
         {
           "en": "Bava Batra 35a",
@@ -11436,12 +11388,13 @@
         "question": "Since ḥazakah rests on the owner's silence, which uses make silence meaningful and which do not?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 36. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע ישראל נאמן במיגו כשהגוי עצמו לא היה נאמן?",
         "question": "מאחר שחזקה נשענת על שתיקת הבעלים, אילו שימושים הופכים את השתיקה למשמעותית ואילו לא?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ל״ו. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "e2d89ba3d67afb21ade4701bfead3112236a715be40ce5e6ec4f40fbc870fd32",
+      "revision": "86cbd90b79362d73e66c40b733691989d83e9f328998f1111af8b9a6328d7a81",
       "sources": [
         {
           "en": "Bava Batra 36a",
@@ -11461,12 +11414,13 @@
         "question": "When trees and land are owned or transferred separately, how much land goes with the trees?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 37. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שאר האילנות צריכים שלא לעשות פירות כדי שאכילה מתחלפת תיחשב?",
         "question": "כאשר אילנות וקרקע נמצאים בבעלות נפרדת או מועברים בנפרד, כמה קרקע הולכת עם האילנות?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ל״ז. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "5dc0a0c5f90c97df5f9e247bb40eb4d71f16ee0d3e5a4c5e895f91b21e7c1483",
+      "revision": "ffd667625ee053e64c28de5ec18d5123d699c716650bd7bd0d2f8a3eef40276c",
       "sources": [
         {
           "en": "Bava Batra 37a",
@@ -11486,12 +11440,13 @@
         "question": "When can a protest made far from the possessor still protect an owner's land?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 38. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע קונה הדקל צריך לטעון לתנאי מפורש?",
         "question": "מתי מחאה שנעשתה הרחק מן המחזיק עדיין מגינה על קרקע הבעלים?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ל״ח. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "97d2ea52a6038d813b0d69dd177e93085bbadd244c547f352ebb49509ce72ac3",
+      "revision": "f75e667f365ed942961ce755e69dca7d26042c0f448de56aef6ab757e8ec06a3",
       "sources": [
         {
           "en": "Bava Batra 38a",
@@ -11511,12 +11466,13 @@
         "question": "Since a protest works by reaching the possessor, what words and how many listeners make that likely?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 39. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע \"לא תימרו ליה\" עשוי שלא לפסול מחאה?",
         "question": "מאחר שמחאה פועלת בכך שהיא מגיעה למחזיק, אילו מילים וכמה שומעים הופכים זאת לסביר?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ל״ט. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "edc9d4c33374cd36a94c258cd3d663853c337bfb6cae990a2817420692a65752",
+      "revision": "f044c9e3bde1816660ec1958bfeba529cf43ac31e5c04a6b207206101e80953a",
       "sources": [
         {
           "en": "Bava Batra 39a",
@@ -11562,12 +11518,13 @@
         "question": "How does the law protect a person forced into a transaction, without making every transaction uncertain?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 40. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הודאה מחייבת הוראה מפורשת לכתוב, ואילו קנין אינו מחייב?",
         "question": "כיצד הדין מגן על אדם שנכפה לעסקה, בלי להפוך כל עסקה לבלתי ודאית?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף מ׳. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "2f46b4e9cda5365c6fdb803e6ea933a4b4f6873dc119b099dfd73f51f2c3400c",
+      "revision": "4ace0fc45f558c9f3396bfba971e516ced55999df2bcfbf6ef721ab72771295c",
       "sources": [
         {
           "en": "Bava Batra 40a",
@@ -11587,12 +11544,13 @@
         "question": "Why must a possessor state how he acquired the land, and when will the court not supply the claim for him?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 41. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע בית הדין אינו מקיים \"פתח פיך לאלם\" במחזיק?",
         "question": "מדוע מחזיק חייב לומר כיצד קנה את הקרקע, ומתי בית הדין לא יטען בשבילו?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף מ״א. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "d3bc13213e76d43e8d2efd7aa560f9085a3ad0d92119defb353ba0cca428a348",
+      "revision": "8ffbafb2c7ac29aa771c00a208581a77aca03221af0b7c3c42f301af40925063",
       "sources": [
         {
           "en": "Bava Batra 41a",
@@ -11612,12 +11570,13 @@
         "question": "When does possession reveal nothing about ownership, because the possessor was there with permission or as part of a family?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 42. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הלוואות נעשות בצנעה ומכירות בפרהסיא?",
         "question": "מתי ההחזקה אינה מגלה דבר על בעלות, משום שהמחזיק ישב שם ברשות או כבן משפחה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף מ״ב. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "bd723d9974003e8d3a0b5a056ec806f9fcba143a399841c98a59963ed4d8baa8",
+      "revision": "31a70334234a582a34ad7125a6f9854380b060a5864824dc3c018d059181fc7e",
       "sources": [
         {
           "en": "Bava Batra 42a",
@@ -11637,12 +11596,13 @@
         "question": "When does a witness's financial interest disqualify his testimony, and can he remove that interest?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 43. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אמירת \"דין ודברים אין לי\" אינה מספיקה להסרת נגיעת השותף?",
         "question": "מתי האינטרס הכספי של עד פוסל את עדותו, והאם הוא יכול להסיר את האינטרס הזה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף מ״ג. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "534334fb5cbd23ae4b87c0830020da59e2f0557f756a7203f71f05a182e9d6be",
+      "revision": "d76a4e02ddf9eb75b86a85d416ed6b44b3d2d539958c5e8e99ed6664dd05edee",
       "sources": [
         {
           "en": "Bava Batra 43a",
@@ -11662,12 +11622,13 @@
         "question": "Why does a seller remain an interested party in land he has already sold, but not in a cow or a cloak?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 44. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אביי מוצא את פירוש רב ששת בלתי מתאים ללשון הברייתא?",
         "question": "מדוע המוכר נשאר נוגע בדבר בקרקע שכבר מכר, אבל לא בפרה או בטלית?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף מ״ד. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "652ad6ac6cf68f38c8dcb86b6d25edad66e3eee137222970de16906dfb17181c",
+      "revision": "a2c4740baa8b9ed402f237c527c4a8ac1b6aa5536491092b0e7ef033b435d20f",
       "sources": [
         {
           "en": "Bava Batra 44a",
@@ -11687,12 +11648,13 @@
         "question": "What makes a person interested in an outcome even when he has nothing to gain or lose in money?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 45. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע הרצון לפרוע לבעל חוב עושה את עדות המוכר נוגעת?",
         "question": "מה הופך אדם לנוגע בדבר גם כשאין לו מה להרוויח או להפסיד בממון?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף מ״ה. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "b6910074d5713e5c41ff0b0f96e9c34506180b492d521a30343c2c95f41f1fdf",
+      "revision": "91b0c20d6a296dacbe7ea940ddbcaf4982a57bd49fdd52ec88fec9992b52edd6",
       "sources": [
         {
           "en": "Bava Batra 45a",
@@ -11712,12 +11674,13 @@
         "question": "When does physical possession speak for ownership, and when is it explained by a role such as craftsman or sharecropper?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 46. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נדחה חילוקו של רבה בין פיקדון בעדים לפיקדון שלא בעדים?",
         "question": "מתי החזקה הפיזית מעידה על בעלות, ומתי היא מוסברת בתפקיד כגון אומן או אריס?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף מ״ו. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "3d998d29779793f99e1f3e141637477d336e30403343d6b2fdcca2fbbea9019e",
+      "revision": "7ea0efa8a41bd6750dc414b180c7c59603c2dfc4ef04c80f5fed5e28b180946e",
       "sources": [
         {
           "en": "Bava Batra 46a",
@@ -11737,12 +11700,13 @@
         "question": "Does the suspicion attached to a person's role pass to his children, and when does it lapse?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 47. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע בן האומן רשאי לסמוך על הודאה בפני עדים לאביו, אבל לא בן הגזלן?",
         "question": "האם החשד הדבק בתפקידו של אדם עובר לבניו, ומתי הוא פוקע?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף מ״ז. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "c7310ed3ede90cb9bebaf40a453e92c4dd067bb921c7596cf6bb691712377caf",
+      "revision": "ebd6e46c76953c69385b2b02764aa15dbd8b628de6b7eb7a8301a4e868adb237",
       "sources": [
         {
           "en": "Bava Batra 47a",
@@ -11762,12 +11726,13 @@
         "question": "Can a decision made under pressure still count as a person's own will?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 48. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נדחים העולה והגט כמקורות לדין רב הונא?",
         "question": "האם החלטה שנעשתה תחת לחץ יכולה עדיין להיחשב רצונו של האדם?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף מ״ח. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "082c9488349ed0b6b42444360375c5a1bf02c6370aea3bf9db6946a7e3f1fb21",
+      "revision": "408e5597d94c6b5ad8c0f3eb0170533d9aa5c8a7d5a4917c1744f66a36ec0f56",
       "sources": [
         {
           "en": "Bava Batra 48a",
@@ -11787,12 +11752,13 @@
         "question": "When can people undo what they have signed or said, and when are they held to it?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 49. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מודעא בכתב יכולה להחליש שטר מכר ומודעא בעל פה אינה יכולה?",
         "question": "מתי אנשים יכולים לבטל את מה שחתמו או אמרו, ומתי הם מחויבים בו?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף מ״ט. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "97467d154c371b536a9f9c54c960dbd95f7bdf60e19a91a7716dc4dd8248b4e3",
+      "revision": "9a990515245af965d115b517d78ac385ab1894c79c3cb0a2d1893139e07d6ff9",
       "sources": [
         {
           "en": "Bava Batra 49a",
@@ -11838,12 +11804,13 @@
         "question": "Who truly owns property when one person holds the item and another enjoys its profits?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 50. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע טענת נחת רוח חזקה יותר בשאר נכסי הבעל?",
         "question": "מי הבעלים האמיתי של נכס כשאחד מחזיק בגופו ואחר נהנה מפירותיו?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף נ׳. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "0d98f9b25bfbf4937c650eda9b5271026c73a1172bde95e0eb9ef93943255ab6",
+      "revision": "d01b5f733cd62b39f1ef22f290ba01762f59e417d1fb6e1a7a89e82f238e1cc0",
       "sources": [
         {
           "en": "Bava Batra 50a",
@@ -11863,12 +11830,13 @@
         "question": "When a husband transfers land to his wife, is it a real transaction or a device to uncover her money?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 51. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע בעל עשוי למכור שדה לאשתו רק כדי לגלות את מעותיה?",
         "question": "כשבעל מעביר קרקע לאשתו, האם זו עסקה אמיתית או תחבולה לגלות את מעותיה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף נ״א. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "90459c3e4a3057abcb93fd73d8774cf834dad64246d735816624cb6000b3c300",
+      "revision": "564cb2a48024a415186d48aab24bed13a9149e598bccd1a80d5acb4fe0b76f49",
       "sources": [
         {
           "en": "Bava Batra 51a",
@@ -11888,12 +11856,13 @@
         "question": "Whose is the money when one member of a household trades in his own name with shared resources?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 52. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה פירוש \"פירוש לפירושם\" לגבי שומר?",
         "question": "של מי הכסף כאשר אחד מבני הבית נושא ונותן בשמו בנכסים משותפים?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף נ״ב. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "d3336c6912570d89465fce3836df3a35c1da8d860ed56ec3d030531099ad03e8",
+      "revision": "85d3054a49696c4397c69634d39fb4c5b7f2590aac9ab13e057eaf6ad259e52c",
       "sources": [
         {
           "en": "Bava Batra 52a",
@@ -11913,12 +11882,13 @@
         "question": "What makes an act on land a real act of ownership and not just a neighborly service?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 53. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מתנה אולי אינה צריכה את הוראת הנותן?",
         "question": "מה הופך מעשה בקרקע למעשה בעלות אמיתי ולא לשירות של שכן?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף נ״ג. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "16ad379751d6cfed699bb5e485984afd1581664d405a0b24b2d276088253fee2",
+      "revision": "16e79ddc3dfa5f924c952d99b93fa03ebcf5de590e7182677a0f5608d3e0ed86",
       "sources": [
         {
           "en": "Bava Batra 53a",
@@ -11938,12 +11908,13 @@
         "question": "How can a court read a person's intention from what he does to the land?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 54. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שדה שהשביחה \"מאליה\" אינה מראה חזקה?",
         "question": "כיצד בית דין יכול לקרוא את כוונת האדם ממה שהוא עושה בקרקע?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף נ״ד. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "c64aec22f03c4028f9733598a59b902c70e315ee1e3748ffafb138ffc8c1e5f5",
+      "revision": "6385d8c2a91b871533fac994d13f2cfef6fd5aadb116dccca49aebef5fff7d15",
       "sources": [
         {
           "en": "Bava Batra 54a",
@@ -11963,12 +11934,13 @@
         "question": "When does the law of the state define ownership, and when does a boundary turn one field into two?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 55. His nearest comments in this tractate are on Daf 26 and Daf 56; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רב נחמן הולך כשמואל בנכסי נכרי וכרב במכת המעדר?",
         "question": "מתי חוק המדינה קובע בעלות, ומתי מצר הופך שדה אחת לשתיים?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף נ״ה. דבריו הסמוכים במסכת הם בדף כ״ו ובדף נ״ו; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "f6c874cf5541fc3e4ba6b8fd8b4498273ffa2d843fb6681a906b201d9dc8255e",
+      "revision": "19d86534e80c510f36b003639191348e62a471a5ec8ede82a5d89e4188e13958",
       "sources": [
         {
           "en": "Bava Batra 55a",
@@ -11988,12 +11960,13 @@
         "question": "When do separate pieces, of land or of testimony, combine into one, and when do they stay apart?",
         "reading": "Ben Yehoyada comments only on the sea squill, חצובא, which the Gemara says divides the property of a convert. He suggests that the plant bears its name because the word is made of two words, חצו בה, \"they divided with it\": people planted it to make a partition between one field and the next. The name itself thus records the function that the halakha assigns to it, as a natural boundary marker that separates the estate into distinct units for acquisition."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבא משווה רשויות לשבת לרשויות לגיטין?",
         "question": "מתי חלקים נפרדים, של קרקע או של עדות, מצטרפים לאחד, ומתי הם נשארים נפרדים?",
         "reading": "בן יהוידע מעיר רק על החצובא, שהגמרא אומרת שהיא מפסיקה בנכסי הגר. הוא מציע שהצמח נקרא כך מפני שהשם מורכב משתי תיבות, \"חצו בה\", כלומר עשו בה מחיצה בין שדה לשדה. השם עצמו מעיד אפוא על התפקיד שההלכה מייחסת לו, כסימן גבול טבעי המחלק את הנכסים ליחידות נפרדות לעניין קנין."
       },
-      "revision": "1f201e4e8458bc272236a37d43263a1a25bafe57df085d2e0e15eefe70554a1d",
+      "revision": "b0985b2a588348c035cd0202f44020ab93624c6086d9ea9081d8eed1dec3e985",
       "sources": [
         {
           "en": "Bava Batra 56a",
@@ -12013,12 +11986,13 @@
         "question": "Which uses of a shared space show a claim of ownership, and which are tolerated between neighbors?",
         "reading": "Ben Yehoyada reads Rabbi Bena'a's instructions symbolically. The scholar's undergarment is fear of Heaven, which the sages call a garment; it must cover the body so fully that the physical desire dwelling beneath it is never seen. The table, two-thirds covered and one-third bare, means the words of Torah spoken at it: two-thirds woven together, hint and derash, and one-third plain, the peshat; or Written and Oral Torah covered, with ethics and proper conduct open. He cites his son Rabbi Yaakov, who read the table as an allusion to modesty in married life. The rings inside and outside imply two different tables, one used when a child or the night calls for it, the other otherwise."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שלושה רבעים מן העדות מפי אחים מכריעים לשיטת רב אשי?",
         "question": "אילו שימושים במקום משותף מראים טענת בעלות, ואילו נסבלים בין שכנים?",
         "reading": "בן יהוידע קורא את הוראות רבי בנאה בדרך רמז. חלוקו של תלמיד חכם הוא יראת שמים, המכונה מלבוש; עליה לכסות את הגוף עד שכוח התאווה השוכן תחתיו לא ייראה כלל. השולחן, שני שלישים גדיל ושליש גלאי, הוא דברי התורה הנאמרים עליו: שני שלישים שזורים זה בזה, רמז ודרש, ושליש גלוי, הפשט; או תורה שבכתב ושבעל פה מכוסות, ומוסר ודרך ארץ גלויים. הוא מביא את בנו הרב יעקב, שפירש את השולחן כרמז לצניעות בחיי האישות. הטבעת מבפנים ומבחוץ מלמדת על שני שולחנות שונים, אחד לשעה שיש תינוק או בלילה, והשני בשאר הזמנים."
       },
-      "revision": "9fdf6b3d0b86514438e1bb6ae8bd4acdf024c51d45b111e7c525688bc4bb9e29",
+      "revision": "5360a7f784a975c4b4fc810a7fc4b504eba521d8b7238f3dd97f177894155bb4",
       "sources": [
         {
           "en": "Bava Batra 57a",
@@ -12038,12 +12012,13 @@
         "question": "How does a wise judge uncover the true meaning behind obscure words and silent rights?",
         "reading": "Ben Yehoyada holds that Rabbi Bena'a did not physically enter the Cave of Machpelah, whose mouth was long sealed and marked; he saw all of this in a dream vision, as the sages explain Hosea's marriage to have occurred in prophecy. Eliezer's words are then hints: the letter heh added to Abraham's name came from the yod at the end of Sarai's name, \"in her wing\", and was filled out with aleph, \"at his head\". Adam surpassed Eve only after the sin, when she lost her original light, and \"Adam before the Shekhinah\" describes only how the divine light appears in prophecy. Rav Tovi seized the magus by the beard, the first thing to enter the grave and a symbol of wisdom unfit for a fool. When the king's men heard Rabbi Bena'a decode the wife's riddle, they saw that he could read hidden meanings and trusted his verdict in the case of the will."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד זיהה רבי בנאה את הבן האמיתי?",
         "question": "כיצד דיין חכם מגלה את הכוונה האמיתית שמאחורי מילים סתומות וזכויות שותקות?",
         "reading": "בן יהוידע סובר שרבי בנאה לא נכנס בגופו למערת המכפלה, שפיה היה מצוין ועומד מימי קדם; הוא ראה את הכל במראה חלום, כשם שאמרו חכמים שנישואי הושע היו במראה הנבואה. דברי אליעזר הם אפוא רמזים: אות ה' שנוספה לשם אברהם באה מן היו\"ד שבסוף שם שרי, \"בכנפה\", ונתמלאה באל\"ף, \"ברישיה\". אדם עלה על חוה רק אחר החטא, כשנסתלק ממנה אורה הראשון, ו\"אדם בפני שכינה\" מתאר רק את אור השכינה כפי שהוא מצטייר בנבואה. רב טובי תפס את האמגושי בזקנו, הדבר הראשון שנכנס לקבר וסמל החכמה שאינו הולם שוטה. כשראו אנשי המלך שרבי בנאה פותר את חידת האשה, הבינו שהוא יודע לפרש דברים סתומים, וסמכו על פסקו בצוואה."
       },
-      "revision": "cb39cb2948470687046261d06378d3cad9064c06ea29083d499171e251c57442",
+      "revision": "a5ad0b3ac2006478731a1143d70719838e4cf4f4df573f3344399d7557294309",
       "sources": [
         {
           "en": "Bava Batra 58a",
@@ -12063,12 +12038,13 @@
         "question": "When does a neighbor's mere ability to look into my space count as real damage?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 59. His nearest comments in this tractate are on Daf 58 and Daf 60; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד בעל חצר יכול לקנות את מי הגג של שכנו?",
         "question": "מתי עצם יכולתו של שכן להביט לתוך רשותי נחשבת נזק ממשי?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף נ״ט. דבריו הסמוכים במסכת הם בדף נ״ח ובדף ס׳; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "9e1809c484677fef04653981a36ac87a48560438369bbf3ceb889751afacd4a5",
+      "revision": "cd74f58061953b55d72b97ad9a242f96334d90e20a3367c691374487fcad9a47",
       "sources": [
         {
           "en": "Bava Batra 59a",
@@ -12114,12 +12090,13 @@
         "question": "How does halakha balance a person's freedom to build and live against the privacy of neighbors, the needs of the public, and the memory of loss?",
         "reading": "Ben Yehoyada finds Balaam's insight in the singular שֹׁכֵן: each family dwelt alone, and לשבטיו hints at יבט שלו, each looks only at his own. He explains Rabbi Yannai's \"go now and come tomorrow\": he first meant to have his tree cut at once, then chose to cut it at night so that the man would return unaware and hear that cutting was required by law and not as piety; \"go and see\" made him verify it himself. The ascetics mourned more for the Second Temple because its exile had no fixed term, and they renounced only things eaten, not wood, garments or oil. The plaster, the meal and the ornaments recall the house, the altar table and the priestly garments. Rabbi Yishmael ben Elisha's reasoning about refraining from marriage concerned a decree that punished entering a circumcision; but forbidding marriage would turn unwitting failures into deliberate ones, so the Jews are left alone."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה ראה בלעם שהפך את קללתו לברכה?",
         "question": "כיצד ההלכה מאזנת בין חירות האדם לבנות ולחיות לבין צניעות השכנים, צורכי הציבור וזכר האבדן?",
         "reading": "בן יהוידע מוצא את תובנת בלעם בלשון יחיד \"שֹׁכֵן\": כל משפחה שכנה לבדה, ו\"לשבטיו\" רומז ל\"יבט שלו\", כל אחד מביט רק בשלו. הוא מבאר את \"זיל האידנא ותא למחר\" של רבי ינאי: תחילה רצה לצוות לקוץ את אילנו מיד, ואחר כך בחר לקוץ בלילה כדי שהאיש יחזור בלא ידיעה וישמע שהקציצה חובה מן הדין ולא מידת חסידות; \"זיל חזי\" הניעו לראות בעצמו. הפרושים התאבלו יותר על הבית השני מפני שלגלותו אין קץ קצוב, ונמנעו רק ממה שנכנס לגוף, לא מעצים, בגדים ושמן. הסיד, הסעודה והתכשיטים זוכרים את הבית, את השולחן כמזבח ואת בגדי הכהונה. דברי רבי ישמעאל בן אלישע על הימנעות מנישואין נאמרו כשהגזרה העניש את הנכנס למילה; אך גזרה שלא לישא הייתה הופכת שוגגים למזידים, ולכן מניחים לישראל."
       },
-      "revision": "1f75eb8c01bf55cbb7682687dd538456f54c1b61a2ad54f2c8fe2ac2905141a8",
+      "revision": "aea598abdd722bcf0cefa1d228856fa7f67802971bf5eb5004d2b90075973471",
       "sources": [
         {
           "en": "Bava Batra 60a",
@@ -12139,12 +12116,13 @@
         "question": "How do we decide what a seller meant to include when his words and boundaries do not say it exactly?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 61. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מעקה הופך את הגג ליחידה נפרדת?",
         "question": "כיצד מכריעים מה התכוון המוכר לכלול כשדבריו ומצריו אינם אומרים זאת במדויק?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ס״א. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "209234900aec300beaac9dd59c16c0f5731a4057ea6754c1ea54d6321d551e32",
+      "revision": "9a1317d50e57b94daa9c3ee50326b269caa2b58ebd5aed622705bd5f39698223",
       "sources": [
         {
           "en": "Bava Batra 61a",
@@ -12164,12 +12142,13 @@
         "question": "When a deed's boundaries are incomplete or uneven, how much land passes to the buyer?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 62. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מצר קצר מגביל את המכר לשיטת רב?",
         "question": "כשמצרי השטר חסרים או אינם שווים, כמה קרקע עוברת ללוקח?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ס״ב. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "4782b37b78b1ef5606c9977474c6494dc969a46dfd6ff958e4c074fa7bb6a684",
+      "revision": "d27e14381332dd769368d6f64641b8c3d4d9c542f9400411beba189c141fc916",
       "sources": [
         {
           "en": "Bava Batra 62a",
@@ -12189,12 +12168,13 @@
         "question": "How can a seller keep for himself something that does not yet exist or that the sale would otherwise include?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 63. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע \"אלו מצריה\" הופך את המכר לחצי השדה?",
         "question": "כיצד יכול המוכר לשייר לעצמו דבר שעדיין לא בא לעולם או שהמכר היה כולל אותו?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ס״ג. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "b91d328a283d43aa9cf6c16ac5aefe6f2c7d0ac9e2f4a28a250c1600b7e2af09",
+      "revision": "c9e3638bde669857ef851766313a6141a32eacfec216aec330ff5bbf8fc6bc37",
       "sources": [
         {
           "en": "Bava Batra 63a",
@@ -12214,12 +12194,13 @@
         "question": "When a sale leaves something unsaid, do we read it in the buyer's favor or the seller's?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 64. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מעקה עשרה טפחים מוציא את הגג מן המכר?",
         "question": "כשמכר משאיר דבר שלא נאמר, האם קוראים אותו לטובת הלוקח או לטובת המוכר?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ס״ד. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "ac691d3f2dbd00801141c28cc394e27abe01df296a58927066b310f476342478",
+      "revision": "74212f41031ef27d6ba7ee2816b8579af0731288d9879c77d857454851e05f5b",
       "sources": [
         {
           "en": "Bava Batra 64a",
@@ -12239,12 +12220,13 @@
         "question": "When one property is split into several, which old rights between the parts survive?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 65. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד שמות מוחלפים מסבירים את שתיקת רב?",
         "question": "כשנכס אחד מתחלק לכמה, אילו זכויות ישנות בין החלקים נשארות?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ס״ה. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "3faa16f79168328ec21e074eff956d4953849e4541b7aba13b8df9736f3f2409",
+      "revision": "0e7383db662e1bc8e3ab3fdb4cc9a9da3fa9adc3b6984b1f55f1a328c7fcb7c4",
       "sources": [
         {
           "en": "Bava Batra 65a",
@@ -12264,12 +12246,13 @@
         "question": "Does attaching a vessel to the ground erase its identity as a vessel, and does it matter what it was first?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 66. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע פסוק יערת הדבש מגביל את מה שאפשר ללמוד מן הכוורת?",
         "question": "האם חיבור כלי לקרקע מבטל את זהותו ככלי, והאם משנה מה היה תחילה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ס״ו. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "9b2e1a67f6bf74f4fbf6aaa34ac24cdbd1bb2e5257c6e8df7b9281552d264467",
+      "revision": "f988d6e965039f4fe8440368591634a590baba43ab55ca4a06228335810cc5b3",
       "sources": [
         {
           "en": "Bava Batra 66a",
@@ -12289,12 +12272,13 @@
         "question": "What defines the essence of a property, so that its sale carries some parts but not others?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 67. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אפשר לגבות נדוניה מאיצטרובלים ומשכר בתים?",
         "question": "מה מגדיר את מהותו של נכס, כך שמכירתו כוללת חלקים מסוימים ולא אחרים?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ס״ז. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "93f0487393a42f568770da2a3479fd8b7162b017840e8061eb1e844694cf58d1",
+      "revision": "c192c2250542129fd8b312ce93fabf8bda422c8b412a83bfc35b470806134b45",
       "sources": [
         {
           "en": "Bava Batra 67a",
@@ -12314,12 +12298,13 @@
         "question": "How far does the sale of a whole unit, a city or a field, reach into what surrounds and serves it?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 68. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע המצרים שנאמרו קובעים אם החנויות שבחוץ נמכרו?",
         "question": "עד היכן מגיעה מכירת יחידה שלמה, עיר או שדה, אל מה שסובב אותה ומשרת אותה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ס״ח. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "d29f685573b099189ae511c6873e27d1c38f6f113a037d73f7c4f0a6abbed234",
+      "revision": "afc9dcfda28294f593ea1402e2a58a6a01f26f4586572556e6ea1f2c3ed8dcb8",
       "sources": [
         {
           "en": "Bava Batra 68a",
@@ -12339,12 +12324,13 @@
         "question": "Is something part of a field because it is ready to serve it, or only once it actually serves it?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 69. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "במה נחלקו רבי מאיר וחכמים באבנים \"לצרכה\"?",
         "question": "האם דבר הוא חלק מן השדה משום שהוא מוכן לשרת אותו, או רק כשהוא משרת אותו בפועל?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ס״ט. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "e6c196ae8d096008cbc87d7cb288146a291daadb54c13f072387524ff635fd65",
+      "revision": "6359fee77024f83f8c726dc3b520d344dfecea7968347179a023d53847719b55",
       "sources": [
         {
           "en": "Bava Batra 69a",
@@ -12390,12 +12376,13 @@
         "question": "When a person singles out one exception, does he reveal what else he meant to keep?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 70. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רב ודייני גולה מגדירים אילן חשוב?",
         "question": "כשאדם מוציא חריג אחד, האם הוא מגלה מה עוד התכוון לשמור?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ע׳. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "4bc8814556f860a33fd47ec57e4d0ce8d02b32f4fb5c2c7f9632ffb0cd70a99a",
+      "revision": "a788e71739e4eda243fe0b6de95422257461bf69dc4ccc136d9c8eedc0e9f763",
       "sources": [
         {
           "en": "Bava Batra 70a",
@@ -12415,12 +12402,13 @@
         "question": "Why does the same field transfer more fully as a gift or a consecration than as a sale?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 71. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע לוקח, ולא מקבל מתנה, צריך לפרש מה שהוא מקבל?",
         "question": "מדוע אותה שדה עוברת בשלמות רבה יותר כמתנה או כהקדש מאשר כמכר?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ע״א. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "7fb4623fa1c85d7e66b6c61f8a506030020ce9774e1cdb2a8010308c5c897f21",
+      "revision": "8d59c761947538025ff2aaaeab82c11d305f794c4f86a817a1506ac1cb4166bf",
       "sources": [
         {
           "en": "Bava Batra 71a",
@@ -12440,12 +12428,13 @@
         "question": "Does one who consecrates act generously like a donor or sparingly like a seller, and at what moment is the field's status judged?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 72. His nearest comments in this tractate are on Daf 60 and Daf 73; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שלושה אילנות בצפיפות הנכונה מקדישים את הקרקע שביניהם?",
         "question": "האם המקדיש נוהג בעין יפה כנותן מתנה או בעין רעה כמוכר, ובאיזה רגע נקבע מעמד השדה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ע״ב. דבריו הסמוכים במסכת הם בדף ס׳ ובדף ע״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "9f5910c8531655120c2cdb76874d4a4ef3ae5e5ce7443d8206dcd18be61b7233",
+      "revision": "a2bf24d25a0f9627b49f8f1b6ea3f0c7e082b3f7c14cb9380231410ec01aef37",
       "sources": [
         {
           "en": "Bava Batra 72a",
@@ -12465,12 +12454,13 @@
         "question": "How should a student read tales that seem impossible, and what do they teach about the sea and its Master?",
         "reading": "Ben Yehoyada insists that these tales are not meant literally but are parables and riddles, \"the words of the wise and their riddles\" (Proverbs 1:6), whether seen in a dream or in waking life. The seafarers are the sages who descend into the depths of the Oral Torah; the wave that sinks the ship is the evil inclination drowning the body, appearing first as white fire, as if it were the good inclination; or it is the primordial serpent, whose head holds a spark of good, and it is struck with the names of truth. The three hundred parasangs between waves are the levels of impurity in the lower worlds. Rising on the wave until the \"small star\" is the sages' mystical ascent, reaching the light of Malkhut but no higher, lest they be burned. He declines to interpret Hurmin son of Lilith, since it concerns the forces of impurity. The day-old antelope is Yom Kippur, whose dimensions map the sefirot and which casts away Israel's sins and closes Satan's mouth; the frog, serpent and raven allude to the forces Adam overcame after the sin."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מלמדים הפסוקים מיחזקאל על חלקי הספינה?",
         "question": "כיצד צריך לומד לקרוא אגדות הנראות בלתי אפשריות, ומה הן מלמדות על הים ועל אדונו?",
         "reading": "בן יהוידע מדגיש שהאגדות האלה אינן כפשוטן אלא משלים וחידות, \"דברי חכמים וחידותם\" (משלי א׳, ו׳), בין שנראו במראה חלום ובין בהקיץ. נחותי ימא הם החכמים היורדים לעומק התורה שבעל פה; הגל המטביע את הספינה הוא היצר הרע המטביע את הגוף, ובתחילה הוא נראה כאש לבנה, כאילו היה היצר הטוב; או שהוא נחש הקדמוני, שבראשו ניצוץ טוב, ומכים אותו בשמות של אמת. שלוש מאות הפרסאות בין גל לגל הן דרגות הקליפה בעולמות התחתונים. העלייה על הגל עד \"כוכבא זוטא\" היא עליית החכמים בסוד, שהגיעו לאור המלכות ולא למעלה ממנה, פן יישרפו. את הורמין בר לילית אינו מפרש, מפני שעניינו כוחות הטומאה. האורזילא בר יומיה הוא יום הכיפורים, שממדיו רומזים לספירות, והוא משליך את עוונות ישראל וסותם את פי השטן; הצפרדע, התנין והעורב רומזים לכוחות שאדם הראשון גבר עליהם אחר החטא."
       },
-      "revision": "5ea4dc9640f61d81203a4d63dd8346e639eb573d5cac9ef1208c6820aa4229e0",
+      "revision": "d493710daf40e0c4959e5e209c1b446e2422ed3c7df535ab1f078522adf9bd34",
       "sources": [
         {
           "en": "Bava Batra 73a",
@@ -12490,12 +12480,13 @@
         "question": "What do these tales of the wilderness and the sea reveal about truth, repentance and the hidden order of creation?",
         "reading": "Ben Yehoyada asks how the Sages could call \"every Abba a donkey and every bar bar Ḥana a fool\", when so many great sages were named Abba. He suggests \"abba\" here means a forest, a place where donkeys graze, rebuking one who sought solitude in wildernesses yet failed to count the threads; \"bar bar\" may echo the Barbarians who go about naked; or \"donkey\" means one who carries learning without analysis, and סיכסא means confusion. Most likely the whole episode, including the Sages' rebuke, was seen in a dream; perhaps the righteous man whose fringe was cut made him forget his count. The \"woe\" over the oath was understood as the oath against a flood, which removed the world's fear of sin. Korah's company confess \"Moses is truth\" because Torah was given from Binah, whose seal is אמת. The place where earth and sky kiss is a mystical teaching about prayer rising through the twelve windows of the firmament, whose ascent completes only the next day; the Arab guide was a righteous soul in disguise."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע חכמים הוכיחו את רבה בר בר חנה על שהחזיר את הכנף בלא שמנה?",
         "question": "מה מגלות אגדות המדבר והים על אמת, תשובה והסדר הנסתר של הבריאה?",
         "reading": "בן יהוידע תמה כיצד יכלו חכמים לומר \"כל אבא חמרא וכל בר בר חנה סיכסא\", כשרבים מגדולי החכמים נקראו אבא. הוא מציע ש\"אבא\" כאן פירושו יער, מקום מרעה לחמורים, ותוכחה למי שהתבודד במדבריות ובכל זאת לא מנה את החוטים; \"בר בר\" אולי רומז לברברים ההולכים ערומים; או ש\"חמרא\" הוא מי שנושא תלמודו בלא עיון, ו\"סיכסא\" לשון בלבול. היותר נראה שכל המעשה, ואף תוכחת החכמים, נראה במראה חלום; ושמא הצדיק שנחתך כנפו גרם לו לשכוח את המניין. ה\"אוי\" על השבועה הובן כשבועת המבול, שהסירה מן העולם את היראה מחטא. עדת קרח מודים \"משה אמת\" משום שהתורה ניתנה מן הבינה, שחותמה אמת. המקום שבו ארץ ורקיע נושקים הוא סוד התפילה העולה דרך שנים עשר חלונות הרקיע, שעלייתה נשלמת רק למחרת; והטייעא היה נשמת צדיק שנתלבשה בדמות ערבי."
       },
-      "revision": "7416bc20f1753a8f7d2adaaf0590ba6d08c057f30489463b4ebd6d6af6cc2c95",
+      "revision": "6dcd2b785d696a6a718cc365729a165347b7379a84750b95797d21c19faa7613",
       "sources": [
         {
           "en": "Bava Batra 74a",
@@ -12515,12 +12506,13 @@
         "question": "What do the visions of the leviathan and of future Jerusalem teach about reward and the honor of the righteous?",
         "reading": "Ben Yehoyada explains why Gabriel hunts the leviathan: he appears in fire and water, judgment and mercy, and the hunt is judgment for the leviathan and mercy for Israel; by letter substitution his name contains the word תמשך of \"can you draw out leviathan\" (Job 40:25). The leviathan places its head toward the Garden of Eden so that its breath is sweetened there. The righteous who feast are Torah scholars and their supporters; the \"commerce\" is not sale, for eating the flesh brings wisdom, and the givers share in the added reward; סעודה hints at the secret of the Tree of Life. The four rewards, sukka, covering, necklace and amulet, correspond to the four levels of study, PaRDeS, and the letters of the divine name; his son Rabbi Yaakov links the sukka's roof to the highest level of the soul. The skin on Jerusalem's walls is the lesser part, and \"nations and kings\" are Israel's bodies and souls."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע דרגות השכר מעור הלויתן שונות?",
         "question": "מה מלמדים חזיונות הלויתן וירושלים העתידה על שכר ועל כבוד הצדיקים?",
         "reading": "בן יהוידע מבאר מדוע גבריאל צד את הלויתן: הוא נגלה באש ובמים, דין ורחמים, והציד הוא דין ללויתן ורחמים לישראל; בחילוף אותיות שמו מכיל את \"תמשך\" שבפסוק \"תמשך לויתן בחכה\" (איוב מ׳, כ״ה). הלויתן מכניס ראשו כלפי גן עדן כדי שהבלו יתמתק שם. הצדיקים הסועדים הם תלמידי החכמים ומחזיקיהם; \"הסחורה\" אינה מכירה, שכן אכילת הבשר מחכימה, והנותנים חולקים בשכר הנוסף; \"סעודה\" רומזת לסוד עץ החיים. ארבעת השכרים, סוכה, צלצל, ענק וקמיע, כנגד ארבעת חלקי הלימוד, פרד״ס, ואותיות השם; בנו הרב יעקב קושר את גג הסוכה למדרגה העליונה של הנשמה. העור הפרוס על חומות ירושלים הוא החלק הפחות, ו\"גוים ומלכים\" הם גופות ישראל ונשמותיהם."
       },
-      "revision": "eea8dfeb583bffdbf93ed4ef37f2e5735c663a1f79a2b646f60a0230d8a8e42f",
+      "revision": "c266f6d2d267c8876f7acdec78209684f816c20870ca51e9c8592682f6c48338",
       "sources": [
         {
           "en": "Bava Batra 75a",
@@ -12540,12 +12532,13 @@
         "question": "Why does the right act of acquisition depend on the object and on the place where it is done?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 76. His nearest comments in this tractate are on Daf 75 and Daf 78; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע ספינה אינה צריכה שטר?",
         "question": "מדוע מעשה הקניין הנכון תלוי בחפץ ובמקום שבו הוא נעשה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ע״ו. דבריו הסמוכים במסכת הם בדף ע״ה ובדף ע״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "32c56638acc3cbfe8d691d010d1198d840a8224046edd67d2c9bc7a18f92d7d1",
+      "revision": "379e2ad10064d7d9e79f40b8fcf9f2df433937427824f2e375a3bd3b9f24c449",
       "sources": [
         {
           "en": "Bava Batra 76a",
@@ -12565,12 +12558,13 @@
         "question": "When the words of a sale are ambiguous, may the price or the manner of attachment reveal what was sold?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 77. His nearest comments in this tractate are on Daf 75 and Daf 78; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה פירוש דברי רב אשי \"מילי במילי לא מיקנו\"?",
         "question": "כשלשון המכר משתמעת לשני פנים, האם המחיר או אופן החיבור יכולים לגלות מה נמכר?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ע״ז. דבריו הסמוכים במסכת הם בדף ע״ה ובדף ע״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "634ae2ab050eed250b9311a3dc9176ebb08e65fa58aa28fbd8eb6e0aaa9c85eb",
+      "revision": "1e6eb10f08f590f33aec094aca35df656c16cfd57c96dd636931a266785b77ae",
       "sources": [
         {
           "en": "Bava Batra 77a",
@@ -21406,17 +21400,29 @@
       ]
     },
     "cycle-15-berakhot-3": {
+      "ben_yehoyada": {
+        "en": "Eliyahu tells Rabbi Yosei that when Israel answers the central response of Kaddish, God nods His head. Ben Yehoyada reads the image through Kabbalah. The “head” comprises Keter, Chokhmah and Binah, the three upper sefirot through which divine influence goes out to the worlds. He finds all three in the divine name evoked by the Kaddish, in the tip of the yod, the yod itself and the heh. The nod expresses the movement of that influence. The passage introduces this as a further act of divine kindness because the higher lights can shine when Kaddish is recited even outside the appointed time of prayer.",
+        "he": "אליהו אומר לרבי יוסי שכאשר ישראל עונים ״יהא שמיה הגדול מבורך״ הקב״ה מנענע ראשו. בן יהוידע מבאר את הלשון על דרך הסוד. ה״ראש״ כולל את שלוש הספירות העליונות כתר, חכמה ובינה, שדרכן נמשכת השפעה לעולמות. שלושתן נרמזות בשם י״ה שבקדיש, בקוצו של היו״ד, ביו״ד עצמה ובה״א. נענוע הראש מורה על המשכת השפע. לשון התוספת בסוגיה מלמדת על חסד מיוחד, שכן האורות העליונים יכולים להאיר בשעת אמירת קדיש אפילו כשאין זו שעת התפילה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Berachos, Daf 3a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ברכות, דף ג׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Berakhot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L55"
+          }
+        ]
+      },
       "en": {
         "discuss": "Why does Rabbi Eliezer use “watches” rather than hours?",
         "question": "How does the daf turn a technical question about the hours of the night into a reflection on exile and prayer?",
         "reading": "The daf opens by resolving contradictions: two tannaim transmit Rabbi Meir differently, and two transmit Rabbi Eliezer differently, or the first clause of the earlier baraita is not Rabbi Eliezer. Then the Gemara asks what Rabbi Eliezer means by “the end of the first watch.” If the night has three watches, say four hours; if four, say three hours. Why speak of watches at all?"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע משתמש רבי אליעזר ב\"משמרות\" ולא בשעות?",
         "question": "כיצד הופך הדף שאלה טכנית על שעות הלילה להתבוננות בגלות ובתפילה?",
         "reading": "הדף נפתח ביישוב סתירות: תרי תנאי אליבא דרבי מאיר, ותרי תנאי אליבא דרבי אליעזר, או שהרישא של הברייתא הקודמת לאו רבי אליעזר היא. אחר כך שואלת הגמרא מה כוונת רבי אליעזר ב\"סוף האשמורה הראשונה\". אם הלילה שלוש משמרות, יאמר עד ארבע שעות; אם ארבע, יאמר עד שלוש שעות. מדוע לדבר על משמרות בכלל?"
       },
-      "revision": "c622ec0300b20c959a1316dde7a642264ea2743373b3877624b005cacdaf9181",
+      "revision": "d299192c6cb8dc043d78b2c5c3a9ec4f37a7904ca7875e75e6e911824d9d741f",
       "sources": [
         {
           "en": "Berakhot 3a",
@@ -21801,17 +21807,29 @@
       ]
     },
     "cycle-15-berakhot-4": {
+      "ben_yehoyada": {
+        "en": "David brought his rulings to Mephibosheth for scrutiny and accepted the embarrassment that could result. The Gemara then says that David’s son Kilav, also called Daniel, embarrassed Mephibosheth in matters of halakhah. Ben Yehoyada connects the two episodes. He understands that Kilav revisited the very cases in which Mephibosheth had challenged David and showed why David’s original rulings were sound. This explains the father’s joy in the verse about a son whose heart is wise. David rejoices because a disputed judgment has been vindicated through Torah reasoning. The son’s learning establishes the truth of the ruling and thereby answers the earlier criticism of his father.",
+        "he": "דוד היה מביא את הוראותיו לפני מפיבושת לביקורת ומקבל עליו את הבושה שהייתה עלולה לבוא מכך. אחר כך מספרת הגמרא שכלאב בן דוד, ששמו דניאל, היה מכלים את מפיבושת בהלכה. בן יהוידע קושר בין שני המעשים. לדבריו חזר כלאב לאותן ההוראות שעליהן חלק מפיבושת על דוד, ובירר שטעמיו הראשונים של אביו היו נכונים. כך מתבארת שמחת האב בפסוק ״בני אם חכם לבך ישמח לבי גם אני״. דוד שמח על שהוראה שנחלקו עליה נתבררה כתורה וכהלכה. תורת הבן העמידה את ההוראה על אמיתה ובכך השיבה על הביקורת שהוטחה באביו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Berachos, Daf 4a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ברכות, דף ד׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Berakhot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L86"
+          }
+        ]
+      },
       "en": {
         "discuss": "Why does Moses say “about midnight” although he knew the exact time?",
         "question": "How does the daf connect precise knowledge of time with humility, fear of sin and the structure of evening prayer?",
         "reading": "The daf completes the identification: Benayahu is the Sanhedrin, Evyatar the Urim and Tummim, and the Kereti and Peleti are those who “cut” their words and are “wondrous” in them. Rav Yitzḥak bar Adda finds David’s harp in “awake, my glory; awake, harp and lyre; I will wake the dawn.” Rabbi Zeira says Moses and David both knew midnight exactly: David used the harp only to wake from sleep, and Moses said “about midnight” lest Pharaoh’s astrologers err and call him a liar, since one should teach the tongue to say “I do not know.”"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אמר משה \"כחצות\" אף שידע את הזמן המדויק?",
         "question": "כיצד מקשר הדף בין ידיעה מדויקת של הזמן לבין ענווה, יראת חטא ומבנה תפילת ערבית?",
         "reading": "הדף משלים את הזיהוי: בניהו בן יהוידע זה סנהדרין, אביתר אלו אורים ותומים, וכרתי ופלתי הם שכורתים דבריהם ושמופלאים בדבריהם. רב יצחק בר אדא מוצא את כינורו של דוד ב\"עורה כבודי, עורה הנבל וכינור, אעירה שחר\". רבי זירא אומר שמשה ודוד שניהם ידעו את חצות בדיוק: דוד השתמש בכינור רק כדי להתעורר משנתו, ומשה אמר \"כחצות\" שמא יטעו אצטגניני פרעה ויאמרו משה בדאי הוא, שהרי למד לשונך לומר איני יודע."
       },
-      "revision": "ab6baa280f3e485d7415d81b5ccbd5e7745e40ae0f7d9969a8bfe009e2b35819",
+      "revision": "ab61f61f654a70254d2ec2e14fe7774e3c8edcf0f2490028a396c4d36a65d8f7",
       "sources": [
         {
           "en": "Berakhot 4a",
@@ -22196,17 +22214,29 @@
       ]
     },
     "cycle-15-berakhot-5": {
+      "ben_yehoyada": {
+        "en": "The Gemara urges a person always to set the good inclination against the evil inclination. Ben Yehoyada hears a hint in the word le-olam, “always,” to consider oneself together with the whole olam, the world. The evil inclination can make a person complacent by suggesting that a majority of merits is already secure. On that assumption it can make a transgression seem harmless and an additional mitzvah seem unnecessary. A person has no such knowledge of the merits of everyone else. If the balance of the whole world may be even, the next act may tip it. That uncertainty gives the good inclination an answer to complacency.",
+        "he": "הגמרא אומרת שלעולם ירגיז אדם יצר טוב על יצר הרע. בן יהוידע מוצא בתיבת ״לעולם״ רמז לכך שעל האדם לצרף את עצמו בחשבונו לכל העולם. היצר הרע משקיט את לבו בטענה שכבר יש בידו רוב זכויות. מתוך הנחה זו הוא מצייר עבירה כאילו אין בה כדי להזיק, ומצווה נוספת כאילו אין בה צורך. אולם אין אדם יודע את חשבון הזכויות של כל האחרים. אם העולם כולו עשוי להיות שקול, הרי שהמעשה הבא עשוי להכריעו. ספק זה נותן ליצר הטוב תשובה כנגד השאננות.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Berachos, Daf 5a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ברכות, דף ה׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Berakhot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L112"
+          }
+        ]
+      },
       "en": {
         "discuss": "Why does the sequence against the evil inclination end with remembering the day of death?",
         "question": "How does the daf move from the protection of Shema at night to a careful theology of suffering, and what does it ask of the sufferer?",
         "reading": "If one is a Torah scholar, he need not recite Shema at bedtime; Abaye says even a scholar should say one verse of mercy, such as “into Your hand I commit my spirit.” Reish Lakish in the name of Rabbi Levi bar Ḥama teaches that a person should always stir the good inclination against the evil one; if he wins, good; if not, he should study Torah, then recite Shema, and finally remember the day of death, all from “tremble and do not sin; speak in your hearts on your beds and be still, selah.”"
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מסתיים הסדר נגד יצר הרע בזכירת יום המיתה?",
         "question": "כיצד עובר הדף מן ההגנה של קריאת שמע בלילה אל תפיסה זהירה של היסורין, ומה הוא דורש מן הסובל?",
         "reading": "אם תלמיד חכם הוא, אינו צריך לקרוא קריאת שמע על מיטתו; אביי אומר שאף תלמיד חכם צריך לומר פסוק אחד של רחמים, כגון \"בידך אפקיד רוחי\". רבי לוי בר חמא בשם ריש לקיש מלמד שלעולם ירגיז אדם יצר טוב על יצר הרע; אם נצחו מוטב, ואם לאו יעסוק בתורה, אחר כך יקרא קריאת שמע, ולבסוף יזכור לו יום המיתה, הכול מן \"רגזו ואל תחטאו, אמרו בלבבכם על משכבכם ודומו סלה\"."
       },
-      "revision": "2fb52022cbd2a1b655c6b374b70ab71a7d7fced247bd87efb6a5af55bb3f9aff",
+      "revision": "678e8b3a6b6c34806596ed7e8a86fb713f76fb511ebf5206adefa956cf116ac2",
       "sources": [
         {
           "en": "Berakhot 5a",
@@ -22591,17 +22621,29 @@
       ]
     },
     "cycle-15-berakhot-6": {
+      "ben_yehoyada": {
+        "en": "The Gemara promises the help of the God of Avraham to one who fixes a place for prayer. Ben Yehoyada identifies the heart as an inner place that can be fixed. A person who directs the heart only occasionally has yet to make it a settled home for prayer. He reads the verse about Avraham returning to the place where he stood before God in this light. Speech can be heard by others, while the heart is disclosed to God alone. Avraham’s example thus calls for a regularity of attention as well as a regularity of attendance. The place of his standing before God becomes a description of his constancy in prayer.",
+        "he": "הגמרא מבטיחה שהקובע מקום לתפילתו יהא אלוהי אברהם בעזרו. בן יהוידע מפרש שהלב הוא המקום הפנימי שאפשר לקבעו לתפילה. מי שמכוון בו רק לפרקים עדיין לא עשאו מקום קבוע לתפילתו. כך הוא קורא את הפסוק על אברהם שחזר אל המקום אשר עמד שם את פני ה׳. הדיבור נשמע גם לבריות, ואילו הלב גלוי לפני הקב״ה לבדו. דוגמתו של אברהם מלמדת אפוא על קביעות בכוונה כשם שהיא מלמדת על קביעות בהתייצבות לתפילה. מקום עמידתו לפני ה׳ מתאר לפי זה גם את מידת התמדתו בכוונת הלב.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Berachos, Daf 6b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ברכות, דף ו׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Berakhot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L180"
+          }
+        ]
+      },
       "en": {
         "discuss": "Why does the presence of the Shekhina increase with the number of participants, and what does one person still gain?",
         "question": "How does the daf describe God’s presence among those who pray and study, and what conduct does that presence demand?",
         "reading": "Rabbi Yose son of Rabbi Ḥanina answers the open question: one who waits for his fellow merits the blessings of “if only you had listened to My commandments, your peace would be like a river.” Abba Binyamin teaches that if the eye were permitted to see, no creature could stand before the harmful spirits. Abaye says they outnumber us and surround us like the earth around a furrow, Rav Huna says each of us has a thousand at his left and ten thousand at his right, and Rava attributes crowding at the kalla, tired knees, worn garments and bruised feet to them."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע גדלה השראת השכינה עם מספר המשתתפים, ומה עדיין זוכה בו היחיד?",
         "question": "כיצד מתאר הדף את נוכחות ה׳ בין המתפללים והלומדים, ואיזו הנהגה דורשת נוכחות זו?",
         "reading": "רבי יוסי ברבי חנינא משיב על השאלה הפתוחה: מי שממתין לחברו זוכה לברכות \"לוא הקשבת למצותי ויהי כנהר שלומך\". אבא בנימין מלמד שאלמלי ניתנה רשות לעין לראות, אין כל בריה יכולה לעמוד מפני המזיקין. אביי אומר שהם מרובים מאיתנו ועומדים עלינו ככסלא לאוגיא, רב הונא אומר שכל אחד מאיתנו יש לו אלף משמאלו ורבבה מימינו, ורבא תולה בהם את הדוחק בכלה, את הברכיים העייפות, את הבגדים הבלויים ואת הרגליים החבולות."
       },
-      "revision": "105ba408f49c390748457e35ebd6d839897727ca6ac9b7b2e07f37012e835cf2",
+      "revision": "f647135b65b1c863a5b06092cf9cb3b20375309423c5b28fb8e9de1b89d09b95",
       "sources": [
         {
           "en": "Berakhot 6a",
@@ -22796,17 +22838,29 @@
       ]
     },
     "cycle-15-berakhot-7": {
+      "ben_yehoyada": {
+        "en": "The Gemara singles out Leah for thanking God when Yehuda was born. Ben Yehoyada asks why the preceding phrase calls creation “His world.” To thank God for a good that came to oneself is to acknowledge His providence over what happens in that world. This also helps him define what was distinctive about Leah’s thanks. Adam is portrayed as declaring that it is good to give thanks, and earlier biblical figures bless God. Leah explicitly gives thanks for her own good fortune and leaves a lasting memorial to it in her son’s name. Her words and the name Yehuda embody the acknowledgment that the gift came from God.",
+        "he": "הגמרא מייחדת את לאה על שהודתה לה׳ בלידת יהודה. בן יהוידע שואל מדוע פתח המאמר בלשון ״עולמו״. המודה לה׳ על טובה שהגיעה אליו מכיר בכך שמאורעות העולם נתונים להשגחתו. מתוך כך הוא מברר גם במה נתייחדה הודאת לאה. על אדם הראשון נאמר שאמר שטוב להודות לה׳, ויש דמויות מקראיות שקדמו ללאה ובירכו את ה׳. לאה הודתה בפירוש על הטובה שלה, ואף קבעה לה זכר בשם בנה. דבריה ושמו של יהודה מבטאים את ההכרה שהטובה באה אליה מאת ה׳.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Berachos, Daf 7b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ברכות, דף ז׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Berakhot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L223"
+          }
+        ]
+      },
       "en": {
         "discuss": "What does the prayer “may My mercy overcome My anger” teach about how a person should pray?",
         "question": "How does the daf portray God as one who prays, grows angry and shows mercy, and what does this teach human beings about their own conduct?",
         "reading": "Rabbi Yoḥanan in Rabbi Yose’s name derives from “I will gladden them in the house of My prayer” that God prays. Rav says His prayer is: “May it be My will that My mercy overcome My anger, that My mercy prevail over My attributes, that I deal with My children with mercy and go beyond the letter of the law for them.” Rabbi Yishmael ben Elisha relates that in the Holy of Holies he saw Akhteriel, who asked him for a blessing; he gave these same words and God nodded, teaching that the blessing of an ordinary person should not be light in your eyes."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מלמדת התפילה \"יכבשו רחמי את כעסי\" על האופן שבו אדם צריך להתפלל?",
         "question": "כיצד מתאר הדף את הקב\"ה כמתפלל, כועס ומרחם, ומה מלמד הדבר את בני האדם על הנהגתם?",
         "reading": "רבי יוחנן משום רבי יוסי לומד מן \"ושמחתים בבית תפלתי\" שהקב\"ה מתפלל. רב אומר שתפילתו היא: \"יהי רצון מלפני שיכבשו רחמי את כעסי, ויגולו רחמי על מדותי, ואתנהג עם בני במדת רחמים, ואכנס להם לפנים משורת הדין.\" רבי ישמעאל בן אלישע מספר שבקודש הקודשים ראה את אכתריאל, שביקש ממנו ברכה; הוא בירך באותן מילים, והקב\"ה נענע לו בראשו, ומכאן שלא תהא ברכת הדיוט קלה בעיניך."
       },
-      "revision": "3ba38129dcc3fb29cb5f1c7e1e68672ec6816dc578fd6f508599a61d1ffcf603",
+      "revision": "8f0b1712c8b7c2843c3f8c598ecda7932b00ad9e77af2c847cc7a7bbb52c9bda",
       "sources": [
         {
           "en": "Berakhot 7a",
@@ -22821,17 +22875,29 @@
       ]
     },
     "cycle-15-berakhot-8": {
+      "ben_yehoyada": {
+        "en": "The Gemara tells a worshipper to go a distance of two entrances into the synagogue before praying. Ben Yehoyada reads the two thresholds as stages in the Kabbalistic order of prayer. The work of Asiyah begins before one arrives and is completed with the passages on the offerings. The psalms of praise begin Yetzirah, and the blessing of Yotzer begins Beriah. These last two are the entrances through which the worshipper proceeds on the way to the Amidah, associated with Atzilut. The physical distance into the synagogue gives him a way to express the inward passage through the successive parts of the service.",
+        "he": "הגמרא אומרת שייכנס אדם שיעור שני פתחים בבית הכנסת ואחר כך יתפלל. בן יהוידע קורא את שני הספים כשתי מדרגות בסדר התפילה על פי הסוד. תיקון העשייה מתחיל עוד קודם הגעתו לבית הכנסת ונשלם באמירת הקרבנות. בפסוקי דזמרה מתחיל תיקון היצירה, ובברכת יוצר מתחיל תיקון הבריאה. היצירה והבריאה הן שני הפתחים שעובר בהם המתפלל בדרכו לתפילת העמידה, השייכת לאצילות. שיעור הכניסה לבית הכנסת נותן אפוא ביטוי למעבר הפנימי שעובר המתפלל בין חלקי סדר התפילה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Berachos, Daf 8a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת ברכות, דף ח׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Berakhot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L244"
+          }
+        ]
+      },
       "en": {
         "discuss": "What is the difference between “a time of favor” and the personal prayer of an individual?",
         "question": "Why does the daf give such weight to prayer with the community and to the place of Torah study, and how does this shape a person’s daily conduct?",
         "reading": "Rabbi Yitzḥak completes his explanation to Rav Naḥman: “as for me, my prayer is to You, Lord, at a time of favor,” and the time of favor is when the community prays. Rabbi Yose son of Rabbi Ḥanina cites “in a time of favor I answered you,” and Rabbi Aḥa son of Rabbi Ḥanina cites “God is mighty and does not despise” with “He redeemed my soul in peace, for many were with me.” Rabbi Natan teaches that God does not despise the prayer of the many: one who studies Torah, does acts of kindness and prays with the community is as if he redeemed God and His children from among the nations."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה ההבדל בין \"עת רצון\" לבין תפילתו האישית של היחיד?",
         "question": "מדוע מייחס הדף משקל כה רב לתפילה עם הציבור ולמקום לימוד התורה, וכיצד מעצב הדבר את הנהגתו היומית של אדם?",
         "reading": "רבי יצחק משלים את הסברו לרב נחמן: \"ואני תפלתי לך ה׳ עת רצון\", ואימתי עת רצון? בשעה שהציבור מתפללים. רבי יוסי ברבי חנינא מביא \"בעת רצון עניתיך\", ורבי אחא ברבי חנינא מביא \"הן אל כביר ולא ימאס\" עם \"פדה בשלום נפשי מקרב לי כי ברבים היו עמדי\". רבי נתן מלמד שאין הקב\"ה מואס בתפילתם של רבים: כל העוסק בתורה ובגמילות חסדים ומתפלל עם הציבור, מעלה אני עליו כאילו פדאני לי ולבני מבין אומות העולם."
       },
-      "revision": "979ddaa7c758501eb47abb33e38c6e47d97c2b5b23494c62c55e4381c17f35a1",
+      "revision": "a02252714334b4b7327aa2829e53c4025e07d9982d8f0072493c81b05f38c443",
       "sources": [
         {
           "en": "Berakhot 8a",
