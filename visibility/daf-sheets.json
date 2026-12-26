@@ -1,47 +1,5 @@
 {
   "retried": {
-    "cycle-14-bekhorot-38": "2026-12-12",
-    "cycle-14-bekhorot-39": "2026-12-12",
-    "cycle-14-bekhorot-40": "2026-12-12",
-    "cycle-14-bekhorot-41": "2026-12-12",
-    "cycle-14-bekhorot-42": "2026-12-12",
-    "cycle-14-bekhorot-43": "2026-12-12",
-    "cycle-14-bekhorot-44": "2026-12-12",
-    "cycle-14-bekhorot-45": "2026-12-12",
-    "cycle-14-bekhorot-46": "2026-12-12",
-    "cycle-14-bekhorot-47": "2026-12-12",
-    "cycle-14-bekhorot-48": "2026-12-12",
-    "cycle-14-bekhorot-49": "2026-12-12",
-    "cycle-14-bekhorot-50": "2026-12-12",
-    "cycle-14-bekhorot-51": "2026-12-12",
-    "cycle-14-bekhorot-52": "2026-12-12",
-    "cycle-14-bekhorot-53": "2026-12-12",
-    "cycle-14-bekhorot-54": "2026-12-12",
-    "cycle-14-keritot-2": "2026-12-12",
-    "cycle-14-keritot-3": "2026-12-12",
-    "cycle-14-keritot-4": "2026-12-12",
-    "cycle-14-keritot-5": "2026-12-12",
-    "cycle-14-keritot-6": "2026-12-12",
-    "cycle-14-temurah-21": "2026-12-12",
-    "cycle-14-temurah-22": "2026-12-12",
-    "cycle-14-temurah-23": "2026-12-12",
-    "cycle-14-temurah-24": "2026-12-12",
-    "cycle-14-temurah-25": "2026-12-12",
-    "cycle-14-temurah-26": "2026-12-12",
-    "cycle-14-temurah-27": "2026-12-12",
-    "cycle-14-temurah-28": "2026-12-12",
-    "cycle-14-temurah-29": "2026-12-12",
-    "cycle-14-temurah-30": "2026-12-12",
-    "cycle-14-temurah-31": "2026-12-12",
-    "cycle-14-temurah-32": "2026-12-12",
-    "cycle-14-temurah-33": "2026-12-12",
-    "cycle-14-temurah-34": "2026-12-12",
-    "cycle-15-bava-batra-100": "2026-12-12",
-    "cycle-15-bava-batra-101": "2026-12-12",
-    "cycle-15-bava-batra-102": "2026-12-12",
-    "cycle-15-bava-batra-103": "2026-12-12",
-    "cycle-15-bava-batra-104": "2026-12-12",
-    "cycle-15-bava-batra-105": "2026-12-12",
     "cycle-15-bava-batra-106": "2026-12-12",
     "cycle-15-bava-batra-107": "2026-12-12",
     "cycle-15-bava-batra-108": "2026-12-12",
@@ -84,29 +42,7 @@
     "cycle-15-bava-batra-145": "2026-12-12",
     "cycle-15-bava-batra-146": "2026-12-12",
     "cycle-15-bava-batra-147": "2026-12-12",
-    "cycle-15-bava-batra-148": "2026-12-12",
-    "cycle-15-bava-batra-78": "2026-12-11",
-    "cycle-15-bava-batra-79": "2026-12-11",
-    "cycle-15-bava-batra-80": "2026-12-11",
-    "cycle-15-bava-batra-81": "2026-12-11",
-    "cycle-15-bava-batra-82": "2026-12-11",
-    "cycle-15-bava-batra-83": "2026-12-11",
-    "cycle-15-bava-batra-84": "2026-12-11",
-    "cycle-15-bava-batra-85": "2026-12-11",
-    "cycle-15-bava-batra-86": "2026-12-12",
-    "cycle-15-bava-batra-87": "2026-12-12",
-    "cycle-15-bava-batra-88": "2026-12-12",
-    "cycle-15-bava-batra-89": "2026-12-12",
-    "cycle-15-bava-batra-90": "2026-12-12",
-    "cycle-15-bava-batra-91": "2026-12-12",
-    "cycle-15-bava-batra-92": "2026-12-12",
-    "cycle-15-bava-batra-93": "2026-12-12",
-    "cycle-15-bava-batra-94": "2026-12-12",
-    "cycle-15-bava-batra-95": "2026-12-12",
-    "cycle-15-bava-batra-96": "2026-12-12",
-    "cycle-15-bava-batra-97": "2026-12-12",
-    "cycle-15-bava-batra-98": "2026-12-12",
-    "cycle-15-bava-batra-99": "2026-12-12"
+    "cycle-15-bava-batra-148": "2026-12-12"
   },
   "sheets": {
     "cycle-14-arakhin-10": {
@@ -1890,6 +1826,58 @@
         }
       ]
     },
+    "cycle-14-bekhorot-38": {
+      "en": {
+        "discuss": "Why does the Gemara on 38a insist on identifying the Mishnah’s case with a specific kind of boring tool and blockage, rather than leaving the wording general?",
+        "question": "When a white patch appears in a firstborn animal’s eye, what can repeated examinations over eighty days establish that a single look cannot?",
+        "reading": "The daf opens in the middle of a measurement problem: “like the hole of an awl.” Faced with that phrase, one sage falls silent, and Rav Ḥisda suggests that perhaps the teaching means a case of a boring tool together with its plugging. Rav Taḥalifa sharpens that move. He says not “perhaps” but “certainly”: the text must be read as speaking about the boring instrument and its closure, and this reading should be supported by the testimony of Ḥizkiyah Avi Ikkesh."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע הגמרא בעמוד א מתעקשת לזהות את המקרה שבמשנה עם מקדח מסוים ועם חסימה מסוימת, ולא להשאיר את הלשון כללית?",
+        "question": "כשמופיע חוורוור בעינו של בכור, מה אפשר לברר בבדיקות חוזרות במשך שמונים יום שאי אפשר לברר בבדיקה אחת?",
+        "reading": "הדף נפתח בתוך בעיית שיעור: \"כמלא נקב של עול\". מול הלשון הזאת אחד החכמים שותק, ורב חסדא מציע שאולי המשנה מדברת על מקדח ועל חסימתו יחד. רב תחליפא מחריף את הכיוון הזה. הוא אומר שלא \"שמא\" אלא \"ודאי\": כך צריך לקרוא את המקרה, כמקדח וחיסומו, ויש לתלות את הקריאה הזאת בעדותו של חזקיה אבי עיקש."
+      },
+      "revision": "b18303c5e377e41ecfeb1815763f6369dc7df24bdf9dad4fa12c3c6d12e67715",
+      "sources": [
+        {
+          "en": "Bekhorot 38a",
+          "he": "בכורות ל״ח א",
+          "url": "https://www.sefaria.org/Bekhorot_38a"
+        },
+        {
+          "en": "Bekhorot 38b",
+          "he": "בכורות ל״ח ב",
+          "url": "https://www.sefaria.org/Bekhorot_38b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-39": {
+      "en": {
+        "discuss": "Why do so many questions about the fodder test remain unresolved?",
+        "question": "How does the daf decide whether a defect is permanent, and does a lack inside the body count as a blemish?",
+        "reading": "A fig’s bulk of fodder is fed to test whether eye water is permanent. The questions continue: must this be in each meal or the first, before or after eating, before or after drinking, tied or loose, alone or with others, in town or field, and Rav Ashi asks about a garden near town; all remain unresolved. Rabbi Ḥanina ben Antigonus adds the treatments must be repeated three times, as Rav Naḥman bar Yitzḥak explains."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כל כך הרבה שאלות על מבחן המאכל נשארות בתיקו?",
+        "question": "כיצד מכריע הדף אם פגם הוא קבוע, והאם חסרון בתוך הגוף נחשב מום?",
+        "reading": "מאכילים כגרוגרת לבדוק אם המים קבועים. השאלות נמשכות: האם בכל סעודה או בראשונה, קודם אכילה או אחריה, קודם שתייה או אחריה, קשור או מותר, לבדו או עם חברו, בעיר או בשדה, ורב אשי שואל על גינה הסמוכה לעיר; כולן נשארות בתיקו. רבי חנניא בן אנטיגנוס מוסיף, כפי שמסביר רב נחמן בר יצחק, ובלבד שיהו משולשים."
+      },
+      "revision": "4a57af2c744e9696572d1399788ece96579f1c34848575da9a89c115b6a6cfa7",
+      "sources": [
+        {
+          "en": "Bekhorot 39a",
+          "he": "בכורות ל״ט א",
+          "url": "https://www.sefaria.org/Bekhorot_39a"
+        },
+        {
+          "en": "Bekhorot 39b",
+          "he": "בכורות ל״ט ב",
+          "url": "https://www.sefaria.org/Bekhorot_39b"
+        }
+      ]
+    },
     "cycle-14-bekhorot-4": {
       "ben_yehoyada": {
         "en": "Ben Yehoyada asks how the Arizal can single out Ezekiel when the Gemara counts twenty-four places where kohanim are called Levites. Elsewhere, he explains, the wording can often mean “the kohanim and the Levites,” with the conjunction left unstated. Jeremiah’s passage requires the reader to know that a Levite cannot perform the sacrificial service. Ezekiel itself supplies the decisive words, “sons of Zadok,” which identify the group as kohanim. That explicit wording is what makes this verse unique for the Arizal.",
@@ -1927,6 +1915,288 @@
         }
       ]
     },
+    "cycle-14-bekhorot-40": {
+      "en": {
+        "discuss": "Why did craftsmen take with the small cubit and return with the large?",
+        "question": "How did the Sages establish which unusual bodily features count as blemishes, and how do they distinguish blemishes from natural variation?",
+        "reading": "Two cubit measures were kept at the Shushan gate, one half a finger longer than Moses’ cubit and one a whole finger longer; craftsmen received with the small and returned with the large, to avoid misappropriation. Two were needed, one for gold and silver and one for building; Rav Naḥman bar Yitzḥak relates the finger to the flesh between vertebrae."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נטלו האומנים בקטנה והחזירו בגדולה?",
+        "question": "כיצד קבעו החכמים אילו תכונות גופניות חריגות נחשבות מום, וכיצד הבחינו בין מום לבין שונות טבעית?",
+        "reading": "בשושן הבירה היו שתי אמות, אחת יתירה על של משה חצי אצבע ואחת יתירה אצבע; כשהיו אומנים נוטלים בקטנה ומחזירים בגדולה, שלא יבואו לידי מעילה. שתיים היו נחוצות, אחת לכסף וזהב ואחת לבניין; רב נחמן בר יצחק מייחס את האצבע לבשר שבין חוליה לחוליה."
+      },
+      "revision": "2fa532e6bc6d24505f3fb1605441f5702f4df3bec7200b28a867282cac43ee49",
+      "sources": [
+        {
+          "en": "Bekhorot 40a",
+          "he": "בכורות מ׳ א",
+          "url": "https://www.sefaria.org/Bekhorot_40a"
+        },
+        {
+          "en": "Bekhorot 40b",
+          "he": "בכורות מ׳ ב",
+          "url": "https://www.sefaria.org/Bekhorot_40b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-41": {
+      "en": {
+        "discuss": "Why are old or sick animals excluded even if they have no visible blemish?",
+        "question": "Which defects disqualify an animal from the altar without permitting it to be slaughtered as blemished, and how does the daf handle a firstborn of uncertain sex?",
+        "reading": "A baraita: if the upper lip contracted and not the lower, and similarly in a camel, it is noticeable. The Mishna’s summary, that on these blemishes one slaughters a firstborn and redeems disqualified sacrifices, seems redundant; it is stated because three additions were made by an individual, and the Mishna adopts them without attribution."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע זקן או חולה ממועטים אף שאין בהם מום נראה?",
+        "question": "אילו פגמים פוסלים בהמה מן המזבח ואינם מתירים לשחטה כבעלת מום, וכיצד מטפל הדף בבכור שמינו ספק?",
+        "reading": "ברייתא: קפץ העליון ולא קפץ התחתון, וכנגדו בגמל, ניכר. סיכום המשנה, שעל אלו מומים שוחטים את הבכור ופסולי המוקדשין נפדים עליהם, נראה מיותר; הוא נשנה משום ששלושה מומים הוסיף יחיד, והמשנה קובעת אותם בסתם."
+      },
+      "revision": "d4189517346c5df4f3d6511eb34397404b65c489ae7e49ac95480380eba3098b",
+      "sources": [
+        {
+          "en": "Bekhorot 41a",
+          "he": "בכורות מ״א א",
+          "url": "https://www.sefaria.org/Bekhorot_41a"
+        },
+        {
+          "en": "Bekhorot 41b",
+          "he": "בכורות מ״א ב",
+          "url": "https://www.sefaria.org/Bekhorot_41b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-42": {
+      "en": {
+        "discuss": "Why does Rav Ḥisda need so many textual emendations?",
+        "question": "Is a tumtum a doubtful male or female, or a distinct category, and how does its status change when its sex becomes visible?",
+        "reading": "Rava cites baraitot that exclude both tumtum and androgynos from valuation, from “male or female,” from the firstborn and from impurity of garments, and Rav Ḥisda’s position requires deleting “tumtum” each time. In a list of what is neither sanctified nor sanctifies, Shmuel explains it refers to exchange."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נזקק רב חסדא להגהות רבות כל כך?",
+        "question": "האם טומטום הוא ספק זכר ספק נקבה, או סוג בפני עצמו, וכיצד משתנה מעמדו כשמינו מתגלה?",
+        "reading": "רבא מביא ברייתות הממעטות טומטום ואנדרוגינוס מערכין, מ\"אם זכר אם נקבה\", מבכור ומטומאת בגדים, ושיטת רב חסדא מחייבת \"סמי מכאן טומטום\" בכל פעם. ברשימה של \"לא קדושים ולא מקדישים\", שמואל מסביר שמדובר בתמורה."
+      },
+      "revision": "fa21293b6eaf0252322dac2b80ca68fcfe0ce48bd72c1e478d9b60e064efa9df",
+      "sources": [
+        {
+          "en": "Bekhorot 42a",
+          "he": "בכורות מ״ב א",
+          "url": "https://www.sefaria.org/Bekhorot_42a"
+        },
+        {
+          "en": "Bekhorot 42b",
+          "he": "בכורות מ״ב ב",
+          "url": "https://www.sefaria.org/Bekhorot_42b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-43": {
+      "en": {
+        "discuss": "Why does the Torah repeat lists of blemishes instead of writing them once?",
+        "question": "Why does the Torah list blemishes separately for kohanim, sacrifices and the firstborn, and what does “equal within the seed of Aaron” add?",
+        "reading": "The previous chapter ends with a distinction about levirate law. The new Mishna: these blemishes, permanent or passing, disqualify a person, and more in a person: head shapes like a helmet, a turnip, a hammer, a flat or protruding head; a hunched back, which Rabbi Yehuda permits and the Sages disqualify; and baldness, defined by lacking a band of hair from ear to ear."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חוזרת התורה על רשימות המומים במקום לכתבן פעם אחת?",
+        "question": "מדוע מונה התורה מומים בנפרד לכהנים, לקדשים ולבכור, ומה מוסיף \"שוה בזרעו של אהרן\"?",
+        "reading": "הפרק הקודם מסתיים בהבחנה לעניין יבום. המשנה החדשה: מומים אלו, בין קבועים בין עוברים, פוסלים באדם, ויתר עליהם באדם: הכילון, הלפתן, המקבן, ושראשו שקוט וסקיפת; ובעלי חטרות, שרבי יהודה מכשיר וחכמים פוסלים; והקרח, שאין לו שיטה של שער מוקפת מאוזן לאוזן."
+      },
+      "revision": "12042bff4ae3ddb55738f4d7e02f162745e132078375bcf951862574fa040cbc",
+      "sources": [
+        {
+          "en": "Bekhorot 43a",
+          "he": "בכורות מ״ג א",
+          "url": "https://www.sefaria.org/Bekhorot_43a"
+        },
+        {
+          "en": "Bekhorot 43b",
+          "he": "בכורות מ״ג ב",
+          "url": "https://www.sefaria.org/Bekhorot_43b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-44": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada hears a joke in the father’s offer of four hundred zuz to his son. That sum recalls the compensation fixed in Bava Kamma for certain humiliations. On one reading, the father offers it for the embarrassment of publicly admitting that spreading his cloak was a mistake. On another, the son would earn it by doing the opposite the next time, dispensing with the cloak and bearing the embarrassment himself. In both readings, the amount gives the joke its point.",
+        "he": "בן יהוידע שומע לשון בדיחות בהצעת האב לתת לבנו ארבע מאות זוז. סכום זה מזכיר את דמי הבושת שנקבעו בבבא קמא למעשים מסוימים. לפי פירוש אחד, האב מציע לשלם לו על הבושה שבהודאה ברבים שטעה כשפרס את גלימתו. לפי פירוש אחר, הבן יקבל את הכסף אם יעשה בפעם הבאה מעשה הפוך, בלא לפרוס את הגלימה, ויסבול בעצמו את הבושה הכרוכה בכך. בשני הפירושים, סכום דמי הבושת הוא עוקצה של הבדיחה.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Bechoros, Daf 44b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת בכורות, דף מ״ד ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/725300acffb0f17c0eaae9633565964fba2c9c64/Ben%20Yehoyada%20on%20Bekhorot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L368"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does each eye defect need its own word in the verse?",
+        "question": "How does the Gemara organize the eye blemishes of a kohen, and what does it learn from the body’s proportions and functions?",
+        "reading": "The Gemara explains: both eyes high or low means set high or low, and one high and one low means set unevenly; “seeing room and attic at once” is another case. A baraita derives these from “in his eye,” whatever is in the eye, including one who speaks with one person while another thinks he is being looked at."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כל מום עין צריך מילה משלו בפסוק?",
+        "question": "כיצד מארגנת הגמרא את מומי העין של כהן, ומה היא לומדת ממידות הגוף ותפקודיו?",
+        "reading": "הגמרא מסבירה: שתי עיניו למעלה או למטה פירושו שקבועות למעלה או למטה, ועינו אחת למעלה ואחת למטה פירושו שאינן שוות; \"רואה את החדר ואת העלייה כאחת\" הוא מקרה אחר. ברייתא לומדת זאת מן \"בעינו\", כל מה שבעינו, ובכלל זה המדבר עם חברו ואחר אומר \"לי רואה\"."
+      },
+      "revision": "10f624ebce90420f9bffe4f324aacd305773c1a4174704637b715d8cce3eec82",
+      "sources": [
+        {
+          "en": "Bekhorot 44a",
+          "he": "בכורות מ״ד א",
+          "url": "https://www.sefaria.org/Bekhorot_44a"
+        },
+        {
+          "en": "Bekhorot 44b",
+          "he": "בכורות מ״ד ב",
+          "url": "https://www.sefaria.org/Bekhorot_44b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-45": {
+      "ben_yehoyada": {
+        "en": "Why does Rabbi Yishmael say “perhaps you examined a woman” when his students already told him whom they examined? Ben Yehoyada reads “perhaps” as a qualification of the anatomical claim. In his reading, Rabbi Yishmael is asking whether the students examined a woman capable of pregnancy, for whom he takes the Gemara’s description of two hinges and two doors to apply. He allows for an aylonit who lacks these features. The question leaves room for an exception to what the students observed.",
+        "he": "מדוע שאל רבי ישמעאל ״שמא באשה בדקתם״, והרי תלמידיו כבר הודיעו לו במי בדקו? בן יהוידע מפרש ש״שמא״ בא לסייג את הקביעה על מבנה הגוף. לפי דבריו, רבי ישמעאל שאל אם בדקו באשה הראויה להיריון, שבה הוא מעמיד את תיאור שני הצירים ושתי הדלתות שבגמרא. הוא מביא בחשבון שיש איילונית שאין בה מבנה זה. לשון השאלה משאירה מקום ליוצא מן הכלל ביחס למה שמצאו התלמידים.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Bechoros, Daf 45a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת בכורות, דף מ״ה ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/725300acffb0f17c0eaae9633565964fba2c9c64/Ben%20Yehoyada%20on%20Bekhorot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L374"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does an extra finger count as a limb only if counted along the hand?",
+        "question": "What counts as a limb, and how do the Sages treat features that are unusual but not harmful?",
+        "reading": "The Mishna lists one whose ankles or knees knock, with bumps, bowlegged, with a protruding big toe or heel, with feet broad like a goose’s, with toes overlapping or webbed above the joint, and an extra digit with a bone that was cut. A baraita derives these from “or a broken leg,” and Rav Pappa explains the goose foot as wide even if split."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע נחשבת אצבע יתרה לאבר רק אם היא נספרת על גבי היד?",
+        "question": "מה נחשב אבר, וכיצד מתייחסים החכמים לתכונות חריגות שאינן מזיקות?",
+        "reading": "המשנה מונה מקיש בקרסוליו ובארכובותיו, בעל הפיקים, העיקל, פיקה יוצא מגודלו ועקבו יוצא לאחוריו, פרסותיו רחבות כשל אווז, אצבעותיו מורכבות או קלוטות למעלה מן הפרק, ויתרת שיש בה עצם וחתכה. ברייתא לומדת אותם מן \"או שבר רגל\", ורב פפא מסביר שרחבות כשל אווז אף אם סדוקות."
+      },
+      "revision": "9447cc196355320de242907f920a8564426bcb11aaea2f296da539cf827464fc",
+      "sources": [
+        {
+          "en": "Bekhorot 45a",
+          "he": "בכורות מ״ה א",
+          "url": "https://www.sefaria.org/Bekhorot_45a"
+        },
+        {
+          "en": "Bekhorot 45b",
+          "he": "בכורות מ״ה ב",
+          "url": "https://www.sefaria.org/Bekhorot_45b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-46": {
+      "en": {
+        "discuss": "Why can a public vow not be annulled, except for a mitzva?",
+        "question": "Why are there two different definitions of a firstborn son, and what part of the body counts as being born?",
+        "reading": "The vow is made with the consent of the public, so even for those who say a public vow can be annulled, one made with the public’s consent cannot. Amemar rules this applies to optional matters, but for a mitzva it can be annulled, as when Rav Aḥa removed a teacher who was negligent and Ravina restored him, finding no one as precise. One who became impure for the dead needs only acceptance, since there the inclination is not as strong. Later authorities discuss why public vows cannot be annulled."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין הפרה לנדר על דעת רבים, חוץ מדבר מצוה?",
+        "question": "מדוע יש שתי הגדרות שונות לבכור, ואיזה חלק מן הגוף נחשב לידה?",
+        "reading": "מדירים אותו על דעת רבים, ולכן אפילו למאן דאמר נדר שהודר ברבים יש לו הפרה, על דעת רבים אין לו הפרה. אמימר פוסק שזה בדבר הרשות, אבל לדבר מצוה יש לו הפרה, כמו מקרי דרדקי שהדירו רב אחא משום שפשע בתינוקות, ורבינא החזירו כיוון שלא מצא מדייק כמותו. המיטמא למתים די לו בקבלה, שהתם יצרו תקפו. פוסקים מאוחרים דנים מדוע אין הפרה לנדר על דעת רבים."
+      },
+      "revision": "64e0cf5a645da58de569b27b325efe1c5b4c82748d2f8cd2d15dac3ab5e15ed7",
+      "sources": [
+        {
+          "en": "Bekhorot 46a",
+          "he": "בכורות מ״ו א",
+          "url": "https://www.sefaria.org/Bekhorot_46a"
+        },
+        {
+          "en": "Bekhorot 46b",
+          "he": "בכורות מ״ו ב",
+          "url": "https://www.sefaria.org/Bekhorot_46b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-47": {
+      "en": {
+        "discuss": "What does “a convert is like a newborn” mean for family law?",
+        "question": "How do conversion, maternal lineage and the father’s death affect who counts as a firstborn for inheritance or redemption?",
+        "reading": "If a man had children as a gentile and converted, Rabbi Yoḥanan says he has no firstborn for inheritance, since the first was “the first of his strength”; Reish Lakish says he has, since a convert is like a newborn. They follow their views on procreation: Rabbi Yoḥanan says he fulfilled it, “He formed it to be inhabited”; Reish Lakish says not. Both disputes are needed."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה משמעות \"גר שנתגייר כקטן שנולד\" לדיני המשפחה?",
+        "question": "כיצד משפיעים הגיור, ייחוס האם ומות האב על השאלה מי בכור לנחלה או לפדיון?",
+        "reading": "היו לו בנים בגיותו ונתגייר, רבי יוחנן אומר אין לו בכור לנחלה, שכבר היה לו ראשית אונו; ריש לקיש אומר יש לו, שגר שנתגייר כקטן שנולד דמי. הם הולכים לשיטתם בפריה ורביה: רבי יוחנן אומר קיים, \"לא תהו בראה לשבת יצרה\"; ריש לקיש אומר לא קיים. שתי המחלוקות צריכות."
+      },
+      "revision": "dba7a6d2ddaeec4bd8c16ba87019269ba4a66e36d7ee581ad85c541ea5157fe9",
+      "sources": [
+        {
+          "en": "Bekhorot 47a",
+          "he": "בכורות מ״ז א",
+          "url": "https://www.sefaria.org/Bekhorot_47a"
+        },
+        {
+          "en": "Bekhorot 47b",
+          "he": "בכורות מ״ז ב",
+          "url": "https://www.sefaria.org/Bekhorot_47b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-48": {
+      "en": {
+        "discuss": "Why might a debt from the Torah differ from a written debt?",
+        "question": "When it is unknown which son is the firstborn, who owes the redemption, and how do the father’s death and the division of the estate affect the obligation?",
+        "reading": "If a man’s wife had not given birth and bore two males, he gives five sela’im to the kohen; if one died within thirty days, the father is exempt. If the father died and the sons live, Rabbi Meir says if they gave before dividing the estate, they gave, otherwise they are exempt; Rabbi Yehuda says the property became obligated. A male and a female: nothing for the kohen."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מלווה הכתובה בתורה שונה ממלווה בשטר?",
+        "question": "כשאין ידוע איזה בן הוא הבכור, מי חייב בפדיון, וכיצד משפיעים מות האב וחלוקת הנכסים על החיוב?",
+        "reading": "מי שלא ביכרה אשתו וילדה שני זכרים, נותן חמש סלעים לכהן; מת אחד מהם בתוך שלושים יום, האב פטור. מת האב והבנים קיימים, רבי מאיר אומר אם נתנו עד שלא חלקו, נתנו, ואם לאו פטורים; רבי יהודה אומר נתחייבו נכסים. זכר ונקבה, אין כאן לכהן כלום."
+      },
+      "revision": "08aae50faa6de5c5672c036654815205594ebe6453b1afc79b3edcb42b0993de",
+      "sources": [
+        {
+          "en": "Bekhorot 48a",
+          "he": "בכורות מ״ח א",
+          "url": "https://www.sefaria.org/Bekhorot_48a"
+        },
+        {
+          "en": "Bekhorot 48b",
+          "he": "בכורות מ״ח ב",
+          "url": "https://www.sefaria.org/Bekhorot_48b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-49": {
+      "en": {
+        "discuss": "Why is Rabbi Akiva uncertain about the thirtieth day?",
+        "question": "From when is a firstborn son redeemable, what happens if he dies or is redeemed too early, and who comes first when both father and son need redemption?",
+        "reading": "Shmuel explains that the case is where one comes with an authorization from the other. Though the Nehardeans say no authorization is written for movables, that is where the debtor denied the debt. Rav Huna teaches that two males and a female give the kohen nothing; the Mishna omits it since it arises only with two men."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מסופק רבי עקיבא ביום השלושים?",
+        "question": "ממתי ניתן לפדות בכור, מה קורה אם מת או נפדה מוקדם מדי, ומי קודם כשהאב והבן שניהם צריכים פדייה?",
+        "reading": "שמואל מסביר שמדובר בבא בהרשאה מחברו. אף שנהרדעי אומרים שאין כותבים אדרכתא על מטלטלין, זה כשכפר בחוב. רב הונא שונה שבשני זכרים ונקבה אין לכהן כלום; המשנה אינה שונה זאת, שהמקרה משכחת לה רק בשני אנשים."
+      },
+      "revision": "e747c6fd8a315052bbe0d73a1ac6c9dd9e1ec3364cba2372caada81763669381",
+      "sources": [
+        {
+          "en": "Bekhorot 49a",
+          "he": "בכורות מ״ט א",
+          "url": "https://www.sefaria.org/Bekhorot_49a"
+        },
+        {
+          "en": "Bekhorot 49b",
+          "he": "בכורות מ״ט ב",
+          "url": "https://www.sefaria.org/Bekhorot_49b"
+        }
+      ]
+    },
     "cycle-14-bekhorot-5": {
       "ben_yehoyada": {
         "en": "Why does the account of the Exodus give each Israelite ninety Libyan donkeys laden with Egyptian wealth? Ben Yehoyada suggests that the figure could describe the value of the goods, measured in donkey-loads, or refer to the heads of families. The number itself also carries a remez. Ninety is the numerical value of mayim, “water,” the means by which the Egyptians thought they could destroy Israel. The measure of the wealth carried out thus recalls the very means Egypt had chosen against them.",
@@ -1961,6 +2231,147 @@
           "en": "Bekhorot 5b",
           "he": "בכורות ה׳ ב",
           "url": "https://www.sefaria.org/Bekhorot_5b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-50": {
+      "ben_yehoyada": {
+        "en": "The Gemara assigns progressively larger units to unqualified mentions of silver in the Torah, the Prophets and the Writings. Ben Yehoyada sees the same increase in the numerical values of the letters of kesef: kaf is twenty, samekh sixty and pe eighty. He connects this pattern to Proverbs’ call to seek wisdom like silver and to the Mishnah’s teaching that Torah scholars grow in understanding as they age. The rising values become a remez for that growth.",
+        "he": "הגמרא קובעת שיעורים הולכים וגדלים לכסף שנאמר סתם בתורה, בנביאים ובכתובים. בן יהוידע מוצא עלייה דומה בערכי האותיות של ״כסף״: כ״ף עשרים, סמ״ך שישים ופ״א שמונים. הוא קושר זאת לקריאת משלי לבקש חכמה ככסף, ולדברי המשנה שדעתם של תלמידי חכמים מתוספת ככל שהם מזקינים. העלייה בערכי האותיות נעשית רמז לתוספת דעת זו.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Maseches Bechoros, Daf 50a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מסכת בכורות, דף נ׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/725300acffb0f17c0eaae9633565964fba2c9c64/Ben%20Yehoyada%20on%20Bekhorot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L415"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the value of redemption need such careful calculation?",
+        "question": "How much is the redemption of a firstborn in actual coins, and how does the Gemara define “silver” throughout the Torah?",
+        "reading": "Rabbi Yoḥanan says the Hadrianic or Trajanic dinar, sold for twenty-five zuz: remove a sixth and the rest is for redemption. The Gemara corrects the arithmetic: remove a zuz and a sixth, leaving twenty in weight of dinars worth twenty-eight and a half zuz and half a danka. Later authorities discuss redemption with currency."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ערך הפדייה מחייב חישוב כה מדויק?",
+        "question": "כמה עולה פדיון הבן במטבעות של ממש, וכיצד מגדירה הגמרא \"כסף\" לאורך התורה?",
+        "reading": "רבי יוחנן אומר דינרא הדריינא טריינא, הנמכר בעשרים וחמישה זוזים: דל מינייהו שתותא, והשאר לפדיון הבן. הגמרא מתקנת את החשבון: דל זוזא ושתותא, ונשארים עשרים מתקלי במתקלי דינרא, שהם עשרים ושמונה זוזים ומחצה וחצי דנקא. פוסקים מאוחרים דנים בפדייה במטבע."
+      },
+      "revision": "3999c5d16264c48285b5f6cec695d533cae5abc231d56169081c70dacb0938be",
+      "sources": [
+        {
+          "en": "Bekhorot 50a",
+          "he": "בכורות נ׳ א",
+          "url": "https://www.sefaria.org/Bekhorot_50a"
+        },
+        {
+          "en": "Bekhorot 50b",
+          "he": "בכורות נ׳ ב",
+          "url": "https://www.sefaria.org/Bekhorot_50b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-51": {
+      "en": {
+        "discuss": "Why may one not redeem with a document?",
+        "question": "With what may a firstborn son be redeemed, may a kohen return the money, and who bears the risk if the redemption is lost?",
+        "reading": "Ḥanan had a worn half-zuz that would not circulate, so he struck the man again and gave it to him. The Mishna repeats the sums for a slave, rapist and slanderer, since one might think that where shekels are not written, ordinary zuz suffice; it teaches they are learned from one another."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין פודים בשטר?",
+        "question": "במה ניתן לפדות בכור, האם הכהן רשאי להחזיר את הכסף, ומי נושא באחריות אם אבד הפדיון?",
+        "reading": "לחנן היה חצי זוז מאכלא שלא היה יוצא, ולכן תקע לו שוב ונתנו לו. המשנה חוזרת על הסכומים של עבד, אונס ומוציא שם רע, שכן אפשר היה לחשוב שבמקום שלא נכתבו שקלים די בזוזים סתם; היא מלמדת שהם נלמדים זה מזה."
+      },
+      "revision": "ed6eaaed0459172785354a249fcda0e2177502dfdf8c292180d64c9ec0d54df3",
+      "sources": [
+        {
+          "en": "Bekhorot 51a",
+          "he": "בכורות נ״א א",
+          "url": "https://www.sefaria.org/Bekhorot_51a"
+        },
+        {
+          "en": "Bekhorot 51b",
+          "he": "בכורות נ״א ב",
+          "url": "https://www.sefaria.org/Bekhorot_51b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-52": {
+      "en": {
+        "discuss": "Why does the firstborn not take a double share of improvements?",
+        "question": "What exactly does a firstborn receive a double share of, and which transfers of land return at the Jubilee?",
+        "reading": "The firstborn takes a double share in his father’s property but not his mother’s, and not in improvements or in what is due as if held; nor does a wife for her ketubba, daughters for their support, or the levir. The Gemara derives the father’s property from “the right of the firstborn is his,” for a man, and the exclusions from “of all that is found with him.”"
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין הבכור נוטל פי שניים בשבח?",
+        "question": "במה בדיוק נוטל הבכור פי שניים, ואילו העברות קרקע חוזרות ביובל?",
+        "reading": "הבכור נוטל פי שניים בנכסי האב ואינו נוטל פי שניים בנכסי האם, ואינו נוטל בשבח ולא בראוי כבמוחזק; ולא האשה בכתובתה, ולא הבנות במזונותיהן, ולא היבם. הגמרא לומדת את נכסי האב מן \"לו משפט הבכורה\", לאיש ולא לאשה, ואת המיעוטים מן \"בכל אשר ימצא לו\"."
+      },
+      "revision": "cdd8e77f6caac06ab356ad7587bbaff85726e417d4148b94e66660259ffa7793",
+      "sources": [
+        {
+          "en": "Bekhorot 52a",
+          "he": "בכורות נ״ב א",
+          "url": "https://www.sefaria.org/Bekhorot_52a"
+        },
+        {
+          "en": "Bekhorot 52b",
+          "he": "בכורות נ״ב ב",
+          "url": "https://www.sefaria.org/Bekhorot_52b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-53": {
+      "en": {
+        "discuss": "What is the “stumbling block” that stopped animal tithe?",
+        "question": "Why is animal tithe not practiced after the destruction, and how does the Torah define which animals are tithed together?",
+        "reading": "Animal tithe applies in the land and outside it, with or without the Temple, to ordinary animals but not consecrated ones; it applies to cattle and to sheep, but they are not tithed one for the other; sheep and goats are tithed together. New and old are not tithed together; one might argue a fortiori that sheep and goats, which are kilayim, should not be tithed together, but “flock” means one flock."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהי ה\"תקלה\" שבגללה פסק מעשר הבהמה?",
+        "question": "מדוע אין נוהגים מעשר בהמה לאחר החורבן, וכיצד מגדירה התורה אילו בהמות מתעשרות יחד?",
+        "reading": "מעשר בהמה נוהג בארץ ובחוצה לארץ, בפני הבית ושלא בפני הבית, בחולין אבל לא במוקדשים; ונוהג בבקר ובצאן, ואינם מתעשרים מזה על זה; בכבשים ובעזים ומתעשרים מזה על זה. בחדש ובישן ואינם מתעשרים מזה על זה; היה בדין שכבשים ועזים, שהם כלאיים זה בזה, לא יתעשרו מזה על זה, תלמוד לומר \"וצאן\", צאן אחד."
+      },
+      "revision": "95ff206983b717afcb0c62f7b0c15120d1c36f19f13bb15749b9d567e2c9893d",
+      "sources": [
+        {
+          "en": "Bekhorot 53a",
+          "he": "בכורות נ״ג א",
+          "url": "https://www.sefaria.org/Bekhorot_53a"
+        },
+        {
+          "en": "Bekhorot 53b",
+          "he": "בכורות נ״ג ב",
+          "url": "https://www.sefaria.org/Bekhorot_53b"
+        }
+      ]
+    },
+    "cycle-14-bekhorot-54": {
+      "en": {
+        "discuss": "Why are rabbinic tithes modeled on Torah tithes?",
+        "question": "How does the Torah prevent tithing one kind for another, and how far apart may animals be and still be tithed together?",
+        "reading": "Wine and oil are not tithed for each other; wine and grain, or grain and grain, a fortiori, since they are kilayim with each other. For Rabbi Yoshiya, who requires sowing wheat, barley and a grape seed together, the argument is restated about kilayim through another thing. Other kinds are rabbinic, and the Rabbis enacted like Torah law."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע מעשרות דרבנן נעשו כעין דאורייתא?",
+        "question": "כיצד מונעת התורה מעשר ממין על שאינו מינו, וכמה רחוקות יכולות הבהמות להיות ועדיין להתעשר יחד?",
+        "reading": "תירוש ויצהר אינם מתעשרים זה על זה; תירוש ודגן, דגן ודגן, בקל וחומר, שהם כלאיים זה בזה. לרבי יאשיה, המחייב שיזרע חטה ושעורה וחרצן במפולת יד, הקל וחומר מנוסח מחדש לעניין כלאיים על ידי דבר אחר. שאר המינים דרבנן, וכל דתקינו רבנן כעין דאורייתא תקינו."
+      },
+      "revision": "1d93e48628700bf35bb76ff11b63e4b5b50868996f94533a9b83cb0c014aec1e",
+      "sources": [
+        {
+          "en": "Bekhorot 54a",
+          "he": "בכורות נ״ד א",
+          "url": "https://www.sefaria.org/Bekhorot_54a"
+        },
+        {
+          "en": "Bekhorot 54b",
+          "he": "בכורות נ״ד ב",
+          "url": "https://www.sefaria.org/Bekhorot_54b"
         }
       ]
     },
@@ -2593,6 +3004,43 @@
         }
       ]
     },
+    "cycle-14-keritot-2": {
+      "ben_yehoyada": {
+        "en": "The opening Mishnah of Keritot singles out the Korban Pesach and milah as positive commandments within its list of cases involving karet. In Makkot 23b, Ben Yehoyada asks why Rabbi Simlai puts prohibitions before positive commandments when he counts the 613 mitzvot. He relates the two groups to the two halves of the Divine Name: the prohibitions to yod and heh, and the positive commands to vav and heh. He also points to the gravity of prohibitions, some of which carry karet or a court-imposed death penalty. That general distinction helps bring the Mishnah’s exceptions into focus. Deliberately neglecting Pesach or milah can incur karet. Their inadvertent omission still belongs to the category of missed positive commandments and carries no obligation to bring a chatat.",
+        "he": "המשנה הפותחת את מסכת כריתות מייחדת את קרבן הפסח והמילה כמצוות עשה בתוך מניין חיובי הכרת. במכות כג ע״ב שואל בן יהוידע מדוע הקדים רבי שמלאי את הלאוין לעשין במניין תרי״ג מצוות. הוא מייחס את שני הסוגים לשני חלקי שם הוי״ה: הלאוין לאותיות י״ה והעשין לאותיות ו״ה. עוד הוא עומד על חומרת הלאוין, שיש בהם חיובי כרת ומיתות בית דין. הבחנה כללית זו מבליטה את שני החריגים שבמשנה. ביטול פסח או מילה במזיד עשוי לחייב כרת, ואילו ביטולם בשוגג נותר בגדר ביטול מצוות עשה ואינו מחייב קרבן חטאת.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Makkot 23b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, מכות כ״ג ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Makkot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L229"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "What does karet mean, and how does it differ from court punishment?",
+        "question": "Why does the Mishna count the transgressions punished by karet, and when is one liable separately for each?",
+        "reading": "There are thirty-six karet transgressions: forbidden relations, blasphemy, idolatry, giving one’s child to Molekh, necromancy, desecrating Shabbat, an impure person eating sacred food or entering the Temple, eating forbidden fat, blood, notar or piggul, slaughtering or offering outside, ḥametz on Pesaḥ, eating or working on Yom Kippur, compounding the anointing oil or incense, anointing with the oil, and the positive commands of Pesaḥ and circumcision. Later authorities discuss the meaning of karet."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מהי כרת, ובמה היא שונה מעונש בית דין?",
+        "question": "מדוע המשנה מונה את חייבי הכריתות, ומתי חייבים על כל אחת בנפרד?",
+        "reading": "שלושים ושש כריתות בתורה: העריות, המגדף, עובד עבודה זרה, הנותן מזרעו למולך, בעל אוב, מחלל שבת, טמא שאכל קודש והבא אל המקדש טמא, האוכל חלב, דם, נותר ופיגול, השוחט והמעלה בחוץ, האוכל חמץ בפסח, האוכל והעושה מלאכה ביום הכיפורים, המפטם את השמן ואת הקטורת, הסך בשמן המשחה, והפסח והמילה במצוות עשה. פוסקים מאוחרים דנים בפירוש הכרת."
+      },
+      "revision": "1d73e0b9cb712c3a0194c5105834308dc2801c6cb2a3babcc16b031bc130511f",
+      "sources": [
+        {
+          "en": "Keritot 2a",
+          "he": "כריתות ב׳ א",
+          "url": "https://www.sefaria.org/Keritot_2a"
+        },
+        {
+          "en": "Keritot 2b",
+          "he": "כריתות ב׳ ב",
+          "url": "https://www.sefaria.org/Keritot_2b"
+        }
+      ]
+    },
     "cycle-14-keritot-20": {
       "en": {
         "discuss": "Why does forgetting one’s aim differ from being preoccupied?",
@@ -2840,6 +3288,142 @@
           "en": "Keritot 28b",
           "he": "כריתות כ״ח ב",
           "url": "https://www.sefaria.org/Keritot_28b"
+        }
+      ]
+    },
+    "cycle-14-keritot-3": {
+      "en": {
+        "discuss": "Why might each prohibition require its own sin offering?",
+        "question": "When do two prohibitions with one karet bring two sin offerings, and how does the Mishna arrive at thirty-six?",
+        "reading": "Rabbi Elazar in the name of Rabbi Hoshaya: wherever there are two prohibitions and one karet, divide the sin offerings, as with compounding and anointing the oil. Rav Naḥman bar Yitzḥak supports this from the Mishna’s order, which separates the oil from the incense. Later authorities discuss anointing oil."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כל לאו עשוי לחייב חטאת משלו?",
+        "question": "מתי שני לאוין וכרת אחד מחייבים שתי חטאות, וכיצד מגיעה המשנה לשלושים ושש?",
+        "reading": "רבי אלעזר אמר רבי הושעיא: כל מקום שאתה מוצא שני לאוין וכרת אחד, חלק חטאת ביניהם, כגון מפטם וסך. רב נחמן בר יצחק מסייע מסדר המשנה, המפריד בין השמן לקטורת. פוסקים מאוחרים דנים בשמן המשחה."
+      },
+      "revision": "8df60639a85befad0e60ee61c52fe4f733ae52aaae8b720da82f6d699a0a4836",
+      "sources": [
+        {
+          "en": "Keritot 3a",
+          "he": "כריתות ג׳ א",
+          "url": "https://www.sefaria.org/Keritot_3a"
+        },
+        {
+          "en": "Keritot 3b",
+          "he": "כריתות ג׳ ב",
+          "url": "https://www.sefaria.org/Keritot_3b"
+        }
+      ]
+    },
+    "cycle-14-keritot-4": {
+      "en": {
+        "discuss": "Why is blasphemy considered to be “in the heart”?",
+        "question": "When does one prohibition bring several sets of lashes or sin offerings, and why is blood prohibited in several verses?",
+        "reading": "If moving one’s lips is an action, why is blasphemy excluded? Rava says blasphemy is in the heart. Rabbi Zeira objects from plotting witnesses, who have no action though they speak; Rava says they are different, since their offense lies in seeing."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המגדף נחשב \"ישנו בלב\"?",
+        "question": "מתי לאו אחד מביא כמה מלקויות או חטאות, ומדוע הדם נאסר בכמה פסוקים?",
+        "reading": "אם עקימת שפתיים הוי מעשה, מדוע יצא המגדף? רבא אומר שהמגדף שאני, הואיל וישנו בלב. רבי זירא מקשה מעדים זוממים, שאין בהם מעשה אף שהם מדברים; רבא אומר שהם שונים, הואיל וישנם בראייה."
+      },
+      "revision": "344a065e601d0ccac9d0a2c4ce428b4ddd79306822e9a1a59c045e14d219b24e",
+      "sources": [
+        {
+          "en": "Keritot 4a",
+          "he": "כריתות ד׳ א",
+          "url": "https://www.sefaria.org/Keritot_4a"
+        },
+        {
+          "en": "Keritot 4b",
+          "he": "כריתות ד׳ ב",
+          "url": "https://www.sefaria.org/Keritot_4b"
+        }
+      ]
+    },
+    "cycle-14-keritot-5": {
+      "ben_yehoyada": {
+        "en": "Keritot 5b places two images of continuity side by side: Moshe’s anointing oil remains at twelve log, and kings are anointed at a spring so their rule may continue. In Horayot, Ben Yehoyada relates the twelve log, equal to three kav, to the twelve tribes descended from the three Avot. The word zeh in the verse about the oil also has the value twelve and recalls Moshe’s distinctive way of introducing a prophecy. Ben Yehoyada sees the lasting supply as a miracle in Moshe’s merit. He finds a different sign of continuity in the spring. The letters added when writing the names of the letters of mayim themselves total ninety, the value of mayim. The pattern can recur, like a kingdom passed from one generation to the next.",
+        "he": "בכריתות ה ע״ב סמוכים שני דימויים של המשכיות: שמן המשחה שעשה משה נשאר בשיעור שנים עשר לוג, ומושחים מלכים על המעיין כדי שתימשך מלכותם. בהוריות קושר בן יהוידע את שנים עשר הלוג, שהם שלושה קבין, לשנים עשר השבטים שיצאו משלושת האבות. גם ״זה״ שבפסוק על השמן עולה בגימטרייה שנים עשר ומזכיר את הלשון המיוחדת לנבואת משה. בן יהוידע תולה בזכות משה את הנס שהשמן לא נחסר. במעיין הוא מוצא סימן אחר להמשכיות. האותיות הנוספות כשממלאים את שמות אותיות ״מים״ עולות תשעים כמניין ״מים״ עצמן. הדבר חוזר חלילה, כדוגמת מלכות העוברת מדור לדור.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Horayot 11b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, הוריות י״א ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Horayot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L105"
+          },
+          {
+            "en": "Source: Ben Yehoyada, Horayot 12a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, הוריות י״ב ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Horayot%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L118"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why is a verbal analogy so powerful?",
+        "question": "Why should a verbal analogy not be taken lightly, and what were the laws and miracles of the anointing oil?",
+        "reading": "Rabbi Ila’s three lashes apply since the verse spells out each item; Rabbi Yitzḥak’s bread, parched and fresh grain bring three lashes, for none can be learned from the others, and “parched grain” in the middle teaches each separately."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לגזירה שוה כוח כה רב?",
+        "question": "מדוע אין להקל ראש בגזירה שוה, ומה היו דיני שמן המשחה וניסיו?",
+        "reading": "שלוש המלקויות של רבי אילא חלות משום שהפסוק פירט כל אחד; לחם, קלי וכרמל של רבי יצחק מביאים שלוש, שאין ללמוד אחד מן האחרים, ו\"קלי\" באמצע מלמד לחייב על כל אחד."
+      },
+      "revision": "4fe535f237f5c3944467ee19a5672441cdfca7555f0108554e61243a6a12442c",
+      "sources": [
+        {
+          "en": "Keritot 5a",
+          "he": "כריתות ה׳ א",
+          "url": "https://www.sefaria.org/Keritot_5a"
+        },
+        {
+          "en": "Keritot 5b",
+          "he": "כריתות ה׳ ב",
+          "url": "https://www.sefaria.org/Keritot_5b"
+        }
+      ]
+    },
+    "cycle-14-keritot-6": {
+      "ben_yehoyada": {
+        "en": "Ben Yehoyada makes two uses of the ketoret passage in Keritot 6. In Pesachim he links the eleven ingredients to two recitations. The verses in Shemot belong to the Written Torah and correspond to Tiferet. The baraita spelling out the preparation belongs to the Oral Torah and corresponds to Malkhut. He finds the two sets of eleven hinted at in the repeated words of Rav Sheshet’s joy in learning. In Bava Batra he draws on the other side of the daf, where the inclusion of galbanum illustrates why a communal fast includes even transgressors. He applies that principle to the plea for food in Bava Batra. People without Torah learning also deserve support, and people whom the community might overlook can contribute to the acceptance of its prayers.",
+        "he": "בן יהוידע משתמש בסוגיית הקטורת בכריתות ו בשתי דרכים. בפסחים הוא קושר את אחד עשר הסממנים לשתי אמירות. פסוקי שמות שייכים לתורה שבכתב ולבחינת תפארת, והברייתא המפרטת את הפיטום שייכת לתורה שבעל פה ולבחינת מלכות. לשתי בחינות הי״א הוא מוצא רמז בכפל דברי השמחה של רב ששת בלימודו. בבבא בתרא הוא נשען על עמוד ב, שבו צירוף החלבנה מלמד מדוע תענית ציבור כוללת גם את פושעי ישראל. הוא מיישם יסוד זה בבקשת המזון שבבבא בתרא. אף מי שלא למד תורה ראוי לפרנסה, וגם מי שהציבור עלול להתעלם ממנו יכול לתרום לקבלת תפילת הכלל.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Pesachim 68b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, פסחים ס״ח ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Pesachim%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L640"
+          },
+          {
+            "en": "Source: Ben Yehoyada, Bava Batra 8a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, בבא בתרא ח׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Bava%20Batra%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L80"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why should one not rely on signs?",
+        "question": "How was the incense prepared, which spices did it contain, and who is liable for anointing with the sacred oil?",
+        "reading": "One who sees his reflection before travelling may know he will return, but this is nothing, for he may lose heart and his fortune fall. Abaye says since signs matter, one should eat gourd, fenugreek, leeks, beets and dates at the new year. Rav Mesharshiya told his sons to review before going to their teacher, watch his mouth, and study by flowing water; kings anointed from a horn had lasting reigns. Later authorities discuss signs and good omens."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין לסמוך על סימנים?",
+        "question": "כיצד הוכנה הקטורת, אילו סממנים היו בה, ומי חייב על הסך בשמן המשחה?",
+        "reading": "הרואה בבואה לבבואה לפני יציאתו לדרך עשוי לדעת שיחזור, אבל לאו מילתא היא, שמא חלשא דעתיה ומתרע מזליה. אביי אומר שהואיל וסימנא מילתא היא, יהא רגיל לאכול בראש השנה קרא, רוביא, כרתי, סילקא ותמרי. רב משרשיא אמר לבניו לגרוס לפני שנכנסים לרבם, להביט לפיו וללמוד על המים; מלכים שנמשחו בקרן נמשכה מלכותם. פוסקים מאוחרים דנים בסימנים ובמזל."
+      },
+      "revision": "5ef4fda4b4cc97af6c7316ab73061da885664b08778306639b65b4fbe7385e67",
+      "sources": [
+        {
+          "en": "Keritot 6a",
+          "he": "כריתות ו׳ א",
+          "url": "https://www.sefaria.org/Keritot_6a"
+        },
+        {
+          "en": "Keritot 6b",
+          "he": "כריתות ו׳ ב",
+          "url": "https://www.sefaria.org/Keritot_6b"
         }
       ]
     },
@@ -6558,6 +7142,256 @@
         }
       ]
     },
+    "cycle-14-temurah-21": {
+      "en": {
+        "discuss": "Why are firstborn and tithe not sold in the market?",
+        "question": "How do firstborn and tithe differ from other offerings, and may they be brought from abroad or eaten after the Temple’s destruction?",
+        "reading": "Rabbi Avin bar Kahana says the offspring of a female guilt offering is offered as a burnt offering, since it is fit; objected from “bring burnt offerings with their price,” he answers she bore only females forever, and he calls it a strained Babylonian answer."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בכור ומעשר אינם נמכרים באיטליז?",
+        "question": "במה נבדלים בכור ומעשר משאר הקדשים, והאם מביאים אותם מחוץ לארץ או אוכלים אותם לאחר החורבן?",
+        "reading": "רבי אבין בר כהנא אומר שבנה של נקבה לאשם קרב עולה, שהרי חזי להקרבה; כשמקשים לו מ\"יביא בדמיהם עולה\", הוא משיב כגון שילדה נקבות עד סוף העולם, וקורא לזה שינויי דחיקי בבלאי."
+      },
+      "revision": "b141aaab1938d3b3df6b97811c342591c0698badbf140de2f28166bc810fa603",
+      "sources": [
+        {
+          "en": "Temurah 21a",
+          "he": "תמורה כ״א א",
+          "url": "https://www.sefaria.org/Temurah_21a"
+        },
+        {
+          "en": "Temurah 21b",
+          "he": "תמורה כ״א ב",
+          "url": "https://www.sefaria.org/Temurah_21b"
+        }
+      ]
+    },
+    "cycle-14-temurah-22": {
+      "en": {
+        "discuss": "Why is a lost animal treated like one rejected?",
+        "question": "When does a sin offering die rather than graze, and what counts as “lost”?",
+        "reading": "The fourth chapter: the offspring and exchange of a sin offering and one whose owners died, die; one whose year passed, or lost and found blemished, dies if after atonement, and makes no exchange and involves no misuse; before atonement it grazes, its price buys another, it makes an exchange and involves misuse. Later authorities discuss a sin offering whose owner died."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בהמה אבודה נידונת כנדחית?",
+        "question": "מתי חטאת מתה ולא רועה, ומה נחשב \"אבודה\"?",
+        "reading": "הפרק הרביעי: ולד חטאת, תמורת חטאת וחטאת שמתו בעליה ימותו; שעיברה שנתה, ושאבדה ונמצאת בעלת מום, אם משכיפרו הבעלים תמות, ואינה עושה תמורה ואין מועלין בה; ואם עד שלא כיפרו, תרעה ותימכר ויביא בדמיה אחרת, ועושה תמורה ומועלין בה. פוסקים מאוחרים דנים בחטאת שמתו בעליה."
+      },
+      "revision": "e81c91e2dfa0618f75f8fe0138568705f82cc37c96508b6d71b223d1fbde0e2f",
+      "sources": [
+        {
+          "en": "Temurah 22a",
+          "he": "תמורה כ״ב א",
+          "url": "https://www.sefaria.org/Temurah_22a"
+        },
+        {
+          "en": "Temurah 22b",
+          "he": "תמורה כ״ב ב",
+          "url": "https://www.sefaria.org/Temurah_22b"
+        }
+      ]
+    },
+    "cycle-14-temurah-23": {
+      "en": {
+        "discuss": "Why might the Sages make remedies in consecrated matters?",
+        "question": "When does the second animal die, did the Sages make remedies in consecrated matters, and what happens to money set aside as insurance?",
+        "reading": "Rav Huna in Rav’s name says all agree that if he drew one and offered it the second dies; they differ when he comes to ask, Rebbi holding no remedy was made in consecrated matters. Rabbi Abba in Rav’s name says all agree that one who atones with the unlost one, the lost one dies; they differ when he atones with the lost one, whether setting aside for loss is like loss."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע עשויים חכמים לעשות תקנה בקדשים?",
+        "question": "מתי השנייה מתה, האם עשו תקנה בקדשים, ומה דין מעות שהופרשו לאחריות?",
+        "reading": "רב הונא אמר רב: הכל מודים שאם משך אחת והקריבה השנייה מתה; נחלקו בבא לימלך, שרבי סבר לא עשו תקנה בקדשים. רבי אבא אמר רב: הכל מודים במתכפר בשאינה אבודה שאבודה מתה; נחלקו במתכפר באבודה, אם מפריש לאיבוד כאיבוד דמי."
+      },
+      "revision": "0c289718330efc38d9cbd771187db632d9cabcd2be2fdc06d43c4e96e6137e6f",
+      "sources": [
+        {
+          "en": "Temurah 23a",
+          "he": "תמורה כ״ג א",
+          "url": "https://www.sefaria.org/Temurah_23a"
+        },
+        {
+          "en": "Temurah 23b",
+          "he": "תמורה כ״ג ב",
+          "url": "https://www.sefaria.org/Temurah_23b"
+        }
+      ]
+    },
+    "cycle-14-temurah-24": {
+      "en": {
+        "discuss": "Why might an insurance offering not die?",
+        "question": "What happens to a second sin offering set aside as insurance, why may one not ease skinning of certain animals, and how may one avoid the firstborn status?",
+        "reading": "Rabbi Shimon holds of voluntary offerings in one order of sources but not two. Rabbi Hoshaya says one who set aside two sin offerings for insurance atones with one, and the other grazes, following Rebbi, who said “dies” only for loss. Rabbi Elazar son of Rabbi Shimon says a blemished one that was replaced dies once the second is offered, perhaps following his father’s five sin offerings."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע חטאת שהופרשה לאחריות אינה מתה?",
+        "question": "מה דינה של חטאת שנייה שהופרשה לאחריות, מדוע אין מרגילין בבכור ובפסולי המוקדשין, וכיצד מערימין על הבכור?",
+        "reading": "לרבי שמעון יש נדבה בחד סידרא ולא בתרי סדרי. רבי הושעיא אומר שהמפריש שתי חטאות לאחריות מתכפר באחת וחבירתה רועה, כרבי, שאמר \"מתה\" רק באיבוד. רבי אלעזר ברבי שמעון אומר שבעלת מום שהוחלפה מתה משקרבה השנייה, ואולי כאביו בחמש חטאות מתות."
+      },
+      "revision": "161d65512dfbddbbfa8ea071e490481ea2da1e0696685dc9ac3e55026feaa6b5",
+      "sources": [
+        {
+          "en": "Temurah 24a",
+          "he": "תמורה כ״ד א",
+          "url": "https://www.sefaria.org/Temurah_24a"
+        },
+        {
+          "en": "Temurah 24b",
+          "he": "תמורה כ״ד ב",
+          "url": "https://www.sefaria.org/Temurah_24b"
+        }
+      ]
+    },
+    "cycle-14-temurah-25": {
+      "en": {
+        "discuss": "When does an offspring of an offering become holy?",
+        "question": "Are the offspring of offerings holy from the womb or only at birth, and can one leave a fetus out of its mother’s sanctity?",
+        "reading": "Rabban Shimon ben Gamliel holds offspring of offerings are holy at birth, otherwise a tumtum would be caught by its mother’s sanctity. Another tanna holds they are holy in the womb: “a man shall not consecrate it” — he may not consecrate it once born, but may in the womb; “only” excludes offspring of other offerings."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מתי ולד קדשים מתקדש?",
+        "question": "האם ולדות קדשים קדושים ממעי אמם או רק בהווייתם, והאם אפשר לשייר עובר מקדושת אמו?",
+        "reading": "רבן שמעון בן גמליאל סובר שולדי קדשים בהווייתם הם קדושים, שאם לא כן היתה קדושת אמם תופסת את הטומטום. תנא אחר סובר שממעי אמם הם קדושים: \"לא יקדיש איש אותו\", משיבוכר אי אתה מקדיש, אבל בבטן מקדיש; \"אך\" ממעט ולדי שאר הקדשים."
+      },
+      "revision": "f0edfedc7ec6dc513787f6be75e10bacf4bc5d0fb51a27f23ec91c2fadab9546",
+      "sources": [
+        {
+          "en": "Temurah 25a",
+          "he": "תמורה כ״ה א",
+          "url": "https://www.sefaria.org/Temurah_25a"
+        },
+        {
+          "en": "Temurah 25b",
+          "he": "תמורה כ״ה ב",
+          "url": "https://www.sefaria.org/Temurah_25b"
+        }
+      ]
+    },
+    "cycle-14-temurah-26": {
+      "en": {
+        "discuss": "Why does the first expression prevail?",
+        "question": "What happens when one gives an animal two names at once, and does “in place of” create an exchange or a redemption?",
+        "reading": "Rabbi Yitzḥak son of Rabbi Yose in Rabbi Yoḥanan’s name: all agree that “let this apply, then that” follows the first expression, and “this only if that” makes both holy. They differ about the Mishna’s case: Rabbi Meir treats it as one after another, while Rabbi Yose teaches it would be holy but not offered."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע לשון ראשון תופס?",
+        "question": "מה קורה כשאדם קורא לבהמה שני שמות כאחד, והאם \"תחת\" יוצר תמורה או חילול?",
+        "reading": "רבי יצחק ברבי יוסי אמר רבי יוחנן: הכל מודים באומר \"תחול זו ואחר כך תחול זו\" שתפוס לשון ראשון, וב\"לא תחול זו אלא אם כן חלה זו\" שתרווייהו קדשי. נחלקו כגון משנתנו: רבי מאיר רואה זאת כזה אחר זה, ורבי יוסי מלמד שהיתה קדושה ואינה קריבה."
+      },
+      "revision": "9c8c221575b804bf252e4a83573652bc762eab871dc440d0772ac98c945d4b0d",
+      "sources": [
+        {
+          "en": "Temurah 26a",
+          "he": "תמורה כ״ו א",
+          "url": "https://www.sefaria.org/Temurah_26a"
+        },
+        {
+          "en": "Temurah 26b",
+          "he": "תמורה כ״ו ב",
+          "url": "https://www.sefaria.org/Temurah_26b"
+        }
+      ]
+    },
+    "cycle-14-temurah-27": {
+      "en": {
+        "discuss": "Does a person prefer the permitted to the forbidden?",
+        "question": "When one says “these in place of those,” is it an exchange or a redemption, and must the redemption reflect the full value?",
+        "reading": "Rava says even for altar offerings “in place of” can mean redemption, when the consecrated animal was blemished; Rav Ashi says even then, if his hand was on the consecrated animal it becomes ordinary, if on the ordinary animal it becomes holy."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "האם אדם מעדיף את ההיתר על האיסור?",
+        "question": "כשאדם אומר \"הרי אלו תחת אלו\", האם זו תמורה או חילול, והאם החילול צריך לשקף את מלוא השווי?",
+        "reading": "רבא אומר שאף בקדשי מזבח \"תחת\" יכול להיות לשון אחולי, כגון שהיה הקדש בעל מום; רב אשי אומר שאף אז, ידו אקודש חול הוי, ידו אחול קודש הוי."
+      },
+      "revision": "4c1496a01a0a2e2e5c6483e2452b8d698e6974a38930b131afea8256214cfe4d",
+      "sources": [
+        {
+          "en": "Temurah 27a",
+          "he": "תמורה כ״ז א",
+          "url": "https://www.sefaria.org/Temurah_27a"
+        },
+        {
+          "en": "Temurah 27b",
+          "he": "תמורה כ״ז ב",
+          "url": "https://www.sefaria.org/Temurah_27b"
+        }
+      ]
+    },
+    "cycle-14-temurah-28": {
+      "en": {
+        "discuss": "Why are forbidden animals not nullified in a majority?",
+        "question": "Which animals are forbidden for the altar, why do they forbid a mixture in any amount, and what are the sources?",
+        "reading": "All animals forbidden for the altar forbid a mixture in any amount: an animal involved in a sexual transgression, one set aside for or worshipped as idolatry, a forbidden payment or exchange, hybrids, tereifa and caesarean. One set aside for idolatry is forbidden but its adornments permitted; one worshipped is forbidden with its adornments; both are permitted to eat."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע בהמות אסורות אינן בטלות ברוב?",
+        "question": "אילו בהמות אסורות לגבי מזבח, מדוע הן אוסרות בכל שהן, ומהם המקורות?",
+        "reading": "כל האסורים לגבי מזבח אוסרים בכל שהן: הרובע והנרבע, המוקצה והנעבד, האתנן והמחיר, הכלאים, הטריפה והיוצא דופן. המוקצה לעבודה זרה הוא אסור ומה שעליו מותר; הנעבד הוא ומה שעליו אסור; וזה וזה מותרים באכילה."
+      },
+      "revision": "7d9fd20fd531606383b8291c88c8f7e74969b622affa1e98e4308924c24c2735",
+      "sources": [
+        {
+          "en": "Temurah 28a",
+          "he": "תמורה כ״ח א",
+          "url": "https://www.sefaria.org/Temurah_28a"
+        },
+        {
+          "en": "Temurah 28b",
+          "he": "תמורה כ״ח ב",
+          "url": "https://www.sefaria.org/Temurah_28b"
+        }
+      ]
+    },
+    "cycle-14-temurah-29": {
+      "ben_yehoyada": {
+        "en": "Temurah 29b cites Yechezkel’s image of a woman paying others as an allusion to the direction of payment in the law of etnan. Ben Yehoyada takes up the same image in Sotah. Following the Alshich, he sees a woman who pays as someone moved by desire, and someone who is paid as possibly moved by money. From there he gives the warning in Sotah about going hungry its measure-for-measure meaning. A man who accepts payment in order to support himself through a transgression eventually cannot find even bread. In his discussion of Yehudah and Tamar, he develops the distinction further, drawing on Rabbi Yosef Shaul Nathanson. Yehudah thought she would give him something, while Tamar’s response made clear that she expected him to pay. The two uses show why the direction of payment carries meaning in the verse.",
+        "he": "בתמורה כט ע״ב מובא הפסוק ביחזקאל על אשה הנותנת אתנן כרמז למשמעותו של כיוון התשלום בדין אתנן. בן יהוידע עוסק באותו דימוי בסוטה. בעקבות האלשיך הוא מפרש שאשה המשלמת פועלת מתוך תשוקה, ואילו אשה המקבלת תשלום עשויה לפעול משום חמדת ממון. מכאן הוא מבאר במידה כנגד מידה את האזהרה שבסוטה על מי שלבסוף מבקש פת לחם: אדם שקיבל אתנן וביקש להתפרנס מן העבירה, סופו שאינו מוצא אפילו לחם. בפירושו למעשה יהודה ותמר הוא מרחיב את ההבחנה על פי רבי יוסף שאול נתנזון. יהודה סבר שתמר תיתן לו דבר, ותשובתה הבהירה שהיא מצפה שהוא ישלם לה. שני הפירושים מראים מדוע יש משמעות לכיוון התשלום שבפסוק.",
+        "sources": [
+          {
+            "en": "Source: Ben Yehoyada, Sotah 4a. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, סוטה ד׳ ע״א. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sotah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L43"
+          },
+          {
+            "en": "Source: Ben Yehoyada, Sotah 10b. Senlake edition (2019), based on the Jerusalem edition (1897).",
+            "he": "מקור: בן יהוידע, סוטה י׳ ע״ב. מהדורת סנלייק (2019), על פי מהדורת ירושלים (1897).",
+            "url": "https://github.com/Moriahise/Ben-Jehojada/blob/4d5c39d74d765f750abf745de8d8b99bec908ac9/Ben%20Yehoyada%20on%20Sotah%20-%20he%20-%20Senlake%20edition%202019%20based%20on%20Ben%20Yehoyada%2C%20Jerusalem%2C%201897.txt#L150"
+          }
+        ]
+      },
+      "en": {
+        "discuss": "Why does the altar have stricter standards than the table?",
+        "question": "Why does the Torah need to forbid for the altar what is permitted to eat, and when does a forbidden payment disqualify an animal?",
+        "reading": "Rav Pappa learns from “from the drink of Israel,” from what is permitted to Israel, that these are permitted to eat, for otherwise no verse would be needed to exclude them from the altar. Yet a tereifa is excluded by a verse though forbidden to eat, since one might think one consecrated before becoming tereifa is permitted; “passing under the rod” excludes one that never had a fit time."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע המזבח מחמיר יותר מן השולחן?",
+        "question": "מדוע התורה צריכה לאסור לגבי מזבח את המותר באכילה, ומתי אתנן פוסל בהמה?",
+        "reading": "רב פפא לומד מ\"ממשקה ישראל\", מן המותר לישראל, שאלה מותרים באכילה, שאם לא כן לא היה צריך קרא למעטם מגבוה. ובכל זאת טריפה ממועטת בפסוק אף שאסורה באכילה, שלא תאמר נתקדשה ואחר כך נטרפה מותרת; \"כל אשר יעבור תחת השבט\" ממעט אף טריפה שלא היתה לה שעת הכושר."
+      },
+      "revision": "e15aff8e278d6a4249ce41896af3035ab54682102f03c94dee10f6f108ebf342",
+      "sources": [
+        {
+          "en": "Temurah 29a",
+          "he": "תמורה כ״ט א",
+          "url": "https://www.sefaria.org/Temurah_29a"
+        },
+        {
+          "en": "Temurah 29b",
+          "he": "תמורה כ״ט ב",
+          "url": "https://www.sefaria.org/Temurah_29b"
+        }
+      ]
+    },
     "cycle-14-temurah-3": {
       "ben_yehoyada": {
         "en": "Temurah 3b cites Rav Giddel in Rav’s name about swearing to fulfill a mitzvah. The parallel discussion in Nedarim asks how such an oath makes sense when Israel was already bound at Sinai. Ben Yehoyada reads the objection and its answer as part of Rav’s own explanation of the verse in Tehillim. The later oath gives a person an added incentive to fulfill the duty already in force. His son, Rabbi Yaakov, offers another reading. The verse itself could describe an oath to take on a new safeguard in order to keep an existing mitzvah. On that reading the Gemara’s objection is to Rav’s formulation, which speaks broadly about swearing to fulfill the mitzvah and leaves any new safeguard unstated.",
@@ -6592,6 +7426,131 @@
           "en": "Temurah 3b",
           "he": "תמורה ג׳ ב",
           "url": "https://www.sefaria.org/Temurah_3b"
+        }
+      ]
+    },
+    "cycle-14-temurah-30": {
+      "en": {
+        "discuss": "Why are the offspring of forbidden payments permitted?",
+        "question": "What is “the price of a dog,” which changes and offspring escape the prohibition, and what may be given as a forbidden payment?",
+        "reading": "The baraita that payments of all forbidden unions are forbidden follows Rabbi Elazar’s broad definition; a widow was mentioned lest one think, as a paradigm, she is excluded. The case of slaves is explained either as the man himself, or a Hebrew slave without a wife and children, for whom the arrangement is forbidden."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע ולדות האתנן מותרים?",
+        "question": "מהו \"מחיר כלב\", אילו שינויים וולדות יוצאים מן האיסור, ומה יכול להיות אתנן?",
+        "reading": "הברייתא שאתנן כל העריות אסור היא כרבי אלעזר, בהגדרתו הרחבה; אלמנה נזכרה שלא תאמר שהואיל ובנין אב הוא אינה בכלל. המקרה בעבדים מתבאר אצלו, בלשון מעליא, או בעבד עברי שאין לו אשה ובנים, שאסור לו."
+      },
+      "revision": "bfa329728cf0d162a29b32e35c24a76d9fbfd4eba56f9af301401147395aa1e6",
+      "sources": [
+        {
+          "en": "Temurah 30a",
+          "he": "תמורה ל׳ א",
+          "url": "https://www.sefaria.org/Temurah_30a"
+        },
+        {
+          "en": "Temurah 30b",
+          "he": "תמורה ל׳ ב",
+          "url": "https://www.sefaria.org/Temurah_30b"
+        }
+      ]
+    },
+    "cycle-14-temurah-31": {
+      "en": {
+        "discuss": "What does “two causes” mean in halakha?",
+        "question": "What distinguishes offerings for the altar from consecration for Temple maintenance, and which way does unspecified consecration go?",
+        "reading": "For one who says a tereifa cannot bear, the case is when it became tereifa and then conceived, and they dispute whether two causes forbid; for one who says it cannot live, it conceived and then became tereifa, and they dispute whether a fetus is its mother’s thigh. Rav Huna says the Sages agree a chick from a tereifa’s egg is forbidden; Abaye argues the reverse, and a baraita supports him."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מה פירוש \"זה וזה גורם\" בהלכה?",
+        "question": "במה נבדלים קדשי מזבח מקדשי בדק הבית, ולאן הולכים סתם הקדשות?",
+        "reading": "למאן דאמר טריפה אינה יולדת, המקרה כשנטרפה ולבסוף עיברה, ונחלקו אם זה וזה גורם אסור; למאן דאמר טריפה אינה חיה, עיברה ולבסוף נטרפה, ונחלקו אם עובר ירך אמו. רב הונא אומר שחכמים מודים באפרוח ביצת טריפה שאסור; אביי טוען להפך, וברייתא מסייעת לו."
+      },
+      "revision": "07d04482a28a99c25ea5e5615aa6a9f8f8c0f61091a593f468f8d4daee1b943b",
+      "sources": [
+        {
+          "en": "Temurah 31a",
+          "he": "תמורה ל״א א",
+          "url": "https://www.sefaria.org/Temurah_31a"
+        },
+        {
+          "en": "Temurah 31b",
+          "he": "תמורה ל״א ב",
+          "url": "https://www.sefaria.org/Temurah_31b"
+        }
+      ]
+    },
+    "cycle-14-temurah-32": {
+      "en": {
+        "discuss": "Why can one not move property from one sanctity to another?",
+        "question": "Can one transfer consecrated property from one sanctity to another, and must a consecrated animal that died be redeemed or buried?",
+        "reading": "Both altar and Temple-maintenance property may not be changed from one sanctity to another, but may be consecrated for their value and proscribed; if they died they are buried; Rabbi Shimon says Temple-maintenance animals that died are redeemed. Later authorities discuss whether the prohibition is the declaration or the act."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אין משנים מקדושה לקדושה?",
+        "question": "האם אפשר להעביר הקדש מקדושה לקדושה, והאם בהמת הקדש שמתה נפדית או נקברת?",
+        "reading": "אחד קדשי מזבח ואחד קדשי בדק הבית אין משנים אותם מקדושה לקדושה, ומקדישים אותם הקדש עילוי ומחרימים אותם; ואם מתו יקברו; רבי שמעון אומר קדשי בדק הבית אם מתו יפדו. פוסקים מאוחרים דנים אם האיסור בדיבור או במעשה."
+      },
+      "revision": "902660d1fdbe266e35e8d81e368e311fc0d80ed1b0ea1b1fa2bee9495b3bc6ec",
+      "sources": [
+        {
+          "en": "Temurah 32a",
+          "he": "תמורה ל״ב א",
+          "url": "https://www.sefaria.org/Temurah_32a"
+        },
+        {
+          "en": "Temurah 32b",
+          "he": "תמורה ל״ב ב",
+          "url": "https://www.sefaria.org/Temurah_32b"
+        }
+      ]
+    },
+    "cycle-14-temurah-33": {
+      "en": {
+        "discuss": "Why is what is fit for the altar never removed from it?",
+        "question": "Which consecrated animals are redeemed after death, and which forbidden items must be buried and which burned?",
+        "reading": "“Which they do not offer” excludes a passing blemish, fit tomorrow; the Torah requires standing and valuation. Rav Gidel explains Reish Lakish from “between good and bad”: what is not divided between good and bad is Temple maintenance, and “it” excludes altar offerings. Rabbi Yoḥanan uses “it” to exclude one blemished from the start, but Levi’s school includes even that, and even beasts and birds."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע כל הראוי למזבח אינו יוצא מידי מזבח לעולם?",
+        "question": "אילו קדשים נפדים לאחר מיתתם, ואילו איסורים נקברים ואילו נשרפים?",
+        "reading": "\"אשר לא יקריבו ממנה\" ממעט מום עובר, שראוי למחר; ורחמנא אמר עביד לה העמדה והערכה. רב גידל מסביר את ריש לקיש מ\"בין טוב ובין רע\": דבר שאינו חלוק בין טוב לרע הוא קדשי בדק הבית, ו\"אותה\" ממעט קדשי מזבח. רבי יוחנן דורש \"אותה\" למעט בעל מום מעיקרו, אבל תנא דבי לוי כולל אף אותו, ואף חיה ועופות."
+      },
+      "revision": "e32974bc09967b93d26434b02cadba4a5a4041b106afa9af48e5470eca155827",
+      "sources": [
+        {
+          "en": "Temurah 33a",
+          "he": "תמורה ל״ג א",
+          "url": "https://www.sefaria.org/Temurah_33a"
+        },
+        {
+          "en": "Temurah 33b",
+          "he": "תמורה ל״ג ב",
+          "url": "https://www.sefaria.org/Temurah_33b"
+        }
+      ]
+    },
+    "cycle-14-temurah-34": {
+      "en": {
+        "discuss": "Why may one not change the manner of disposal?",
+        "question": "May one burn what must be buried, and are the ashes of burned prohibited items permitted?",
+        "reading": "A guilt offering for a doubtful sin is burned; Rabbi Yehuda says buried. A bird sin offering brought for a doubt is burned; Rabbi Yehuda says it is cast into the channel. What is buried may not be burned and what is burned may not be buried; Rabbi Yehuda says one may be stringent and burn what is buried, and they told him: one may not change. Later authorities discuss burning ḥametz properly."
+      },
+      "extract_version": 3,
+      "he": {
+        "discuss": "מדוע אינו מותר לשנות את דרך הביעור?",
+        "question": "האם מותר לשרוף את הנקברין, והאם אפר הנשרפין מותר?",
+        "reading": "אשם תלוי ישרף; רבי יהודה אומר יקבר. חטאת העוף הבאה על הספק תשרף; רבי יהודה אומר יטילנה לאמה. כל הנקברין לא ישרפו וכל הנשרפין לא יקברו; רבי יהודה אומר אם רצה להחמיר על עצמו לשרוף את הנקברין רשאי, ואמרו לו: אינו מותר לשנות. פוסקים מאוחרים דנים בשריפת חמץ כראוי."
+      },
+      "revision": "9a440753aa15a4719dcc0a6471cdb4d6a4c82832fdf67e449a75bbff30901129",
+      "sources": [
+        {
+          "en": "Temurah 34a",
+          "he": "תמורה ל״ד א",
+          "url": "https://www.sefaria.org/Temurah_34a"
         }
       ]
     },
@@ -8733,12 +9692,13 @@
         "question": "What does a path require, from the public road to the last road a person travels, and how does the law honor each?",
         "reading": "Ben Yehoyada builds on the Rabbis' view that God told Abraham to walk through the land out of love, so that his descendants could conquer it easily. This explains \"Abraham was one, and he inherited the land\" (Ezekiel 33:24): his inheritance drew its power from his walking through it. It also explains the saying that whoever fixes a place for his prayer, \"the God of Abraham\" will help him: one who sets his prayer toward the Land of Israel, Jerusalem and the Temple prays toward the place that Abraham secured by walking, so the God of Abraham specifically, and not of Isaac or Jacob, helps him, measure for measure."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע כל דרך מן הצד נחשבת עקומה?",
         "question": "מה דרך צריכה, מדרך הרבים ועד הדרך האחרונה שאדם הולך בה, וכיצד הדין מכבד כל אחת?",
         "reading": "בן יהוידע בונה על שיטת חכמים שהקב״ה אמר לאברהם להתהלך בארץ מחביבותו, כדי שיהיה נוח לבניו לכבשה. בזה מתבאר \"אחד היה אברהם ויירש את הארץ\" (יחזקאל ל״ג, כ״ד): ירושתו שאבה את כוחה מהילוכו בה. בזה מתבאר גם המאמר שכל הקובע מקום לתפילתו אלוקי אברהם בעזרו: המכוון את תפילתו כנגד ארץ ישראל, ירושלים והמקדש מתפלל כלפי המקום שאברהם זכה בו בהילוכו, ולכן אלוקי אברהם דווקא, ולא אלוקי יצחק ויעקב, עוזר לו, מידה כנגד מידה."
       },
-      "revision": "551a0fb4e9749f8c663d71de7f26948a3df9e02037bbb62abe928a12fe4a351c",
+      "revision": "3da633c0aa13a64324182438d91b0024232f39c4e2c601ede6c48807cf6554a5",
       "sources": [
         {
           "en": "Bava Batra 100a",
@@ -8758,12 +9718,13 @@
         "question": "How can a catacomb hold many graves while preserving the honor of the dead and the purity of the living?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 101. His nearest comments in this tractate are on Daf 100 and Daf 109; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע החצר מודדת שש על שש אמות?",
         "question": "כיצד יכולה מערה להכיל קברים רבים תוך שמירה על כבוד המתים ועל טהרת החיים?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ק״א. דבריו הסמוכים במסכת הם בדף ק׳ ובדף ק״ט; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "c10f7e3f87f1d2ee02a852a24b16dfccf393f6ab734b590cfc7394451d06470d",
+      "revision": "89f30b8065c109a21821da73557f0f3b6951118977de16d9d5cbd2d320380a19",
       "sources": [
         {
           "en": "Bava Batra 101a",
@@ -8783,12 +9744,13 @@
         "question": "When is a pattern evidence of a deliberate arrangement, and when may parts of it be disregarded?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 102. His nearest comments in this tractate are on Daf 100 and Daf 109; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שלושה מתים במרחקים קבועים מעידים על בית קברות?",
         "question": "מתי דפוס מעיד על סידור מכוון, ומתי מותר להתעלם מחלקים ממנו?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ק״ב. דבריו הסמוכים במסכת הם בדף ק׳ ובדף ק״ט; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "d9d70cebb62f61ed3f9a1201f08b36dd474d218563f3ce57c33d0710aa6f38c7",
+      "revision": "9604df12b0bef2d373a5e1c493bd3910fce3a110854ef56d7105151c14a8cecd",
       "sources": [
         {
           "en": "Bava Batra 102a",
@@ -8808,12 +9770,13 @@
         "question": "What counts as part of the land that was sold, and how precise must the measurement be?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 103. His nearest comments in this tractate are on Daf 100 and Daf 109; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע נקעים פחות מעשרה טפחים הם חלק מן השדה?",
         "question": "מה נחשב חלק מן הקרקע שנמכרה, ועד כמה המדידה צריכה להיות מדויקת?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ק״ג. דבריו הסמוכים במסכת הם בדף ק׳ ובדף ק״ט; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "ede74b8d720077e5a2e670cab36afc0c4e766d3f0001ceaaaeb4adaee770cc8d",
+      "revision": "df57dedfd5bd83e810ab3b677e492042535cb6c3e94abce0f3f51609827ea210",
       "sources": [
         {
           "en": "Bava Batra 103a",
@@ -8833,12 +9796,13 @@
         "question": "When a sale gives too much or too little land, whose interest decides how the gap is settled?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 104. His nearest comments in this tractate are on Daf 100 and Daf 109; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "כיצד רב אשי מוכיח שבית כור סתם הוא משוער?",
         "question": "כשמכר נותן יותר מדי או פחות מדי קרקע, האינטרס של מי קובע כיצד מיישבים את הפער?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ק״ד. דבריו הסמוכים במסכת הם בדף ק׳ ובדף ק״ט; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "6d0fe04d52700cf2d0e1e6e7fe0e88921394d2b015842f88035bf2160795bd55",
+      "revision": "92876439b757c1631a118fb0d2ddac979436e8327c80133051fe133666009ff9",
       "sources": [
         {
           "en": "Bava Batra 104a",
@@ -8858,12 +9822,13 @@
         "question": "When a person's words contradict themselves, which part binds him?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 105. His nearest comments in this tractate are on Daf 100 and Daf 109; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע חכמים חילקו את חודש העיבור?",
         "question": "כשדברי אדם סותרים זה את זה, איזה חלק מחייב אותו?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף ק״ה. דבריו הסמוכים במסכת הם בדף ק׳ ובדף ק״ט; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "76d20022b38b9ea9bfa3fd45434aaf309f2b8739423c723c6a376fc72bd6938d",
+      "revision": "18a052ea179d840d32286c55273de5f4820d0e0c47a9c53c482774eea8f828a2",
       "sources": [
         {
           "en": "Bava Batra 105a",
@@ -12584,12 +13549,13 @@
         "question": "How do we decide what a buyer meant to buy, and how should a person weigh the gains and losses of his own deeds?",
         "reading": "Ben Yehoyada builds on the teaching that each person should see the world as evenly balanced, so that one deed tips all. The evil inclination deceives a man about his own account, persuading him that his merits are many and one mitzva more or less hardly matters; but whoever weighs \"the account of the world\" cannot be misled, for he cannot know which way the whole will tip. So \"those who rule their inclination\" calculate together with all of Israel. He also reads it of penitents, who weigh their past failures against their present eagerness and earn double reward. The \"fire from those who calculate\" is the righteous, called Israel, whose name holds לי twice and a hidden אש. The wicked \"city\" is a foal following pleasant talk; with a perfect ש it becomes עשיר, with a damaged one ירשע. \"There is no ram\" means the wicked think each is judged alone, or that positive commandments go unpunished, until God says \"wait until judgment comes\", a time of wrath."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מקח במחיר מופרז מאוד נחשב מתנה?",
         "question": "כיצד מכריעים מה התכוון הלוקח לקנות, וכיצד צריך אדם לשקול את רווחי מעשיו והפסדיהם?",
         "reading": "בן יהוידע בונה על המאמר שאדם יראה את העולם כחציו זכאי וחציו חייב, כך שמעשה אחד מכריע את הכל. היצר הרע מטעה את האדם בחשבונו שלו, ומשכנעו שזכויותיו מרובות ומצוה אחת פחות או יותר אינה משנה; אבל מי ששוקל \"חשבונו של עולם\" אינו יכול להיות מוטעה, שאינו יודע לאן ייטה הכלל. לכן \"המושלים ביצרם\" מחשבים יחד עם כלל ישראל. הוא מפרש זאת גם על בעלי תשובה, השוקלים את כשלונותיהם בעבר כנגד תשוקתם עתה וזוכים לשכר כפול. \"אש מהמחשבים\" הם הצדיקים הנקראים ישראל, שבשמם \"לי\" כפול ו\"אש\" נסתרת. ה\"עיר\" של הרשע הוא עייר ההולך אחר שיחה נאה; עם ש' שלמה נעשה \"עשיר\", ועם ש' פגומה \"ירשע\". \"אין רם\" פירושו שהרשעים סוברים שכל אחד נידון לבדו, או שאין עונשים על מצוות עשה, עד שהקב״ה אומר \"המתן עד שיבוא דין\", עידן רתחא."
       },
-      "revision": "847068006a95e714282eb3293dbcf3def1ff1fdc5c0d5186285ff281f15973a2",
+      "revision": "2bcc1939d2b39905ce0a59bd5e2e04e72ddb64fc47fea5bc695198bffd2b1253",
       "sources": [
         {
           "en": "Bava Batra 78a",
@@ -12609,12 +13575,13 @@
         "question": "When something is consecrated or sold, does it carry with it what is inside it now or what will come later?",
         "reading": "Ben Yehoyada asks why the verse says \"out of the fire they came forth\" rather than \"they separated\". Israel's souls are rooted in the letters of the Torah, which is called fire, so every Jew truly comes forth from it; one who departs from it is consumed by the same fire. He adds a reading from the saying that in man and woman, איש and אשה, the divine letters are joined: in אשה the letters of אש stand together, so the child who emerges from the mother \"comes forth from fire\"; the verse may refer especially to males, obligated in Torah study, whose birth the sages link more closely to the mother."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע פרישה מן התורה מובילה לאש?",
         "question": "כשדבר מוקדש או נמכר, האם הוא כולל את מה שבתוכו עתה או את מה שיבוא אחר כך?",
         "reading": "בן יהוידע שואל מדוע הכתוב אומר \"מהאש יצאו\" ולא \"פרשו\". נשמות ישראל מושרשות באותיות התורה, הנקראת אש, ולכן כל יהודי יוצא ממנה באמת; הפורש ממנה נאכל באותה אש. הוא מוסיף פירוש מן המאמר על איש ואשה שזכו ששכינה ביניהם: ב\"אשה\" אותיות \"אש\" מצורפות, ולכן הוולד היוצא מן האם \"מהאש יצא\"; ושמא הכתוב מדבר בייחוד בזכרים, החייבים בתלמוד תורה, שחכמים קושרים את לידתם יותר לאם."
       },
-      "revision": "d511d0bbdb2fee2ab279dc113cad63290b0a800bb36d023e572952b5ce11ac25",
+      "revision": "1bb1b577c4da50ad90f8f2a16aa2b34c2ee26be2aa227c040b990abcc3eea3bc",
       "sources": [
         {
           "en": "Bava Batra 79a",
@@ -12660,12 +13627,13 @@
         "question": "When someone buys only the yield of a thing, what must be left so that the source keeps producing?",
         "reading": "Ben Yehoyada finds a hint in the word את, \"to include\": its letters begin ארז and תמר, the first and last letters of the alphabet, showing that the righteous are compared to both only for their good qualities. So \"make me a sign (אות) for good\" asks for the likeness of palm and cedar for good. The final letters of ארז and תמר form רז, equal to אור, light, the Torah, and זר, a crown. He explains why the righteous are compared to two trees and not to one with both virtues: the palm's fruit is high, beyond strangers' reach, as the righteous' deeds are hidden from the forces of impurity, and the palm embodies the union of male and female, as the righteous both receive and give influence through Torah and mitzvot."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע צריך להשאיר זוג לאם היונה וזוג לבתה?",
         "question": "כשאדם קונה רק את תנובתו של דבר, מה צריך להשאיר כדי שהמקור ימשיך להניב?",
         "reading": "בן יהוידע מוצא רמז במילה \"את\" לרבות: אותיותיה פותחות את \"ארז\" ו\"תמר\", האות הראשונה והאחרונה של האלפא ביתא, ומלמדות שהצדיק נמשל לשניהם רק במעלותיהם. לכן \"עשה עמי אות לטובה\" מבקש את דמיון התמר והארז לטובה. סופי התיבות של ארז ותמר יוצרים \"רז\", בגימטריא \"אור\", התורה, ו\"זר\", כתר. הוא מבאר מדוע נמשל הצדיק לשני אילנות ולא לאחד שיש בו שתי המעלות: פירות התמר גבוהים ואין יד זרים מגעת בהם, כשם שמצוות הצדיק גנוזות מן הסטרא אחרא, והתמר מגלם חיבור זכר ונקבה, כשם שהצדיק מקבל ומשפיע על ידי התורה והמצוות."
       },
-      "revision": "df3ca39c489ee43051e355e3d72cc5cf9e1cc26269ce13fcc5b5680a678b5482",
+      "revision": "1a2b60f3de13da36c755dc2fc93de3a19989f13e53fded768868ca2be88e35e3",
       "sources": [
         {
           "en": "Bava Batra 80a",
@@ -12685,12 +13653,13 @@
         "question": "When it is uncertain whether a person owns the land under his tree, how can he fulfill the mitzva of first fruits?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 81. His nearest comments in this tractate are on Daf 80 and Daf 84; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שלושה אילנות קונים קרקע ושניים אינם קונים?",
         "question": "כשמסופק אם אדם בעלים על הקרקע שתחת אילנו, כיצד יוכל לקיים את מצוות ביכורים?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף פ״א. דבריו הסמוכים במסכת הם בדף פ׳ ובדף פ״ד; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "b4d78b6a1161aaea91a07efeff34501add449a2b2f6d7c5a8c4fa202337928b8",
+      "revision": "5c3b9af80475b54bf968e5b577440f294d0acef231ff738f003a2306cc2b50d6",
       "sources": [
         {
           "en": "Bava Batra 81a",
@@ -12710,12 +13679,13 @@
         "question": "Where does the buyer of trees stop and the owner of the field begin?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 82. His nearest comments in this tractate are on Daf 80 and Daf 84; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע קריאת פסוקי הביכורים עשויה להיראות כשקר?",
         "question": "היכן נגמר קונה האילנות ומתחיל בעל השדה?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף פ״ב. דבריו הסמוכים במסכת הם בדף פ׳ ובדף פ״ד; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "88bc4b14c5a3aa24694c6e2ae609cf8376438e7190efcf05c01c6e43a362980c",
+      "revision": "cced86d2654bc21933fb9aa44fad088d8c27f8ed98628463d3f7d573dda2fee8",
       "sources": [
         {
           "en": "Bava Batra 82a",
@@ -12735,12 +13705,13 @@
         "question": "What makes several trees one estate, and what makes a sale binding or void?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 83. His nearest comments in this tractate are on Daf 80 and Daf 84; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מעשה עדיף על משנה כראיה?",
         "question": "מה הופך כמה אילנות לנחלה אחת, ומה עושה מקח למחייב או לבטל?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף פ״ג. דבריו הסמוכים במסכת הם בדף פ׳ ובדף פ״ד; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "a171c75394ea72d6afa42e4eeb3162a47693a36098d21f51f5059613ee0cd98f",
+      "revision": "0c04a9e4f919fd8389e655b516c34d50d53e92c26e518dc27445c1d38a5842a0",
       "sources": [
         {
           "en": "Bava Batra 83a",
@@ -12760,12 +13731,13 @@
         "question": "When does a measured or pulled sale become final, and who may still back out?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 84. His nearest comments in this tractate are on Daf 80 and Daf 88; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רק הצד שנתאנה יכול לחזור לאחר שינוי מחיר?",
         "question": "מתי מקח שנמדד או נמשך נעשה סופי, ומי עדיין יכול לחזור בו?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף פ״ד. דבריו הסמוכים במסכת הם בדף פ׳ ובדף פ״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "0126d1bfc8c46065b0c20d715b3f8829fc14c0c3214453ce62afa0f2f5fca4fa",
+      "revision": "bdaa13480285683729ae191905930e12d901ed34e17b49a72199164b5f79ead0",
       "sources": [
         {
           "en": "Bava Batra 84a",
@@ -12785,12 +13757,13 @@
         "question": "Does a person's vessel act as his domain wherever it stands, or only where he is entitled to place it?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 85. His nearest comments in this tractate are on Daf 84 and Daf 88; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע כלי אינו קונה ברשות הרבים ממש?",
         "question": "האם כליו של אדם פועלים כרשותו בכל מקום שהם עומדים, או רק במקום שמותר לו להניחם?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף פ״ה. דבריו הסמוכים במסכת הם בדף פ״ד ובדף פ״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "42c458b272b040cb0c3196d944603c68b9853250cd3ef0314881f4ad758d8f22",
+      "revision": "87d03d5c30fa2e91ea96b9dbc3e981cb6d643ca1cdec8975099df64cd2acd755",
       "sources": [
         {
           "en": "Bava Batra 85a",
@@ -12810,12 +13783,13 @@
         "question": "Which act of acquisition suits each kind of object, and at what point does a quantity sale become binding?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 86. His nearest comments in this tractate are on Daf 84 and Daf 88; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע פסיקת המחיר מראה שהמוכר גמר בדעתו?",
         "question": "איזה מעשה קניין מתאים לכל סוג חפץ, ובאיזו נקודה מקח של כמות נעשה מחייב?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף פ״ו. דבריו הסמוכים במסכת הם בדף פ״ד ובדף פ״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "9f8e7453edad8b5a8b82c81dbc43ce96067b10b872825e86801551675fe2dbe7",
+      "revision": "313916e4f6decd999097b8ecffd17efce9e0724bf758a65c062b456c68de0c08",
       "sources": [
         {
           "en": "Bava Batra 86a",
@@ -12835,12 +13809,13 @@
         "question": "At what moment does liquid change hands, and who bears the loss when goods pass through a child or a middleman?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 87. His nearest comments in this tractate are on Daf 84 and Daf 88; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שכירת פועל מעכשיו אינה אגר נטר?",
         "question": "באיזה רגע נוזל עובר מיד ליד, ומי נושא בהפסד כשסחורה עוברת דרך תינוק או סרסור?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף פ״ז. דבריו הסמוכים במסכת הם בדף פ״ד ובדף פ״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "e9739e4a66c43b9b1b481908bb6482429d116e5acd84011d09d7451bdecc2e64",
+      "revision": "5c76c66a78f556060deff7534e6750240b1435a417f2ad34195c76611e1a6daf",
       "sources": [
         {
           "en": "Bava Batra 87a",
@@ -12860,12 +13835,13 @@
         "question": "Why does the Torah treat dishonest measures as among the gravest of sins?",
         "reading": "Ben Yehoyada reads \"a perfect and just weight shall you have\" as a promise: one who gives extra on the scale below will receive extra on the heavenly scale, where his merits will be made to outweigh his sins; so \"whoever is wise will keep these (אלה)\", the measures, \"and consider the kindnesses of the Lord\". The extra heh in אלה for measures recalls a teaching that the scale mirrors the divine name: the chain is yod, the beam vav, the two pans the two heh; one who weighs falsely damages that name, so it is called \"an abomination of the Lord\". Robbing a person is graver than robbing the Temple because restitution may become impossible when the victim cannot be found, while the Temple can always be repaid. God's blessings run from alef to tav and Moses's from vav to mem, together spelling אמתו, \"His truth\", and hinted in ואמת and כח."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע שואל שלא מדעת נחשב גזלן?",
         "question": "מדוע התורה רואה במידות כוזבות אחד החטאים החמורים ביותר?",
         "reading": "בן יהוידע קורא את \"אבן שלמה וצדק יהיה לך\" כהבטחה: מי שמוותר במאזניים למטה יוותרו לו במאזניים של מעלה, ויכריעו את זכויותיו על עוונותיו; לכן \"מי חכם וישמר אלה\", המידות, \"ויתבוננו חסדי ה'\". אות ה' היתרה ב\"אלה\" במידות מזכירה מאמר שהמאזניים כנגד שם הוי״ה: השלשלת כנגד יו״ד, העמוד כנגד וא״ו, ושתי הכפות כנגד שתי ההי״ן; השוקל בחסר פוגם בשם, ולכן נקרא \"תועבת ה'\". גזל הדיוט חמור מגזל גבוה משום שהשבה עלולה להיות בלתי אפשרית כשהנגזל אינו מצוי, ואילו להקדש אפשר תמיד להשיב. ברכות הקב״ה מאל״ף ועד תי״ו וברכות משה מוא״ו ועד מ״ם, ויחד הן מצרפות \"אמתו\", ונרמזות ב\"ואמת\" וב\"כח\"."
       },
-      "revision": "1f69730f8908117d25d74c771437b641c3d0e7f4bf76fc1abad10b026759f86d",
+      "revision": "76a4f0ed64f39975de24df65d59283d1e1aa1764c51921e78912aee94e35f9c4",
       "sources": [
         {
           "en": "Bava Batra 88a",
@@ -12885,12 +13861,13 @@
         "question": "How does the community protect buyers from dishonest weights without teaching swindlers new tricks?",
         "reading": "Ben Yehoyada explains Shmuel's curse on Karna, \"let a horn come out in his eye\", as a small white or red growth that shamed him but did not blind him; so a second such curse elsewhere did not contradict it. Shmuel asked his name, though he knew it, to show that the curse matched the name, and struck the eye because Shmuel was \"the eye of the sages\", whom Karna had contradicted. On Rabban Yoḥanan ben Zakkai's \"woe if I say, woe if I do not say\", he cites a reading of Psalms 36:2: speaking teaches the wicked to sin, and silence lets the swindler lose his fear of God, thinking the sages do not know his tricks; and \"I have hidden Your word in my heart, so as not to sin against You\" means sometimes withholding such teachings. Rabban Yoḥanan could teach openly because he taught halakha, unlike Rabbi Yosei, whose homily on thieves gave them ideas."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אין המוכר רשאי לשנות את מנהג המקום אפילו אם הוא משנה את המחיר?",
         "question": "כיצד הציבור מגן על לוקחים מפני משקלות כוזבים בלי ללמד את הרמאים תחבולות חדשות?",
         "reading": "בן יהוידע מבאר את קללת שמואל לקרנא, \"תיפוק קרנא בעיניה\", כחתיכה קטנה לבנה או אדומה שביזתה אותו אך לא סימאה; לכן קללה שנייה כזו במקום אחר אינה סותרת. שמואל שאל לשמו, אף שידעו, כדי להראות שהקללה הולמת את השם, והכה בעין משום ששמואל היה \"עין החכמים\", שקרנא סתר את דבריו. על \"אוי לי אם אומר ואוי לי אם לא אומר\" של רבן יוחנן בן זכאי הוא מביא פירוש לתהלים ל״ו, ב׳: האמירה מלמדת את הרשע לחטוא, והשתיקה גורמת לרמאי לאבד את יראתו, בחושבו שהחכמים אינם מכירים את תחבולותיו; ו\"בלבי צפנתי אמרתך למען לא אחטא לך\" פירושו לפעמים להצפין הלכות כאלה. רבן יוחנן יכול היה לדרוש בגלוי מפני שלימד הלכה, שלא כרבי יוסי, שדרשתו על הגנבים נתנה להם רעיונות."
       },
-      "revision": "d7b06f485863c5c4adcef1df192c74aaef8b6a29690f878b4c9a52225ac8606b",
+      "revision": "20b6e3438ebb25b128547d05e31e8cc0c71cdea4d3238c35910cc8e8ce875501",
       "sources": [
         {
           "en": "Bava Batra 89a",
@@ -12936,12 +13913,13 @@
         "question": "How far may a community or a merchant shape prices and supply before it harms the poor?",
         "reading": "Ben Yehoyada comments on \"the Lord has sworn by the pride of Jacob, I will never forget any of their works\", said of hoarders and cheats. The name יעקב, he notes, equals the numerical value of two divine names associated with livelihood, which the kabbalists find in the initials of \"You open Your hand\" (Psalms 145:16). God therefore swears by those very names concerning people whose evil deeds touch the money of others' sustenance, for they corrupt the channel through which He provides for His creatures."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע לא עשו מידה של קביים?",
         "question": "עד היכן רשאים ציבור או סוחר לעצב מחירים והיצע לפני שהדבר פוגע בעניים?",
         "reading": "בן יהוידע מעיר על \"נשבע ה' בגאון יעקב אם אשכח לנצח כל מעשיהם\", שנאמר על אוצרי פירות ורמאים. השם יעקב, הוא מציין, עולה כמספר שני שמות קדושים הקשורים לפרנסה, שהמקובלים מוצאים בראשי התיבות של \"פותח את ידך\" (תהלים קמ״ה, ט״ז). לכן נשבע הקב״ה בשמות אלה עצמם על בני אדם שמעשיהם הרעים נוגעים בממון פרנסתם של אחרים, שהם משחיתים את הצינור שבו הוא מפרנס את בריותיו."
       },
-      "revision": "925d3954faf955f802e01432c75d69e5a2f8712f45503176acc383dcba33b360",
+      "revision": "04c3b41f058444acd16ad8004c033f034548fb4f7447e8e3a6c42e97e4b6e3fd",
       "sources": [
         {
           "en": "Bava Batra 90a",
@@ -12961,12 +13939,13 @@
         "question": "When may a person leave the Land of Israel in hard times, and what is expected of leaders in a crisis?",
         "reading": "Ben Yehoyada derives \"Have you seen Naomi?\" from reading הזאת as חזות, and explains \"great men\" as wealth and \"leaders\" as wisdom. Boaz's wife's death on Ruth's arrival is hinted in \"her chance was the portion of the field of Boaz\": a wife is called a field, and that portion had parted from him; perhaps she died before Shavuot, and Ruth came on the day after the festival. Boaz did not invite Manoah not from stinginess but lest he shame him, yet Manoah felt slighted, and Boaz was punished. His sixty children belonged to the side of strict judgment and died; only Oved, from Ruth, came from kindness and survived. Abraham's ten years in prison earned him ten nations, seven taken now and three in messianic times. Even an overseer of water channels is appointed by Heaven, read from לכל, \"measuring out\". The honey on the child's arms and the fat on the wall were signs of the generation's righteous deeds. Torah, like wheat and wine, improves with age, unlike philosophy, which each generation discards; Ruth is \"mother of the kingdom\" because David's royal line endured through her humble origin."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע אסור למתווכים להשתכר במצרכי יסוד בארץ?",
         "question": "מתי רשאי אדם לצאת מארץ ישראל בשעת דוחק, ומה נדרש ממנהיגים בשעת משבר?",
         "reading": "בן יהוידע לומד \"חזיתם נעמי\" מקריאת \"הזאת\" כ\"חזות\", ומבאר \"גדולי הדור\" מצד העושר ו\"פרנסי הדור\" מצד החכמה. מות אשת בועז בבוא רות נרמז ב\"ויקר מקרה חלקת השדה לבעז\": אשה נקראת שדה, וחלקה זו נפרדה ממנו; ושמא נפטרה בערב שבועות ורות באה באסרו חג. בועז לא הזמין את מנוח לא מצרות עין אלא כדי שלא לביישו, ובכל זאת חלשה דעתו של מנוח ובועז נענש. ששים בניו היו מצד הגבורות ומתו; רק עובד, מרות, בא מצד החסד ונתקיים. עשר שנות מאסרו של אברהם זיכוהו בעשרה עממים, שבעה נלקחו עתה ושלושה לימות המשיח. אפילו ריש גרגותא מן השמים מוקמי ליה, מן \"לכל\" לשון כלכול. הדבש על זרועות התינוק והשומן על החומה היו סימנים למעשיהם הטובים של בני הדור. התורה, כחיטים ויין, משתבחת בישנותה, שלא כפילוסופיה שכל דור זורק; ורות היא \"אמה של מלכות\" משום שמלכות בית דוד נתקיימה מכוח מוצאה הצנוע."
       },
-      "revision": "b083779ef44d94f60094b1f489d072dc829a95fd4d9f270801b12b552b6c3adc",
+      "revision": "2e460a3e2498ddd9ee07db698e8d13d838e82738a318a80fa1ab77dd4b4fe473",
       "sources": [
         {
           "en": "Bava Batra 91a",
@@ -12986,12 +13965,13 @@
         "question": "When a buyer's purpose was not stated, may we assume he bought for the most common use?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 92. His nearest comments in this tractate are on Daf 91 and Daf 93; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע מוכר זרע פשתן אינו חייב ומוכר זרעוני גינה חייב?",
         "question": "כשמטרת הלוקח לא נאמרה, האם מותר להניח שקנה לשימוש הנפוץ ביותר?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף צ״ב. דבריו הסמוכים במסכת הם בדף צ״א ובדף צ״ג; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "8c58fbcab1f8011edb8902b0e496e62326aa4f16aef15a4de475175017b38cec",
+      "revision": "b58b232b800f69f64a2b9df2c0b425640e2fdc645d033a79bea4a0fd23385d38",
       "sources": [
         {
           "en": "Bava Batra 92a",
@@ -13011,12 +13991,13 @@
         "question": "When a defect is discovered after a sale, how do we decide whether the buyer should have expected it?",
         "reading": "Ben Yehoyada asks why the cloth over the doorway is called a \"great custom\" in Jerusalem, when compensating a host for a spoiled meal clearly deserves that title by going beyond the strict law, but a cloth seems trivial. He answers that it works in reverse, as a euphemism: while the cloth is spread like a barrier, guests enter, and when it is removed and the door stands open, they should hold back. Beyond its plain meaning it hints at a broader lesson for a guest: even when your friend opens his house to you, \"let your foot be seldom in your neighbor's house\" (Proverbs 25:17). That hidden lesson makes it great."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "במה שונים רוב וחזקה בהכרעת דיני ממונות?",
         "question": "כשמתגלה פגם לאחר מכירה, כיצד מכריעים אם הלוקח היה צריך לצפות לו?",
         "reading": "בן יהוידע שואל מדוע המפה הפרוסה על הפתח נקראת \"מנהג גדול\" בירושלים, כשפיצוי בעל סעודה שנתקלקלה ראוי לשם זה משום שהוא לפנים משורת הדין, ואילו מפה נראית דבר של מה בכך. הוא משיב שהמנהג פועל בהיפוך, כלשון סגי נהור: כשהמפה פרוסה כגדר, האורחים נכנסים, וכשהיא מוסרת והפתח פתוח, עליהם להימנע. מלבד פשוטו הוא רומז ללקח רחב יותר לאורח: גם כשחברך פותח לפניך את ביתו, \"הקר רגלך מבית רעך\" (משלי כ״ה, י״ז). הרמז הנסתר הזה הוא שעושה אותו גדול."
       },
-      "revision": "e00867cf1f85611b65268a1ad8dc3815de54665df96680532f0a41c71ac66e53",
+      "revision": "8fe1cc01eb46229f01596e0111e9343f1d5322f00a00309b65c151728f6a3873",
       "sources": [
         {
           "en": "Bava Batra 93a",
@@ -13036,12 +14017,13 @@
         "question": "When a seller exceeds the tolerated defect, should he repay only the excess or everything?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 94. His nearest comments in this tractate are on Daf 93 and Daf 98; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע לוקח סובל יותר עפר בעדשים מאשר בחיטים?",
         "question": "כשהמוכר עובר את שיעור הפגם המותר, האם עליו להחזיר רק את העודף או את הכל?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף צ״ד. דבריו הסמוכים במסכת הם בדף צ״ג ובדף צ״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "b5ef0728a9a652ec3a0d1c0a945b843550366ac007b9b79298e3c23475467ee1",
+      "revision": "d3174e7508f5010409ac475e20a940b1c58b671cededb386c31a6c75620128bb",
       "sources": [
         {
           "en": "Bava Batra 94a",
@@ -13061,12 +14043,13 @@
         "question": "When the agreed tolerance is exceeded, does the whole discrepancy become unacceptable?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 95. His nearest comments in this tractate are on Daf 93 and Daf 98; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע קרקע עודפת מעל רובע לסאה חוזרת כולה?",
         "question": "כשנחצה גבול הסבולת המוסכם, האם כל הפער נעשה בלתי מקובל?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף צ״ה. דבריו הסמוכים במסכת הם בדף צ״ג ובדף צ״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "bda0bffed3907453631c9f5105ae3b1d8d117bd7827a1311b4f5e8bf2bfed8ef",
+      "revision": "69cb3af71b561ec344f30ff6bdccdbdfe499e17d5b64fe7711435664fa4e1651",
       "sources": [
         {
           "en": "Bava Batra 95a",
@@ -13086,12 +14069,13 @@
         "question": "When a change is discovered only later, how far back do we date it, and who bears the loss?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 96. His nearest comments in this tractate are on Daf 93 and Daf 98; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע המקום שבו החימוץ מתחיל משנה?",
         "question": "כשמתגלה שינוי רק אחר כך, עד כמה אחורה מתארכים אותו, ומי נושא בהפסד?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף צ״ו. דבריו הסמוכים במסכת הם בדף צ״ג ובדף צ״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "dc3431df9fb464a37f84a647f75632c4b5cb3e52bb02ab08f9b85f0871b0a265",
+      "revision": "21df934f6c254afff25fb783ddf3e01c4022f4d6f2b7af9c2e451bdeeade956b",
       "sources": [
         {
           "en": "Bava Batra 96a",
@@ -13111,12 +14095,13 @@
         "question": "When is a diluted or imperfect wine still wine, for blessing, for holiness and for the mitzva of kiddush?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 97. His nearest comments in this tractate are on Daf 93 and Daf 98; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע המשנה בתמד מציגה רק את המקרה שהיציאה שווה למים?",
         "question": "מתי יין מהול או פגום עדיין נחשב יין, לברכה, לקדושה ולמצוות קידוש?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף צ״ז. דבריו הסמוכים במסכת הם בדף צ״ג ובדף צ״ח; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "0a714cbe704537387bbdecc065f61e3c2988a4183ad54096e9dcf88652f62b73",
+      "revision": "0f8fdde11e1a096ebe2c366e83e2a5682331006a25d218804684b9d258f84b1f",
       "sources": [
         {
           "en": "Bava Batra 97a",
@@ -13136,12 +14121,13 @@
         "question": "Whose fault is wine that spoils after a sale, and what does a promise of a house of a certain kind commit the builder to?",
         "reading": "Ben Yehoyada (Rabbi Yosef Ḥayyim of Baghdad) has no comment on Bava Batra 98. His nearest comments in this tractate are on Daf 93 and Daf 99; this daf is therefore studied here from the Gemara itself, without his commentary."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מדוע רבי יוסי ברבי חנינא מגביל את פטור המוכר?",
         "question": "באשמת מי יין המתקלקל לאחר מכירה, ולמה מתחייב בונה שהבטיח בית מסוג מסוים?",
         "reading": "לבן יהוידע (רבי יוסף חיים מבגדאד) אין פירוש על בבא בתרא דף צ״ח. דבריו הסמוכים במסכת הם בדף צ״ג ובדף צ״ט; לכן הדף נלמד כאן מתוך הגמרא עצמה, בלי פירושו."
       },
-      "revision": "9c1e4fb4539307d912b7f7a080480559f57443ea8126ebe55db4f722f369d794",
+      "revision": "334a407ea5fd280837daf5080faedbc04f70c9993d3c4c5e49155bfdb2835fcb",
       "sources": [
         {
           "en": "Bava Batra 98a",
@@ -13161,12 +14147,13 @@
         "question": "How may a person use a right of passage through another's home or field without encroaching on the other's privacy and property?",
         "reading": "Ben Yehoyada notes that \"below as above\" teaches that the Holy of Holies did not widen upward. That the Ark and cherubs took no space hints that money spent on Torah study does not reduce the livelihood fixed on Rosh HaShana, and that Israel, symbolized by the cherubs, is sustained by blessing without diminishing Esau's portion; his son Rabbi Yaakov adds that Torah and mitzvot should be free of earthly intent. The ten cubits on every side form four yods, the yods of the divine name that total chesed, since Torah was given in kindness; forty cubits for the forty days of the Tablets; and four crowns, of Torah, priesthood, kingship and a good name. The faces of a cherub hint at the divine name, two eyes as two yods and the nose as vav; when they face each other, the doubled name equals בן, \"son\", a sign that Israel does God's will, as \"they will see eye to eye when the Lord returns to Zion\"."
       },
+      "extract_version": 3,
       "he": {
         "discuss": "מה מלמד נס מקום הארון?",
         "question": "כיצד רשאי אדם להשתמש בזכות מעבר בבית חברו או בשדהו בלי לפגוע בצניעותו ובקניינו?",
         "reading": "בן יהוידע מציין ש\"למטה כלמעלה\" מלמד שקודש הקודשים לא התרחב כלפי מעלה. שהארון והכרובים לא תפסו מקום רומז שהוצאות לתלמוד תורה אינן ממעטות את המזונות הקצובים בראש השנה, ושישראל, הרמוזים בכרובים, ניזונים מן הברכה בלי לגרוע מחלק עשו; בנו הרב יעקב מוסיף שתורה ומצוות צריכות להיות בלי כוונה ארצית. עשר האמות לכל רוח יוצרות ארבעה יודי״ן, יודי השם במילוי העולים חסד, שהתורה ניתנה בחסד; ארבעים אמה כנגד ארבעים יום של הלוחות; וארבעה כתרים, תורה, כהונה, מלכות ושם טוב. פני הכרוב רומזים לשם, שתי עיניים כשני יודי״ן והחוטם כוא״ו; כשהם פונים זה אל זה, השם הכפול עולה \"בן\", סימן שישראל עושים רצון המקום, כ\"עין בעין יראו בשוב ה' ציון\"."
       },
-      "revision": "3712c604f0d227f3ee8907c464e46a8ff0fcd0913e1e7e074f0b7113489f3ee2",
+      "revision": "8976ae4d94563115b49ce6911059969fc32189817144bf6aa574995484745737",
       "sources": [
         {
           "en": "Bava Batra 99a",
