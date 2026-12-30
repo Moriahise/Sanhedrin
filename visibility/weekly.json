@@ -269,6 +269,51 @@
       }
     ]
   },
+  "5787-2027-01-02": {
+    "date": "2027-01-02",
+    "en": {
+      "body": "The opening movement is political and verbal. A “new king” rises over Egypt, and the text immediately defines him by lack of relation: he “did not know Yosef.” Whatever that phrase includes, the verse presents a rupture of memory. He then speaks not to Israel but “to his people,” describing Israel as “many and mighty” and framing their existence as a danger that demands strategy. The crisis begins as a narrated way of speaking about a population.",
+      "question": "How does the text move from Pharaoh’s fear to Moshe’s mission, and what does that movement teach about the beginning of redemption?",
+      "questions": [
+        "What changes when the text shifts from Pharaoh speaking to “his people” to named women acting on their own?",
+        "Why does the narrative linger on seeing, hearing, and knowing in these passages?",
+        "What is gained, and what remains unresolved, when rescue begins through hidden or partial actions rather than open victory?"
+      ],
+      "title": "Following the text from oppressive speech to fragile rescue and divine commission"
+    },
+    "he": {
+      "body": "התנועה הפותחת היא פוליטית ומילולית. \"מלך חדש\" קם על מצרים, והכתוב מגדיר אותו מיד דרך חוסר יחס: \"אשר לא ידע את יוסף\". מה שלא יכלול הביטוי הזה, הפסוק מציג קרע בזיכרון. אחר כך הוא מדבר לא אל ישראל אלא אל \"עמו\", ומתאר את ישראל כ\"רב ועצום\" ומעמיד את עצם קיומם כסכנה הדורשת תחכום. המשבר מתחיל כאופן מסופר של דיבור על אוכלוסייה.",
+      "question": "כיצד נע הכתוב מן הפחד של פרעה אל שליחותו של משה, ומה מלמדת התנועה הזאת על ראשית הגאולה?",
+      "questions": [
+        "מה משתנה כאשר הכתוב עובר מפרעה המדבר אל \"עמו\" אל נשים נקובות בשם הפועלות מעצמן?",
+        "מדוע הסיפור מתעכב במקורות האלה על ראייה, שמיעה וידיעה?",
+        "מה נרכש, ומה נשאר לא פתור, כאשר ההצלה מתחילה במעשים נסתרים או חלקיים ולא בניצחון גלוי?"
+      ],
+      "title": "מעקב אחר הכתוב מדיבור מדכא אל הצלה שברירית ואל שליחות אלוהית"
+    },
+    "sources": [
+      {
+        "en": "Exodus 1:8-22",
+        "he": "שמות א׳:ח׳-כ״ב",
+        "url": "https://www.sefaria.org/Exodus_1:8-22"
+      },
+      {
+        "en": "Exodus 2:1-10",
+        "he": "שמות ב׳:א׳-י׳",
+        "url": "https://www.sefaria.org/Exodus_2:1-10"
+      },
+      {
+        "en": "Exodus 3:1-12",
+        "he": "שמות ג׳:א׳-י״ב",
+        "url": "https://www.sefaria.org/Exodus_3:1-12"
+      },
+      {
+        "en": "Full weekly study at Shiurim",
+        "he": "השיעור המלא באתר שיעורים",
+        "url": "https://moriahise.github.io/Shiurim/shiur/5787-2027-01-02/"
+      }
+    ]
+  },
   "zohar-5787-2026-11-21": {
     "date": "2026-11-21",
     "en": {
@@ -476,6 +521,41 @@
         "en": "Full Zohar shiur",
         "he": "שיעור הזוהר המלא",
         "url": "https://moriahise.github.io/Zohar/shiur/5787-2026-12-26/"
+      }
+    ]
+  },
+  "zohar-5787-2027-01-02": {
+    "date": "2027-01-02",
+    "en": {
+      "body": "The opening reads Daniel’s wise and shining figures through supernal wisdom and the stream issuing from Eden. It then places the Tree of Life in the garden, with creatures sheltered beneath its branches. This is a densely connected picture of illumination and sustenance, rather than praise of an isolated intellectual achievement. The names of Israel entering Egypt are introduced within that larger world of relation. Mark how the image passes from radiance to branches and living creatures; the change prepares a question about how life is sustained when the narrative turns toward bondage.",
+      "question": "How does the section teach a reader to see endurance within a world of separation?",
+      "questions": [
+        "How does the section teach a reader to see endurance within a world of separation?",
+        "Compare A new king and the language of separation with The unconsumed bush answers a concrete anxiety. Which exact source words support the connection?",
+        "After reading all intervening chapters, what complication or alternative reading should be added to these four studies?"
+      ],
+      "title": "Zohar · Light, separation and a people who endure"
+    },
+    "he": {
+      "body": "הפתיחה קוראת את משכילי דניאל ואת זוהרם באמצעות החכמה העליונה והנהר היוצא מעדן. אחר כך היא מציבה בגן את עץ החיים, שהבריות חוסות תחת ענפיו. זו תמונה צפופה של הארה והזנה, ולא שבח להישג שכלי מבודד. שמות ישראל הבאים מצרימה מוצגים בתוך עולם רחב זה של יחסים. סמנו כיצד הדימוי עובר מזוהר לענפים ולבריות חיות; המעבר מכין שאלה על קיום החיים כשהסיפור פונה אל השעבוד.",
+      "question": "כיצד מלמדת הפרשה את הקורא לראות עמידה בתוך עולם של פירוד?",
+      "questions": [
+        "כיצד מלמדת הפרשה את הקורא לראות עמידה בתוך עולם של פירוד?",
+        "השוו בין מלך חדש ולשון הפירוד לבין הסנה שאיננו אוכל עונה לדאגה ממשית. אילו מילים מדויקות במקור תומכות בקישור?",
+        "אחרי קריאת כל הפרקים שבין התחנות, איזו מורכבות או קריאה חלופית יש להוסיף לארבעת העיונים?"
+      ],
+      "title": "זוהר · אור, פירוד ועם העומד בסבל"
+    },
+    "sources": [
+      {
+        "en": "Zohar · original text",
+        "he": "זוהר · נוסח המקור",
+        "url": "https://www.sefaria.org/Zohar,_Shemot"
+      },
+      {
+        "en": "Full Zohar shiur",
+        "he": "שיעור הזוהר המלא",
+        "url": "https://moriahise.github.io/Zohar/shiur/5787-2027-01-02/"
       }
     ]
   }
